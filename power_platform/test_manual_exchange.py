@@ -54,6 +54,33 @@ def test_exact_archive_and_idempotent_replay(tmp_path, cli):
     assert {path.name: path.read_bytes() for path in archive.iterdir()} == original
 
 
+def test_accession_report_totals_are_reused_in_manual_exchange(tmp_path, cli):
+    path = exchange.ROOT / "fixtures/newborn-qld-nbs/accession/labour.json"
+    request = json.loads(path.read_bytes())
+    packet = json.loads(FIXTURE.read_bytes())
+    packet["ScenarioId"] = "SYN-ACCESSION"
+    packet["bundle"]["request"] = request
+    quote = request["quotes"][0]
+    packet["bundle"]["rate_releases"] = [
+        {
+            "source_id": quote["source"]["id"],
+            "version": quote["source"]["version"],
+            "quote_ids": [quote["id"]],
+            "published_on": "2026-10-09",
+            "retrieved_on": "2026-11-15",
+        }
+    ]
+    source, archive, summary = tmp_path / "input.json", tmp_path / "archive", tmp_path / "row.json"
+    source.write_text(json.dumps(packet), encoding="utf-8")
+    bundle_digest = exchange.execute(source, cli, archive)
+    assert exchange.import_result(source, archive, summary) == "completed"
+    report = json.loads((archive / "report.json").read_bytes())
+    row = json.loads(summary.read_bytes())
+    assert row["ScenarioId"] == "SYN-ACCESSION"
+    assert row["BundleDigest"] == bundle_digest
+    assert row["Total"] == report["totals"]["rounded"] == "4.62"
+
+
 def test_missing_inputs_and_changed_result(tmp_path, cli):
     packet = json.loads(FIXTURE.read_bytes())
     source = tmp_path / "input.json"

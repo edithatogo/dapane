@@ -199,6 +199,10 @@ qualified the complete v15 workbook and all 112 active feature outcomes for
 local use. The lab pilot and live dashboard promotion remain available for
 future use. See the [registry](tracks.md) for track status.
 
+The [costing formula reuse plan](costing-formula-reuse.md) records the
+first dated workforce, CPU, funding and accession comparisons and the
+remaining source needed for the private HWCC wage replay.
+
 ## Representative genomics lab pilot
 
 Deferred on 26 November 2026. When a representative laboratory is available,

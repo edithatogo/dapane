@@ -65,6 +65,20 @@ def test_workforce_fractional_hours_are_exact(load_request):
     assert fraction(report["totals"]["exact"]) == expected == 30
 
 
+def test_cobra_seconds_use_the_hourly_quote_with_exact_denominator(load_request):
+    request = load_request("cobra/cpu-request.json")
+    report = dapane.evaluate(request)
+    assert fraction(report["lines"][0]["quantity"]) == 4
+    assert fraction(report["totals"]["exact"]) == Fraction(4, 3600) * Fraction("12.50")
+    assert report["totals"]["rounded"] == "0.01"
+
+    request["usage"][0]["quantity"] = "0"
+    assert dapane.evaluate(request)["totals"]["rounded"] == "0.00"
+    request["quotes"] = []
+    with pytest.raises(dapane.DapaneError, match="missing_quote"):
+        dapane.evaluate(request)
+
+
 def test_disjoint_components_share_resolved_event_context(load_request):
     request = load_request("workforce.json")
     request["processes"] = [{"id": "p", "model_id": "staff-work", "model_version": "1"}]

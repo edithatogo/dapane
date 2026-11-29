@@ -149,3 +149,17 @@ Root CI does not yet discover or install this optional package. The
 [integration handoff](../../conductor/tracks/mchs_source_adapters_20261108/handoff.md)
 requests explicit coverage and registry reconciliation from the sole integrator.
 Publication remains disabled. M3 live-provider migration remains open.
+
+## Historical NEP reference replay
+
+The [2025–26 IHACPA bundle](fixtures/ihacpa-nep-2025-26.json) uses the published
+AUD `7258` per NWAU, transcribed from section 2.1 of the March 2025
+determination. The bundle records the PDF's exact SHA-256 and the
+CC BY 4.0 licence. The illustrative activity weight `0.7421` comes from
+IHACPA's release example. Its synthetic projection is shaped as the pinned
+MCHS output. The source qualification covers the published funding quote for
+the financial year ending 30 June 2026.
+[Determination and licence](https://www.ihacpa.gov.au/sites/default/files/2025-03/national_efficient_price_determination_2025-26.pdf) · [Published example](https://www.ihacpa.gov.au/news/ihacpa-releases-national-efficient-price-and-national-efficient-cost-determinations-2025-26)
+
+The installed smoke test checks the exact `5386.1618` and line-rounded
+`5386.16` AUD. The published whole-dollar example is `5386` AUD.

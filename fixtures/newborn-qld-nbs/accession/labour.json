@@ -1,0 +1,123 @@
+{
+  "schema_version": "0.1",
+  "run_id": "synthetic-newborn-accession",
+  "knowledge_cutoff": "2026-11-15",
+  "policy": {
+    "id": "qld-nbs-accession-scenario",
+    "version": "0.1.0",
+    "currency": "AUD",
+    "price_year": 2026,
+    "perspective": "provider",
+    "basis": "financial_cost",
+    "rounding": {
+      "scale": 2,
+      "mode": "half_even"
+    }
+  },
+  "quotes": [
+    {
+      "id": "qld-hp3p1-minute-20260901",
+      "kind": "resource_use",
+      "target": "laboratory-scientist",
+      "unit": "minute",
+      "amount": "46.0658",
+      "per_quantity": "60",
+      "currency": "AUD",
+      "price_year": 2026,
+      "basis": "financial_cost",
+      "components": [
+        "base_salary"
+      ],
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-11-16",
+      "known_from": "2026-11-15",
+      "source": {
+        "id": "qld-health-hp-reference-20261009",
+        "version": "qld-health-hp3p1-reference-20261115",
+        "evidence": "observed",
+        "access": "public",
+        "validation": "source_verified",
+        "content_digest": "sha256:6948663378e34af05b8dbf91d8799ad1dc14ee831136dc57165d3241d1af17ff",
+        "locator": "https://www.health.qld.gov.au/hrpolicies/wage-rates/health-practitioners#table36083"
+      }
+    }
+  ],
+  "objects": [
+    {
+      "id": "infant-a",
+      "kind": "infant"
+    },
+    {
+      "id": "infant-b",
+      "kind": "infant"
+    }
+  ],
+  "usage": [
+    {
+      "id": "accession-a-first",
+      "use_id": "accession-a-first",
+      "kind": "resource_use",
+      "target": "laboratory-scientist",
+      "unit": "minute",
+      "quantity": "2",
+      "service_date": "2026-11-15",
+      "quote_id": "qld-hp3p1-minute-20260901",
+      "source": {
+        "id": "accession-a-first",
+        "version": "1",
+        "evidence": "synthetic",
+        "access": "public",
+        "validation": "unvalidated",
+        "locator": "Analyst assumption of two accession minutes for first attempt of infant-a."
+      },
+      "object_ids": [
+        "infant-a"
+      ],
+      "attribution_object_id": "infant-a"
+    },
+    {
+      "id": "accession-a-repeat",
+      "use_id": "accession-a-repeat",
+      "kind": "resource_use",
+      "target": "laboratory-scientist",
+      "unit": "minute",
+      "quantity": "2",
+      "service_date": "2026-11-15",
+      "quote_id": "qld-hp3p1-minute-20260901",
+      "source": {
+        "id": "accession-a-repeat",
+        "version": "1",
+        "evidence": "synthetic",
+        "access": "public",
+        "validation": "unvalidated",
+        "locator": "Analyst assumption of two accession minutes for repeat attempt of infant-a."
+      },
+      "object_ids": [
+        "infant-a"
+      ],
+      "attribution_object_id": "infant-a"
+    },
+    {
+      "id": "accession-b-first",
+      "use_id": "accession-b-first",
+      "kind": "resource_use",
+      "target": "laboratory-scientist",
+      "unit": "minute",
+      "quantity": "2",
+      "service_date": "2026-11-15",
+      "quote_id": "qld-hp3p1-minute-20260901",
+      "source": {
+        "id": "accession-b-first",
+        "version": "1",
+        "evidence": "synthetic",
+        "access": "public",
+        "validation": "unvalidated",
+        "locator": "Analyst assumption of two accession minutes for first attempt of infant-b."
+      },
+      "object_ids": [
+        "infant-b"
+      ],
+      "attribution_object_id": "infant-b"
+    }
+  ]
+}
