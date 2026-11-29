@@ -30,8 +30,8 @@ Public governance scope (recorded in [programme.json](programme.json)):
 - **Australian Government Department of Health and Aged Care:** National NBS
   framework and expansion scope ([health.gov.au NBS](https://www.health.gov.au/our-work/newborn-bloodspot-screening)).
 
-Pinned provider inputs matching [provider-consumers.lock.json](../../docs/provider-consumers.lock.json)
-and [python-provider-verification.md](../../docs/python-provider-verification.md):
+The inputs below produced this frozen pack. The [installed-provider check](../../docs/python-provider-verification.md)
+verifies the quotation artifact against the [current provider lock](../../docs/provider-consumers.lock.json).
 
 | Input | Pinned repository & commit | Pinned source / artifact identity | Scope & explicit mapping note |
 | --- | --- | --- | --- |

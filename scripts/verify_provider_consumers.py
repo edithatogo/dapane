@@ -82,6 +82,71 @@ def native_boundary(args):
     return dapane
 
 
+def verify_dated_workforce(args, adapter):
+    """Check two source-backed overtime hours on either side of a pay-rate change."""
+    costing = importlib.import_module("microcosting_healthworkforce.costing")
+    case = json.loads(
+        (args.dapane_root / "fixtures/workforce/ma000027-dated-overtime.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    release = costing.CostRelease.model_validate_json(json.dumps(case["release"]))
+    quantities = tuple(
+        costing.DatedResourceUse.model_validate_json(json.dumps(row)) for row in case["quantities"]
+    )
+    policy = adapter.DapaneDatedPolicy(
+        release.release_id,
+        date.fromisoformat(case["knowledge_cutoff"]),
+        case["price_year"],
+    )
+    result, report = adapter.evaluate_dated_dapane(release, quantities, policy)
+    assert result == costing.cost_dated_quantities(release, quantities)
+    expected = case["expected_hours"]
+    assert len(result.ledger.rows) == len(expected)
+    for row in result.ledger.rows:
+        hour = expected[row.activity_id]
+        assert row.source_id == hour["source_id"]
+        assert Fraction(row.exact_hours_numerator, row.exact_hours_denominator) == 1
+        assert sum(Fraction(value) for value in row.components.values()) == Fraction(
+            hour["published_hour"]
+        )
+
+    expected_lines = {
+        (activity, component): (Fraction(hour[component]), hour[component], hour["source_id"])
+        for activity, hour in expected.items()
+        for component in ("base_salary", "overtime_premium")
+    }
+    sources_by_quote = {quote["id"]: quote["source"]["id"] for quote in report["quote_snapshots"]}
+    assert len(report["lines"]) == len(expected_lines)
+    assert {
+        (line["source"]["id"], line["components"][0]): (
+            exact(line["exact"]),
+            line["rounded"],
+            sources_by_quote[line["quote_id"]],
+        )
+        for line in report["lines"]
+    } == expected_lines
+    assert exact(report["totals"]["exact"]) == Fraction(case["expected_total"])
+    assert report["totals"]["rounded"] == case["expected_total"]
+    assert {
+        quote["source"]["id"]: quote["source"]["content_digest"]
+        for quote in report["quote_snapshots"]
+    } == {source.source_id: "sha256:" + source.sha256 for source in release.sources.records}
+    (args.output / "workforce-dated-overtime.json").write_text(
+        json.dumps(report, sort_keys=True), encoding="utf-8"
+    )
+
+    boundary = costing.DatedResourceUse.model_validate_json(json.dumps(case["boundary_quantity"]))
+    split, split_report = adapter.evaluate_dated_dapane(release, (boundary,), policy)
+    assert split == costing.cost_dated_quantities(release, (boundary,))
+    assert [
+        Fraction(row.exact_hours_numerator, row.exact_hours_denominator)
+        for row in split.ledger.rows
+    ] == [Fraction(1, 3), Fraction(2, 3)]
+    assert exact(split_report["totals"]["exact"]) == Fraction(11453, 300)
+    assert split_report["totals"]["rounded"] == "38.18"
+
+
 def workforce(args, dapane):
     """Export a real provider release and price explicit synthetic staff exposure."""
     assert sys.version_info[:3] == (3, 15, 2), sys.version
@@ -174,6 +239,7 @@ def workforce(args, dapane):
         json.dumps({"sha256": digest, "quote_id": minute["id"]}),
         encoding="utf-8",
     )
+    verify_dated_workforce(args, adapter)
     return [
         "installed-workforce-and-legacy-identity",
         "source-selected-dated-release",
@@ -181,6 +247,7 @@ def workforce(args, dapane):
         "legacy-pricing-parity",
         "duplicate-components-and-tampered-artifact-rejected",
         "exact-hour-minute-transport",
+        "dated-workforce-award-overtime-and-legacy-parity",
     ]
 
 
