@@ -287,3 +287,34 @@ Conductor validation passed for 14 tracks, 12 requirements, 153 tasks and
 532 local links. The 12 lifecycle regression tests also passed. The track retains its original directory and
 its earlier observations. [PR 13](https://github.com/edithatogo/dapane/pull/13)
 records the final archive-commit checks and merge.
+
+
+## Dated workforce overtime across a pay-period boundary
+
+The [MA000027 example](../fixtures/workforce/ma000027-dated-overtime.json)
+uses the ordinary and first-overtime hourly figures for a full-time Level 1
+support-services employee. The example assumes award coverage and one
+declared weekday overtime hour on each side of a weekly pay period starting
+Tuesday 1 July 2025. The two determinations specify that a change applies from
+the first full pay period on or after its operative date. The source PDFs
+are identified by SHA-256 in the case file.
+[2024 determination](https://www.fwc.gov.au/documents/wage-reviews/2023-24/pr773912.pdf) · [2025 determination](https://www.fwc.gov.au/documents/awardsandorders/pdf/pr786565.pdf)
+
+| Service date | Base pay | Incremental overtime | Published hourly total |
+| --- | ---: | ---: | ---: |
+| 30 June 2025 | AUD 24.87 | AUD 12.44 | AUD 37.31 |
+| 1 July 2025 | AUD 25.74 | AUD 12.87 | AUD 38.61 |
+
+The incremental component is the difference between the two published amounts
+for the same source period. It preserves the published cent rounding. The
+installed workforce check compares the Dapane-backed and provider ledgers,
+verifies each component and source identity, and checks the exact and rounded
+totals of AUD 75.92. The selected grade, coverage and work hours are scenario
+inputs. Broader payroll rule qualification requires evidence for each case.
+
+The same verification includes a synthetic exposure that spans the boundary.
+One declared hour over three elapsed hours splits into one third and two
+thirds. The exact total is AUD `11453/300` and the native line-rounded total
+is AUD 38.18.
+
+The current provider pin is the Workforce main merge `88583ba8b101e105cba27be6f06a433cd1d51ca6`. The qualification also checks the existing Queensland HP3.1 artifact against its recorded digest. [Workforce #308](https://github.com/edithatogo/microcosting_healthworkforce/pull/308)
