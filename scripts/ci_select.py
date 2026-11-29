@@ -103,6 +103,15 @@ PROVIDER_CONSUMER_FILES = frozenset(
         ".github/workflows/provider-consumers.yml",
     }
 )
+GENOMICS_HANDOFF_FILES = frozenset(
+    {
+        "adapters/genomics/pyproject.toml",
+        "adapters/genomics/uv.lock",
+        "adapters/genomics/src/genomics_microcosting/dapane_adapter.py",
+        "adapters/genomics/src/genomics_microcosting/dapane_release.py",
+        "adapters/genomics/src/genomics_microcosting/__init__.py",
+    }
+)
 RELEASE_EXACT_FILES = frozenset(
     {
         "scripts/release_assurance.py",
@@ -503,6 +512,10 @@ def select_changes(
                 "scripts/verify_provider_consumers.py",
             }:
                 sel.run_release_validate = True
+            continue
+
+        if path in GENOMICS_HANDOFF_FILES:
+            sel.run_provider_consumers = True
             continue
 
         if path in RELEASE_EXACT_FILES or path.startswith(RELEASE_PREFIXES):

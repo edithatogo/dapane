@@ -214,10 +214,13 @@ to report timing increases above 5%.
 
 ## Source and licence
 
-The legacy implementation comes from
-[`fc8d4178bc3f5ce67cfc0547f7417272562c18a8`](https://github.com/edithatogo/microcosting_genomics/tree/fc8d4178bc3f5ce67cfc0547f7417272562c18a8).
-[CITATION.cff](CITATION.cff) preserves its software attribution and
-[LICENSE](LICENSE) records Apache-2.0 terms for project-owned code.
+The maintained implementation and software citation are in Dapane.
+[CITATION.cff](CITATION.cff) carries forward the original attribution and
+[LICENSE](LICENSE) records Apache-2.0 terms for project-owned code. The
+predecessor revision is `fc8d4178bc3f5ce67cfc0547f7417272562c18a8`.
+The [preservation record](../../conductor/tracks/genomics_full_incorporation_20261124/verification.md#preservation-and-restoration)
+describes how to recover the original citation, source files and workbook with
+authorised access.
 See the [security policy](SECURITY.md) for configuration storage and deployment
 boundaries.
 See the [incorporation track](../../conductor/tracks/genomics_full_incorporation_20261124/verification.md)

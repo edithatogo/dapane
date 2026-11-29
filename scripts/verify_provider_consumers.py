@@ -596,7 +596,18 @@ def genomics(args, dapane):
     assert {item["total"] for item in control_report["object_totals"]} == {"4.48"}
     native_parity(control, args.cli, control_report)
 
-    workbook = args.provider_root / (
+    checks = [
+        "installed-genomics-without-workforce-import",
+        "six-batch-occupancies-and-native-parity",
+        "failed-attempt-and-retry-per-batch-allocation",
+        "source-ledger-and-allocated-views-not-double-counted",
+        "same-rate-rounding-granularity-difference-separated-from-source-change",
+        "source-dates-digest-and-role-mapping-rejections",
+    ]
+    if args.stage == "genomics-handoff":
+        return checks
+
+    workbook = args.historical_workbook or args.provider_root / (
         "data/Microcosting - Study 1 - Utilisation and Microcosts v15 (20230902).xlsm"
     )
     history = importlib.import_module("genomics_microcosting.dapane_workbook")
@@ -646,12 +657,7 @@ def genomics(args, dapane):
     verify_gdna_qc(args, dapane, workbook, history, legacy_engine)
     verify_genomics_cost_stages(args, dapane, workbook, legacy_engine)
     return [
-        "installed-genomics-without-workforce-import",
-        "six-batch-occupancies-and-native-parity",
-        "failed-attempt-and-retry-per-batch-allocation",
-        "source-ledger-and-allocated-views-not-double-counted",
-        "same-rate-rounding-granularity-difference-separated-from-source-change",
-        "source-dates-digest-and-role-mapping-rejections",
+        *checks,
         "historical-workbook-inspection-and-native-replay",
         "installed-legacy-calculator-entry-point-and-cache-parity",
         "tapestation-gdna-quality-control-exact-json-and-workbook-parity",
@@ -661,12 +667,15 @@ def genomics(args, dapane):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("workforce", "genomics"))
+    parser.add_argument("stage", choices=("workforce", "genomics", "genomics-handoff"))
     parser.add_argument("--provider-root", type=Path, required=True)
     parser.add_argument("--dapane-root", type=Path, required=True)
     parser.add_argument("--cli", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--historical-workbook", type=Path)
     args = parser.parse_args()
+    if args.historical_workbook is not None and args.stage != "genomics":
+        parser.error("--historical-workbook requires the genomics stage")
     assert not Path.cwd().resolve().is_relative_to(args.dapane_root.resolve())
     assert not Path.cwd().resolve().is_relative_to(args.provider_root.resolve())
     dapane = native_boundary(args)
