@@ -75,7 +75,7 @@ jobs:
         with:
           name: candidate-python-3.15.1
           path: ${{ runner.temp }}/dapane-release-candidate
-      - name: Verify and install the release candidate before provider checkouts
+      - name: Verify and install the release candidate before building providers
         if: inputs.use_release_candidate
         shell: bash
         run: |
@@ -86,7 +86,7 @@ jobs:
           mkdir -p "$GITHUB_WORKSPACE/target/release" "$RUNNER_TEMP/dapane-wheels"
           install -m 755 "$candidate/dapane" "$GITHUB_WORKSPACE/target/release/dapane"
           cp "$candidate/"*.whl "$RUNNER_TEMP/dapane-wheels/"
-      - name: Read immutable provider revisions
+      - name: Read the immutable Workforce revision
         id: pins
         run: |
           python3 - <<'PY'
@@ -98,23 +98,15 @@ jobs:
           pins = json.loads(Path("docs/provider-consumers.lock.json").read_text())
           assert pins["schema_version"] == "1"
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              for name in ("workforce", "genomics"):
-                  commit = pins[name]["commit"]
-                  assert re.fullmatch("[0-9a-f]{40}", commit), commit
-                  output.write(f"{name}_ref={commit}\n")
+              commit = pins["workforce"]["commit"]
+              assert re.fullmatch("[0-9a-f]{40}", commit), commit
+              output.write(f"workforce_ref={commit}\n")
           PY
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: edithatogo/microcosting_healthworkforce
           ref: ${{ steps.pins.outputs.workforce_ref }}
           path: providers/workforce
-          fetch-depth: 0
-          persist-credentials: false
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: edithatogo/microcosting_genomics
-          ref: ${{ steps.pins.outputs.genomics_ref }}
-          path: providers/genomics
           fetch-depth: 0
           persist-credentials: false
       - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2
@@ -159,8 +151,8 @@ jobs:
           uv sync --locked --no-install-project --python 3.15.2
           uv build --wheel --python "$UV_PROJECT_ENVIRONMENT/bin/python" --out-dir "$RUNNER_TEMP/workforce-wheels"
           uv pip install --python "$UV_PROJECT_ENVIRONMENT/bin/python" --no-deps "$RUNNER_TEMP"/workforce-wheels/*.whl "$RUNNER_TEMP"/dapane-wheels/*.whl
-      - name: Install the locked genomics provider wheel
-        working-directory: providers/genomics
+      - name: Install the maintained Genomics wheel from the Dapane revision
+        working-directory: adapters/genomics
         env:
           UV_PROJECT_ENVIRONMENT: ${{ runner.temp }}/genomics-installed
         run: |
@@ -176,12 +168,12 @@ jobs:
             --dapane-root "$GITHUB_WORKSPACE" \
             --cli "$GITHUB_WORKSPACE/target/release/dapane" \
             --output "$RUNNER_TEMP/provider-evidence"
-      - name: Compose the installed genomics consumer and verify historical scope
+      - name: Verify the installed workforce to Genomics handoff
         run: |
           PROFILE="$RUNNER_TEMP/provider-consumers-profile.jsonl"
           python3 "$GITHUB_WORKSPACE/scripts/ci_profile.py" run --name verify-genomics --cwd "$RUNNER_TEMP" --profile-file "$PROFILE" -- \
-            "$RUNNER_TEMP/genomics-installed/bin/python" -I "$GITHUB_WORKSPACE/scripts/verify_provider_consumers.py" genomics \
-            --provider-root "$GITHUB_WORKSPACE/providers/genomics" \
+            "$RUNNER_TEMP/genomics-installed/bin/python" -I "$GITHUB_WORKSPACE/scripts/verify_provider_consumers.py" genomics-handoff \
+            --provider-root "$GITHUB_WORKSPACE/adapters/genomics" \
             --dapane-root "$GITHUB_WORKSPACE" \
             --cli "$GITHUB_WORKSPACE/target/release/dapane" \
             --output "$RUNNER_TEMP/provider-evidence"

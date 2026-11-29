@@ -108,6 +108,17 @@ class CiSelectTests(unittest.TestCase):
         self.assertEqual(sel.pytest_targets, ["tests/python/test_errors.py"])
         self.assertTrue(sel.run_provider_consumers)
 
+    def test_genomics_handoff_changes_select_provider_consumer_verification(self) -> None:
+        for path in (
+            "adapters/genomics/src/genomics_microcosting/dapane_adapter.py",
+            "adapters/genomics/src/genomics_microcosting/dapane_release.py",
+            "adapters/genomics/uv.lock",
+        ):
+            with self.subTest(path=path):
+                sel = ci_select.select_changes(ROOT, [ci_select.ChangeRecord(path, "M")], mode="pr")
+                self.assertTrue(sel.run_provider_consumers)
+                self.assertFalse(sel.run_release_heavy)
+
     def test_roadmap_script_change_selects_all_present_lanes(self) -> None:
         sel = ci_select.select_changes(
             ROOT, [ci_select.ChangeRecord("scripts/qualify_roadmap.py", "M")], mode="pr"

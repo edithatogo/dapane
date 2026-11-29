@@ -4,5 +4,5 @@ type: software
 title: "Microcosting Genomics Analysis Toolkit"
 authors:
   - name: "Microcosting Genomics contributors"
-repository-code: "https://github.com/edithatogo/microcosting_genomics"
+repository-code: "https://github.com/edithatogo/dapane/tree/main/adapters/genomics"
 license: Apache-2.0

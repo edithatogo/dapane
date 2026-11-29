@@ -841,14 +841,12 @@ repeat the frozen replay from an installed wheel.
 
 ### Retirement decision
 
-Retain the legacy repository as a public reference for now. GitHub still
-showed it as public and unarchived on 25 November 2026. Its maintenance
-issues and pull requests remain open. The verified bundle, the historical
-replay and the installed successor give consumers a tested migration and
-rollback path.
+On 25 November 2026, GitHub showed the legacy repository as public and
+unarchived. The verified bundle, historical replay and installed successor
+established the migration and rollback path.
 
-Revisit retirement when the full frozen feature audit has closed and
-dependent consumers and published references can still resolve the source
-and software citation. Confirm separate rights for study assets as needed
-and obtain explicit authorization for the repository's archive and
-visibility changes.
+On 29 November 2026, the owner authorised making the legacy repository private
+and archiving it. The hosted Workforce-to-Genomics check now builds the
+maintained adapter from the Dapane revision under test. Historical comparisons
+remain repeatable with the original workbook from the authorised store.
+[Provider verification](../../../docs/python-provider-verification.md#maintained-genomics-consumer)

@@ -4,6 +4,21 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Maintained Genomics consumer
+
+Hosted provider runs install Genomics from `adapters/genomics` at the exact
+Dapane revision they check. The `genomics-handoff` stage exercises the Workforce
+quotation, batch and retry cases, native parity and invalid inputs from that
+installed wheel. The Genomics entry in the provider lock identifies the
+historically qualified predecessor revision. [Genomics package](../adapters/genomics/README.md)
+
+To repeat the historical comparisons with an authorised v15 workbook, run
+`scripts/verify_provider_consumers.py genomics` in the installed environment
+with `--historical-workbook` pointing to the recovered file. Reuse the Workforce
+handoff output directory. This stage qualifies the same handoff plus the
+historical cache and stage comparisons against the pinned workbook. Keep the
+generated receipts with the private workbook. [Preservation and restoration](../conductor/tracks/genomics_full_incorporation_20261124/verification.md#preservation-and-restoration)
+
 ## Delivered boundary
 
 Two independently owned Python providers compose through a digest-pinned JSON
