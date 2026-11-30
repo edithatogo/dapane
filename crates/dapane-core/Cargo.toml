@@ -2,7 +2,7 @@
 name = "dapane-core"
 description = "Exact, independent microcosting and valuation kernel"
 readme = "README.md"
-version.workspace = true
+version = "0.1.1"
 edition.workspace = true
 rust-version.workspace = true
 repository.workspace = true
