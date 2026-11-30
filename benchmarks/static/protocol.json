@@ -1,7 +1,7 @@
 {
   "protocol_id": "dapane-static-synthetic-v1.2",
   "registered_on": "2026-11-15",
-  "runtime_base_sha": "e0e81b5cb1a0656a83e9d39d04d037df5ee1e6ac",
+  "runtime_base_sha": "b4bee6b482ead4fe936a89e5152c561af0d4396f",
   "portfolio_sizes": [
     8,
     32
