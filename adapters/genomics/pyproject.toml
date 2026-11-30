@@ -10,7 +10,7 @@ description = "Source-backed rare disease genomics microcosting with native Pola
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 readme = "README.md"
-requires-python = "==3.15.2"
+requires-python = "==3.15.1"
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
