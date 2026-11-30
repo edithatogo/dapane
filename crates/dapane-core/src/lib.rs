@@ -28,7 +28,8 @@ pub const SCHEMA_VERSION: &str = "0.1";
 pub const METHOD_VERSION: &str = "dapane-exact-v0.1.0";
 pub const CAPACITY_SCHEMA_VERSION: &str = "0.2";
 pub const CAPACITY_METHOD_VERSION: &str = "dapane-exact-v0.2.0";
-pub const ENGINE_VERSION: &str = env!("CARGO_PKG_VERSION");
+/// Version of the valuation engine, independent of documentation-only crate releases.
+pub const ENGINE_VERSION: &str = "0.1.0";
 pub const MAX_JSON_BYTES: usize = 4 * 1024 * 1024;
 
 /// A machine-readable error shared by native, command-line and binding callers.

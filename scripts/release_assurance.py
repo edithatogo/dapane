@@ -496,13 +496,23 @@ def verify_dependency_versions(dependencies, manifest, root=ROOT):
         all((p["name"], p["version"]) in allowed for p in dependencies),
         "dependency evidence does not match Cargo.lock",
     )
+    core = tomllib.loads((root / "crates/dapane-core/Cargo.toml").read_text())["package"]
+    core_version = core.get("version")
+    if isinstance(core_version, dict) and core_version.get("workspace") is True:
+        core_version = tomllib.loads((root / "Cargo.toml").read_text())["workspace"]["package"][
+            "version"
+        ]
+    expected_versions = {
+        "dapane-core": core_version,
+        "dapane-cli": manifest["package"]["version"],
+    }
     require(
         all(
-            p["version"] == manifest["package"]["version"]
+            p["version"] == expected_versions[p["name"]]
             for p in dependencies
-            if p["name"] in {"dapane-core", "dapane-cli"}
+            if p["name"] in expected_versions
         ),
-        "native workspace version differs from candidate",
+        "native package version differs from candidate",
     )
 
 

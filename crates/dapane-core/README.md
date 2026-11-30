@@ -5,6 +5,9 @@ with exact rational arithmetic. The caller supplies quantities, quotations and a
 valuation policy. Reports retain exact values alongside rounded amounts and
 allocation adjustments.
 
+The report's engine version identifies the valuation implementation. It can
+differ from the crate version when a release changes packaging or documentation.
+
 ## Use the library
 
 Add the crate to a Rust project with `cargo add dapane-core`. Save the

@@ -4,10 +4,10 @@
   "format_version": "1",
   "generator": "scripts/distribution_notices.py",
   "inputs": {
-    "Cargo.lock": "d38be2f47c6c5f78eea8d439dddad1980d7554beedd0d0c2bb82b2d9a4837871",
-    "Cargo.toml": "25f13585690394814fbdfa2d73136571a4b03a49dad26bfb9e65846d4f088d7c",
+    "Cargo.lock": "8cc912400dfdae41f77c054a2913ed6c0b13a204dae9480f1c6a285a38f9b21a",
+    "Cargo.toml": "05fb5846d16ab5bf360fe26dd8606b41e967cf94eb9716be4f199b596e8f3bd5",
     "crates/dapane-cli/Cargo.toml": "03cb396599213a339d79a2d467a4c17b84413350d803ddf32a350de7eec11c1f",
-    "crates/dapane-core/Cargo.toml": "dfbe99c7c08a721e80d9890aab7d3a517b4644ea4f9b719dcbccb096e08b3ba6",
+    "crates/dapane-core/Cargo.toml": "6dda6c433607778fbee9339af26bef23385f649dc4a983221f8b3eb7bee2517e",
     "crates/dapane-python/Cargo.toml": "4bc65462a6676413b012ad8bf477ace2a29e426f67a8bc0175b3dc8e10bc7d59",
     "licenses/rust-1.99.1/COPYRIGHT": "172020dbfd5b53a226dfde77616190a48dcff519b0bc0e6deb91a8450782c4af",
     "licenses/rust-1.99.1/COPYRIGHT-library.html": "5647be074c8edf7339fd863055923a8fc80bc5610a8d4661ec3b767b9d392c27",

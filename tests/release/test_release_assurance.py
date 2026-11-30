@@ -136,7 +136,7 @@ class ManifestTests(unittest.TestCase):
 
     def test_dependency_versions_must_exist_in_the_lockfile(self):
         dependencies = [
-            {"name": "dapane-core", "version": "0.1.0"},
+            {"name": "dapane-core", "version": "0.1.1"},
             {"name": "dapane-cli", "version": "0.1.0"},
         ]
         release.verify_dependency_versions(dependencies, self.manifest)
