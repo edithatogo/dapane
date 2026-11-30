@@ -369,3 +369,23 @@ def test_qld_nbs_catalogue_exact_and_synthetic_baseline_preserved() -> None:
         hashlib.sha256((ROOT / "fixtures/newborn-screening.json").read_bytes()).hexdigest()
         == "48eb8649483a8ccb8a5fd2b44641c5f171ab892c152d475ac768553069e9601f"
     )
+
+
+def test_accession_labour_keeps_repeat_attempts_on_the_same_infant(
+    schemas: dict[str, Draft202012Validator],
+) -> None:
+    request = load("accession/labour.json")
+    assert request["quotes"] == load("qld-nbs-full-batch-6.json")["quotes"]
+    schemas["0.1/request.schema.json"].validate(request)
+    report = dapane.evaluate(request)
+    schemas["0.1/report.schema.json"].validate(report)
+
+    # Three assumed exposures of two minutes at the admitted hourly reference.
+    expected_line = Fraction("46.0658") / 30
+    assert [exact(line["exact"]) for line in report["lines"]] == [expected_line] * 3
+    assert exact(report["totals"]["exact"]) == Fraction("4.60658")
+    assert report["totals"]["rounded"] == "4.62"
+    assert {row["object_id"]: row["total"] for row in report["object_totals"]} == {
+        "infant-a": "3.08",
+        "infant-b": "1.54",
+    }

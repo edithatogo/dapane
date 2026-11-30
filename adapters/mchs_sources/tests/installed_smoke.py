@@ -25,6 +25,11 @@ def main() -> None:
     assert result["views"]["tariff"]["totals"]["rounded"] == "50.00"
     assert result["views"]["resource_cost"]["totals"]["rounded"] == "15.00"
     assert result["views"]["payment"]["records"][0]["amount"] == "40.00"
+    historical_fixture = Path(__file__).resolve().parents[1] / "fixtures/ihacpa-nep-2025-26.json"
+    historical = dapane_mchs_atlas.loads(historical_fixture.read_text(encoding="utf-8"))
+    funding = dapane_mchs_atlas.evaluate(historical)["views"]["funding"]
+    assert funding["totals"]["exact"] == {"numerator": "26930809", "denominator": "5000"}
+    assert funding["totals"]["rounded"] == "5386.16"
     invalid = json.loads(args.fixture.read_text())
     invalid["resource_cost"]["usage"][0]["quantity"] = {"numerator": "1", "denominator": "0"}
     try:

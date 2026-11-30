@@ -99,3 +99,12 @@ test file; [newborn-synthetic](../newborn-synthetic/README.md),
 [newborn-screening.json](../newborn-screening.json), [expected.json](../expected.json),
 the Rust kernel, and [provider-consumers.lock.json](../../docs/provider-consumers.lock.json)
 remain completely unchanged.
+
+## Accession labour scenario
+
+The [accession example](accession/labour.json) applies the same admitted HP3.1
+base rate to two assumed minutes of accession per specimen attempt. There
+are two infants and three attempts, including a separate repeat under the
+same infant. The exact total is AUD `4.60658` and the sum of rounded lines
+is AUD `4.62`. The times and case membership are scenario assumptions.
+The fixture preserves the programme's recorded timing and source gaps.
