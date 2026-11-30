@@ -173,7 +173,7 @@ jobs:
             --cli "$RUNNER_TEMP/dapane-candidate/dapane" \
             --counts 10 1000 5000 --repeats 3 \
             --output "$RUNNER_TEMP/dapane-candidate/benchmark.json"
-      - name: Verify source package licence and notice inclusion
+      - name: Verify source package documentation, licences and notices
         if: matrix.python == '3.15.1'
         shell: bash
         run: |
@@ -195,6 +195,8 @@ jobs:
               names = set((artifact / f"{crate}-package-files.txt").read_text().splitlines())
               if not legal_files <= names:
                   raise SystemExit(f"{crate} source package omits licence/notice")
+              if crate == "dapane-core" and "README.md" not in names:
+                  raise SystemExit(f"{crate} source package omits README.md")
           packages = list(artifact.glob("dapane-*.tar.gz"))
           if len(packages) != 1:
               raise SystemExit("Expected one Python source distribution")
