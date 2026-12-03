@@ -11,10 +11,12 @@ The installed-consumer check reads its source-bound 2022/23 Level 1 TESL
 candidate. For a fictional 3/5 full-time-equivalent year, the
 installed Rust extension and native CLI both calculate AUD 22,800 as funding.
 The separate AUD 76,000 accumulated-balance ceiling is retained as candidate
-data, not added as income, salary or expense. The funding quote is rejected under
-an economic-cost policy and before the bulletin's publication date. Appointment
-applicability, approved claims, historical source identity and actual payment
-remain separate questions.
+data, not added as income, salary or expense. The bulletin was published on
+4 November 2022; the retained bulletin and policy copies were retrieved in
+December 2026. The example prices the historical period using a 4 December 2026
+review cutoff and rejects a cutoff before the retained copies were captured.
+It also rejects an economic-cost policy. Appointment applicability, approved
+claims, historical source identity and actual payment remain separate questions.
 
 ## Medicare provider refresh on 4 December 2026
 
