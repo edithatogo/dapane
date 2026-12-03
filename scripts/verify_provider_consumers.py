@@ -147,6 +147,59 @@ def verify_dated_workforce(args, adapter):
     assert split_report["totals"]["rounded"] == "38.18"
 
 
+def verify_sa_recall_vehicle(args, adapter, dapane):
+    """Carry reviewed fictional recall distances through the native engine."""
+    recall = importlib.import_module("microcosting_healthworkforce.sa_recall_vehicle")
+    quotes = importlib.import_module("microcosting_healthworkforce.unit_quotes")
+    example = args.provider_root / "examples/unit_quotes"
+    release = quotes.UnitQuoteRelease.model_validate_json(
+        (example / "sa_recall_vehicle_release.json").read_bytes()
+    )
+    request = recall.SaRecallVehicleRequest.model_validate_json(
+        (example / "sa_recall_vehicle_request.json").read_bytes()
+    )
+    selection = recall.price_sa_recall_vehicle(release, request)
+    assert selection.distance_bases == ("actual_shortest", "deemed")
+    quantities = tuple(row.quantity for row in selection.prices.rows)
+    assert tuple(quantity.quantity for quantity in quantities) == (Fraction(12), Fraction(17, 2))
+    assert selection.prices.total == Fraction(403, 20)
+
+    bindings = tuple(
+        adapter.DapaneQuoteBinding(
+            provider_quote_id=quote.quote_id,
+            quote_id=quote.quote_id,
+            target="fictional-sa-recall-vehicle",
+            unit="km",
+            per_quantity="1",
+            components=(quote.component,),
+            component_basis="Fictional reviewed private-vehicle mileage",
+            price_year=2022,
+        )
+        for quote in release.quotes
+    )
+    artifact = adapter.export_dapane_quotes(release, bindings)
+    encoded = json.dumps(artifact, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    digest = "c849247c2cc50f09a3bcb252da6c754360102f22811c215c60bf940bc2606e14"
+    assert adapter.load_dapane_quotes_json(encoded, expected_sha256=digest) == artifact
+    options = {
+        "expected_sha256": digest,
+        "run_id": "fictional-sa-recall-vehicle",
+        "knowledge_cutoff": date(2026, 12, 4),
+    }
+    packet = adapter.build_dapane_request(encoded, quantities, **options)
+    before = copy.deepcopy(packet)
+    report = dapane.evaluate(packet)
+    assert packet == before
+    assert report == adapter.evaluate_dapane(encoded, quantities, **options)
+    assert exact(report["totals"]["exact"]) == selection.prices.total
+    assert report["totals"]["rounded"] == "20.15"
+    native_parity(packet, args.cli, report)
+    (args.output / "workforce-sa-recall-vehicle.json").write_text(
+        json.dumps({"distance_bases": selection.distance_bases, "report": report}, sort_keys=True),
+        encoding="utf-8",
+    )
+
+
 def workforce(args, dapane):
     """Export a real provider release and price explicit synthetic staff exposure."""
     assert sys.version_info[:3] == (3, 15, 2), sys.version
@@ -240,6 +293,7 @@ def workforce(args, dapane):
         encoding="utf-8",
     )
     verify_dated_workforce(args, adapter)
+    verify_sa_recall_vehicle(args, adapter, dapane)
     return [
         "installed-workforce-and-legacy-identity",
         "source-selected-dated-release",
@@ -248,6 +302,7 @@ def workforce(args, dapane):
         "duplicate-components-and-tampered-artifact-rejected",
         "exact-hour-minute-transport",
         "dated-workforce-award-overtime-and-legacy-parity",
+        "sa-recall-vehicle-distance-selection-and-native-parity",
     ]
 
 

@@ -4,9 +4,20 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Provider refresh on 4 December 2026
+
+The candidate pins Workforce `90d4646954d3950dd7250038d2eb623623bdbf03`.
+The installed-provider check now carries two fictional, reviewed South
+Australian recall journeys through the shared Rust engine: 12 actual kilometres
+and 8.5 deemed kilometres at fictional dated rates. Workforce's exact ledger,
+the installed Dapane extension and the native CLI agree on AUD `403/20`
+(20.15). This checks transport and arithmetic, not actual employee eligibility
+or an applicable mileage rate. The existing Queensland quotation digest remains
+unchanged. Hosted checks remain required on the final revision.
+
 ## Provider refresh on 3 December 2026
 
-The current candidate pins Workforce `90c8efa41d095046e64b13ae01c696a4db08d6c1`.
+That candidate pinned Workforce `90c8efa41d095046e64b13ae01c696a4db08d6c1`.
 From its committed source and this Dapane checkout, separately installed
 CPython 3.15.2 wheels passed the Workforce quotation and dated-overtime checks
 and the Genomics handoff checks, including six batch occupancies and a failed
