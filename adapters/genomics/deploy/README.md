@@ -1,6 +1,6 @@
 # Dashboard deployment templates
 
-Build the image from the genomics adapter directory. CPython 3.15.1, the uv
+Build the image from the genomics adapter directory. CPython 3.15.2, the uv
 build image and Python packages are pinned. The image reads authorised prepared
 Parquet tables from a volume. Supply the tables separately.
 

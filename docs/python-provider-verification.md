@@ -4,13 +4,27 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Provider refresh on 3 December 2026
+
+The current candidate pins Workforce `90c8efa41d095046e64b13ae01c696a4db08d6c1`.
+From its committed source and this Dapane checkout, separately installed
+CPython 3.15.2 wheels passed the Workforce quotation and dated-overtime checks
+and the Genomics handoff checks, including six batch occupancies and a failed
+attempt with retry. Both used the same locally built native wheel and CLI on
+macOS arm64; their exact reports agreed. The package source and wheel passed
+the Genomics distribution check. These local results do not replace the hosted
+Linux release, package, dashboard or security gates on the final PR revision.
+The historical workbook and previous release receipts below retain their
+original source and interpreter identities.
+
 ## Maintained Genomics consumer
 
 Hosted provider runs install Genomics from `adapters/genomics` at the exact
 Dapane revision they check. The `genomics-handoff` stage exercises the Workforce
 quotation, batch and retry cases, native parity and invalid inputs from that
 installed wheel. The Genomics entry in the provider lock identifies the
-historically qualified predecessor revision. [Genomics package](../adapters/genomics/README.md)
+historically qualified predecessor revision; its Python field describes the
+maintained adapter runtime selected for the current qualification. [Genomics package](../adapters/genomics/README.md)
 
 To repeat the historical comparisons with an authorised v15 workbook, run
 `scripts/verify_provider_consumers.py genomics` in the installed environment
@@ -138,11 +152,11 @@ this qualified slice.
 
 ## Installation and compatibility
 
-Workforce retains **CPython 3.15.2**; genomics retains **3.15.1**. They run in
+The current workflow targets **CPython 3.15.2** for both providers. They run in
 separate environments with their own locked dependencies, exchanging the exact
 JSON artifact. Both load the same built CPython 3.15 Dapane wheel and compare
 complete reports against the native CLI built from the same Rust source.
-This does not assert co-installability of the differently pinned providers.
+This does not assert co-installability of the separately locked providers.
 
 The [qualification workflow](../.github/workflows/provider-consumers.yml)
 builds provider wheels and installs them without editable source imports.
@@ -162,7 +176,7 @@ selects the prior provider release or historical entry point, original source
 artifact and recorded policy. It does not silently relabel historical outputs
 under a corrected rate or method.
 
-The historical Linux x86_64 CPython 3.12–3.15 runs are recorded in [runtime verification](runtime-verification.md) and the CI evidence below. The current [release matrix](release-assurance.md) selects CPython 3.15.1.
+The historical Linux x86_64 CPython 3.12–3.15 runs are recorded in [runtime verification](runtime-verification.md) and the CI evidence below. The current [release matrix](release-assurance.md) selects CPython 3.15.2.
 No new macOS, Windows, ARM, PyPy, free-threaded or stable-ABI support is inferred.
 The packages remain unpublished candidates; licence and release-assurance work
 retain their separate prerequisites.

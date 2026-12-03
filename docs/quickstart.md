@@ -42,8 +42,8 @@ To build a native wheel locally, select the interpreter and install the wheel
 into its virtual environment.
 
 ```sh
-uv venv --seed --python 3.15.1 .venv
-.venv/bin/python -c 'import platform; assert platform.python_version() == "3.15.1"'
+uv venv --seed --python 3.15.2 .venv
+.venv/bin/python -c 'import platform; assert platform.python_version() == "3.15.2"'
 .venv/bin/python -m pip install -r requirements-dev.txt
 .venv/bin/maturin build --locked --release --interpreter .venv/bin/python --out dist
 .venv/bin/python -m pip install --no-deps --no-index --find-links dist dapane==0.1.0
@@ -123,7 +123,7 @@ The [selected provider composition](python-provider-verification.md) qualifies
 a source-selected QLD base-pay quotation and one manual DNA extraction labour
 stage. The [installed-consumer workflow](../.github/workflows/provider-consumers.yml)
 builds the pinned provider revisions and exercises them in their separate
-Python 3.15.2 and 3.15.1 environments. The provider-owned migration guides
+CPython 3.15.2 environments. The provider-owned migration guides
 describe their APIs and preserved historical paths.
 
 ## Local CI/CD hooks, selective routing, and profiling

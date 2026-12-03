@@ -1,6 +1,6 @@
 # Run a genomics costing case
 
-Use CPython 3.15.1 and the installed tools described in the [package guide](../README.md#installation).
+Use CPython 3.15.2 and the installed tools described in the [package guide](../README.md#installation).
 Run the examples from a fresh consumer directory. Keep operational data,
 input workbooks and populated reports in authorised storage.
 

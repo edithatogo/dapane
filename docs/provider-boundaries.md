@@ -7,7 +7,7 @@ The executable Dapane contract is owned by this repository.
 
 The later [installed-provider qualification](python-provider-verification.md)
 records the delivered workforce namespace/exporter and manual genomic extraction
-slice, with immutable provider revisions and separate Python 3.15.2/3.15.1
+slice, with immutable provider revisions and separate CPython 3.15.2
 environments. The snapshots below remain the historical discovery record.
 
 ## Dapane does not require Kairos
@@ -132,8 +132,9 @@ independent reference values for the new kernel. The
 [manifest](https://github.com/edithatogo/microcosting_genomics/blob/f2926486f54bc2b0c79a7fa3b84a0d4bacde4f41/pyproject.toml)
 in that historical snapshot advertised Python `>=3.8` and a broad
 pandas/NumPy/SciPy/Flask/workbook dependency set. The selected installed provider
-revision now requires exactly 3.15.1; its existing lock remains unchanged by
-the adapter. Neither dependency set dictates Dapane's core dependencies.
+historical revision required exactly 3.15.1. The maintained Dapane adapter
+targets CPython 3.15.2 with its own lockfile. Neither dependency set dictates
+Dapane's core dependencies.
 
 ## MCHS: activity and funding are separate from resource use
 

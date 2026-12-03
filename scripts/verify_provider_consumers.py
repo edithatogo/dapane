@@ -472,7 +472,7 @@ def verify_genomics_cost_stages(args, dapane, workbook, legacy):
 
 def genomics(args, dapane):
     """Consume the workforce file in the independently pinned genomic environment."""
-    assert sys.version_info[:3] == (3, 15, 1), sys.version
+    assert sys.version_info[:3] == (3, 15, 2), sys.version
     installed("genomics_microcosting", "genomics-microcosting", args.provider_root)
     assert importlib.util.find_spec("microcosting_healthworkforce") is None
     adapter = importlib.import_module("genomics_microcosting.dapane_adapter")

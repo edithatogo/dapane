@@ -140,7 +140,7 @@ dependency work with its owner.
 
 ## Verification commands
 
-Use Rust 1.99.1, the repository's CPython 3.15.1 environment and Ruff.
+Use Rust 1.99.1, the repository's CPython 3.15.2 environment and Ruff.
 
 ```sh
 cargo fmt --manifest-path adapters/observed_events/Cargo.toml --check

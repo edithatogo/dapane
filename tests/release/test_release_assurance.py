@@ -103,7 +103,7 @@ class ManifestTests(unittest.TestCase):
             (None, "qualification", "pending"),
             ("workforce", "commit", "main"),
             ("workforce", "commit", None),
-            ("genomics", "python", "3.15.2"),
+            ("genomics", "python", "3.15.1"),
             ("workforce", "artifact_sha256", ""),
             ("workforce", "artifact_sha256", None),
         ):
