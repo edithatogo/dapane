@@ -442,6 +442,57 @@ def verify_workforce_subcaps(args):
     )
 
 
+def verify_workforce_wage_boundary(args):
+    """Check the provider's published dates without inferring eligibility."""
+    candidates = importlib.import_module("microcosting_healthworkforce.condition_candidates")
+    source = args.provider_root / "conductor/reviews/workforce-national-award-source-rates.json"
+    batch = candidates.PublishedWageCandidates.model_validate_json(source.read_bytes())
+    for candidate_id in (
+        "ma000027-dental-assistant-level3-20260701",
+        "ma000027-pathology-collector-level5-20260701",
+    ):
+        wage = next(row for row in batch.records if row.candidate_id == candidate_id)
+        assert wage.last_published_day == date(2026, 12, 31)
+        kwargs = {"component": "salary", "known_from": date(2026, 12, 1)}
+        quote = candidates.published_wage_quote(
+            wage, "hour", period=(date(2026, 12, 31), date(2027, 1, 1)), **kwargs
+        )
+        assert quote.status == "candidate"
+        assert str(quote.amount) == wage.amounts_aud["hour"]
+        try:
+            candidates.published_wage_quote(
+                wage, "hour", period=(date(2027, 1, 1), date(2027, 2, 1)), **kwargs
+            )
+        except ValueError as error:
+            assert "last published day" in str(error)
+        else:
+            raise AssertionError("Workforce accepted a quote beyond the published table")
+
+    source = args.provider_root / "conductor/reviews/workforce-held-public-wage-source-rates.json"
+    batch = candidates.PublishedWageCandidates.model_validate_json(source.read_bytes())
+    wage = next(
+        row
+        for row in batch.records
+        if row.candidate_id == "nt-schedule-11-ao3-salary-row-1-2025-11-17"
+    )
+    assert wage.date_basis == "calendar" and wage.trigger_on == date(2025, 11, 17)
+    kwargs = {"component": "salary", "known_from": date(2025, 11, 18)}
+    quote = candidates.published_wage_quote(
+        wage, "year", period=(date(2025, 11, 17), date(2025, 11, 18)), **kwargs
+    )
+    assert quote.status == "candidate" and str(quote.amount) == wage.amounts_aud["year"]
+    for period in (
+        (date(2025, 11, 16), date(2025, 11, 17)),
+        (date(2025, 11, 16), date(2025, 11, 18)),
+    ):
+        try:
+            candidates.published_wage_quote(wage, "year", period=period, **kwargs)
+        except ValueError as error:
+            assert "published calendar trigger" in str(error)
+        else:
+            raise AssertionError("Workforce accepted a quote before the published date")
+
+
 def workforce(args, dapane):
     """Export a real provider release and price explicit synthetic staff exposure."""
     assert sys.version_info[:3] == (3, 15, 2), sys.version
@@ -540,6 +591,7 @@ def workforce(args, dapane):
     verify_sa_consultation(args, adapter, dapane)
     verify_nsw_tesl_funding(args, dapane)
     verify_workforce_subcaps(args)
+    verify_workforce_wage_boundary(args)
     return [
         "installed-workforce-and-legacy-identity",
         "source-selected-dated-release",
@@ -553,6 +605,8 @@ def workforce(args, dapane):
         "sa-consultation-snapshot-and-native-parity",
         "nsw-tesl-funding-view-and-native-parity",
         "workforce-only-reviewed-reimbursement-subcaps",
+        "workforce-only-published-wage-boundary",
+        "workforce-only-calendar-wage-start",
     ]
 
 
