@@ -4,9 +4,22 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Workforce wage-quote boundary refresh on 4 December 2026
+
+The candidate pins Workforce `3f9b12f910265e3596b53bb6f40f80523b0d4af3`.
+The installed-provider check selects two published transitional wage
+candidates and confirms that their final published day is usable while a
+later quote is rejected. This checks Workforce's candidate conversion
+boundary; Dapane does not determine the rule, an employee's applicability
+or a payroll period. The prior native quotation artifact remains unchanged.
+On Python 3.15.2, separately installed Dapane and Workforce wheels passed
+the Workforce consumer verifier with the previously qualified native CLI;
+the Rust source and lock used by that CLI are unchanged. Hosted checks,
+including offline security, remain separate from this local result.
+
 ## Workforce reimbursement provider refresh on 4 December 2026
 
-The candidate pins Workforce `60ceb0eb798ddf2c3a70d608b111beb978dcdb97`.
+The earlier candidate pinned Workforce `60ceb0eb798ddf2c3a70d608b111beb978dcdb97`.
 The installed-provider check exercises its explicitly reviewed reimbursement
 sub-limit with fictional course, device and course claims. The Workforce ledger
 prices them at AUD 1,000, 2,000 and 1,000 within their shared balance and
