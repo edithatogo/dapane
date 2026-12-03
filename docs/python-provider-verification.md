@@ -178,8 +178,8 @@ under a corrected rate or method.
 
 The historical Linux x86_64 CPython 3.12–3.15 runs are recorded in [runtime verification](runtime-verification.md) and the CI evidence below. The current [release matrix](release-assurance.md) selects CPython 3.15.2.
 No new macOS, Windows, ARM, PyPy, free-threaded or stable-ABI support is inferred.
-The packages remain unpublished candidates; licence and release-assurance work
-retain their separate prerequisites.
+The current provider and Dapane candidates retain their own release-assurance
+prerequisites. Published Dapane releases are recorded in [release assurance](release-assurance.md).
 
 ## Verification record
 

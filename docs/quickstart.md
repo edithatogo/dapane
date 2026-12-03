@@ -35,8 +35,9 @@ cargo install --locked --path crates/dapane-cli --root /absolute/install/locatio
 
 ## Python extension
 
-On Linux x86_64 with CPython 3.15.1, install the qualified wheel with
-`python -m pip install dapane==0.1.0`. [PyPI release](https://pypi.org/project/dapane/0.1.0/)
+The published `dapane` 0.1.0 wheel was qualified on Linux x86_64 with
+CPython 3.15.1. That is historical release evidence; the current checkout
+uses CPython 3.15.2 as shown below. [PyPI release](https://pypi.org/project/dapane/0.1.0/)
 
 To build a native wheel locally, select the interpreter and install the wheel
 into its virtual environment.
