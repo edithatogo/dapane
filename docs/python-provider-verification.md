@@ -4,9 +4,20 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
-## Provider refresh on 4 December 2026
+## Medicare provider refresh on 4 December 2026
 
-The candidate pins Workforce `90d4646954d3950dd7250038d2eb623623bdbf03`.
+The candidate pins Workforce `98f66b6a9baa0560582a678407f37c314bfd3503`.
+The installed-consumer check carries its fictional procedural and
+consultation-only recall examples through the same Rust engine and native CLI.
+The procedural item terms total exact AUD `533/2` (266.50); the consultation
+snapshot totals `3693/50` (73.86). The original procedural item counts remain
+one each; the quantities sent for native pricing are explicitly labelled
+pricing weights. These examples do not establish real eligibility, a minimum
+payment or total payroll. Hosted checks remain required on the final revision.
+
+## Recall vehicle provider refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `90d4646954d3950dd7250038d2eb623623bdbf03`.
 The installed-provider check now carries two fictional, reviewed South
 Australian recall journeys through the shared Rust engine: 12 actual kilometres
 and 8.5 deemed kilometres at fictional dated rates. Workforce's exact ledger,
