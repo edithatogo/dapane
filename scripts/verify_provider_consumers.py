@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Qualify installed domain consumers; all valuation stays in the Rust engine.
+"""Qualify installed consumers and the separate Workforce expense ledger.
 
+Native Dapane valuation stays in the Rust engine. The Workforce-only expense
+check calls its own ledger; it does not add a reimbursement rule to Dapane.
 This is verification tooling, not an alternative costing implementation.
 Expected values are independently specified constants. Generated requests,
 workbook observations and reports stay in the caller's temporary output directory.
@@ -410,6 +412,36 @@ def verify_nsw_tesl_funding(args, dapane):
     )
 
 
+def verify_workforce_subcaps(args):
+    """Check the installed provider's expense caps independently of Dapane."""
+    reimbursement = importlib.import_module("microcosting_healthworkforce.reimbursement")
+    path = args.dapane_root / "fixtures/workforce/nsw-tesl-subcaps.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    period = reimbursement.ReimbursementPeriod.model_validate_json(json.dumps(payload))
+    ledger = reimbursement.build_reimbursement_ledger(period)
+    assert [row.cost for row in ledger.rows] == [Fraction(1000), Fraction(2000), Fraction(1000)]
+    assert ledger.total == Fraction(4000)
+    assert [(item.subcap_id, item.remaining) for item in ledger.subcaps_remaining] == [
+        ("device", Fraction(0))
+    ]
+    invalid = copy.deepcopy(payload)
+    invalid["subcaps"][0]["claim_ids"] = ["missing"]
+    rejected(lambda: reimbursement.ReimbursementPeriod.model_validate_json(json.dumps(invalid)))
+    (args.output / "workforce-nsw-tesl-subcaps.json").write_text(
+        json.dumps(
+            {
+                "claim_costs": [str(row.cost) for row in ledger.rows],
+                "total": str(ledger.total),
+                "subcaps_remaining": {
+                    item.subcap_id: str(item.remaining) for item in ledger.subcaps_remaining
+                },
+            },
+            sort_keys=True,
+        ),
+        encoding="utf-8",
+    )
+
+
 def workforce(args, dapane):
     """Export a real provider release and price explicit synthetic staff exposure."""
     assert sys.version_info[:3] == (3, 15, 2), sys.version
@@ -507,6 +539,7 @@ def workforce(args, dapane):
     verify_sa_medicare_recall(args, adapter, dapane)
     verify_sa_consultation(args, adapter, dapane)
     verify_nsw_tesl_funding(args, dapane)
+    verify_workforce_subcaps(args)
     return [
         "installed-workforce-and-legacy-identity",
         "source-selected-dated-release",
@@ -519,6 +552,7 @@ def workforce(args, dapane):
         "sa-medicare-procedural-weights-and-native-parity",
         "sa-consultation-snapshot-and-native-parity",
         "nsw-tesl-funding-view-and-native-parity",
+        "workforce-only-reviewed-reimbursement-subcaps",
     ]
 
 

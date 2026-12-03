@@ -4,9 +4,19 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Workforce reimbursement provider refresh on 4 December 2026
+
+The candidate pins Workforce `60ceb0eb798ddf2c3a70d608b111beb978dcdb97`.
+The installed-provider check exercises its explicitly reviewed reimbursement
+sub-limit with fictional course, device and course claims. The Workforce ledger
+prices them at AUD 1,000, 2,000 and 1,000 within their shared balance and
+rejects an unknown claim identity. This is a separate provider calculation;
+Dapane does not calculate or validate the reimbursement sub-limit. The case
+does not establish an actual appointment, approved expense or payment.
+
 ## NSW TESL funding provider refresh on 4 December 2026
 
-The candidate pins Workforce `5a4e26238eddedc280a149802ea0a1f98434b71e`.
+The earlier candidate pinned Workforce `5a4e26238eddedc280a149802ea0a1f98434b71e`.
 The installed-consumer check reads its source-bound 2022/23 Level 1 TESL
 candidate. For a fictional 3/5 full-time-equivalent year, the
 installed Rust extension and native CLI both calculate AUD 22,800 as funding.
