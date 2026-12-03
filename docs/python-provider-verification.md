@@ -6,12 +6,14 @@ Status: completed and archived in place after implementation, review and fixes,
 
 ## Workforce wage-quote boundary refresh on 4 December 2026
 
-The candidate pins Workforce `3f9b12f910265e3596b53bb6f40f80523b0d4af3`.
+The candidate pins Workforce `44092ab95fdf4002e71d8a28cd1babbf7447806e`.
 The installed-provider check selects two published transitional wage
 candidates and confirms that their final published day is usable while a
-later quote is rejected. This checks Workforce's candidate conversion
-boundary; Dapane does not determine the rule, an employee's applicability
-or a payroll period. The prior native quotation artifact remains unchanged.
+later quote is rejected. It also checks that a calendar-dated candidate
+accepts its stated start and rejects intervals starting before it. These
+are Workforce candidate-conversion boundaries; Dapane does not determine
+the rule, an employee's applicability or a payroll period. The prior native
+quotation artifact remains unchanged.
 On Python 3.15.2, separately installed Dapane and Workforce wheels passed
 the Workforce consumer verifier with the previously qualified native CLI;
 the Rust source and lock used by that CLI are unchanged. Hosted checks,

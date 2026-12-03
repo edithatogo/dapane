@@ -443,7 +443,7 @@ def verify_workforce_subcaps(args):
 
 
 def verify_workforce_wage_boundary(args):
-    """Check the provider's published-table bound without inferring eligibility."""
+    """Check the provider's published dates without inferring eligibility."""
     candidates = importlib.import_module("microcosting_healthworkforce.condition_candidates")
     source = args.provider_root / "conductor/reviews/workforce-national-award-source-rates.json"
     batch = candidates.PublishedWageCandidates.model_validate_json(source.read_bytes())
@@ -467,6 +467,30 @@ def verify_workforce_wage_boundary(args):
             assert "last published day" in str(error)
         else:
             raise AssertionError("Workforce accepted a quote beyond the published table")
+
+    source = args.provider_root / "conductor/reviews/workforce-held-public-wage-source-rates.json"
+    batch = candidates.PublishedWageCandidates.model_validate_json(source.read_bytes())
+    wage = next(
+        row
+        for row in batch.records
+        if row.candidate_id == "nt-schedule-11-ao3-salary-row-1-2025-11-17"
+    )
+    assert wage.date_basis == "calendar" and wage.trigger_on == date(2025, 11, 17)
+    kwargs = {"component": "salary", "known_from": date(2025, 11, 18)}
+    quote = candidates.published_wage_quote(
+        wage, "year", period=(date(2025, 11, 17), date(2025, 11, 18)), **kwargs
+    )
+    assert quote.status == "candidate" and str(quote.amount) == wage.amounts_aud["year"]
+    for period in (
+        (date(2025, 11, 16), date(2025, 11, 17)),
+        (date(2025, 11, 16), date(2025, 11, 18)),
+    ):
+        try:
+            candidates.published_wage_quote(wage, "year", period=period, **kwargs)
+        except ValueError as error:
+            assert "published calendar trigger" in str(error)
+        else:
+            raise AssertionError("Workforce accepted a quote before the published date")
 
 
 def workforce(args, dapane):
@@ -582,6 +606,7 @@ def workforce(args, dapane):
         "nsw-tesl-funding-view-and-native-parity",
         "workforce-only-reviewed-reimbursement-subcaps",
         "workforce-only-published-wage-boundary",
+        "workforce-only-calendar-wage-start",
     ]
 
 
