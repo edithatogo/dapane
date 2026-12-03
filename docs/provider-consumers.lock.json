@@ -2,7 +2,7 @@
   "schema_version": "1",
   "workforce": {
     "repository": "edithatogo/microcosting_healthworkforce",
-    "commit": "98f66b6a9baa0560582a678407f37c314bfd3503",
+    "commit": "5a4e26238eddedc280a149802ea0a1f98434b71e",
     "python": "3.15.2",
     "artifact_sha256": "9cd5e8bb48b29186b7fd4ea911f914c0e0dbf4f3fc188a1f6728cbe65947ec60"
   },

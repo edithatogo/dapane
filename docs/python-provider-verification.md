@@ -4,9 +4,21 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## NSW TESL funding provider refresh on 4 December 2026
+
+The candidate pins Workforce `5a4e26238eddedc280a149802ea0a1f98434b71e`.
+The installed-consumer check reads its source-bound 2022/23 Level 1 TESL
+candidate. For a fictional 3/5 full-time-equivalent year, the
+installed Rust extension and native CLI both calculate AUD 22,800 as funding.
+The separate AUD 76,000 accumulated-balance ceiling is retained as candidate
+data, not added as income, salary or expense. The funding quote is rejected under
+an economic-cost policy and before the bulletin's publication date. Appointment
+applicability, approved claims, historical source identity and actual payment
+remain separate questions.
+
 ## Medicare provider refresh on 4 December 2026
 
-The candidate pins Workforce `98f66b6a9baa0560582a678407f37c314bfd3503`.
+That earlier candidate pinned Workforce `98f66b6a9baa0560582a678407f37c314bfd3503`.
 The installed-consumer check carries its fictional procedural and
 consultation-only recall examples through the same Rust engine and native CLI.
 The procedural item terms total exact AUD `533/2` (266.50); the consultation
@@ -368,7 +380,7 @@ One declared hour over three elapsed hours splits into one third and two
 thirds. The exact total is AUD `11453/300` and the native line-rounded total
 is AUD 38.18.
 
-The current provider pin is the Workforce main merge
+At that checkpoint the provider pin was the Workforce main merge
 `40bb1216e4f02f4b8af712885eb1ebe6bfe99dfe`. The installed Workforce
 check on Python 3.15.2 reproduced the Queensland HP3.1 quotation digest and
 the dated overtime results above.

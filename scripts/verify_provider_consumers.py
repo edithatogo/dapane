@@ -327,6 +327,76 @@ def verify_sa_consultation(args, adapter, dapane):
     )
 
 
+def verify_nsw_tesl_funding(args, dapane):
+    """Value a fictional funding allocation without creating an expense."""
+    candidates = importlib.import_module("microcosting_healthworkforce.condition_candidates")
+    coverage = importlib.import_module("microcosting_healthworkforce.source_coverage_handoff")
+    path = (
+        args.provider_root / "conductor/reviews/workforce-nsw-tesl-funding-source-candidates.json"
+    )
+    candidate = candidates.PublishedFundingCandidate.model_validate_json(path.read_bytes())
+    sources = coverage.load_coverage_handoff(args.provider_root).portfolio.sources
+    candidate.check_sources(sources)
+    source = next(item for item in sources.records if item.source_id == candidate.source_id)
+    policy = next(item for item in sources.records if item.source_id == candidate.policy_source_id)
+    assert source.applicability == "unresolved" and source.published_on == date(2022, 11, 4)
+    assert policy.applicability == "unresolved" and policy.published_on == date(2019, 9, 3)
+    assert (candidate.allocation_unit, candidate.ceiling_unit) == ("AUD/year", "AUD")
+    assert (candidate.annual_allocation_aud, candidate.accumulation_ceiling_aud) == (
+        "38000",
+        "76000",
+    )
+
+    request = json.loads((args.dapane_root / "fixtures/activity-funding.json").read_text())
+    request["run_id"] = "fictional-nsw-tesl-funding"
+    request["knowledge_cutoff"] = source.published_on.isoformat()
+    request["policy"]["price_year"] = 2022
+    quote = request["quotes"][0]
+    quote.update(
+        target="nsw_tesl_funding",
+        unit="fte_year",
+        amount=candidate.annual_allocation_aud,
+        price_year=2022,
+        valid_from=candidate.starts_on.isoformat(),
+        valid_to=candidate.ends_on.isoformat(),
+        known_from=source.published_on.isoformat(),
+        source={
+            "id": source.source_id,
+            "version": "2022-23",
+            "evidence": "derived",
+            "access": "public",
+            "validation": "source_verified",
+            "content_digest": "sha256:" + candidate.source_sha256,
+            "locator": source.uri,
+        },
+    )
+    usage = request["usage"][0]
+    usage.update(
+        target=quote["target"],
+        unit=quote["unit"],
+        quantity={"numerator": "3", "denominator": "5"},
+        service_date=source.published_on.isoformat(),
+    )
+    report = dapane.evaluate(request)
+    assert report["policy"]["basis"] == "funding"
+    assert report["quote_snapshots"][0]["source"]["content_digest"] == (
+        "sha256:" + candidate.source_sha256
+    )
+    assert len(report["lines"]) == 1
+    assert exact(report["totals"]["exact"]) == Fraction(22800)
+    assert report["totals"]["rounded"] == "22800.00"
+    native_parity(request, args.cli, report)
+    wrong_basis = copy.deepcopy(request)
+    wrong_basis["policy"]["basis"] = "economic_cost"
+    rejected(lambda: dapane.evaluate(wrong_basis), "valuation_mismatch")
+    before_publication = copy.deepcopy(request)
+    before_publication["knowledge_cutoff"] = "2022-11-03"
+    rejected(lambda: dapane.evaluate(before_publication), "quote_not_known")
+    (args.output / "workforce-nsw-tesl-funding.json").write_text(
+        json.dumps(report, sort_keys=True), encoding="utf-8"
+    )
+
+
 def workforce(args, dapane):
     """Export a real provider release and price explicit synthetic staff exposure."""
     assert sys.version_info[:3] == (3, 15, 2), sys.version
@@ -423,6 +493,7 @@ def workforce(args, dapane):
     verify_sa_recall_vehicle(args, adapter, dapane)
     verify_sa_medicare_recall(args, adapter, dapane)
     verify_sa_consultation(args, adapter, dapane)
+    verify_nsw_tesl_funding(args, dapane)
     return [
         "installed-workforce-and-legacy-identity",
         "source-selected-dated-release",
@@ -434,6 +505,7 @@ def workforce(args, dapane):
         "sa-recall-vehicle-distance-selection-and-native-parity",
         "sa-medicare-procedural-weights-and-native-parity",
         "sa-consultation-snapshot-and-native-parity",
+        "nsw-tesl-funding-view-and-native-parity",
     ]
 
 
