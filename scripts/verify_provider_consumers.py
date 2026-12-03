@@ -348,6 +348,9 @@ def verify_nsw_tesl_funding(args, dapane):
     )
 
     request = json.loads((args.dapane_root / "fixtures/activity-funding.json").read_text())
+    assert len(request["quotes"]) == len(request["usage"]) == 1, (
+        "The funding fixture must contain one quote and one usage"
+    )
     request["run_id"] = "fictional-nsw-tesl-funding"
     request["knowledge_cutoff"] = source.published_on.isoformat()
     request["policy"]["price_year"] = 2022
