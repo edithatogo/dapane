@@ -346,13 +346,17 @@ def verify_nsw_tesl_funding(args, dapane):
         "38000",
         "76000",
     )
+    reviewed_on = date(2026, 12, 4)
+    for record in (source, policy):
+        record.require_published_by(reviewed_on)
+        record.require_retrieved_by(reviewed_on)
 
     request = json.loads((args.dapane_root / "fixtures/activity-funding.json").read_text())
     assert len(request["quotes"]) == len(request["usage"]) == 1, (
         "The funding fixture must contain one quote and one usage"
     )
     request["run_id"] = "fictional-nsw-tesl-funding"
-    request["knowledge_cutoff"] = source.published_on.isoformat()
+    request["knowledge_cutoff"] = reviewed_on.isoformat()
     request["policy"]["price_year"] = 2022
     quote = request["quotes"][0]
     quote.update(
@@ -362,7 +366,7 @@ def verify_nsw_tesl_funding(args, dapane):
         price_year=2022,
         valid_from=candidate.starts_on.isoformat(),
         valid_to=candidate.ends_on.isoformat(),
-        known_from=source.published_on.isoformat(),
+        known_from=reviewed_on.isoformat(),
         source={
             "id": source.source_id,
             "version": "2022-23",
@@ -392,6 +396,12 @@ def verify_nsw_tesl_funding(args, dapane):
     wrong_basis = copy.deepcopy(request)
     wrong_basis["policy"]["basis"] = "economic_cost"
     rejected(lambda: dapane.evaluate(wrong_basis), "valuation_mismatch")
+    before_capture = date(2022, 11, 4)
+    for record in (source, policy):
+        rejected(lambda: record.require_retrieved_by(before_capture))
+    before_review = copy.deepcopy(request)
+    before_review["knowledge_cutoff"] = before_capture.isoformat()
+    rejected(lambda: dapane.evaluate(before_review), "quote_not_known")
     before_publication = copy.deepcopy(request)
     before_publication["knowledge_cutoff"] = "2022-11-03"
     rejected(lambda: dapane.evaluate(before_publication), "quote_not_known")
