@@ -41,7 +41,7 @@ STANDALONE_CARGO_MANIFESTS: tuple[str, ...] = (
     "bindings/polyglot/r/src/rust/Cargo.toml",
 )
 
-PYTHON_VERSIONS: list[str] = ["3.15.1"]
+PYTHON_VERSIONS: list[str] = ["3.15.2"]
 
 CORE_EXACT_FILES = frozenset({"Cargo.toml", "Cargo.lock", "rust-toolchain.toml"})
 CORE_PREFIXES = ("crates/dapane-core/", "crates/dapane-cli/", "schemas/")

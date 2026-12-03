@@ -72,7 +72,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python: ['3.15.1']
+        python: ['3.15.2']
     env:
       CARGO_INCREMENTAL: '0'
       CARGO_PROFILE_RELEASE_STRIP: symbols
@@ -165,7 +165,7 @@ jobs:
             "$consumer" "$GITHUB_WORKSPACE/scripts/validate_intervals.py" --cli "$artifact/dapane" \
             | tee "$artifact/installed-intervals.log"
       - name: Record bounded throughput and memory on CPython 3.15
-        if: matrix.python == '3.15.1'
+        if: matrix.python == '3.15.2'
         run: |
           PROFILE="$RUNNER_TEMP/release-candidate-profile.jsonl"
           python3 scripts/ci_profile.py run --name benchmark-cli --profile-file "$PROFILE" -- \
@@ -174,7 +174,7 @@ jobs:
             --counts 10 1000 5000 --repeats 3 \
             --output "$RUNNER_TEMP/dapane-candidate/benchmark.json"
       - name: Verify source package documentation, licences and notices
-        if: matrix.python == '3.15.1'
+        if: matrix.python == '3.15.2'
         shell: bash
         run: |
           set -euo pipefail

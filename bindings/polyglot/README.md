@@ -41,7 +41,7 @@ qualified host at install time.
 
 ## Self-contained R source package
 
-Select the repo-local CPython 3.15.1. Use R 4.6.2 for the macOS arm64
+Select the repo-local CPython 3.15.2. Use R 4.6.2 for the macOS arm64
 qualification, with Rust and a C compiler available. Build in a new staging
 directory outside the checkout.
 

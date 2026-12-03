@@ -2,14 +2,14 @@
   "schema_version": "1",
   "workforce": {
     "repository": "edithatogo/microcosting_healthworkforce",
-    "commit": "88583ba8b101e105cba27be6f06a433cd1d51ca6",
+    "commit": "90c8efa41d095046e64b13ae01c696a4db08d6c1",
     "python": "3.15.2",
     "artifact_sha256": "9cd5e8bb48b29186b7fd4ea911f914c0e0dbf4f3fc188a1f6728cbe65947ec60"
   },
   "genomics": {
     "repository": "edithatogo/microcosting_genomics",
     "commit": "5af1240324e3d5fa3c8d9dfb198aae81e32b361e",
-    "python": "3.15.1"
+    "python": "3.15.2"
   },
   "qualification": "passed"
 }

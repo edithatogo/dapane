@@ -33,7 +33,7 @@ Each Linux x86_64 job:
 6. Retains the source archive, source commit/tree, Cargo lockfile, toolchain,
    build package versions, artifact digests, replay results and comparison report.
 
-The CPython matrix is **3.15.1 on ubuntu-24.04 x86_64**.
+The CPython matrix is **3.15.2 on ubuntu-24.04 x86_64**.
 Actual patch versions and host details are captured by each receipt. A successful
 receipt for one interpreter does not qualify another. The aggregation job requires
 a receipt for every declared target on the same checked source and rejects missing or duplicate

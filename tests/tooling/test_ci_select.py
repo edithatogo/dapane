@@ -79,7 +79,7 @@ class CiSelectTests(unittest.TestCase):
         )
         self.assertTrue(sel.run_native)
         self.assertTrue(sel.run_python)
-        self.assertEqual(sel.python_versions, ["3.15.1"])
+        self.assertEqual(sel.python_versions, ["3.15.2"])
         self.assertEqual(sel.pytest_targets, ["tests/python"])
         self.assertTrue(sel.run_process_models)
         self.assertTrue(sel.run_provider_consumers)
@@ -94,7 +94,7 @@ class CiSelectTests(unittest.TestCase):
         )
         self.assertTrue(sel.run_python)
         self.assertTrue(sel.full_python_matrix)
-        self.assertEqual(sel.python_versions, ["3.15.1"])
+        self.assertEqual(sel.python_versions, ["3.15.2"])
         self.assertEqual(sel.lanes, ["newborn", "mchs", "reporting"])
         self.assertTrue(sel.run_release_validate)
         self.assertTrue(sel.run_release_heavy)
@@ -104,7 +104,7 @@ class CiSelectTests(unittest.TestCase):
             ROOT, [ci_select.ChangeRecord("tests/python/test_errors.py", "M")], mode="pr"
         )
         self.assertTrue(sel.run_python)
-        self.assertEqual(sel.python_versions, ["3.15.1"])
+        self.assertEqual(sel.python_versions, ["3.15.2"])
         self.assertEqual(sel.pytest_targets, ["tests/python/test_errors.py"])
         self.assertTrue(sel.run_provider_consumers)
 
@@ -139,7 +139,7 @@ class CiSelectTests(unittest.TestCase):
         )
         self.assertTrue(sel.run_native)
         self.assertTrue(sel.run_python)
-        self.assertEqual(sel.python_versions, ["3.15.1"])
+        self.assertEqual(sel.python_versions, ["3.15.2"])
         self.assertEqual(sel.lanes, ci_select.present_lanes(ROOT))
         self.assertTrue(sel.run_release_heavy)
 
@@ -153,5 +153,5 @@ class CiSelectTests(unittest.TestCase):
             content = dict(line.split("=", 1) for line in out.read_text().splitlines())
             self.assertEqual(content["run_native"], "true")
             self.assertEqual(content["run_release_heavy"], "true")
-            self.assertEqual(json.loads(content["python_versions"]), ["3.15.1"])
+            self.assertEqual(json.loads(content["python_versions"]), ["3.15.2"])
             self.assertEqual(json.loads(content["lanes"]), ci_select.present_lanes(ROOT))

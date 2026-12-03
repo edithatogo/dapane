@@ -46,7 +46,7 @@ mapping and coverage steps. It contains no human effort study.
 
 Download the public aggregate API response to a private working directory,
 preserve its hash and run the locked release CLI through the repo-local Python
-3.15.1 environment. The [receipt](evidence/external/cms-funding-v1.json) retains
+3.15.2 environment. The [receipt](evidence/external/cms-funding-v1.json) retains
 the input, executable and report digests and the aggregate comparison. The
 source rows stay with CMS. Independent oracle totals and the rerun were
 identical on the recorded host.

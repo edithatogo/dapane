@@ -37,9 +37,9 @@ no simulation, table, Python, web or ontology dependency. Arrow/Parquet is defer
 because the first five reference consumers use exact JSON directly.
 
 Maturin 1.16.0 builds interpreter-specific wheels. Development requirements pin
-Maturin, Pytest 9.2.0, jsonschema 4.26.0 and Ruff 0.17.4. The Python package itself
-has no runtime Python-package dependencies. Dapane development and CI select CPython 3.15.1. Provider environments retain their
-qualified patch versions. Earlier interpreter/platform checks are recorded in
+Maturin, Pytest 9.2.0, jsonschema 4.26.0 and Ruff 0.17.6. The Python package itself
+has no runtime Python-package dependencies. Dapane development and CI select
+CPython 3.15.2. Provider environments retain their separate dependency locks. Earlier interpreter/platform checks are recorded in
 [runtime verification](../docs/runtime-verification.md); no ABI3 or other-platform
 support follows from the range alone.
 
@@ -56,14 +56,13 @@ simulation/accelerator isolation. The [kernel evidence](tracks/rust_kernel_20261
 records native builds and installed-wheel regression checks separately from that
 inventory observation; no new dependency or older-MSRV claim is introduced.
 
-Runtime CI uses the pinned checkout action above and setup-python v6 at
-`ece7cb06caefa5fff74198d8649806c4678c61a1`, inspected through its
-[tag reference](https://api.github.com/repos/actions/setup-python/git/ref/tags/v6)
-on 8 November 2026. It runs native, schema and four-interpreter installed-wheel
-checks with read-only repository permissions.
+Runtime CI uses the pinned checkout action above and the repository's
+[project Python action](../.github/actions/project-python/action.yml), which
+selects and verifies the version in `.python-version`. It runs native, schema
+and installed-wheel checks on that interpreter with read-only permissions.
 
 The [two-provider workflow](../.github/workflows/provider-consumers.yml) keeps
-workforce on CPython 3.15.2 and genomics on 3.15.1 with their existing lockfiles.
+workforce and genomics on CPython 3.15.2 with separate lockfiles.
 It builds noneditable provider wheels, passes a digest-pinned JSON release
 between separate environments and uses the same Dapane CPython 3.15 wheel.
 Provider source revisions and actual results are recorded in the
