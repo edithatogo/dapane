@@ -332,4 +332,8 @@ One declared hour over three elapsed hours splits into one third and two
 thirds. The exact total is AUD `11453/300` and the native line-rounded total
 is AUD 38.18.
 
-The current provider pin is the Workforce main merge `88583ba8b101e105cba27be6f06a433cd1d51ca6`. The qualification also checks the existing Queensland HP3.1 artifact against its recorded digest. [Workforce #308](https://github.com/edithatogo/microcosting_healthworkforce/pull/308)
+The current provider pin is the Workforce main merge
+`40bb1216e4f02f4b8af712885eb1ebe6bfe99dfe`. The installed Workforce
+check on Python 3.15.2 reproduced the Queensland HP3.1 quotation digest and
+the dated overtime results above.
+[Workforce #507](https://github.com/edithatogo/microcosting_healthworkforce/pull/507)
