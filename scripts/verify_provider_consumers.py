@@ -147,6 +147,58 @@ def verify_dated_workforce(args, adapter):
     assert split_report["totals"]["rounded"] == "38.18"
 
 
+def verify_sa_quote_parity(
+    args,
+    adapter,
+    dapane,
+    release,
+    quantities,
+    *,
+    target,
+    unit,
+    component_basis,
+    digest,
+    total,
+    rounded,
+    expected_lines,
+):
+    """Export reviewed fictional quantities and compare both native entry points."""
+    bindings = tuple(
+        adapter.DapaneQuoteBinding(
+            provider_quote_id=quote.quote_id,
+            quote_id=quote.quote_id,
+            target=target,
+            unit=unit,
+            per_quantity="1",
+            components=(quote.component,),
+            component_basis=component_basis,
+            price_year=2022,
+        )
+        for quote in release.quotes
+    )
+    artifact = adapter.export_dapane_quotes(release, bindings)
+    encoded = json.dumps(artifact, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    assert adapter.load_dapane_quotes_json(encoded, expected_sha256=digest) == artifact
+    options = {
+        "expected_sha256": digest,
+        "run_id": target,
+        "knowledge_cutoff": date(2026, 12, 4),
+    }
+    packet = adapter.build_dapane_request(encoded, quantities, **options)
+    before = copy.deepcopy(packet)
+    report = dapane.evaluate(packet)
+    assert packet == before
+    assert report == adapter.evaluate_dapane(encoded, quantities, **options)
+    assert exact(report["totals"]["exact"]) == total
+    assert report["totals"]["rounded"] == rounded
+    assert len(report["lines"]) == len(expected_lines)
+    assert {
+        line["source"]["id"]: exact(line["exact"]) for line in report["lines"]
+    } == expected_lines
+    native_parity(packet, args.cli, report)
+    return report
+
+
 def verify_sa_recall_vehicle(args, adapter, dapane):
     """Carry reviewed fictional recall distances through the native engine."""
     recall = importlib.import_module("microcosting_healthworkforce.sa_recall_vehicle")
@@ -163,40 +215,115 @@ def verify_sa_recall_vehicle(args, adapter, dapane):
     quantities = tuple(row.quantity for row in selection.prices.rows)
     assert tuple(quantity.quantity for quantity in quantities) == (Fraction(12), Fraction(17, 2))
     assert selection.prices.total == Fraction(403, 20)
-
-    bindings = tuple(
-        adapter.DapaneQuoteBinding(
-            provider_quote_id=quote.quote_id,
-            quote_id=quote.quote_id,
-            target="fictional-sa-recall-vehicle",
-            unit="km",
-            per_quantity="1",
-            components=(quote.component,),
-            component_basis="Fictional reviewed private-vehicle mileage",
-            price_year=2022,
-        )
-        for quote in release.quotes
+    report = verify_sa_quote_parity(
+        args,
+        adapter,
+        dapane,
+        release,
+        quantities,
+        target="fictional-sa-recall-vehicle",
+        unit="km",
+        component_basis="Fictional reviewed private-vehicle mileage",
+        digest="c849247c2cc50f09a3bcb252da6c754360102f22811c215c60bf940bc2606e14",
+        total=selection.prices.total,
+        rounded="20.15",
+        expected_lines={row.quantity.quantity_id: row.cost for row in selection.prices.rows},
     )
-    artifact = adapter.export_dapane_quotes(release, bindings)
-    encoded = json.dumps(artifact, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
-    digest = "c849247c2cc50f09a3bcb252da6c754360102f22811c215c60bf940bc2606e14"
-    assert adapter.load_dapane_quotes_json(encoded, expected_sha256=digest) == artifact
-    options = {
-        "expected_sha256": digest,
-        "run_id": "fictional-sa-recall-vehicle",
-        "knowledge_cutoff": date(2026, 12, 4),
-    }
-    packet = adapter.build_dapane_request(encoded, quantities, **options)
-    before = copy.deepcopy(packet)
-    report = dapane.evaluate(packet)
-    assert packet == before
-    assert report == adapter.evaluate_dapane(encoded, quantities, **options)
-    assert exact(report["totals"]["exact"]) == selection.prices.total
-    assert report["totals"]["rounded"] == "20.15"
-    native_parity(packet, args.cli, report)
     (args.output / "workforce-sa-recall-vehicle.json").write_text(
         json.dumps({"distance_bases": selection.distance_bases, "report": report}, sort_keys=True),
         encoding="utf-8",
+    )
+
+
+def verify_sa_medicare_recall(args, adapter, dapane):
+    """Price provider-selected item factors without relabelling the item counts."""
+    recall = importlib.import_module("microcosting_healthworkforce.sa_medicare_recall")
+    quotes = importlib.import_module("microcosting_healthworkforce.unit_quotes")
+    example = args.provider_root / "examples/unit_quotes"
+    release = quotes.UnitQuoteRelease.model_validate_json(
+        (example / "sa_medicare_release.json").read_bytes()
+    )
+    request = recall.SaMedicareRecallRequest.model_validate_json(
+        (example / "sa_medicare_request.json").read_bytes()
+    )
+    selection = recall.price_sa_medicare_recall(release, request)
+    assert tuple(row.quantity.quantity for row in selection.base_prices.rows) == (1, 1, 1)
+    assert selection.item_factors == (Fraction(13, 10), Fraction(39, 40), Fraction(39, 40))
+    assert selection.item_amounts == (Fraction(130), Fraction(78), Fraction(117, 2))
+    assert selection.item_terms_total == Fraction(533, 2)
+    weights = tuple(
+        quotes.QuoteQuantity(
+            quantity_id=row.quantity.quantity_id,
+            quote_id=row.quote.quote_id,
+            unit="item",
+            quantity=row.quantity.quantity * factor,
+            valued_on=row.quantity.valued_on,
+            quantity_kind="analyst_assumption",
+            basis="Fictional pricing weight; the original item count remains one",
+        )
+        for row, factor in zip(selection.base_prices.rows, selection.item_factors, strict=True)
+    )
+    report = verify_sa_quote_parity(
+        args,
+        adapter,
+        dapane,
+        release,
+        weights,
+        target="fictional-sa-medicare-recall",
+        unit="item",
+        component_basis="Fictional procedural payment pricing weight",
+        digest="a48bc26a8d34dfb07f5f948685d10db5bbc031568f5ca74753d0c25ee0cc776f",
+        total=selection.item_terms_total,
+        rounded="266.50",
+        expected_lines={
+            item.item_id: amount
+            for item, amount in zip(request.items, selection.item_amounts, strict=True)
+        },
+    )
+    (args.output / "workforce-sa-medicare-recall.json").write_text(
+        json.dumps(
+            {
+                "item_counts": [str(row.quantity.quantity) for row in selection.base_prices.rows],
+                "factors": [str(f) for f in selection.item_factors],
+                "report": report,
+            },
+            sort_keys=True,
+        ),
+        encoding="utf-8",
+    )
+
+
+def verify_sa_consultation(args, adapter, dapane):
+    """Compare the existing snapshot calculation with native pricing."""
+    quotes = importlib.import_module("microcosting_healthworkforce.unit_quotes")
+    example = args.provider_root / "examples/unit_quotes"
+    release = quotes.UnitQuoteRelease.model_validate_json(
+        (example / "sa_consultation_release.json").read_bytes()
+    )
+    request = json.loads((example / "sa_consultation_request.json").read_text())
+    quantities = tuple(
+        quotes.QuoteQuantity.model_validate_json(json.dumps(row)) for row in request["quantities"]
+    )
+    assert tuple(q.quantity for q in quantities) == (Fraction(3, 8), Fraction(3, 4))
+    selection = quotes.price_units(release, quantities)
+    assert tuple(row.cost for row in selection.rows) == (Fraction(45), Fraction(1443, 50))
+    assert selection.total == Fraction(3693, 50)
+    report = verify_sa_quote_parity(
+        args,
+        adapter,
+        dapane,
+        release,
+        quantities,
+        target="fictional-sa-consultation",
+        unit="hour",
+        component_basis="Fictional consultation pricing allocation",
+        digest="718d9daaef9254909d3f71f1eab3504ee2dc8ac398184edb557a7c9bd919e06a",
+        total=selection.total,
+        rounded="73.86",
+        expected_lines={row.quantity.quantity_id: row.cost for row in selection.rows},
+    )
+    (args.output / "workforce-sa-consultation.json").write_text(
+        json.dumps(report, sort_keys=True), encoding="utf-8"
     )
 
 
@@ -294,6 +421,8 @@ def workforce(args, dapane):
     )
     verify_dated_workforce(args, adapter)
     verify_sa_recall_vehicle(args, adapter, dapane)
+    verify_sa_medicare_recall(args, adapter, dapane)
+    verify_sa_consultation(args, adapter, dapane)
     return [
         "installed-workforce-and-legacy-identity",
         "source-selected-dated-release",
@@ -303,6 +432,8 @@ def workforce(args, dapane):
         "exact-hour-minute-transport",
         "dated-workforce-award-overtime-and-legacy-parity",
         "sa-recall-vehicle-distance-selection-and-native-parity",
+        "sa-medicare-procedural-weights-and-native-parity",
+        "sa-consultation-snapshot-and-native-parity",
     ]
 
 
