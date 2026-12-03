@@ -160,6 +160,7 @@ def verify_sa_quote_parity(
     digest,
     total,
     rounded,
+    expected_lines,
 ):
     """Export reviewed fictional quantities and compare both native entry points."""
     bindings = tuple(
@@ -190,6 +191,10 @@ def verify_sa_quote_parity(
     assert report == adapter.evaluate_dapane(encoded, quantities, **options)
     assert exact(report["totals"]["exact"]) == total
     assert report["totals"]["rounded"] == rounded
+    assert len(report["lines"]) == len(expected_lines)
+    assert {
+        line["source"]["id"]: exact(line["exact"]) for line in report["lines"]
+    } == expected_lines
     native_parity(packet, args.cli, report)
     return report
 
@@ -222,6 +227,7 @@ def verify_sa_recall_vehicle(args, adapter, dapane):
         digest="c849247c2cc50f09a3bcb252da6c754360102f22811c215c60bf940bc2606e14",
         total=selection.prices.total,
         rounded="20.15",
+        expected_lines={row.quantity.quantity_id: row.cost for row in selection.prices.rows},
     )
     (args.output / "workforce-sa-recall-vehicle.json").write_text(
         json.dumps({"distance_bases": selection.distance_bases, "report": report}, sort_keys=True),
@@ -269,6 +275,10 @@ def verify_sa_medicare_recall(args, adapter, dapane):
         digest="a48bc26a8d34dfb07f5f948685d10db5bbc031568f5ca74753d0c25ee0cc776f",
         total=selection.item_terms_total,
         rounded="266.50",
+        expected_lines={
+            item.item_id: amount
+            for item, amount in zip(request.items, selection.item_amounts, strict=True)
+        },
     )
     (args.output / "workforce-sa-medicare-recall.json").write_text(
         json.dumps(
@@ -296,6 +306,7 @@ def verify_sa_consultation(args, adapter, dapane):
     )
     assert tuple(q.quantity for q in quantities) == (Fraction(3, 8), Fraction(3, 4))
     selection = quotes.price_units(release, quantities)
+    assert tuple(row.cost for row in selection.rows) == (Fraction(45), Fraction(1443, 50))
     assert selection.total == Fraction(3693, 50)
     report = verify_sa_quote_parity(
         args,
@@ -309,6 +320,7 @@ def verify_sa_consultation(args, adapter, dapane):
         digest="718d9daaef9254909d3f71f1eab3504ee2dc8ac398184edb557a7c9bd919e06a",
         total=selection.total,
         rounded="73.86",
+        expected_lines={row.quantity.quantity_id: row.cost for row in selection.rows},
     )
     (args.output / "workforce-sa-consultation.json").write_text(
         json.dumps(report, sort_keys=True), encoding="utf-8"
