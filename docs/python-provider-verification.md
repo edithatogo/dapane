@@ -4,9 +4,20 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Workforce recall-history refresh on 4 December 2026
+
+The candidate pins Workforce `beb4396c5de0c5328b4ab896b6569eeb2b5bf201`.
+The installed-provider check compares whole and split synthetic recall histories
+and rejects reuse of a processed event or segment ID. Older and externally
+supplied histories cannot detect identities they did not retain. This is a
+Workforce history guard, not a Dapane recall or entitlement calculation.
+The existing native quotation and provider comparisons also passed with the
+installed Python 3.15.2 wheels and previously qualified native CLI. Hosted
+checks, including offline security, remain separate from this local result.
+
 ## Workforce wage-quote boundary refresh on 4 December 2026
 
-The candidate pins Workforce `44092ab95fdf4002e71d8a28cd1babbf7447806e`.
+The earlier candidate pinned Workforce `44092ab95fdf4002e71d8a28cd1babbf7447806e`.
 The installed-provider check selects two published transitional wage
 candidates and confirms that their final published day is usable while a
 later quote is rejected. It also checks that a calendar-dated candidate
