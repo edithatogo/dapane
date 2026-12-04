@@ -4,9 +4,22 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Workforce on-call major-day refresh on 4 December 2026
+
+The candidate pins Workforce `0b40b09581fed0a7eefa477c28c447b5cdfce0f5`.
+Its installed Python 3.15.2 wheel checks the strict-majority local day of a
+continuous reviewed on-call period before reusing its existing started-unit
+pricer. A fictional source-bound Saturday example produced exactly AUD 43.17;
+two periods produced AUD 86.34. The caller reviews the quote, eligibility,
+day category and grouping. Ties and periods without a strict-majority day
+remain for separate interpretation. This is Workforce costing, not a Dapane
+entitlement calculation. The existing Workforce consumer verifier passed with
+the installed provider and Dapane wheels and the previously qualified native
+CLI. Hosted qualification, including offline security, remains separate.
+
 ## Workforce historical review refresh on 4 December 2026
 
-The candidate pins Workforce `702d60acf7469c0052f388dc2def13783f4bea38`.
+The earlier candidate pinned Workforce `702d60acf7469c0052f388dc2def13783f4bea38`.
 Its installed Python 3.15.2 wheel resolves a reviewed historical pay period
 after the supporting instrument has ended. Separately reviewed historical
 salary, payroll-divisor and derived-rule sources produce the same exact AUD 105
