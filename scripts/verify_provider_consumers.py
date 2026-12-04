@@ -19,7 +19,8 @@ import importlib.util
 import json
 import subprocess
 import sys
-from datetime import date
+from dataclasses import replace
+from datetime import UTC, date, datetime, timedelta
 from fractions import Fraction
 from pathlib import Path
 
@@ -493,6 +494,42 @@ def verify_workforce_wage_boundary(args):
             raise AssertionError("Workforce accepted a quote before the published date")
 
 
+def verify_workforce_recall_history(args):
+    """Check the installed provider's cross-batch identity guard."""
+    recall = importlib.import_module("microcosting_healthworkforce.recall_exclusions")
+    start = datetime(2026, 1, 1, 10, tzinfo=UTC)
+
+    def episode(identity, at):
+        segment = recall.RecallSegment(identity + ":work", "work", at, at + timedelta(minutes=5))
+        return recall.RecallEpisode(identity, "synthetic-worker", at, (segment,))
+
+    events = (episode("first", start), episode("later", start + timedelta(hours=2)))
+    history = recall.RecallHistory("synthetic-worker", start, None, complete=True)
+    method, window = "previous_commencement_half_open_v1", timedelta(hours=1)
+    whole = recall.partition_repeat_recalls(events, window, history, method)
+    first = recall.partition_repeat_recalls(events[:1], window, history, method)
+    later = recall.partition_repeat_recalls(events[1:], window, first.next_history, method)
+    assert whole.recalls == first.recalls + later.recalls
+    assert whole.next_history == later.next_history
+    for duplicate in (
+        replace(events[1], event_id=events[0].event_id),
+        replace(
+            events[1],
+            segments=(replace(events[1].segments[0], segment_id=events[0].segments[0].segment_id),),
+        ),
+    ):
+        try:
+            recall.partition_repeat_recalls((duplicate,), window, first.next_history, method)
+        except ValueError as error:
+            assert "unique" in str(error)
+        else:
+            raise AssertionError("Workforce accepted a reused recall identity")
+    (args.output / "workforce-recall-history.json").write_text(
+        json.dumps({"whole_and_split_equal": True, "duplicate_ids_rejected": True}),
+        encoding="utf-8",
+    )
+
+
 def workforce(args, dapane):
     """Export a real provider release and price explicit synthetic staff exposure."""
     assert sys.version_info[:3] == (3, 15, 2), sys.version
@@ -592,6 +629,7 @@ def workforce(args, dapane):
     verify_nsw_tesl_funding(args, dapane)
     verify_workforce_subcaps(args)
     verify_workforce_wage_boundary(args)
+    verify_workforce_recall_history(args)
     return [
         "installed-workforce-and-legacy-identity",
         "source-selected-dated-release",
@@ -607,6 +645,7 @@ def workforce(args, dapane):
         "workforce-only-reviewed-reimbursement-subcaps",
         "workforce-only-published-wage-boundary",
         "workforce-only-calendar-wage-start",
+        "workforce-only-recall-history-identities",
     ]
 
 
