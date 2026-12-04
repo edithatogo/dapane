@@ -4,9 +4,24 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Workforce historical review refresh on 4 December 2026
+
+The candidate pins Workforce `702d60acf7469c0052f388dc2def13783f4bea38`.
+Its installed Python 3.15.2 wheel resolves a reviewed historical pay period
+after the supporting instrument has ended. Separately reviewed historical
+salary, payroll-divisor and derived-rule sources produce the same exact AUD 105
+in the Workforce static and dynamic calculations. Source scope, hash,
+publication, retrieval and entitlement-date checks remain separate from the
+review cutoff. The caller must review later changes and actual applicability.
+This is Workforce costing; Dapane does not infer an entitlement or duplicate
+the provider's arithmetic. The existing native quotation artifact is unchanged.
+The existing Workforce consumer verifier also passed with the separately
+installed provider and Dapane wheels and the previously qualified native CLI.
+Hosted qualification, including offline security, is a separate checkpoint.
+
 ## Workforce recall-history refresh on 4 December 2026
 
-The candidate pins Workforce `beb4396c5de0c5328b4ab896b6569eeb2b5bf201`.
+The earlier candidate pinned Workforce `beb4396c5de0c5328b4ab896b6569eeb2b5bf201`.
 The installed-provider check compares whole and split synthetic recall histories
 and rejects reuse of a processed event or segment ID. Older and externally
 supplied histories cannot detect identities they did not retain. This is a
