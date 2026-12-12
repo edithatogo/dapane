@@ -1,9 +1,9 @@
 {
   "track_id": "mchs_repository_migration_20261212",
   "type": "migration",
-  "status": "in_progress",
+  "status": "completed",
   "created_at": "2026-12-12",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "description": "Move the maintained MCHS provider into Dapane and qualify privacy and archival readiness without losing source or release provenance.",
   "repositories": [
     ".",
@@ -96,15 +96,19 @@
     "durable_backup_verified": false
   },
   "validation_transfer_followup": {
-    "status": "local_candidate_prepared_hosted_not_run",
+    "status": "receiving_julia_qualification_passed",
     "owner_lane": "existing migration integrator / Dapane #149",
     "scope": "Receiving qualification for retained Julia lanes; original migration acceptance remains historical",
     "evidence": [
       "validation-transfer.md",
       "validation-transfer.json"
     ],
-    "candidate_runtime_accepted": false,
-    "complete_retained_validation_transfer": false
+    "candidate_runtime_accepted": true,
+    "complete_retained_validation_transfer": false,
+    "candidate_commit": "2d55eb137de439f054fa4f6b54873fc5494efad7",
+    "receiving_commit": "b22505e66577e085da529d4fc83208413f160023",
+    "receiving_julia_validation_transfer_complete": true,
+    "acceptance_basis": "Explicit owner approval for PR #180 using completed checks and automated review; formal GitHub approving reviews remain absent."
   },
   "related_repository_audit": {
     "date": "2026-12-12",
