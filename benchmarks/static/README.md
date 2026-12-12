@@ -3,7 +3,14 @@
 This is the bounded F1/F2.1–2 implementation for
 [the existing benchmark track](../../conductor/tracks/frontier_benchmarks_20261108/index.md).
 
-**Current formatting source:** `7137bb5e87b7e79e8c780e9c0576434606072065` passed
+**Current registration:** [protocol v1.3](PROTOCOL.md) receives the reviewed Serde
+security dependency update at runtime `b960432dac16427c8c96ecdd9c5b5f80171f47a6`.
+It preserves the numerical methods and all fixed expectations. Fresh
+committed-source execution is required; prior v1.2 receipts do not qualify this
+runtime. [History](HISTORY.md#serde-security-runtime-reception--v13) records the
+reason and preserves the earlier protocol.
+
+**Historical formatting source:** `7137bb5e87b7e79e8c780e9c0576434606072065` passed
 local and hosted 23-test acceptance, the offline native build, fixed protocol and
 bundle verification. See the
 [dated quality follow-up](../../conductor/tracks/frontier_benchmarks_20261108/quality-followup-20261115.md)
