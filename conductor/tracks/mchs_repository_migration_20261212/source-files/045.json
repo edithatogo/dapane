@@ -710,7 +710,8 @@
     "source_sha256": "596df1362b65134f0dbd8deac4b7bb6f8189c250178e6f8156d3bc1776a301aa",
     "disposition": "imported",
     "destination": "providers/mchs/packaging/conan/conandata.yml",
-    "destination_sha256": "596df1362b65134f0dbd8deac4b7bb6f8189c250178e6f8156d3bc1776a301aa"
+    "destination_sha256": "ba32a00a5cfefd310e228ad12e56f877f23319be0d0b821c7e0154a082e3eff5",
+    "change_reason": "Use the anonymously verified exact-byte Dapane historical release mirror; preserve the original download checksum and recipe behavior."
   },
   {
     "source_path": "packaging/conan/conanfile.py",
@@ -788,7 +789,8 @@
     "source_sha256": "834b6c93af9142b76a538822a1f01c68085c59d545d4338d7bdbda83be414ea1",
     "disposition": "imported",
     "destination": "providers/mchs/packaging/vcpkg/ports/nwau-c-abi/portfile.cmake",
-    "destination_sha256": "834b6c93af9142b76a538822a1f01c68085c59d545d4338d7bdbda83be414ea1"
+    "destination_sha256": "10bc2ebcb3373c357a2240440e424030f0a0813e31134b07b9807b9da90aa0a9",
+    "change_reason": "Use the anonymously verified exact-byte Dapane historical release mirror; preserve the original download checksum and recipe behavior."
   },
   {
     "source_path": "packaging/vcpkg/ports/nwau-c-abi/usage",

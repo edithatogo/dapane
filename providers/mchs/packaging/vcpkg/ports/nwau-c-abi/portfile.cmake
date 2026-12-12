@@ -6,7 +6,7 @@
 # and validating against vcpkg's CI policy.
 
 vcpkg_download_distfile(NWAU_C_ABI_ARCHIVE
-    URLS "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.tar.gz"
+    URLS "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.tar.gz"
     FILENAME "nwau-c-abi-0.1.0-source-r2.tar.gz"
     SHA512 eda962cc2f2569f87b8c21f600e3f5abce0c46f98bf587b410e42d72c5ffe73ec717d6bc3a78ffa4009cf6c0f07edd532a86ddf54cf1eb5199c555980ddddabc
 )

@@ -10,10 +10,12 @@ specialist rules and source data. Installed R and Julia candidates exercise the 
 
 ## Current status
 
-The [MCHS repository migration](docs/mchs-migration.md) is bringing the standalone
+The [MCHS repository migration](docs/mchs-migration.md) has moved the standalone
 NWAU provider into `providers/mchs/` while preserving its existing interfaces.
 The [retirement receipt](conductor/tracks/mchs_repository_migration_20261212/verification.md)
-tracks the remaining checks before the donor can become private or archived.
+records the completed public handover and the owner's private/archive decision.
+The [MCHS guides](https://edithatogo.github.io/dapane/mchs/) and historical
+downloads are served from Dapane.
 
 See [published artifacts](docs/release-assurance.md#published-artifacts)
 for current downloads, qualified source revisions and verification.

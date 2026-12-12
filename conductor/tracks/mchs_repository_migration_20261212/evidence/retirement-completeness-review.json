@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "state": "no_additional_migration_blocker_identified_conditional_on_remaining_cutover_gates",
+  "date": "2026-12-12",
+  "scope": "Independent read-only retirement-completeness review against the accepted source migration scope; no new feature, clinical, native-release, global scheduler or platform qualification gate.",
+  "reviewed_dapane_checkout": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+  "accepted_receiving_commit": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+  "accepted_receiving_tree": "f1c24c97c73639c1a443e24b4646b6232e9bb06c",
+  "accepted_receiving_tree_equals_qualified_G": true,
+  "qualified_G_commit": "819718c6e3eb56284ee4003ecdc32dcbca36a822",
+  "G_checks": {
+    "success": 38,
+    "skipped": 3,
+    "total": 41
+  },
+  "completed_evidence": {
+    "installed_provider": "G receipt records ten installed checks plus 39 guards; bounded Rust/Go qualifications remain explicitly scoped.",
+    "pages": "Successful protected-main deployment from d28;307 rendered files/138 HTML/9994 local targets;11 anonymous public samples; fetched receipt equals same-run trusted artifact digest.",
+    "external_consumers": "Homebrew #11 and NwauCore.jl #14 merged and final target blobs/receiving links verified; package identities and download hashes retained.",
+    "go_preflight": "Fresh anonymous exact-d28 module download, module identity/origin, provider MIT bytes, module tests and synthetic CLI roundtrip passed. Tagged successor publication remains outstanding.",
+    "open_work": "36 one-to-one receiving issues and 24 dated attributed comment snapshots; donor issues neither changed nor closed.",
+    "history": "Independent private bundle restoration passed fsck, 48 refs and 7,764 inventoried donor files;976-file selected pack reproduced three retained acute 2025 synthetic cases without donor/network access."
+  },
+  "remaining_gates": [
+    {
+      "id": "historical_and_go_publication",
+      "required": "Accept repair PR #178 through its real required checks, finish fixed historical draft/verify/publish operations and anonymous byte readback for all 16 assets, then publish/verify the fixed receiving Go tag in a fresh anonymous consumer with exact source/MIT/CLI checks. Neither prepared workflows nor exact-SHA preflight closes the public-tag gate."
+    },
+    {
+      "id": "recipe_cutover",
+      "required": "After successful mirror readback, activate only the two Conan/vcpkg source-r2 URLs, retain hashes, refresh the provider ledger and receive the change through protected main."
+    },
+    {
+      "id": "central_registry",
+      "required": "After receiving/public cutover acceptance, freshly recheck current main/head/checks and normal-merge #430 preserving S2/P2 ancestry. Keep draft until then."
+    },
+    {
+      "id": "final_receipt_and_donor_recheck",
+      "required": "Commit actual hosted/public receipts and current separate archive/private decisions through protected main. Recheck donor refs/openwork/release assets and unexplained deltas immediately before the recommendation. Replace stale current-status summaries about PR #141, Pages 404 and external draft handoffs; retain earlier qualifications as dated history."
+    }
+  ],
+  "operational_dependency_review": {
+    "actual_donor_downloads_remaining": [
+      "providers/mchs/packaging/conan/conandata.yml",
+      "providers/mchs/packaging/vcpkg/ports/nwau-c-abi/portfile.cmake"
+    ],
+    "historical_identities": "Adapter provider_revision, schema/server IDs and released package/registry evidence remain historical identity. The adapter has a public receiving_source locator and performs no donor runtime fetch.",
+    "legacy_go_probe": "Inherited language_registry_external_gate_report.py --live probes the original published Go proxy identity. The active receiving provider workflow does not invoke it; final receiving-tag acceptance uses mchs_go_continuity.py. No rewrite of the historical publication contract is required."
+  },
+  "central_automation": {
+    "reviewed_head": "18fa8ffa82bde45bf3f8e7bfc6c36f8835ada8ef",
+    "policy_files_identical_to_accepted_base": "c69192654a517bec998b00ef4c2b18753e1570c1",
+    "conclusion": "No concrete retirement blocker or global scheduler change identified. Four lifecycle fields do not disable all observers; retained inventory/authorized private read does not make MCHS an active public source or download dependency.",
+    "daily_estate": "estate-conformance invokes estate_audit_credential.collect(), which delegates to estate_evidence. collect_repo lines 466-469 returns for live archived/disabled repositories and marks current_ci/schedule_history not_applicable. Public output is aggregate-only.",
+    "weekly_product_metadata": "audit_repository_product_metadata.active_repositories lines 117-123 excludes live archived repositories.",
+    "scheduled_merge_reconciliation": "discover uses privacy:PUBLIC; archived entries receive no observations (473-476) and main processing skips them (1120-1121). disposition also holds archived snapshots.",
+    "public_ci_intake": "public_ci_failure_intake lines 255-268 excludes private/unobservable, archived, disabled and fork metadata before branch/PR enumeration. Its workflow entry is explicit dispatch.",
+    "legacy_registry_audit": "managed-remediation is workflow_dispatch-only and fails immediately if apply is requested; it is plan-only, not a scheduled active-consumer writer.",
+    "settings_followthrough": "Before owner settings change, read-only collectors can still observe a genuinely public/unarchived donor. After settings change, record actual observed visibility separately; do not predeclare private or remove historical inventory."
+  },
+  "retained_limitations": [
+    "The retained intact private archived donor is the durable recovery origin. The verified local bundle is an additional transient copy; durable_backup_verified remains false. Do not delete the donor or claim an independent durable backup.",
+    "Git bundles do not contain the separate donor agent submodule, all GitHub-native conversations/reviews or Actions logs. Required public work is copied; remaining historical records remain available to authorized owners in the retained donor.",
+    "Full provider regression is not green: original donor 850 pass/1 fail/17 skipped/3 collection errors; receiving 858 pass/3 fail/17 skipped/3 collection errors. Native-extension gaps are inherited; two extra failures enforce deliberately withheld operational screenshots.",
+    "Native distribution-name collision, new-native rights/notice/platform work under Dapane #142, Power Platform operations, all 36 inherited feature issues and live adapter replay remain separate backlog; none becomes a new retirement condition.",
+    "G privacy has zero blocking findings but seven skipped files and 1,155 advisories; preserve incomplete-coverage wording. G qualification does not automatically qualify later repair/recipe/readiness commits.",
+    "Historical MCHS URLs are not guaranteed public redirects after privacy; preserved identifiers and authorized recovery should not be described as universal old-URL compatibility."
+  ],
+  "recommendation": "Once the listed actual publication, recipe, central integration and final protected receipt/donor gates pass, recommend readiness for both owner-controlled privacy and archive within the accepted migration scope. No additional migration blocker was found in this bounded review.",
+  "no_repository_edits": true,
+  "no_external_mutations": true,
+  "no_new_tests_or_global_scheduler_investigation": true,
+  "central430_remains_held": true,
+  "evidence": {
+    "dapane-G-hosted-qualification.json": {
+      "sha256": "979e822d93e5773a1f6966272f5e9059f70475c4b39a73ade4c054e248e393bd",
+      "bytes": 43028
+    },
+    "mchs-pages-publication-verification.json": {
+      "sha256": "23e7afef09e34406dca7ccb5a52589939df48806d7fa8b2a6a2bed60a406b845",
+      "bytes": 2649
+    },
+    "mchs-external-consumer-cutover.json": {
+      "sha256": "ec15d4cf8735e1f687fa793e8b4e1f73be390c5d198d6e2f5010bb715a67b071",
+      "bytes": 12391
+    },
+    "mchs-go-public-main-preflight.json": {
+      "sha256": "4df7f7d7f91ce5128d1285bea5d26cb28de88a5ece1f640995534cb5fdb226e3",
+      "bytes": 725
+    },
+    "mchs-final-donor-reconciliation.json": {
+      "sha256": "0deb75f05f47f366fff747a66c559278a08e9ed4dfeba70a8aadb892b2b37146",
+      "bytes": 11118
+    },
+    "dapane/docs/mchs-migration.md": {
+      "sha256": "81ab882f3b7fb250c6bb1cd5eb1be65eef02d2bde68fa05d72e2b5dc281de7d0"
+    },
+    "dapane/docs/mchs/continuity.md": {
+      "sha256": "267fa982671c31c7d171426984a19f8de3f8c7102eb1464d22545fb3890b2680"
+    },
+    "dapane/conductor/tracks/mchs_repository_migration_20261212/spec.md": {
+      "sha256": "b95947d6b0e772f1f916ac829f8a2c05f3f41e73ebde5ee75660bd8e79d744f0"
+    },
+    "dapane/conductor/tracks/mchs_repository_migration_20261212/plan.md": {
+      "sha256": "d58523817b50b468ac712934278981fedf619109bf10442d7a45fc98863cacc0"
+    },
+    "dapane/conductor/tracks/mchs_repository_migration_20261212/verification.md": {
+      "sha256": "7983c394989ec6c77e3ccbf65bd2fed68889e1f69f1cfad403b958c299eadb5e"
+    },
+    "dapane/conductor/tracks/mchs_repository_migration_20261212/continuity/history-recovery-local.json": {
+      "sha256": "105085ac2daccf2ce5a8cb1c3d50ec2f62fc74a3674443ccb3ca1255cb2e82d0"
+    },
+    "dapane/conductor/tracks/mchs_repository_migration_20261212/continuity/source-pack-calculator-check.json": {
+      "sha256": "e3fc2930873daaebcaf922ea536e6ecb082434a2e6b035dc752627b65d7c48de"
+    },
+    "dapane/conductor/tracks/mchs_repository_migration_20261212/inventory/issue-handoff.json": {
+      "sha256": "db3f4e3e8bfb8367cf55404398d2423c88dfcf4b6e6f5612106bd5d801d86005"
+    },
+    "dapane/conductor/tracks/mchs_repository_migration_20261212/evidence/full-regression-comparison.json": {
+      "sha256": "b779d29af0ecfc97bba2e1befb32435fb7bca55fcecf094f9d59ffe3e3fd4017"
+    },
+    "dapane/conductor/tracks/mchs_repository_migration_20261212/continuity/release-mirror-plan.json": {
+      "sha256": "a3a0c54458f345364f60032c0a6391d768f02d34dfdc72a4ec09267f068f71f2"
+    },
+    "repository-standards/.github/workflows/estate-conformance.yml": {
+      "sha256": "c3f09bad7d3d0f27122894b54e9315301a47bb99587e670d7c868e173909d966"
+    },
+    "repository-standards/.github/workflows/product-metadata-audit.yml": {
+      "sha256": "9d49a8fd6b8161116a9aae4ca56fffc200d9b808017393307f2c9c9a86d756c2"
+    },
+    "repository-standards/.github/workflows/estate-merge-conflicts.yml": {
+      "sha256": "e43d8527954870350d1fe73781d694f55212ba8d69517c27ef2ca2d14e708a25"
+    },
+    "repository-standards/.github/workflows/managed-remediation.yml": {
+      "sha256": "10ea7952c285c68d41ce7c512413eeafb7cd948f08cb48a88961524cdb8fae5f"
+    },
+    "repository-standards/.github/workflows/maintenance-ci-recovery.yml": {
+      "sha256": "0eab29a78ef8c9737d6b66d126c78e09934b3b0a8890672b27f565a2917579fb"
+    },
+    "repository-standards/scripts/estate_evidence.py": {
+      "sha256": "1361d67689bbe8fdac56ca4d51a7dd71987f8ae336e896b0c22e799f837eb897"
+    },
+    "repository-standards/scripts/estate_audit_credential.py": {
+      "sha256": "4c07dd4c157d6554a15e64e2f47c28103ad6618d895ceda14f3271a23acb2b7b"
+    },
+    "repository-standards/scripts/audit_repository_product_metadata.py": {
+      "sha256": "497c18cf74a2992013bb28bdeaf875112f213cd405303fc4176cab1ef64a94b2"
+    },
+    "repository-standards/scripts/merge_conflict_github.py": {
+      "sha256": "a96fb3bb63c9b1233a0b5b839ef13d45ea6c1ba39e59d7eb11218159b076aae9"
+    },
+    "repository-standards/scripts/merge_conflict_controller.py": {
+      "sha256": "8678216aa43f630232aebe611ad3c916df0d7d161bd6eac32d95fdab0682218a"
+    },
+    "repository-standards/scripts/public_ci_failure_intake.py": {
+      "sha256": "999b157a3725f5fab4fb20318d32175eba6e3885dfe50159799f5156c2bb50a1"
+    }
+  }
+}

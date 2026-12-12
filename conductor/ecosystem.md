@@ -1,6 +1,6 @@
 # Ecosystem ownership and migration
 
-Status: MCHS repository migration decision updated 12 December 2026; the dated
+Status: MCHS repository migration completed 12 December 2026; the dated
 provider qualification records below retain their original scope.
 Dapane is the canonical home of the shared framework's requirements, design,
 roadmap and tracks. The bounded Rust engine and two provider slices have
@@ -11,10 +11,11 @@ releases and the wider ecosystem capabilities retain separate gates.
 
 The [MCHS architecture at the reviewed commit](https://github.com/edithatogo/mchs/blob/d7935044821d072a194d80e9cd4f5b9174fa9652/docs/roadmaps/dapane-framework.md)
 is the originating proposal. Its cross-repository coordination role now transfers
-to this repository. The owner has now directed that the MCHS calculator move
-into Dapane as an optional standalone provider. Its numerical/domain boundary
-is retained; repository retirement remains gated by the
-[migration track](tracks/mchs_repository_migration_20261212/index.md). Future
+to this repository. The MCHS calculator is now maintained in Dapane as an
+optional standalone provider. Its numerical/domain boundary is retained; the
+[retirement receipt](tracks/mchs_repository_migration_20261212/verification.md)
+records completed handover evidence and the final protected-acceptance condition
+for the owner's private/archive action. Future
 shared-framework decisions belong in [Dapane's design](./design.md),
 [decision record](./decisions.md) and [track registry](./tracks.md); sibling
 repositories should link those records rather than maintain competing copies.
@@ -27,7 +28,7 @@ the explicit qualification records; a row alone does not qualify an interface.
 | Dapane | Generic quantities, quotations, valuation policies, allocation, ledgers, reproducibility and thin language surfaces | [Core contracts](./tracks/core_contracts_20261108/index.md), [Rust kernel](./tracks/rust_kernel_20261108/index.md) |
 | [microcosting_healthworkforce](https://github.com/edithatogo/microcosting_healthworkforce) | Employment conditions, classifications, eligibility, dated source rules and labour quotations | Selected quotation export and canonical namespace with preserved legacy identity are qualified. [Python and two consumers](./tracks/python_two_consumers_20261108/index.md) |
 | [microcosting_genomics](https://github.com/edithatogo/microcosting_genomics) | Assay recipes, laboratory workflows, batching, repeats and historical workbook interpretation | Manual extraction labour consumes the dated workforce artifact; historical calculator and PSA/VOI demonstrations remain distinct. [Python and two consumers](./tracks/python_two_consumers_20261108/index.md) |
-| [MCHS provider](../providers/mchs/MIGRATION.md) | Classifications, weighted activity and edition-specific funding/tariff equations, moving into Dapane | Preserve activity units and editions; an activity quotation need not imply resource consumption. [Source adapters](./tracks/mchs_source_adapters_20261108/index.md) and [repository migration](./tracks/mchs_repository_migration_20261212/index.md) |
+| [MCHS provider](../providers/mchs/MIGRATION.md) | Classifications, weighted activity and edition-specific funding/tariff equations, maintained inside Dapane | Preserve activity units and editions; an activity quotation need not imply resource consumption. [Source adapters](./tracks/mchs_source_adapters_20261108/index.md) and [repository migration](./tracks/mchs_repository_migration_20261212/index.md) |
 | [reimbursement-atlas](https://github.com/edithatogo/reimbursement-atlas) | Schedule discovery, parsers, editions, source licensing and cross-jurisdiction evidence | Consume versioned source packs; avoid a second schedule registry or parser collection. [MCHS and source adapters](./tracks/mchs_source_adapters_20261108/index.md) |
 | [CareOps](https://github.com/edithatogo/careops), `modules/careops-costing` | Assumption capture, operational workflows, review, presentation and reporting | Consume versioned input/result bundles; Power Fx and report expressions do not duplicate valuation maths. [Power Platform](./tracks/power_platform_20261108/index.md) |
 | [Kairos](https://github.com/edithatogo/kairos) | Neutral simulation execution, clocks, resource use and random-stream identity | Supply usage events when its provider contract is qualified; Kairos has no dependency on Dapane. [Process models](./tracks/process_models_20261108/index.md) |
@@ -129,7 +130,7 @@ owns successor checks and any separately authorised repository action.
 
 | Repository or group | Recommendation | Required check before change |
 | --- | --- | --- |
-| `mchs` | Migrate maintained provider into Dapane; preserve domain APIs | Follow the [repository migration gates](tracks/mchs_repository_migration_20261212/plan.md) before donor privacy or archival |
+| `mchs` | Maintained provider received in Dapane; preserve the donor as private archived history | Act after the [retirement receipt's final acceptance condition](tracks/mchs_repository_migration_20261212/verification.md); settings remain with the owner |
 | `microcosting_healthworkforce`, `microcosting_genomics` | Retain specialist products and domain APIs | Extract shared mechanics while preserving unique rules, sources and historical reproducibility |
 | `careops-costing`, `careops-costing-public` | The originating review found these already archived | Verify current state; continue with the CareOps module rather than restarting migration |
 | `hwcc` | Conditional archive candidate | Preserve unique rules, workbooks and non-public evidence; establish a functioning maintained successor |

@@ -1,7 +1,7 @@
 {
   "track_id": "mchs_repository_migration_20261212",
   "type": "migration",
-  "status": "in_progress",
+  "status": "completed",
   "created_at": "2026-12-12",
   "updated_at": "2026-12-12",
   "description": "Move the maintained MCHS provider into Dapane and qualify privacy and archival readiness without losing source or release provenance.",
@@ -32,8 +32,8 @@
     "RQ-12"
   ],
   "verification": {
-    "status": "partial",
-    "scope": "Complete source disposition/history restoration and bounded runtime qualification passed; dependency/security producer accepted with all37 checks; final migration-head and public release/Go/Pages cutover remain open.",
+    "status": "passed",
+    "scope": "Source migration and bounded runtime checks accepted; historical assets, public Go tag, Pages, receiving issues and external maintenance handoff verified. Final receipt/recipe/readback packet must be accepted on protected main with its own required checks before the owner acts. Full-suite, privacy-coverage, source-rights and native-delivery limits remain explicit.",
     "commands": [
       "python scripts/verify_mchs_migration.py --source-checkout <pinned donor checkout>",
       "python -m unittest discover -s tests/tooling -p test_mchs*.py -v",
@@ -69,9 +69,30 @@
       "evidence/parser-installed-verification.json",
       "evidence/rust-pinned-rule-review.json",
       "evidence/report-console-boundaries.json",
-      "evidence/pinned-sast-replay.json"
+      "evidence/pinned-sast-replay.json",
+      "continuity/retirement-readiness.json",
+      "evidence/hosted-integrated-migration-819718c.json",
+      "evidence/accepted-main-d28-required-gates.json",
+      "evidence/hosted-release-readback-repair-4852ebc.json",
+      "evidence/accepted-main-424-required-gates.json",
+      "continuity/publication-runs.json",
+      "continuity/historical-releases-public.json",
+      "continuity/go-module-public-hosted.json",
+      "continuity/pages-published-verification.json",
+      "continuity/recipes-public-cutover.json",
+      "continuity/external-consumers-merged.json",
+      "continuity/central-retirement.json",
+      "continuity/donor-final-reconciliation.json",
+      "evidence/go-tag-visibility-repair.json",
+      "evidence/go-tag-readback-pinned-sast.json",
+      "evidence/retirement-completeness-review.json",
+      "continuity/public-dependency-final-readback.json",
+      "evidence/final-local-verification.json",
+      "continuity/central-retirement-postmerge-checks.json"
     ],
-    "ready_to_archive": false,
-    "ready_to_make_private": false
+    "ready_to_archive": true,
+    "ready_to_make_private": true,
+    "decision_effective_when": "The central registry and its following exact-source policy qualification are accepted, and the commit containing this final packet and both verified recipe URL changes is accepted on protected Dapane main with required offline security, validate and privacy-and-secrets checks passed. An unmerged copy is not a retirement go-ahead.",
+    "durable_backup_verified": false
   }
 }

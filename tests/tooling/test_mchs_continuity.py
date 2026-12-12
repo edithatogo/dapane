@@ -236,6 +236,107 @@ class ReleaseContinuityTests(unittest.TestCase):
 
 
 class GoContinuityTests(unittest.TestCase):
+    @staticmethod
+    def prepared_release(*, draft=False):
+        target = "a" * 40
+        return {
+            "target_commitish": target,
+            "body": GO.notes(target),
+            "name": GO.TITLE,
+            "assets": [],
+            "prerelease": True,
+            "draft": draft,
+        }
+
+    def test_published_go_tag_waits_only_for_anonymous_visibility(self):
+        actual = self.prepared_release()
+        matching = [{"object": {"type": "commit", "sha": actual["target_commitish"]}}]
+        with (
+            patch.object(GO.subprocess, "run"),
+            patch.object(GO.subprocess, "check_output", return_value=b"same-tree\n"),
+            patch.object(GO, "tag_refs", side_effect=[[], [], matching]) as read,
+            patch.object(GO.time, "sleep") as sleep,
+            patch.object(GO, "gh") as write,
+        ):
+            self.assertEqual(GO.verify_release(actual), actual["target_commitish"])
+        self.assertEqual(read.call_count, 3)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [1, 2])
+        write.assert_not_called()
+
+    def test_published_go_tag_absence_has_a_finite_readonly_window(self):
+        with (
+            patch.object(GO.subprocess, "run"),
+            patch.object(GO.subprocess, "check_output", return_value=b"same-tree\n"),
+            patch.object(GO, "tag_refs", return_value=[]) as read,
+            patch.object(GO.time, "sleep") as sleep,
+            patch.object(GO, "gh") as write,
+            self.assertRaisesRegex(ValueError, "missing its expected tag"),
+        ):
+            GO.verify_release(self.prepared_release())
+        self.assertEqual(read.call_count, 5)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [1, 2, 4, 8])
+        write.assert_not_called()
+
+    def test_published_go_tag_rejects_visible_drift_without_another_read(self):
+        actual = self.prepared_release()
+        correct = {"object": {"type": "commit", "sha": actual["target_commitish"]}}
+        for absent_reads in (0, 1):
+            for wrong in (
+                [{"object": {"type": "commit", "sha": "b" * 40}}],
+                [{"object": {"type": "tag", "sha": actual["target_commitish"]}}],
+                [correct, correct],
+            ):
+                with (
+                    self.subTest(absent_reads=absent_reads, wrong=wrong),
+                    patch.object(GO.subprocess, "run"),
+                    patch.object(GO.subprocess, "check_output", return_value=b"same-tree\n"),
+                    patch.object(
+                        GO, "tag_refs", side_effect=[[]] * absent_reads + [wrong, [correct]]
+                    ) as read,
+                    patch.object(GO.time, "sleep") as sleep,
+                    patch.object(GO, "gh") as write,
+                    self.assertRaisesRegex(ValueError, "Existing Go tag differs"),
+                ):
+                    GO.verify_release(actual)
+                self.assertEqual(read.call_count, absent_reads + 1)
+                self.assertEqual(
+                    [call.args[0] for call in sleep.call_args_list], [1] * absent_reads
+                )
+                write.assert_not_called()
+
+    def test_draft_go_tag_absence_is_checked_immediately(self):
+        actual = self.prepared_release(draft=True)
+        with (
+            patch.object(GO.subprocess, "run"),
+            patch.object(GO.subprocess, "check_output", return_value=b"same-tree\n"),
+            patch.object(GO, "tag_refs", return_value=[]) as read,
+            patch.object(GO.time, "sleep") as sleep,
+        ):
+            self.assertEqual(GO.verify_release(actual), actual["target_commitish"])
+        read.assert_called_once_with()
+        sleep.assert_not_called()
+
+    def test_source_drift_is_rejected_before_any_go_tag_read(self):
+        with (
+            patch.object(GO.subprocess, "run"),
+            patch.object(GO.subprocess, "check_output", side_effect=[b"old-tree", b"new-tree"]),
+            patch.object(GO, "tag_refs") as read,
+            patch.object(GO.time, "sleep") as sleep,
+            self.assertRaisesRegex(ValueError, "Prepared Go source"),
+        ):
+            GO.verify_release(self.prepared_release())
+        read.assert_not_called()
+        sleep.assert_not_called()
+
+    def test_go_tag_lookup_selects_only_the_fixed_module_tag(self):
+        expected = {"ref": f"refs/tags/{GO.TAG}"}
+        with patch.object(
+            GO,
+            "public_metadata",
+            return_value=[expected, {"ref": f"refs/tags/{GO.TAG}-unexpected"}],
+        ):
+            self.assertEqual(GO.tag_refs(), [expected])
+
     def test_go_module_retains_original_provider_license(self):
         expected = hashlib.sha256((ROOT / "providers/mchs/LICENSE").read_bytes()).hexdigest()
         self.assertEqual(GO.verify_module_license(ROOT / GO.DIRECTORY), expected)

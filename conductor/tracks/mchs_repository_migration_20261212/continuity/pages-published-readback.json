@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "state": "verified_public_readback",
+  "site": "https://edithatogo.github.io/dapane/mchs/",
+  "source_commit": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+  "public_build_receipt_sha256": "678596b7d223f8b8a55bcb4c44631d15dd8bcf86cbffb04d4fbea06b1a982235",
+  "anonymous_readback_files_sha256": {
+    "2025/index.html": "71cc919fe450a7aa49f9126ff55bc74f4155f5cf826c247a037a59784f55ae79",
+    "2026/index.html": "06c792d34df2cd4d7541f9e972371cf24aa6ae055b5c090530faa2f6810a34df",
+    "_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js": "bc57dccfe8dec8aaf9d9eeb8a1cfdf255d0cdf784cd79f606ed5a63eb4f08414",
+    "_astro/common.CG6XJd_i.css": "79facd82fd8948bf5995f1a30d1bee84558fd34662ab6bb26240ae3963089942",
+    "contracts/public-calculator-contract.v1.schema.json": "68d2169daef41d2a7fc7d99ac09f738931f81598029cfbb8f47691d480d60ae6",
+    "governance/source-archive/index.html": "7e3df5330062636189f82afc0814be59938614d75775332c926ba68d013cdd6b",
+    "index.html": "500cd7ded12ba63ba423cbaf600291d9acb94a98aa7c21d70227b683dd84e852",
+    "pagefind/pagefind.js": "252d272bd34d483d19a752060f6a065114d15ab12c42d8f905ca565e2768a009",
+    "reference/calculators/index.html": "93abb64128c27819ec069ed841ad393be62d9fbc2b3e1c8fb2717b52d0a884ea",
+    "sitemap-index.xml": "b22d41495667f92525f0d440da0f2b72f2bd7f11b09d391cc89cc4a639d601df",
+    "tutorials/cli-file-interop/index.html": "03b8fbd993f090f9458ab69933ff5b2e6ea8351a3b1dd82640271c18f57ef3f1"
+  },
+  "public_deployment_verified": true,
+  "scope": "Representative guides, versions, schema, search, stylesheet and JavaScript; not clinical validation."
+}

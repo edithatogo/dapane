@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "repository": "edithatogo/repository-standards",
+  "observed_at_utc": "2026-12-12 10:34:25 UTC",
+  "actual_main": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+  "central_acceptance_receipt": "mchs-central-retirement-final.json",
+  "central_acceptance_receipt_sha256": "183dfb353d7d23b59fc0dc249650de98aa9cddca9fb02e975559b03bb3c14ee5",
+  "central_acceptance_receipt_unchanged": true,
+  "status": "postmerge_readback_passed",
+  "protected": true,
+  "exposed_protection_unchanged": true,
+  "exposed_protection_record": {
+    "enabled": true,
+    "required_status_checks": {
+      "enforcement_level": "everyone",
+      "contexts": [
+        "policy-gate",
+        "Analyze (actions)",
+        "Analyze (python)"
+      ],
+      "checks": [
+        {
+          "context": "policy-gate",
+          "app_id": 15368
+        },
+        {
+          "context": "Analyze (actions)",
+          "app_id": 15368
+        },
+        {
+          "context": "Analyze (python)",
+          "app_id": 15368
+        }
+      ]
+    }
+  },
+  "all_observed_checks_terminal": true,
+  "check_count": 19,
+  "success_count": 16,
+  "skipped_count": 3,
+  "failed_count": 0,
+  "required_receiving_codeql_actions_and_python_passed": true,
+  "receiving_privacy_passed": true,
+  "policy_gate_boundary": "The unchanged workflow has no push trigger. Its required acceptance check passed on exact PR431 head bf86e978f6728827fdeabf3a296f47076762c0d0; the actual protected receiving tree matches that candidate and the actual receiving selector passed. No additional policy-gate push execution or image rerun is claimed.",
+  "checks": [
+    {
+      "id": 150598346145,
+      "name": "reconcile / reconcile",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963637148/job/150598346145"
+    },
+    {
+      "id": 150598106923,
+      "name": "reconcile / reconcile",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963548556/job/150598106923"
+    },
+    {
+      "id": 150598033684,
+      "name": "reconcile / reconcile",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963539747/job/150598033684"
+    },
+    {
+      "id": 150597938768,
+      "name": "reconcile / reconcile",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963498437/job/150597938768"
+    },
+    {
+      "id": 150597918272,
+      "name": "observe-public-tests",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485367/job/150597918272"
+    },
+    {
+      "id": 150597908315,
+      "name": "observe",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485367/job/150597908315"
+    },
+    {
+      "id": 150597874783,
+      "name": "recover",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485367/job/150597874783"
+    },
+    {
+      "id": 150597873891,
+      "name": "reconcile / reconcile",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485437/job/150597873891"
+    },
+    {
+      "id": 150597873775,
+      "name": "snapshot-canary",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485350/job/150597873775"
+    },
+    {
+      "id": 150597817532,
+      "name": "attest",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436608/job/150597817532"
+    },
+    {
+      "id": 150597731649,
+      "name": "Analyze (rust)",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963435715/job/150597731649"
+    },
+    {
+      "id": 150597731558,
+      "name": "Analyze (python)",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963435715/job/150597731558"
+    },
+    {
+      "id": 150597731528,
+      "name": "Analyze (javascript-typescript)",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963435715/job/150597731528"
+    },
+    {
+      "id": 150597731434,
+      "name": "Analyze (actions)",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963435715/job/150597731434"
+    },
+    {
+      "id": 150597730373,
+      "name": "zizmor",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436696/job/150597730373"
+    },
+    {
+      "id": 150597730213,
+      "name": "reconcile / reconcile",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436636/job/150597730213"
+    },
+    {
+      "id": 150597730003,
+      "name": "analysis",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436639/job/150597730003"
+    },
+    {
+      "id": 150597729994,
+      "name": "privacy-and-secrets",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436617/job/150597729994"
+    },
+    {
+      "id": 150597729949,
+      "name": "plan",
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "app_id": 15368,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436608/job/150597729949"
+    }
+  ],
+  "settings_or_repository_content_mutations": false
+}
