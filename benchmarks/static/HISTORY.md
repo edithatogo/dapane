@@ -94,3 +94,31 @@ contains the original `results.json`, `inputs.json`, `reports.json` and
 The local result is not a hosted job or timing attestation, and later receiving
 heads require fresh hosted checks. The frozen registration and older receipts
 remain unchanged.
+
+## MCHS migration runtime reception — v1.4
+
+Registered on 2026-12-12 before new paired execution. The receiving merge source
+`64088dcbfaf91a16a48becf811181be9010bdfbc` combines the MCHS migration with the
+Serde dependency repair. Relative to v1.3's runtime pin
+`b960432dac16427c8c96ecdd9c5b5f80171f47a6`, the unchanged runtime inventory differs
+in exactly three paths: `crates/dapane-cli/NOTICE`, `crates/dapane-core/NOTICE`
+and `crates/dapane-python/NOTICE`. Their added attribution preserves the imported
+provider's separate licence and source-data terms. `Cargo.lock`, crate manifests,
+the toolchain and native source are identical to the v1.3 runtime pin.
+
+Protocol v1.4 records that receiving runtime explicitly. All 24 mutation cases,
+literal numerical expectations, workloads, repetitions and acceptance conditions
+remain unchanged; the mutation inventory changes only its protocol identifier.
+The [v1.3 registration](evidence/protocol-v1.3-before-mchs-migration.json) is an
+exact copy of the registration at
+`66792b686c2e9970d80779d0356da70c3ffacde5`. Its
+[receipt](evidence/protocol-v1.3-66792b6-qualification.json) and
+[raw bundle](evidence/protocol-v1.3-66792b6-results.tar.gz), along with all older
+receipts and adverse/null observations, remain unchanged.
+
+The new registration is pending fresh qualification of its committed source.
+It preserves the runtime-file and clean-source guards and requires a native
+build, the complete test suite, fixed paired protocol and independent bundle
+verification. The v1.3 result is not inherited by v1.4. No numerical method,
+performance, empirical, clinical or release-readiness claim follows from this
+notice-only runtime revision.

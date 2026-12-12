@@ -1,7 +1,7 @@
 {
-  "protocol_id": "dapane-static-synthetic-v1.3",
+  "protocol_id": "dapane-static-synthetic-v1.4",
   "registered_on": "2026-12-12",
-  "runtime_base_sha": "b960432dac16427c8c96ecdd9c5b5f80171f47a6",
+  "runtime_base_sha": "64088dcbfaf91a16a48becf811181be9010bdfbc",
   "portfolio_sizes": [
     8,
     32
@@ -32,8 +32,8 @@
   "prior_local_protocol_sha": "b9485ef60799ed0a809d9c416c8b984065c7590e",
   "prior_local_tested_sha": "5cc42f41d1713afab9348d781a38717d515b6b75",
   "changes_since_local_test": "Reconstruction after environment loss; namespace/fixture locators moved from benchmarks/static_v1 to reserved benchmarks/static; two observed error-code corrections retained; runner/build/verification additions are unexecuted.",
-  "prior_protocol_id": "dapane-static-synthetic-v1.2",
-  "prior_protocol_source_sha": "b960432dac16427c8c96ecdd9c5b5f80171f47a6",
-  "prior_protocol_sha256": "ec732e310370330e5f10f5d1701168130985e2326378ea9d61c919e624df5398",
-  "runtime_revision_reason": "Receive Serde 1.0.230 and serde_json 1.0.157 security dependency revisions. Runtime changes relative to the v1.2 pin are Cargo.lock and three crate third-party notices; native source, numerical methods, cases and acceptance conditions are unchanged."
+  "prior_protocol_id": "dapane-static-synthetic-v1.3",
+  "prior_protocol_source_sha": "66792b686c2e9970d80779d0356da70c3ffacde5",
+  "prior_protocol_sha256": "42f60b84b84e1ea2e0c216a14d8b779ac27c17f3ece22c84eef8019fb3422cf6",
+  "runtime_revision_reason": "Receive the MCHS migration attribution notices in the merged receiving source. Runtime changes relative to the v1.3 pin are the three crate NOTICE files; Cargo.lock, crate manifests, toolchain, native source, numerical methods, cases and acceptance conditions are unchanged."
 }
