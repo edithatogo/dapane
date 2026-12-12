@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "scope": "MCHS provider migration local bounded verification",
+  "status": "bounded_checks_passed",
+  "donor_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "destination_base_commit": "d291ef20e48938692ef0712df04d8d69211e16a4",
+  "tested_receiving_commit": null,
+  "revision_note": "Tests ran against uncommitted receiving files. Parent must bind the source manifest/tree digest; no claim of testing a later commit.",
+  "authored_files": [
+    ".github/workflows/mchs-provider.yml",
+    "scripts/verify_mchs_provider.py",
+    "tests/tooling/test_mchs_provider_verification.py",
+    "providers/mchs/requirements-runtime-cp315-linux.txt"
+  ],
+  "python": {
+    "version": "3.15.2",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "runtime_install_command": "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/bin/python -m pip install --only-binary=:all: --require-hashes -r requirements-runtime-cp315-linux.txt",
+    "runtime_install_cwd": "/workspace/scratch/d9d0d982c536/dapane/providers/mchs",
+    "wheel_install_command": "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/bin/python -m pip install --no-deps --no-index /workspace/scratch/d9d0d982c536/mchs-wheels/nwau_py-0.2.2-py3-none-any.whl",
+    "pip_check_command": "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/bin/python -m pip check",
+    "pip_check_result": "No broken requirements found.",
+    "verification_command": "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/bin/python -I /workspace/scratch/d9d0d982c536/dapane/scripts/verify_mchs_provider.py --wheel /workspace/scratch/d9d0d982c536/mchs-wheels/nwau_py-0.2.2-py3-none-any.whl --source-root /workspace/scratch/d9d0d982c536/dapane --runtime-lock /workspace/scratch/d9d0d982c536/dapane/providers/mchs/requirements-runtime-cp315-linux.txt --output /workspace/scratch/d9d0d982c536/mchs-provider-locked-receipt.json",
+    "verification_cwd": "/tmp",
+    "tests_passed": 10,
+    "tests_failed": 0,
+    "test_errors": 0,
+    "tests_skipped": 0,
+    "wheel_name": "nwau_py-0.2.2-py3-none-any.whl",
+    "wheel_sha256": "d301edb38a6fa638642a32bc603953a28785f1e42af1f04c3fe63846356bca20",
+    "installed_package_files_matched": 85,
+    "receipt": "/workspace/scratch/d9d0d982c536/mchs-provider-locked-receipt.json",
+    "source_archives_supplied": false
+  },
+  "runtime_lock": {
+    "file": "providers/mchs/requirements-runtime-cp315-linux.txt",
+    "sha256": "ecccca932d5e110dce0366165d22b639db6c1d4b54de36a385dbcfa046cec4c0",
+    "packages": {
+      "annotated-types": "0.8.0",
+      "click": "8.5.0",
+      "lightgbm": "4.7.0",
+      "msgpack": "1.2.4",
+      "narwhals": "2.28.0",
+      "numpy": "2.5.5",
+      "polars": "2.1.0",
+      "polars-runtime-32": "2.1.0",
+      "pyarrow": "26.0.0",
+      "pydantic": "2.14.2",
+      "pydantic-core": "2.50.2",
+      "pyreadstat": "1.3.7",
+      "pyxlsb": "1.0.10",
+      "pyyaml": "6.0.4",
+      "scipy": "1.18.1",
+      "typing-extensions": "4.16.0",
+      "typing-inspection": "0.4.4"
+    },
+    "generation_command": "uv pip compile pyproject.toml --python-version 3.15.2 --python-platform x86_64-manylinux_2_39 --only-binary :all: --generate-hashes --constraint requirements-runtime-cp315-linux.txt --output-file requirements-runtime-cp315-linux.txt",
+    "changed_pins_from_donor_runtime": {
+      "numpy": {
+        "before": "2.4.6",
+        "after": "2.5.5"
+      },
+      "pyyaml": {
+        "before": "6.0.3",
+        "after": "6.0.4"
+      }
+    },
+    "reason": "The two old releases lack CPython 3.15 Linux wheels; all 15 other runtime pins are retained. Actual binary-only hash-required installation succeeds.",
+    "universal_lock_unchanged": true,
+    "universal_lock_sha256": "546a84f454fbe4ff31d6db253b47bb04c3385d8e67cf987c0bd8b497e04883ee",
+    "privacy_group_note": "The unchanged optional developer privacy group pins presidio-analyzer 2.2.366, which requires numpy <2.5.0 and prevents upgrading the universal lock to a binary-supported NumPy. The runtime-only lock does not install or qualify that group; root mandatory security/privacy gates remain unchanged.",
+    "extras_note": "Optional pricing-import extra is not included or qualified by this lock."
+  },
+  "guard_tests": {
+    "command": "/workspace/scratch/d9d0d982c536/mchs-verify-env/bin/python -m unittest discover -s tests/tooling -p 'test_mchs*.py' -v",
+    "cwd": "/workspace/scratch/d9d0d982c536/dapane",
+    "passed": 16,
+    "integrity_tests": 12,
+    "installed_verifier_tests": 4,
+    "log": "/workspace/scratch/d9d0d982c536/mchs-verification-guards.log"
+  },
+  "rust_contract_tests": {
+    "command": "cargo +1.99.1 test --locked --no-default-features --manifest-path rust/Cargo.toml -p nwau-core --lib --test acute_2025_contract --test ed_mh_contracts --test outpatient_subacute_contracts --test phase2_promotion_gate",
+    "cwd": "/workspace/scratch/d9d0d982c536/dapane/providers/mchs",
+    "toolchain": "1.99.1",
+    "passed": 64,
+    "failed": 0,
+    "ignored": 0,
+    "breakdown": {
+      "library": 46,
+      "acute_2025_contract": 3,
+      "ed_mh_contracts": 6,
+      "outpatient_subacute_contracts": 5,
+      "phase2_promotion_gate": 4
+    },
+    "log": "/workspace/scratch/d9d0d982c536/mchs-rust-contracts.log",
+    "warning": "Cargo could not save last-use cache metadata because /home/agent tmpfs is full. Exit code 0; all tests passed. /workspace had 1.8 GiB free when checked."
+  },
+  "static_verification": {
+    "ruff_command": "/workspace/scratch/d9d0d982c536/mchs-verify-env/bin/python -m ruff check scripts/verify_mchs_provider.py tests/tooling/test_mchs_provider_verification.py",
+    "ruff_result": "All checks passed",
+    "workflow": "YAML parsed; all three jobs and run-step Bash syntax checked successfully."
+  },
+  "not_qualified": [
+    "Official calculator/reference parity or clinical validation",
+    "Rust default promotion or root Dapane feature support",
+    "Optional Python Rust extension, GPU, platform or full language binding matrix",
+    "Optional developer privacy tooling or pricing-import extra",
+    "Registry/publication rollout, hosted workflow success, or repository retirement"
+  ],
+  "git_commit_or_push_performed": false
+}

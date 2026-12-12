@@ -1,0 +1,299 @@
+"""Rejection and private restoration checks for the fixed MCHS cutover tools."""
+
+from __future__ import annotations
+
+import copy
+import hashlib
+import importlib.util
+import json
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def load(name: str):
+    spec = importlib.util.spec_from_file_location(name, ROOT / "scripts" / f"{name}.py")
+    assert spec and spec.loader
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+RELEASE = load("mchs_release_continuity")
+HISTORY = load("mchs_history_recovery")
+with patch.dict("sys.modules", {"mchs_release_continuity": RELEASE}):
+    GO = load("mchs_go_continuity")
+
+
+class ReleaseContinuityTests(unittest.TestCase):
+    def test_fixed_plan_matches_all_original_assets(self):
+        plan = RELEASE.load_plan()
+        self.assertEqual(sum(len(item["assets"]) for item in plan["releases"]), 16)
+        self.assertEqual(
+            sum(asset["bytes"] for item in plan["releases"] for asset in item["assets"]), 879934
+        )
+
+    def test_plan_rejects_changed_bytes_duplicate_names_or_arbitrary_urls(self):
+        original = RELEASE.load_plan()
+        for field, value in (
+            ("source_url", "https://example.invalid/asset"),
+            ("target_url", "https://github.com/other/repository/releases/download/tag/asset"),
+            ("name", "../../escape"),
+            ("sha256", "0" * 64),
+            ("bytes", 1),
+        ):
+            with self.subTest(field=field), tempfile.TemporaryDirectory() as directory:
+                plan = copy.deepcopy(original)
+                plan["releases"][0]["assets"][0][field] = value
+                path = Path(directory) / "plan.json"
+                path.write_text(json.dumps(plan))
+                with patch.object(RELEASE, "PLAN", path), self.assertRaises(ValueError):
+                    RELEASE.load_plan()
+
+    def test_tampered_asset_and_existing_output_are_rejected(self):
+        asset = {"name": "original.txt", "bytes": 4, "sha256": hashlib.sha256(b"safe").hexdigest()}
+        RELEASE.verify_bytes(b"safe", asset)
+        with self.assertRaises(ValueError):
+            RELEASE.verify_bytes(b"evil", asset)
+        with self.assertRaises(ValueError):
+            RELEASE.verify_bytes(b"safe-more", asset)
+
+    def test_source_provenance_must_match_pinned_tag_inventory(self):
+        original = RELEASE.load_plan()
+        for field in ("source_inventory_commit", "source_tag_object", "source_commit"):
+            with self.subTest(field=field), tempfile.TemporaryDirectory() as directory:
+                plan = copy.deepcopy(original)
+                holder = plan if field == "source_inventory_commit" else plan["releases"][0]
+                holder[field] = "a" * 40
+                path = Path(directory) / "plan.json"
+                path.write_text(json.dumps(plan))
+                with patch.object(RELEASE, "PLAN", path), self.assertRaises(ValueError):
+                    RELEASE.load_plan()
+
+    def test_recovery_rejects_symlinked_release_directory(self):
+        plan = RELEASE.load_plan()
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            output = root / "output"
+            output.mkdir()
+            outside = root / "outside"
+            outside.mkdir()
+            (output / plan["releases"][0]["target_tag"]).symlink_to(
+                outside, target_is_directory=True
+            )
+            with patch.object(RELEASE, "download") as fetch, self.assertRaises(ValueError):
+                RELEASE.recover(plan, output)
+            fetch.assert_not_called()
+            self.assertEqual(list(outside.iterdir()), [])
+
+    def test_release_mutations_cannot_run_from_local_or_pr_context(self):
+        for environment in (
+            {},
+            {
+                "GITHUB_REPOSITORY": "edithatogo/dapane",
+                "GITHUB_REF": "refs/pull/141/merge",
+                "GITHUB_EVENT_NAME": "workflow_dispatch",
+                "GITHUB_WORKFLOW": "MCHS historical release continuity",
+            },
+            {
+                "GITHUB_REPOSITORY": "another/dapane",
+                "GITHUB_REF": "refs/heads/main",
+                "GITHUB_EVENT_NAME": "workflow_dispatch",
+                "GITHUB_WORKFLOW": "MCHS historical release continuity",
+            },
+        ):
+            with patch.dict("os.environ", environment, clear=True), self.assertRaises(ValueError):
+                RELEASE.workflow_guard()
+
+    def test_every_draft_is_verified_before_first_publication(self):
+        plan = RELEASE.load_plan()
+        releases = {item["target_tag"]: {"draft": True} for item in plan["releases"]}
+        with (
+            patch.object(RELEASE, "all_releases", return_value=releases),
+            patch.object(RELEASE, "verify_release_metadata"),
+            patch.object(
+                RELEASE, "verify_uploaded_assets", side_effect=[None, ValueError("mismatch")]
+            ),
+            patch.object(RELEASE, "gh") as write,
+            self.assertRaises(ValueError),
+        ):
+            RELEASE.publish_verified(plan)
+        write.assert_not_called()
+
+    def test_published_releases_are_not_edited(self):
+        plan = RELEASE.load_plan()
+        releases = {item["target_tag"]: {"draft": False} for item in plan["releases"]}
+        with (
+            patch.object(RELEASE, "all_releases", return_value=releases),
+            patch.object(RELEASE, "verify_release_metadata"),
+            patch.object(RELEASE, "verify_uploaded_assets"),
+            patch.object(RELEASE, "release_state", return_value=[]),
+            patch.object(RELEASE, "gh") as write,
+        ):
+            RELEASE.publish_verified(plan)
+        write.assert_not_called()
+
+    def test_recipe_files_are_untouched_if_public_readback_fails(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with (
+                patch("sys.argv", ["continuity", "activate-recipes", "--output", directory]),
+                patch.object(RELEASE, "verify_public", side_effect=ValueError("not public")),
+                patch.object(RELEASE, "activate_recipes") as edit,
+                self.assertRaises(ValueError),
+            ):
+                RELEASE.main()
+            edit.assert_not_called()
+
+
+class GoContinuityTests(unittest.TestCase):
+    def test_go_module_retains_original_provider_license(self):
+        expected = hashlib.sha256((ROOT / "providers/mchs/LICENSE").read_bytes()).hexdigest()
+        self.assertEqual(GO.verify_module_license(ROOT / GO.DIRECTORY), expected)
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            (path / "LICENSE").write_bytes((ROOT / "LICENSE").read_bytes())
+            with self.assertRaises(ValueError):
+                GO.verify_module_license(path)
+
+    def test_only_fixed_version_or_exact_commit_can_be_qualified(self):
+        for revision in ("main", "v0.2.0", "--help", "https://example.invalid/module"):
+            with self.subTest(revision=revision), self.assertRaises(ValueError):
+                GO.qualify(revision)
+
+    def test_no_go_draft_is_created_if_fresh_public_qualification_fails(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with (
+                patch.object(GO, "workflow_guard", return_value="a" * 40),
+                patch.object(GO, "all_releases", return_value={}),
+                patch.object(GO, "qualify", side_effect=ValueError("download failed")),
+                patch.object(GO, "gh") as write,
+                self.assertRaises(ValueError),
+            ):
+                GO.handoff("stage-go-module", Path(directory))
+            write.assert_not_called()
+
+    def test_go_publication_requires_fresh_qualification_of_prepared_source(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with (
+                patch.object(GO, "workflow_guard", return_value="a" * 40),
+                patch.object(GO, "all_releases", return_value={GO.TAG: {"draft": True}}),
+                patch.object(GO, "verify_release", return_value="a" * 40),
+                patch.object(GO, "qualify", side_effect=ValueError("test failed")),
+                patch.object(GO, "gh") as write,
+                self.assertRaises(ValueError),
+            ):
+                GO.handoff("publish-go-module", Path(directory))
+            write.assert_not_called()
+
+    def test_verify_only_rejects_a_tag_that_downloads_different_source(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with (
+                patch.object(GO, "public_metadata", return_value={"draft": False}),
+                patch.object(GO, "verify_release", return_value="a" * 40),
+                patch.object(GO, "qualify", return_value={"source_commit": "b" * 40}),
+                self.assertRaises(ValueError),
+            ):
+                GO.handoff("verify-go-module", Path(directory))
+
+
+class HistoryRecoveryTests(unittest.TestCase):
+    def test_source_pack_paths_reject_traversal_and_native_scorer_materialisation(self):
+        for path in ("../source", "/absolute", "archive/../escape", "archive\\escape"):
+            with self.subTest(path=path), self.assertRaises(ValueError):
+                HISTORY.safe_path(path)
+        self.assertTrue(
+            HISTORY.source_pack_member("archive/sas/NEP25/calculators/weights.sas7bdat")
+        )
+        self.assertFalse(
+            HISTORY.source_pack_member("archive/sas/NEP25/calculators/Scorer_v4/model.pkl")
+        )
+        self.assertFalse(HISTORY.source_pack_member("archive/sas/NEP25/calculators/native.dll"))
+        self.assertFalse(
+            HISTORY.source_pack_member("power-platform/evidence/screenshots/operator.png")
+        )
+
+    def test_independent_bundle_restore_and_byte_tamper_rejection(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            donor = root / "donor"
+            donor.mkdir()
+            subprocess.run(
+                ["git", "init", "--initial-branch=master", str(donor)],
+                check=True,
+                capture_output=True,
+            )
+            files = {
+                "archive/sas/NEP25/calculators/weights.sas7bdat": b"synthetic fixture bytes",
+                "archive/sas/NEP25/calculators/Scorer_v4/native.dll": b"synthetic native marker",
+                "power-platform/evidence/screenshots/operator.png": b"synthetic private marker",
+            }
+            for name, content in files.items():
+                path = donor / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(content)
+            HISTORY.git(donor, "add", ".")
+            HISTORY.git(
+                donor,
+                "-c",
+                "user.name=Synthetic fixture",
+                "-c",
+                "user.email=fixture@example.invalid",
+                "commit",
+                "-m",
+                "Synthetic recovery fixture",
+            )
+            commit = HISTORY.git(donor, "rev-parse", "HEAD")
+            tree = HISTORY.git(donor, "rev-parse", "HEAD^{tree}")
+            refs = {
+                "source_commit": commit,
+                "refs": [
+                    {
+                        "source_ref": "refs/heads/master",
+                        "object_sha": commit,
+                        "commit_sha": commit,
+                        "tree_sha": tree,
+                    }
+                ],
+            }
+            inventory = root / "refs.json"
+            inventory.write_text(json.dumps(refs))
+            manifest = {"source_commit": commit, "source_tree": tree}
+            records = [
+                {
+                    "source_path": name,
+                    "git_object": HISTORY.git(donor, "rev-parse", f"HEAD:{name}"),
+                    "kind": "blob",
+                    "size_bytes": len(content),
+                    "source_sha256": hashlib.sha256(content).hexdigest(),
+                }
+                for name, content in files.items()
+            ]
+            bundle = root / "private.bundle"
+            with (
+                patch.object(HISTORY, "REF_INVENTORY", inventory),
+                patch.object(HISTORY, "source_records", return_value=(manifest, records)),
+            ):
+                receipt = HISTORY.prepare(donor, bundle)
+                with self.assertRaises(ValueError):
+                    HISTORY.prepare(donor, bundle)
+                restored = root / "restored-pack"
+                verified = HISTORY.verify(bundle, receipt, restored)
+                self.assertTrue(verified["independent_restore_verified"])
+                self.assertFalse(verified["public_upload_permitted"])
+                self.assertEqual(verified["verified_source_blobs"], 3)
+                self.assertEqual(verified["materialised_source_pack_files"], 1)
+                self.assertEqual(
+                    (restored / next(iter(files))).read_bytes(), next(iter(files.values()))
+                )
+                self.assertFalse((restored / "power-platform").exists())
+                bundle.write_bytes(bundle.read_bytes() + b"tampered")
+                with self.assertRaises(ValueError):
+                    HISTORY.verify(bundle, receipt)
+
+
+if __name__ == "__main__":
+    unittest.main()

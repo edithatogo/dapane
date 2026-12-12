@@ -1,0 +1,77 @@
+{
+  "track_id": "mchs_repository_migration_20261212",
+  "type": "migration",
+  "status": "in_progress",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "description": "Move the maintained MCHS provider into Dapane and qualify privacy and archival readiness without losing source or release provenance.",
+  "repositories": [
+    ".",
+    "edithatogo/mchs"
+  ],
+  "dependencies": [
+    "mchs_source_adapters_20261108"
+  ],
+  "external_dependencies": [
+    "Third-party archive rights and checksum-verified source artifact restoration.",
+    "Existing package registries, release downloads and documentation routes.",
+    "Passing protected-branch security and privacy checks."
+  ],
+  "owners": [
+    "edithatogo"
+  ],
+  "decisions": [
+    "ADR-015: the 12 December 2026 owner instruction supersedes the separate-repository boundary recorded in Dapane issue 123.",
+    "Keep an optional standalone provider under providers/mchs, with original API and package identities.",
+    "Retain component licences and raw-source restrictions; no raw archive republication is inferred.",
+    "Keep MCHS public and unarchived until the evidence-backed retirement gates pass."
+  ],
+  "requirement_ids": [
+    "RQ-04",
+    "RQ-05",
+    "RQ-12"
+  ],
+  "verification": {
+    "status": "partial",
+    "scope": "Complete source disposition/history restoration and bounded runtime qualification passed; dependency/security producer accepted with all37 checks; final migration-head and public release/Go/Pages cutover remain open.",
+    "commands": [
+      "python scripts/verify_mchs_migration.py --source-checkout <pinned donor checkout>",
+      "python -m unittest discover -s tests/tooling -p test_mchs*.py -v",
+      "python scripts/validate_conductor.py",
+      "CPython 3.15.2: build wheel, install hash-locked binary runtime, pip check, python -I scripts/verify_mchs_provider.py --wheel <wheel> --runtime-lock <lock> --source-root <Dapane> --output <receipt>",
+      "cargo +1.99.1 test --locked --no-default-features --manifest-path rust/Cargo.toml -p nwau-core --lib --test acute_2025_contract --test ed_mh_contracts --test outpatient_subacute_contracts --test phase2_promotion_gate",
+      "Go 1.27.5: go test ./... from providers/mchs/bindings/go",
+      "NWAU_SOURCE_ROOT=<pinned donor source pack> python -m pytest -q --continue-on-collection-errors",
+      "ruff check . from providers/mchs"
+    ],
+    "evidence": [
+      "verification.md",
+      "source-manifest.json",
+      "evidence/source-binding.json",
+      "evidence/installed-python.json",
+      "evidence/provider-verification.json",
+      "evidence/full-regression-comparison.json",
+      "inventory/release-recovery.json",
+      "evidence/hosted-provider-1145770.json",
+      "evidence/continuity-independent-review.json",
+      "continuity/history-recovery-local.json",
+      "continuity/source-pack-calculator-check.json",
+      "continuity/release-mirror-plan.json",
+      "inventory/issue-handoff.md",
+      "evidence/dependency-hosted-security-db540e6.json",
+      "evidence/mutable-support-metadata.json",
+      "continuity/pages-local-build.json",
+      "evidence/pages-independent-review.json",
+      "evidence/privacy-history-head.json",
+      "evidence/tenant-redaction-continuity.json",
+      "evidence/pages-console-boundary.json",
+      "continuity/final-donor-reconciliation.json",
+      "evidence/parser-installed-verification.json",
+      "evidence/rust-pinned-rule-review.json",
+      "evidence/report-console-boundaries.json",
+      "evidence/pinned-sast-replay.json"
+    ],
+    "ready_to_archive": false,
+    "ready_to_make_private": false
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-12",
+  "review_scope": "Read-only independent review of the rendered Pages packet; no registry, repository-setting or deployment actions.",
+  "base_commit": "b0334e35c1ef40f7ac46ec6c8dde5f4aae15a6ab",
+  "result": "No remaining blocking code findings in the reviewed packet. Public publication and actual readback are still required.",
+  "reviewed_files": [
+    {
+      "path": ".github/workflows/mchs-docs.yml",
+      "sha256": "8be3c78ad999e3d7925a9a0927a110ba743ae95320ab87d8065373696bbc0a9f"
+    },
+    {
+      "path": "providers/mchs/docs-site/astro.config.mjs",
+      "sha256": "50122b47c4acfb1179676e3565bf416016685d9cb360d23f8e265226b591c492"
+    },
+    {
+      "path": "scripts/verify_mchs_docs.py",
+      "sha256": "ca07b623e577fa49ece75495936092f0d72cdf5144be7d531b7a92e1ccaa3045"
+    },
+    {
+      "path": "tests/tooling/test_mchs_docs.py",
+      "sha256": "18b152ff789a02f35b8abef4948058ca141213aad3612f682f454d01fb87127c"
+    },
+    {
+      "path": "conductor/tracks/mchs_repository_migration_20261212/continuity/docs-pages.md",
+      "sha256": "ce98d4055829e6733ed97694020ebf5158f153f4f7dd5cd8a0afc955edf3950d"
+    },
+    {
+      "path": "conductor/tracks/mchs_repository_migration_20261212/continuity/pages-local-build.json",
+      "sha256": "84394119b30c4383a0f585f89b3f968f2f3355df6740bd538ffb8a05e3fb8a86"
+    },
+    {
+      "path": "conductor/tracks/mchs_repository_migration_20261212/continuity/pages-public-before.json",
+      "sha256": "65fb45370baa85770c25c45cdc4f0f104967c546852347aae2fc83e71224dabf"
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "PAGES-1",
+      "problem": "The initial anonymous public readback trusted a self-consistent remote page/manifest pair and an unbound source_commit claim.",
+      "reproduction": "The existing synthetic fixture accepted a substituted index.html and corresponding manifest hash while the source commit and schema remained unchanged.",
+      "repair": "The stage step hashes its exact local receipt and exposes it as a same-run build-job output. Deployment requires that digest as an explicit input; public receipt bytes must match it before JSON/hash trust.",
+      "verification": "New self-consistent substitution regression rejects at the trusted-build digest gate; independently rerun seven tests passed; CLI staging produces identical local/public receipts; missing expected digest rejects before network.",
+      "probe_receipt": "mchs-pages-public-binding-probe.json"
+    }
+  ],
+  "checks": {
+    "focused_tests": {
+      "command": "CPython 3.15.2 python -m unittest discover -s tests/tooling -p test_mchs_docs.py -v",
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0
+    },
+    "independent_existing_artifact_verification": {
+      "files": 307,
+      "html_pages": 138,
+      "verified_local_path_targets": 9994,
+      "all_recorded_hashes_match": true,
+      "schema_sha256": "68d2169daef41d2a7fc7d99ac09f738931f81598029cfbb8f47691d480d60ae6"
+    },
+    "source_preservation": {
+      "byte_identical_source_public_and_lock_files": 99,
+      "only_docs_site_config_changed": true,
+      "historical_schema_identifiers_unchanged": true,
+      "preview_config_matches_reviewed_config": true
+    },
+    "active_rendered_donor_links": {
+      "href_and_src_targets_found": 0,
+      "searched_origins": [
+        "github.com/edithatogo/mchs",
+        "github.com/edithatogo/microcosting_healthservices",
+        "edithatogo.github.io/mchs/",
+        "edithatogo.github.io/microcosting_healthservices/"
+      ]
+    },
+    "independent_full_cli_staging": {
+      "passed": true,
+      "staged_top_level_names": [
+        "mchs"
+      ],
+      "files_including_manifest": 308,
+      "local_public_receipt_bytes_identical": true,
+      "expected_digest_omission_rejected_before_network": true
+    },
+    "workflow": {
+      "pull_request_deployment_path": false,
+      "ordinary_push_deployment_path": false,
+      "deployment_requires_manual_true_dapane_main": true,
+      "write_permissions_limited_to_deploy_job": true,
+      "build_receipt_bound_to_deploy_readback": true
+    },
+    "pinned_action_source_review": {
+      "upload_name": "github-pages",
+      "deploy_name": "github-pages",
+      "deploy_selects_current_workflow_run_artifact": true,
+      "deploy_build_version": "GITHUB_SHA",
+      "sources": [
+        "https://github.com/actions/upload-pages-artifact/blob/7b1f4a764d45c48632c6b24a0339c27f5614fb0b/action.yml",
+        "https://github.com/actions/deploy-pages/blob/d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e/src/internal/api-client.js",
+        "https://github.com/actions/deploy-pages/blob/d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e/src/internal/context.js"
+      ]
+    }
+  },
+  "remaining_execution_gates": [
+    "Protected-main merge and actual hosted docs build at the final source revision.",
+    "Initial receiving Pages configuration and a manual-main deploy:true dispatch.",
+    "Successful anonymous readback against the trusted same-run receipt digest, with its public receipt and run URL retained."
+  ],
+  "qualification_limits": [
+    "This reviewer did not repeat npm ci/build; independently checked the existing artifact and all recorded hashes against the unchanged final config/source inputs.",
+    "No Pages setting or public deployment was changed; current packet remains an uncommitted candidate over the named base until integrated.",
+    "The namespace verifier checks href/src paths and canonical routes, not fragment-anchor correctness or a full browser interaction test.",
+    "The Pages artifact currently owns the repository site and contains only mchs/. Any future independent root site must be composed into the same artifact."
+  ]
+}

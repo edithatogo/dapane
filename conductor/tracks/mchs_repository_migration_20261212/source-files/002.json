@@ -1,0 +1,1442 @@
+[
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/diagnosis_map_11.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "482111557a1aa50fe4375edd8013532193fc6b49",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "e0364106758023f127d12dc3cd0f87f43e5226b09bfa5423d5c7cd6add683750",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/diagnosis_map_7.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "14823106b9e4bf053667dc990a3033ea83d93719",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "a41716206c4305606548a5c3d46005bb42717d8f26dabcf4e114dfc5bf0e550f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/diagnosis_map_8.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "72aafc7349264485835f9c98a229783bceaeb26d",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "9c28a19c1ffa5984e1cb4b5f0d8edcb185a9fce18d45da62d1646207ea14c85d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/diagnosis_map_9.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "c8d35f78088811be2747c209515d7812356d8714",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "7233905d69c26dc0f7a0a2896978c2cef36022876fe3a9168cd9870aceea83d7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_10.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "5c6475f7a329dc5d82a91245375c97b50c456044",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "688d6e82ae33891f26ba7f1117aec7da20476a92b1a16e8767d30bd1f401a255",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_11.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "5c6475f7a329dc5d82a91245375c97b50c456044",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "688d6e82ae33891f26ba7f1117aec7da20476a92b1a16e8767d30bd1f401a255",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_7.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "55e2cb6337698aef822a0b6abccbc8d573be6526",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "cc92e7798b8c1527d9b2637c3508b15a2e737ebfbcce5068b3d6c56425f1234c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_8.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "f5af7488035237ee96fb63741895207536bf418a",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "beccb0789a45ac30ec3f39cc0b2035ddc7c4b88cd5d644a5fe7cd89bc2032d5d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_9.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "96d9ad8417e2d881100ab98e70c2eb3b28367aee",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "44a3feac55833eb5fd9b07daf63d84079f9e1b2d7e9f7a0bc31db4ec25228c76",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/drg8_masterlist.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "3b136260c7e2968bb1fb74a6f781ce146efcc0a4",
+    "kind": "blob",
+    "size_bytes": 196608,
+    "source_sha256": "3d294f9a3e39395614fceef406d0ba73a0946a46b7066cc18e44f94e2d9a9eb1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/drg9_masterlist.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "06e40d3bde55be96181bd657a85b1f3c443e4935",
+    "kind": "blob",
+    "size_bytes": 196608,
+    "source_sha256": "7ff0fc189decb8553af786167b78f569da68c49da4306a4df5a770b66f56dc23",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/ed_tov_tri_epi_to_udg.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "5b71a3bae4a87bd6fd028f491953b034779930fd",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "e90da936cbd7ea91e0b6b8e5a082d40108069335de29f37c3bd6200ca3f59a10",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/external_criteria_diag.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "94570511fb3fc135fd03f3ccab46a9099a28cfe8",
+    "kind": "blob",
+    "size_bytes": 13312,
+    "source_sha256": "66be71143761b1fb6a8878b633d2726ce76f55acb7838c17530a4b58c3f7eb83",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/hac_risk_adj_factors.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "b9657f4693eb380c1f9ff662bbd99e6d550156da",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "a3f02bbd9ada4b71de7f43552cc1d1aa729be4504f077b6ba75bbd03bdcbeaff",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_aa_adj_icu.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "7e7d75082f3648691849d78bb2754b20b624716b",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "8c11dd6de364ae4dd208f3cf6fd07eebc111fcc500ec6d2adfb5168af69f7785",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_aa_adj_spa.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "b388f736b38e4fa814c792815682785c317fb338",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "700ab156e5df55e2dd5877d0d7e6803150943fbf773a828d0a1a9427b7512506",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_aa_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "0e52807325196de1eadfd6c39d88896ecb31a8c6",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "73271b2c0f0c299fb34927473ff8d91c28aaaaaa95f180fb705e43bb998e98f0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_aa_sa_adj_ds.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "6384d66ec4540871921d089a5881a6835cad98bf",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "fd147ffbb38ac4a3286f64ad4f8ae3a819cfcab880c0e0e05cebaf6de1f0c203",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_aa_sa_adj_rt.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "8da460bca98320ba8b6b5acb73991a0dc153828f",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "1e321ed9788ae59b0dcc4373f2c68e2cbba8d5411c4683d8dce08ea7a8e05005",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_aa_sa_ed_op_adj_ind.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "f5fc12c8e9860b5d165e70d5528fec7081dad191",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "64fd4ff352b078958125897fbd8c547405b7b91b3d0826111ef9b878db05701a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_aa_sa_na_adj_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "ae0632a551401a6b31c8e3777b69e4e23d803d36",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "617abdcdf99e77646c43002a182ab43153a187bb24fe1cea3b64c24b3b388387",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_aa_sa_na_adj_treat_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4e528cfa016608feef3eb53f4e45fd13a252c053",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "5eb5283046b7ad76a4094bf71fd1cc3aa1bafda62349cd185f69ca4c1d819166",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_adj_priv_acc.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "0db4c8c582604768a23d09c8db2dcee041936a88",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "709b39e875a40d67972e5232fe7cdf7dba41f15df1704b8309ee62d5461ac452",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_ed_adj_age.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "27ecc204d916fc897d2939d3ecf2bb30f554f525",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "6bed0f4bcce2121a298e488025ddefaac97aa52dc1422e7f5b2ee1f2f50c7e67",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_ed_adj_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "9dc9434600dcd828e793bdbe5c0b064ca0e56b7b",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "384361205e6960d2adade8a2111440f3a26d29556860b2f1685d7d11ed036c5e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_ed_adj_treat_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "d7d154c2ec7b2161effd716fc0dacda52eefe5a0",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "e7215aff5f539e26ab0e14b118f2b30684d0618d4aab364ba97571c29037803e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_edudg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "2833fd8516a7ec50733029e0f2ce72c1bdf480ff",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "c217e5e70e078b5c2e89d76f74820abe1951d74465ca1412f8aadf1388099118",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_edurg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "b3d8c6a307106c543f509a7b61e9c857edb74335",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "4372aaeeb34fc02c2b74ffe05a102ac465b24154de1ef0d446dfd17f8b411603",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_icu_paed_eligibility_list.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "206ee53c01439b9e5ac6a80be99729694a5c3840",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "01ea3f14f4dff2384317bcc474e721adde64081b677e4dd4c94b0eb0410218e4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_op_multi_prov_adj.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "2ee39876f53080cf87ae1e9eed984a850c34f846",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "2865db9cc555a2d50dbb2a2463a862ed52f682ef2647f75e6e2e9620dafc6eab",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_op_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "63a76213bd973b61e4188f7cd9a06ec67265973e",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "0f98f41a5bfc3e5e917af08ddd3bfed90aac71d621e1f1556dac28f850b88cdc",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_sa_adj_priv_serv.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "441839fc12dbccd5a070ed46cb349ab86233c0cf",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "6d92f38bd287e2ddee7c49616526fc20582fe78aa20d9e8ef444be0f5b5e2c6c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_sa_paed_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "b2b172b2a636fd42f9719eaa0a445cef098857de",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "7a133886a835dee6d2a5f8954ad6ee326a417ff823ff6a7bbd1a4eb0c35a33a3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/nep19_sa_snap_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "d934c11e95d2ceb561cc87752268d1b518a7a03a",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "369608bee2929fbc4d045276da093a670076108c5d9b1c3ec3ef7557313e1821",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/p_age.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "2d623b2389ea1aca28fcfac417fc60588fc8cbf1",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "e7fe23d6126c6ef5b6bb8fba9227855500bba226e25aa22eaf7c236b9cb33da7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/p_cc.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "fb5366cd3974ada0eb6ebcb978d142448374cbeb",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "d664478d18f4fecba3ccd593d7dacd6b78a66656ecc78e47b0b6e0c34609505c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/p_drg9_type.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "560964e55509f40468013918bfbfc60678c0548f",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "65d9c5501b115139e89259587b83250916b1a8ec6800c8c2a014c77901aea88a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/p_flag_admtransfer.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "816aea418deb837fb9ac0ef875ee8c2b25ffeac6",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "74c12d3b827be2e3e6be9b60d6fbfa5f51d7629b3ddede2f5e18d3238caae5cc",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/p_flag_emergency.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "7e143258c92a46668b3a9f8197f3ca7a861f6cd0",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "365178dfd0ffb4cd788d0449d2d3a833b3d03ce0c172b67951b0c6bf213aeee8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/p_flag_icuhours.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "75e23264ef898f810a01df0cf746f97496deaca1",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "76a1f712b8bbb8a4648e15ad8323ba4774cdef97dfb3bd941280e69aa2a9af23",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/p_gender.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "82ccbcb928e92ec5480ef2304842d4e1911c5574",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "8404ea89d73bea21a31701cbf4b118d15939d15c2c513f520f6959dfe948dbca",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/p_intercept.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "3843db30862c80df0b6006822851ea008bb27434",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "29d5d1191c4b3d66217e74b4756649a9765d7a58bd435725f1206e6a68bc06cf",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/p_mdc.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "5b2a15285a935c2dc3531630086d1f41f2399d82",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "2b5f251c6f6ecfe3c7c8f530ee053c78fd0d9fe85b8e5997c25a4dd077fcb815",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/postcode_to_ra2011.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "1d9752e833c6f6abb276921aae7ed261db50f188",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "c8d780fdd4bc5e3006181c55aa360a176cada83f9b91d6e096ee58c745b66bb9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/Calculators/sla_to_ra2011.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "b4da54d929062c9849f3b6628b88260c6cb51d79",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "eb9f9be7710a88802bc48b55f14d580e2cc3696348fccb8604d85662a325c58a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/NWAU19_TEMPLATE_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "b48796042edd8c11e49660b5809a9b52fefb1768",
+    "kind": "blob",
+    "size_bytes": 6638,
+    "source_sha256": "d26c188e448d43a0c0972e5352f69620d0403e21c15cef89102c44354efe07dd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/NWAU19_TEMPLATE_ED.sas",
+    "git_mode": "100644",
+    "git_object": "1a8995bd15ae83fe7ae6cc33a53e0f2a7d6afc85",
+    "kind": "blob",
+    "size_bytes": 3483,
+    "source_sha256": "1a64142fb8a31451fae9e2a4c7a373a47d31bc96451b9c479717f3692d3d2737",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/NWAU19_TEMPLATE_OUTPATIENTS.sas",
+    "git_mode": "100644",
+    "git_object": "38f230a7d0d1696777ac0e231bf7859fb588069c",
+    "kind": "blob",
+    "size_bytes": 3308,
+    "source_sha256": "e2789346edf862d628dc5bf9041192a57ba61d5bbc9779dff13085be0d040cc9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP19 SAS NWAU Calculator/NWAU19_TEMPLATE_SUBACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "f5ffbdfe3fd1da532e8b54f34b8a64e29179e3e2",
+    "kind": "blob",
+    "size_bytes": 4229,
+    "source_sha256": "d1de0a6ddeca70716d14f7676dea1c8e79e8c2916213a5dab47717cf5690261f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/.DS_Store",
+    "git_mode": "100644",
+    "git_object": "707b9cefff73d727f793005aacb166787043c777",
+    "kind": "blob",
+    "size_bytes": 6148,
+    "source_sha256": "9af08568c81f8a558928fea2d1dd0144ddac40b79e7dfa88d1239c2f00b2c339",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/Calculate Adjusted NWAU.sas",
+    "git_mode": "100644",
+    "git_object": "0c1629201c08e6b3112ef608b26692013f38b72e",
+    "kind": "blob",
+    "size_bytes": 3807,
+    "source_sha256": "b5a3b2474b68eb291870095120946989a21430be0f3ec18741c8964df06a6652",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/Calculate Complexity Scores.sas",
+    "git_mode": "100644",
+    "git_object": "9f50578eb3a6147d69039efa1d6d1ed0b6544da5",
+    "kind": "blob",
+    "size_bytes": 4333,
+    "source_sha256": "4bbe35584ad97434d53b1e599171f0371f4230b466d6e2ccb77ce84dd5cdbd89",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/Create HAC Flags.sas",
+    "git_mode": "100644",
+    "git_object": "aa1adc5a7054cae1ab87495c3184dcf1c6a71b62",
+    "kind": "blob",
+    "size_bytes": 867,
+    "source_sha256": "08c09a5517d5b67da0924468550f4d439276fd88a226c582bbe7eb40aa72d3cf",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/Formats.sas",
+    "git_mode": "100644",
+    "git_object": "08acfe6d89fc4be624683f2a2ad762024bc3bed6",
+    "kind": "blob",
+    "size_bytes": 3867,
+    "source_sha256": "626e60f2e7c127d04b7c9c2e0c42eeded394db23d6362ab6d52a6c38aca48c62",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/Hospital Acquired Complication Grouper.sas",
+    "git_mode": "100644",
+    "git_object": "9405413bbffcf0c46aaea5361961d38cb7e9cee1",
+    "kind": "blob",
+    "size_bytes": 24717,
+    "source_sha256": "acdc4ef4253ea4f43ac683ce24edc06d05d4d402fa558e20d0b67e2a355f0ce9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/NWAU20_ADJUSTED_CALCULATOR_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "24c50f521ed334893e8bddd7e7559329a5b77463",
+    "kind": "blob",
+    "size_bytes": 3768,
+    "source_sha256": "73d2e3f21658884b49a4bdd0c8b46d31f144331ecccc0c0d6f13eea2755122eb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/NWAU20_CALCULATOR_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "ef5a5659784d99f38b147e3621ac2c6a3abc7891",
+    "kind": "blob",
+    "size_bytes": 18062,
+    "source_sha256": "e0d3dcad41529461b28e27bdc0f4d4e7474ccd1171853a3bb5c5b4a36ff6505e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/NWAU20_CALCULATOR_ED.sas",
+    "git_mode": "100644",
+    "git_object": "5a376bbd9f15557fa7c66366db2710ce2b324d81",
+    "kind": "blob",
+    "size_bytes": 8630,
+    "source_sha256": "90c0b8439e63a1f39656ead8750cf5fca00efc66c0a718a4de781263fdc4deb2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/NWAU20_CALCULATOR_OUTPATIENTS.sas",
+    "git_mode": "100644",
+    "git_object": "2d73b42dd2ba3b71702c8fde56b65b76c4dd8ca9",
+    "kind": "blob",
+    "size_bytes": 9616,
+    "source_sha256": "e2eeb24f93e9a664ceda3943b6e883d41352448c51beafbf7d360b7766aff751",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/NWAU20_CALCULATOR_SUBACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "a6699c00bb7f4d84a28dbba0b928e420f6036eb3",
+    "kind": "blob",
+    "size_bytes": 14250,
+    "source_sha256": "28e666d861a3ba36290a6728e3d7e135a661ca5a3d78881c37c5c39ae8ad0981",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/NWAU20_TEMPLATE_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "f4ed891ed8d7e939af13833505c1d3aa9de1cd4f",
+    "kind": "blob",
+    "size_bytes": 6441,
+    "source_sha256": "5bfe0f68f87a75eff95e54cf8c53bb782b933ec48342b4e6b783deb697ed3b2c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/Prepare Complexity Scores.sas",
+    "git_mode": "100644",
+    "git_object": "b634632594ca71bfbc76224b33d3a861574adb1b",
+    "kind": "blob",
+    "size_bytes": 6155,
+    "source_sha256": "657a3b7144a63db1f30c2d8c953fde37d35536e0515c67de63e210a60678ee79",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/complexitygroups.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "3ac446bd746ac0752214028e07bc8c35a0e225c0",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "721e88c6038bf3c68ed0c9dc75e66bcfbdb5263f5863cba0ae999d061b245f3c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_10.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "d646571a0b2c03aa52d7c3aba4f1463633b5e698",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "e2cab1f3903030a108c80fb9fe46613d1cb45c20cf76b37f24efb7d28a4d2395",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_11.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "a8edd98b2005abcc52921df9a3f88ac5061abdfd",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "222e6a7d153c37a7736d555e9b512930ea52254f04c6a84e5660f1cf516881c9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_7.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "f047bb081abe3094cabbdeb1d9b4eefa6384b791",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "17759ade3821d3056e68e1b21c686b945426f0a7ef1fc04f99e6721463159ea0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_8.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "5b12e024da848c8cf595c2f998d2f4b805538b28",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "a39838d0f55f6db4b9dbc07b85599a2717c89d3f7d674afc8806c1e8ac8854ad",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_9.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "b68cea5d7faa63ceec7c4b648c8b337c6415ad7b",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "c567007fa8b5e89c092d987a7352f99ea103e2435cb35bc57901ea70719a2668",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_10.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "2f2ee6e5db28b51a0f9ed5ae54394da8c56da829",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "ac944de5d46d25a105fdac432af0a88d8801e226e140be6cb5f217eef77e3604",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_11.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "0db612a8f8bad9781c9786d2361cd5465c4ebacc",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "1c48923d742bf2d01d39009bacd30b3dbaf0fb17e85ff834ebed973a63155901",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_7.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "850486509424753da60cef11885eada302d04fdc",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "9739dfe22bcbddfa9fe59079658017e25509c46fd0b66f26de0573792d5d3f10",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_8.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "5eb688d2c31f9e999057dea3e3b71229880f8170",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "9fe58f096888c65772495d4d9e5ee49576f051251ee462de1b89fff130aad462",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/diagnosis_map_nocondition_9.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "328aca62af9f23c784e463bbba4a6ef38557c861",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "7d0c7820bb8f139ad7071a346cdca4607c0dd195d6efefba78444297ff63d066",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/drg10_masterlist.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "e8932d231cb1d5fbce0c45f3584f058865e8605b",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "681fc7e0e01483a2dfc7fa6c38992266a8799534d7b66932ab65fde6400e2822",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/ed_tov_tri_epi_to_udg.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "9925df6115068bebfb966191abc53d412c3f327d",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "334bd6eded8bc71f8733dd5fb29dd1705a2153ee56476bdb02517214e393a882",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/external_criteria_diag.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "cb472860b3e83d9ba602adc13c9b363a31a07676",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "259468ff271fb133a236d661557aef3489afde15539aa3ad5331137351f82fe5",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/hac_risk_adj_factors.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "8622e74401f4c61ff1cf77e51a1938277354a2d7",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "3a18f8435e3df24a850d5e7979973c7910c5ae84028a261878a1d85d95c222d9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_aa_adj_icu.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "a13b9013cfab052318edfa7e1368cd2be2011b87",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "78cc95255db5893e0568d97a06900c9bbfaf545e9b866380af76598f56ca4fc8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_aa_adj_spa.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "da9dc3602338698e255442f85d61b622b40f7261",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "852cef85ec3f62e86c8f8070ca42e3e713835eb8ff9249214eac644f6033b0df",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_aa_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "ce9e14976f35d175e987a3a1f91c438cf85c92e0",
+    "kind": "blob",
+    "size_bytes": 262144,
+    "source_sha256": "8b46fd91d934a26a66f8acd49f83c44e4704352ba4f93637b73d04bd36bead54",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_aa_sa_adj_ds.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4161befd0da103981498c1f2c534fec067afb15e",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "1c937e389c37a182afe7390c16f89d3e4b5e92c22664fed01137ca04b2f838ff",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_aa_sa_adj_rt.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "688b9940ab46df47a13ce09c6771c32406a514bb",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "5e5b3e0b30d82d3ed794231dddc8a5d2dd0655defbbbe512d5d4b26e1a22429e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_aa_sa_ed_op_adj_ind.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "73cd418559c461a661cb152afdae7bd6fbf00067",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "e1e27238c210bd5e2a3f07f2f93db810875a6ec6e120cc9d38a1404269f61402",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_aa_sa_na_adj_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "43c9780cbd5918bf9368563bf0050f21d5b4c1fe",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "0e2f71a8c5dd3027b814d5bff30de363ca864c3a0826c836d5014fded741ee14",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_aa_sa_na_adj_treat_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "1f3888a457033903ed8de88da4aff2b8e0bfbf2b",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "d410d27337d8ef5fab39c494704578bdff186599533ff33698964bf6ed043be8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_adj_priv_acc.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "3c98ab18da83a74b98df394b956875a1507edc4e",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "c3a2496a57557c916a0f44662bb9809d446102f2d31ee4ee597ccd1b2027b008",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_ed_adj_age.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "151717d0ab133cca3b72459f04c0e4ddeac53e6a",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "098f4b0ee47aa7c9ac9e80a8297cbcdff912609cd4ffc4be8935a75ba803627d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_ed_adj_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "793900a028635e7fc09e615782089d88ec57c45d",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "81d28df2379d6556e719f1f51002b2e9a7abe5bbe1f227d2f3d2fa9d26977822",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_ed_adj_treat_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "278bfca79d7c306a0483b839c7d94d69a3b3c05e",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "a0dec4ee9333c49a16a88a5b8c33b9fd506a19c88e87d3ad43f24e6d87095a61",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_edaecc_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "d1397a34662bc43e883223e40650d5426966fb45",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "32dfe58ecfb3b123c0265d31850d155af4ec11da4d5cd896ff140bfb55c26f21",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_edudg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "08a26e2ee62e26373303b6f7e3b8ec6b476cad5e",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "6a4cc56dca1d13e240842c08a9b1d3f81200b3232ad6417afd5d1043283e8e82",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_edurg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "e1a9576d7861b31e3937acf8a2f7baa87405eff7",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "680d44abdf9250d74888682feba74cb3055250e06c3b8b8000ac812477625cc7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_hospital_ra2016.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "f12e985c0a581051f3c5e3d8494d1390c11a1bf9",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "dddc0bfdce2e5cb9c17ce13c9c71a2050627e5a25dfad29e8cd3e092c9eac5d8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_icu_paed_eligibility_list.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "eeaaf7d72c34e6e51c16124e2adbbab9f2d192e1",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "c37593d9422bd7785f87e28201a8c0d9c443dda69c369e2b18044da2468b0751",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_op_multi_prov_adj.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "8d4b8c36d1b0051c928ea0bc53fd8f6ae1ab0977",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "ddaaac5fe45e78f4d9d8bb43412c74f459415384615313a6f8441fd121e934fc",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_op_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "0da2810f1ff68f4d51b4c14689e13f52a11d24e6",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "7ad202cf59102988412b80e6ec407c1bdeb38267f00078f282482206c3b7c140",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_sa_adj_priv_serv.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "d060525fa72159f3ae0004f075d5db869afe2087",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "6bdd6170ff119346834dc0bad4586602f803f435e30f4d45f92f97b37fb9033f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_sa_paed_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "b8286267785fab37b2686b31d93377479ebbdd4b",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "72f320e7f47a65bffe3992f1102e5478a666d8621ddb494e4eff2152d2431943",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/nep20_sa_snap_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "a40b3cac5396b806881618155deb0df04aee20e9",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "516655b383d3c19e59cccc40ec1aee350f6ce1df363d246b4c57596763cde429",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_age.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "2165f40e3082360c4e6717804f3416414eead3d4",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "cf5acf584ef5ac637bcc4b6bb7331adebf81cb0d0a50fd08668e21e709136145",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_age15.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4a1c46b0e313009d1da39657d9aff9006329ab98",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "b03ca2b52c919cd015bfa1e024b2c295cb14dc699f9ad7b170e7578de5b20798",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_cc.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "f2202dd5b3a051319e6b82099282deea5a659552",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "662ebebe10196a2c65f24816a2ff97dd3ccc8f68c5aed59823efa1ba4a40cfd8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_drg10_type.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "f6db68cdf78612cdc14fc18f51062798b7ccbb5e",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "7aa26171c722e9fcfbb1f71f11d0a9fbaf9ca77737e80672dec41dbcd53e6681",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_flag_admtransfer.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "0cb6f7626c2841ebf5e1844018d02c8db20191b2",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "cb6df37d1f3f4cc670b49eb26c68f829a54f1bce2af4034a69b42b114d756f62",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_flag_emergency.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4395b24e956d2031754f46832c3ea222b97049f3",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "fc8cb64b9395fae336e3c6ed0799cdf165d280f3b32134171c6dd453f891e158",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_flag_icuhours.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "89286bb1987e0d811f65fca5e64d6d673b1850a0",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "12bd1cc4a4cff3851c5748b2774b402d9f422df4e02fec7560ddf4b8b2509f9e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_foetal_distress_flag.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "74ca8f05fdd4947f1e8ee0658b63c3af34dea36d",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "99109b9df0c67b21fae07e1faaeca4c92f4ffb05ba9503bf5ed2c7bd9932f6d8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_gender.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "a9e06182074058f7ec181007319ee3a26e10026e",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "fe31bbeea640888366fe3ac05e536d95568fcfcbbb0f3501f9cd8ea5ce76f021",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_instrument_use_flag.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "128c6a7e2a79cc72278dc297f208df0a9382a669",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "afa7ba65d56f18ee64972c879308002589c9cba5b7ccbc2344bea8911f37719e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_intercept.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "32d586bac44e41497cd0fa0d3956d64af201ddd8",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "238ddaed68856728f760b748290a132a006241141113f4cab17f8559136f77f3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_mdc.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "bb80d5015f2d6f5bfab0c30c05a82e14ef5837da",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "b08eda3681692ab16c2d9125241a23fe587087970e2e5f4f85bfbe7f485c4d8b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_ppop_flag.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "60a823fd37e8f4a42e65bf07b5b654ff7e648b9a",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "bdbd309305ad82dc840b9927aff362dfca29f4a683335127724248b5b58ef474",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/p_primiparity_flag.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "055a4b3010e29004a4f8929162cef53c56ccedf6",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "bdedffee617492eb36cc31a083ed3490ca9102720ce6478c82accdff3fb6cf0a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/postcode_to_ra2016.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "00fd660b0c3491411b490076f2fe6c9619c1e71d",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "8dc3b8ec0e78f498c0e9f776ed8d19349cc1dde417e034aedcfbf24eba00f465",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/Calculators/sa2_to_ra2016.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4f5c58529d203b5673d8299939ee849e01238ce8",
+    "kind": "blob",
+    "size_bytes": 131072,
+    "source_sha256": "e56581d37024120c57e3c0903409a329ca8b3ddc358ecbc32198d6ff3bb525aa",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/NWAU20_TEMPLATE_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "94d7d13efd13c8e5b7a7cf0d1e162b0d59629739",
+    "kind": "blob",
+    "size_bytes": 6662,
+    "source_sha256": "911b01610e4e264624b76d47ede29b9073eea7f71ef4e631f5ca85ea46d972fb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/NWAU20_TEMPLATE_ED.sas",
+    "git_mode": "100644",
+    "git_object": "2e2ad18d10759ace6e57100e3ab95d283606d385",
+    "kind": "blob",
+    "size_bytes": 3692,
+    "source_sha256": "a27e304d67f27fac555c64d77a0115329b9403441c8009ee821a72da05970c59",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/NWAU20_TEMPLATE_OUTPATIENTS.sas",
+    "git_mode": "100644",
+    "git_object": "8b003f3bdc6a53da23e79f2ba58e1a6d591a7fee",
+    "kind": "blob",
+    "size_bytes": 4795,
+    "source_sha256": "4ea89d4d7a876940760d06f4c70068f0f2b5f180e64864ca2445f6820b11449c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP20 SAS NWAU Calculator/NWAU20_TEMPLATE_SUBACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "131e62db1642c2fa6d1ffc9205d6a73e5aa037d0",
+    "kind": "blob",
+    "size_bytes": 4155,
+    "source_sha256": "0326b05b05ad2f52b764cf3a4f5cdb578ac9906730c5c33b6e149705b1fd52b1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Avoidable Hospital Readmission Grouper.sas",
+    "git_mode": "100644",
+    "git_object": "799785632a5c39d19918066a31f340051ffae48c",
+    "kind": "blob",
+    "size_bytes": 19251,
+    "source_sha256": "445e7c2fcea3315643b41a49bd0be0f29f1afaf07009c91daaa145365aa97ed1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Calculate AHR Scores.sas",
+    "git_mode": "100644",
+    "git_object": "eb8d0f3cd704fbe79a7c6ec573e0a3c6aa93d43c",
+    "kind": "blob",
+    "size_bytes": 3513,
+    "source_sha256": "288f874c8117affc76140e6e00382448395dd2ce6c61cc724bbfd3723e607426",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Calculate Adjusted NWAU.sas",
+    "git_mode": "100644",
+    "git_object": "db3fec40a50d71e782e257375eb3713678c80be0",
+    "kind": "blob",
+    "size_bytes": 8588,
+    "source_sha256": "b5c750ed77fb15dc5a29238eea024d90d59567d8f69aaeaf4d694bca962c98db",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Calculate HAC Scores.sas",
+    "git_mode": "100644",
+    "git_object": "886c01cb567916bd3d40d7a19df0f489e4076732",
+    "kind": "blob",
+    "size_bytes": 4364,
+    "source_sha256": "9ce3c0960953c4e9acd57a922a6989a1a969f55566df9544fbd598e06a508a27",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Create HAC Flags.sas",
+    "git_mode": "100644",
+    "git_object": "9d67da5c270859e270b26e55f48f6418b153c293",
+    "kind": "blob",
+    "size_bytes": 1139,
+    "source_sha256": "5f6fa2a4c615d7bdbc8423d964a8e9e00c78e94f990b7594e4ba4c283a3bfe9b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Formats.sas",
+    "git_mode": "100644",
+    "git_object": "08acfe6d89fc4be624683f2a2ad762024bc3bed6",
+    "kind": "blob",
+    "size_bytes": 3867,
+    "source_sha256": "626e60f2e7c127d04b7c9c2e0c42eeded394db23d6362ab6d52a6c38aca48c62",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Hospital Acquired Complication Grouper.sas",
+    "git_mode": "100644",
+    "git_object": "8f2734ecfdf0c52a8a10a51cdd1a99394ffca55c",
+    "kind": "blob",
+    "size_bytes": 21130,
+    "source_sha256": "581dfed676fa1a92ecf24753afd1e6e4fc3955b261f2ad3f4ca61dc02b73935a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/NWAU21_ADJUSTED_CALCULATOR_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "76c53c3403438bc11615824f9bc66ea70382b326",
+    "kind": "blob",
+    "size_bytes": 7042,
+    "source_sha256": "94584802bb0d7292da89cda4e9b995686a9b4f93fba8179faf14ba6b29bce412",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/NWAU21_CALCULATOR_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "0f88223685c03eb282790a329c47c4a657465814",
+    "kind": "blob",
+    "size_bytes": 19199,
+    "source_sha256": "8f4a1f64102b6148f01f756ad99937a3db8ea94c0c3ef54c1eb386807b845526",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/NWAU21_CALCULATOR_ED.sas",
+    "git_mode": "100644",
+    "git_object": "280576b69323ab09bc4b3ada9308e96a83a28872",
+    "kind": "blob",
+    "size_bytes": 11019,
+    "source_sha256": "7c91eab0a83d1e6fa9b8b8fce5ba0f457542407f897865b5aa3911438447a7e0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/NWAU21_CALCULATOR_MH.sas",
+    "git_mode": "100644",
+    "git_object": "df9cc16fd8d102bb319a9a65d7873404458eaf61",
+    "kind": "blob",
+    "size_bytes": 23611,
+    "source_sha256": "cc5b0ac6fa255c4e12eb8189b1d66b29c8311c1e45d362bc1f12254cf35924f4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/NWAU21_CALCULATOR_OUTPATIENTS.sas",
+    "git_mode": "100644",
+    "git_object": "9ff7bb37a027c00eb722f2263e0b0bd54db68b21",
+    "kind": "blob",
+    "size_bytes": 11214,
+    "source_sha256": "180803361c1bd19bb8c0d86de5b1cff49506f0283320571e2c80e3847eb31dcf",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/NWAU21_CALCULATOR_SUBACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "3b354fe85d6460d30ef104b28bde2fe3c18e16d2",
+    "kind": "blob",
+    "size_bytes": 17769,
+    "source_sha256": "77157a4fd0ba6a642cecb92a7bee7a5071c83e7ae4fa1924196ec8e9a7c3ea04",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Prepare AHR Scores.sas",
+    "git_mode": "100644",
+    "git_object": "5d149fcfacf5769a004d14ea2f26d8672148e640",
+    "kind": "blob",
+    "size_bytes": 13320,
+    "source_sha256": "721335d2f62566a44ea11649ddc63fdd12d5073ce18a522d953a40b78b64fe47",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Prepare HAC Scores.sas",
+    "git_mode": "100644",
+    "git_object": "beddd43e677abf9af96c981603e6d677ee607c6b",
+    "kind": "blob",
+    "size_bytes": 6676,
+    "source_sha256": "18cdcd17cfc0fb5226e8a68d6b28fb68720f838743b3878008e04fb362834193",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3.py",
+    "git_mode": "100644",
+    "git_object": "b1487adb45682fb80712fa707d8f118df583e065",
+    "kind": "blob",
+    "size_bytes": 4241,
+    "source_sha256": "28d86bf07755679cd7f46d93f1bd9c935327ed92a203b72e14db0aa2130490fe",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/Include/pyconfig.h",
+    "git_mode": "100644",
+    "git_object": "6e33f12e0df62a4f25ae95264ec876c0f69e7575",
+    "kind": "blob",
+    "size_bytes": 20056,
+    "source_sha256": "1b8d35282700537e5a990d6f150fdb70eb3bf0eae118bcb8981630b5f77d4fdb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/Scorer_v3.exe",
+    "git_mode": "100644",
+    "git_object": "21b0e3ccb7a48fd80c1a8ffc779c68dd9f2f1c41",
+    "kind": "blob",
+    "size_bytes": 8368746,
+    "source_sha256": "46c480200378f45836a424c57181b9035fa237f1b9e279c52d054c8d2ebca26f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/Scorer_v3.exe.manifest",
+    "git_mode": "100644",
+    "git_object": "a316b326b4ea9ff6f39ccacc095001a2bd9856c6",
+    "kind": "blob",
+    "size_bytes": 1244,
+    "source_sha256": "dd8da91d516e21a2174df591cb1459f28f078933ce734cbcbad65720f32fb8ad",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/VCOMP140.DLL",
+    "git_mode": "100644",
+    "git_object": "4b0b139d74251e22b1780751ce2c970e67bb146d",
+    "kind": "blob",
+    "size_bytes": 153840,
+    "source_sha256": "9d73c896b37dc8b06634ee07c8d2a4503a65fa3cb361362be0b0d5294a812a70",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/VCRUNTIME140.dll",
+    "git_mode": "100644",
+    "git_object": "64e50168864c0b2b145dbe9fb46e53c108fddc84",
+    "kind": "blob",
+    "size_bytes": 85232,
+    "source_sha256": "6cadb4fef773c23b511acc8b715a084815c6e41dd8c694bc70090a97b3b03fb9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_asyncio.pyd",
+    "git_mode": "100644",
+    "git_object": "1281d6fc55d60bea33f4d7076a434a30e61e8b34",
+    "kind": "blob",
+    "size_bytes": 65536,
+    "source_sha256": "a58ec98b9d6b6f2cd503790c48490d8c9b20ec263dee0ab7690fbcfc7fd71ec0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_bz2.pyd",
+    "git_mode": "100644",
+    "git_object": "7bd97ea3b5f2731928311d6a4e5335ca916754c6",
+    "kind": "blob",
+    "size_bytes": 81920,
+    "source_sha256": "19b312b06ff9b3af7c8dd3fab94facb9cf1f0e5bf0326a771f34d1d1b95524c5",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_ctypes.pyd",
+    "git_mode": "100644",
+    "git_object": "ccc61fd3574bb8fbb0462a9f4580087ecdaead2b",
+    "kind": "blob",
+    "size_bytes": 126976,
+    "source_sha256": "059e6d79776d5081ec6342e62d63725b07f0388787c5d7b250481729f63341f8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_decimal.pyd",
+    "git_mode": "100644",
+    "git_object": "a0be1b4e002d22615362ed089b3dba4a77d33c8c",
+    "kind": "blob",
+    "size_bytes": 261632,
+    "source_sha256": "e403cfa12beb42086ae806c5db11866726917dcef3444c368a3d5df9ea5c40d1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_hashlib.pyd",
+    "git_mode": "100644",
+    "git_object": "87bdf4d0221eb232c771eccb5b72eab8f6d843d9",
+    "kind": "blob",
+    "size_bytes": 31744,
+    "source_sha256": "df070837f91b2562e543f6d4b8429982ca175a8c65c8aebdc4acde8c1418c4d1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_lzma.pyd",
+    "git_mode": "100644",
+    "git_object": "19effe71ead33d36c7641f6b776085ec83f96bea",
+    "kind": "blob",
+    "size_bytes": 249856,
+    "source_sha256": "23fc4bca94408ab3d4746f12c323b25fe3674fb05c3cc2e0621533586be4bbe9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_multiprocessing.pyd",
+    "git_mode": "100644",
+    "git_object": "8a6f71b1013ad7199f9d8101f5d66ad1ce4bd2fe",
+    "kind": "blob",
+    "size_bytes": 22016,
+    "source_sha256": "8ca8cb97fe5fb4dcd14a9a7d9fe42f771dbaa8f61d1e9f7dab94deb88142c2c6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_overlapped.pyd",
+    "git_mode": "100644",
+    "git_object": "4a28f29d47e28f4f74c0160328bb5347cefc334d",
+    "kind": "blob",
+    "size_bytes": 37376,
+    "source_sha256": "498bcb65173c090d9becfee8d47317a55fe5a95f3a48e5a67f27c93134e5d9d6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_queue.pyd",
+    "git_mode": "100644",
+    "git_object": "8ffba85eedb8ca0b5d5ab0431eb17fd2fa0506ca",
+    "kind": "blob",
+    "size_bytes": 20480,
+    "source_sha256": "34214cd02fc12468bf0cd439a7573f63e0d0e9bedec91aeba7b9b120a1384eb6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_socket.pyd",
+    "git_mode": "100644",
+    "git_object": "4e6e73e9ddeaec365d4ff38e648367b0c64358a7",
+    "kind": "blob",
+    "size_bytes": 68608,
+    "source_sha256": "ecc3e6305b277c3e6f6ae0d787038f381d2fe3f9d03fdd4af2791c1f947fe9a7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_sqlite3.pyd",
+    "git_mode": "100644",
+    "git_object": "3d2233f44183bc00f1fc256f741d81630941ff85",
+    "kind": "blob",
+    "size_bytes": 78848,
+    "source_sha256": "33f129c98dba9196c957c70a2870c0d1d26d8b72bbe33b8bb3bce9097f47aa75",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/_ssl.pyd",
+    "git_mode": "100644",
+    "git_object": "295eaada46ee0c39d43ef0b3bdb6357caa39a17f",
+    "kind": "blob",
+    "size_bytes": 115712,
+    "source_sha256": "92856d036bbe1411d242b72a53a97cd9d0fde0f53d421d0e0856218d8b91c5db",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/api-ms-win-core-console-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "7840baf9ecc811da5757cbb8ed42b44790dd5cdd",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "9f3608c15c5de2f577a2220ce124b530825717d778f1e3941e536a3ab691f733",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/api-ms-win-core-datetime-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "5dfdc3011f8806fdda6761f92588d48a5eacf80c",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "3b68d7ab0641de6b3e81d209b7c0d3896e4ffa76617bbadd01eb54036cdd1b07",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/api-ms-win-core-debug-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "5013561dc56f273da765c9defede90c94df905dd",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "55574f9e80d313048c245acefd21801d0d6c908a8a5049b4c46253efaf420f89",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/api-ms-win-core-errorhandling-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "c3ea2fc5a876cf3af5835542d1fab8b8056090c6",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "b3715112a7ca4c6cc0efee044bd82444d3267a379e33a3ec118d87e75604204d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/api-ms-win-core-file-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "4e31e0aec170470c8a0fc6c148c7e42eda3e7e0c",
+    "kind": "blob",
+    "size_bytes": 22280,
+    "source_sha256": "56de091efe467fe23cc989c1ee21f3249a1bdb2178b51511e3bd514df12c5ccb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/api-ms-win-core-file-l1-2-0.dll",
+    "git_mode": "100644",
+    "git_object": "a68e54d2383dc607e90140c2a8a5353b824809b7",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "322d963d2a2aefd784e99697c59d494853d69bed8efd4b445f59292930a6b165",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/api-ms-win-core-file-l2-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "a55333f37fa37ddc1ced0401a79527985a287e5f",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "1ea267a2e6284f17dd548c6f2285e19f7edb15d6e737a55391140ce5cb95225e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP21 SAS NWAU Calculator/Calculators/Scorer_v3/api-ms-win-core-handle-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "3d66e3de3bcd68fcbbbf572f7dd327113c10086a",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "8ee2de377a045c52bbb05087ae3c2f95576edfb0c2767f40b13454f2d9f779de",
+    "disposition": "external_source_archive"
+  }
+]

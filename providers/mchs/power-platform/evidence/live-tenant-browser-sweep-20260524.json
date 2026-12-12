@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "evidenceType": "power_platform_live_tenant_browser_sweep",
+  "asOf": "2026-05-24T11:45:00+10:00",
+  "status": "blocked_runtime_flow_and_connection_evidence_absent",
+  "environment": {
+    "displayName": "Historical environment (identifiers redacted)",
+    "environmentId": "226c0c27-1370-5659-820f-d5f7b54ca1ce",
+    "tenantId": "a627c869-322d-5e3d-b1cc-b8c588d30969",
+    "environmentUrl": "https://historical-tenant-17.invalid/",
+    "portalUrls": {
+      "powerAppsApps": "https://make.powerapps.com/environments/226c0c27-1370-5659-820f-d5f7b54ca1ce/apps",
+      "powerAppsConnections": "https://make.powerapps.com/environments/226c0c27-1370-5659-820f-d5f7b54ca1ce/connections",
+      "powerAppsCustomConnectors": "https://make.powerapps.com/environments/226c0c27-1370-5659-820f-d5f7b54ca1ce/customconnectors",
+      "powerAutomateFlows": "https://make.powerautomate.com/environments/226c0c27-1370-5659-820f-d5f7b54ca1ce/flows"
+    }
+  },
+  "captureMethod": {
+    "tool": "Playwright authenticated browser session",
+    "authentication": "manual Microsoft sign-in completed by operator in the Playwright browser",
+    "tokenHandling": "tokens were not exported or written to disk; portal response bodies were captured through Playwright response listeners and sanitized"
+  },
+  "observations": {
+    "apps": {
+      "endpointStatus": 200,
+      "query": "editable classic canvas apps in target environment",
+      "count": 10,
+      "observedAppIds": [
+        "95535152-e39d-54e7-8dde-4dd24ef7313e",
+        "94ce7ef2-2ac2-527f-a0e5-8b23332879f5",
+        "4e0d4496-9011-591d-bad8-348a1dbd2ca4",
+        "34737cf5-d126-5735-a842-083644f456dc",
+        "4a1adf88-4818-5074-a730-fbbb512f8d65",
+        "53228edc-c645-54c3-b839-ab8a4de52f91",
+        "dd2f5be2-b075-5735-a637-ff4e59dc1399",
+        "b6d90d63-cc10-5d58-aaf2-a068008e221f",
+        "91a94f69-97c3-5784-ad7e-a005c5b21db3",
+        "2c88404b-40c0-55dc-b122-465c0490acc8"
+      ],
+      "matchedPublishedMchsAppIds": [
+        "4a1adf88-4818-5074-a730-fbbb512f8d65",
+        "2c88404b-40c0-55dc-b122-465c0490acc8"
+      ],
+      "blockerImpact": "The documented original and optimized MCHS canvas app IDs are visible in the target environment, but this sweep did not execute connector-backed app screens or capture request/response smoke output."
+    },
+    "connections": {
+      "endpointStatus": 200,
+      "visibleConnectionCount": 27,
+      "powerAutomateVisibleConnectionCount": 28,
+      "matchedServiceBoundaryConnection": false,
+      "blockerImpact": "The target environment exposes connected generic connections, including Office, Dataverse, Teams, Planner, Users, and SharePoint connections, but no mchs_service_boundary or mchs-service-boundary connection was observed in the captured inventory."
+    },
+    "customConnectors": {
+      "endpointStatus": 200,
+      "visibleConnectorCatalogCount": 1548,
+      "matchedMchsServiceBoundaryConnector": false,
+      "blockerImpact": "The custom connector catalog loaded for the target environment, but the captured inventory did not expose an MCHS service-boundary custom connector match."
+    },
+    "flows": {
+      "powerAutomateRouteRenderedInventory": true,
+      "visibleText": "Searching for {0} found 0 flows",
+      "matchedMchsFlows": false,
+      "expectedFlowNames": [
+        "mchs-validate-input",
+        "mchs-calculate-request",
+        "mchs-evidence-export",
+        "mchs-deployment-smoke"
+      ],
+      "blockerImpact": "The target Power Automate My flows page rendered and reported zero flows, so no MCHS flow run metadata was available for flow smoke evidence."
+    }
+  },
+  "screenshots": [
+    "power-platform/evidence/screenshots/powerapps-target-apps-20260524.png",
+    "power-platform/evidence/screenshots/powerapps-target-connections-20260524.png",
+    "power-platform/evidence/screenshots/powerautomate-target-flows-20260524.png"
+  ],
+  "claimBoundary": {
+    "productionReadinessClaimed": false,
+    "runtimeSmokePassed": false,
+    "flowSmokePassed": false,
+    "serviceBoundaryConnectionResolved": false,
+    "dlpMonitoringResolved": false
+  },
+  "remainingActions": [
+    "Open the visible MCHS app and execute connector-backed screens against a real service-boundary connection, then capture request/response smoke evidence.",
+    "Create or bind the mchs-service-boundary custom connector connection and record the real connection ID.",
+    "Ensure the expected MCHS Power Automate flows are imported or shared into the target environment, then capture flowId, runId, runStatus, and runUrl for each smoke run.",
+    "Capture tenant DLP and monitoring policy evidence from the appropriate admin portal."
+  ]
+}

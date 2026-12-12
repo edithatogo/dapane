@@ -1,0 +1,13 @@
+click
+hypothesis
+lightgbm
+mutmut
+numpy
+pandas
+pyarrow
+pydantic
+pyreadstat
+pytest
+pyxlsb
+scalene
+ty

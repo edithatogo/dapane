@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "receiving_commit": "11457701a8d422659deadae8881d74ff819b147b",
+  "workflow_run": 48948895095,
+  "workflow_url": "https://github.com/edithatogo/dapane/actions/runs/48948895095",
+  "status": "success",
+  "jobs": [
+    {
+      "name": "MCHS installed Python compatibility",
+      "id": 150551152334,
+      "status": "success",
+      "tests_passed": 10,
+      "tests_skipped": 0
+    },
+    {
+      "name": "MCHS Rust contract tests",
+      "id": 150551152639,
+      "status": "success",
+      "tests_passed": 64,
+      "tests_skipped": 0
+    },
+    {
+      "name": "MCHS Go module compatibility",
+      "id": 150551152597,
+      "status": "success"
+    }
+  ],
+  "downloaded_artifacts": [
+    {
+      "id": 16604809517,
+      "sha256": "2d5c6b026af3b0c5dfb932a599bd1fda123ed8f36012f57955aaf8687ff080d1",
+      "download_sha256_verified": true
+    },
+    {
+      "id": 16605468627,
+      "sha256": "10f48bd93e1a205c91632e678dfbc68d09bcee6d93120a5c69f124267b535b6b",
+      "download_sha256_verified": true
+    }
+  ],
+  "scope": "bounded installed provider compatibility and Rust/Go contracts only",
+  "retirement_qualified": false
+}

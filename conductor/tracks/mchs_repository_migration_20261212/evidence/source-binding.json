@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "scope": "precommit local migration qualification; hosted commit checks are separate",
+  "donor_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "receiving_provider_tree": "a4cac99472afc5bffdb1412d1a78f524c28e14d8",
+  "receiving_provider_files": 1739,
+  "evidence_files": {
+    "full-regression.log": "d3cb9cb629dae39d2bd76d14cfe86b85959679b501e97b0c27f175e6affc709a",
+    "installed-python.json": "51f0058f33694c7dd2040770708a03efb5fa9cc7dfbcc8be172a552c6daab476",
+    "verification-guards.log": "6598c5cd4f89cfa01ebc5e75bfd3673bd4fc52b4198c044f9def12b780485ccd",
+    "provider-verification.json": "53a65705184cdc5950ae115a9f63abfe6dbf20595dd39d8e19d73afa2646a4b8",
+    "rust-contracts.log": "da7e43da13aafa21a736523d0ef11d2e0f1b2a53d94857ceec049fe4c56cdb60",
+    "full-regression-comparison.json": "b779d29af0ecfc97bba2e1befb32435fb7bca55fcecf094f9d59ffe3e3fd4017"
+  },
+  "source_manifest": "../source-manifest.json",
+  "source_manifest_sha256": "387fab1b32b0c3252365887c2c670997ee982571d62d867bec2061d8081b5657",
+  "full_suite_passed": false,
+  "repository_retirement_qualified": false
+}

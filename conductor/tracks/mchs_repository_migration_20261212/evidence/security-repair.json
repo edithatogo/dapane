@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "head_inspected": "2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c",
+  "check_url": "https://github.com/edithatogo/dapane/pull/141/checks?check_run_id=150546265446",
+  "annotations_url": "https://api.github.com/repos/edithatogo/dapane/check-runs/150546265446/annotations?per_page=100",
+  "annotation_count": 8,
+  "inheritance": "Five of the six annotated files are byte-identical to the donor. utils.py changed only its configured source-root location; the flagged year-to-path logic is inherited.",
+  "annotations": [
+    {
+      "path": "providers/mchs/nwau_py/provenance.py",
+      "blob_href": "https://github.com/edithatogo/dapane/blob/2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c/providers/mchs/nwau_py/provenance.py",
+      "start_line": 411,
+      "start_column": 8,
+      "end_line": 411,
+      "end_column": 28,
+      "annotation_level": "failure",
+      "title": "Incomplete URL substring sanitization",
+      "message": "The string [box.com](1) may be at an arbitrary position in the sanitized URL.",
+      "raw_details": null,
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "reported_security_severity": 7.8,
+      "assessment": "reproduced source-host/review misclassification; no demonstrated network authorization bypass"
+    },
+    {
+      "path": "providers/mchs/nwau_py/provenance.py",
+      "blob_href": "https://github.com/edithatogo/dapane/blob/2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c/providers/mchs/nwau_py/provenance.py",
+      "start_line": 411,
+      "start_column": 32,
+      "end_line": 411,
+      "end_column": 51,
+      "annotation_level": "failure",
+      "title": "Incomplete URL substring sanitization",
+      "message": "The string [box.com](1) may be at an arbitrary position in the sanitized URL.",
+      "raw_details": null,
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "reported_security_severity": 7.8,
+      "assessment": "reproduced source-host/review misclassification; no demonstrated network authorization bypass"
+    },
+    {
+      "path": "providers/mchs/nwau_py/source_scanner.py",
+      "blob_href": "https://github.com/edithatogo/dapane/blob/2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c/providers/mchs/nwau_py/source_scanner.py",
+      "start_line": 352,
+      "start_column": 23,
+      "end_line": 352,
+      "end_column": 47,
+      "annotation_level": "failure",
+      "title": "Incomplete URL substring sanitization",
+      "message": "The string [box.com](1) may be at an arbitrary position in the sanitized URL.",
+      "raw_details": null,
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "reported_security_severity": 7.8,
+      "assessment": "reproduced source-host/review misclassification; no demonstrated network authorization bypass"
+    },
+    {
+      "path": "providers/mchs/nwau_py/source_scanner.py",
+      "blob_href": "https://github.com/edithatogo/dapane/blob/2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c/providers/mchs/nwau_py/source_scanner.py",
+      "start_line": 352,
+      "start_column": 51,
+      "end_line": 352,
+      "end_column": 69,
+      "annotation_level": "failure",
+      "title": "Incomplete URL substring sanitization",
+      "message": "The string [.box.com](1) may be at an arbitrary position in the sanitized URL.",
+      "raw_details": null,
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "reported_security_severity": 7.8,
+      "assessment": "reproduced source-host/review misclassification; no demonstrated network authorization bypass"
+    },
+    {
+      "path": "providers/mchs/nwau_py/utils.py",
+      "blob_href": "https://github.com/edithatogo/dapane/blob/2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c/providers/mchs/nwau_py/utils.py",
+      "start_line": 58,
+      "start_column": 12,
+      "end_line": 58,
+      "end_column": 21,
+      "annotation_level": "failure",
+      "title": "Uncontrolled data used in path expression",
+      "message": "This path depends on a [user-provided value](1).",
+      "raw_details": null,
+      "rule_id": "py/path-injection",
+      "reported_security_severity": 7.5,
+      "assessment": "inherited two-character suffix does not demonstrate lexical traversal, but malformed year alias and source-pack symlink escape were reproduced"
+    },
+    {
+      "path": "providers/mchs/scripts/preflight_power_platform_service_boundary_endpoint_operator_package.py",
+      "blob_href": "https://github.com/edithatogo/dapane/blob/2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c/providers/mchs/scripts/preflight_power_platform_service_boundary_endpoint_operator_package.py",
+      "start_line": 305,
+      "start_column": 11,
+      "end_line": 305,
+      "end_column": 56,
+      "annotation_level": "failure",
+      "title": "Clear-text logging of sensitive information",
+      "message": "This expression logs [sensitive data (password)](1) as clear text.\nThis expression logs [sensitive data (secret)](2) as clear text.",
+      "raw_details": null,
+      "rule_id": "py/clear-text-logging-sensitive-data",
+      "reported_security_severity": 7.5,
+      "assessment": "synthetic credential-bearing HTTPS URL accepted; password and arbitrary authorization probe fields retained in emitted summary"
+    },
+    {
+      "path": "providers/mchs/tests/test_archive_ihacpa_sources.py",
+      "blob_href": "https://github.com/edithatogo/dapane/blob/2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c/providers/mchs/tests/test_archive_ihacpa_sources.py",
+      "start_line": 89,
+      "start_column": 39,
+      "end_line": 89,
+      "end_column": 55,
+      "annotation_level": "failure",
+      "title": "Incomplete URL substring sanitization",
+      "message": "The string [box.com](1) may be at an arbitrary position in the sanitized URL.",
+      "raw_details": null,
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "reported_security_severity": 7.8,
+      "assessment": "test-only finding; no runtime security sink"
+    },
+    {
+      "path": "providers/mchs/tests/test_ihacpa_source_scanner.py",
+      "blob_href": "https://github.com/edithatogo/dapane/blob/2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c/providers/mchs/tests/test_ihacpa_source_scanner.py",
+      "start_line": 202,
+      "start_column": 16,
+      "end_line": 202,
+      "end_column": 45,
+      "annotation_level": "failure",
+      "title": "Incomplete URL substring sanitization",
+      "message": "The string [box.com](1) may be at an arbitrary position in the sanitized URL.",
+      "raw_details": null,
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "reported_security_severity": 7.8,
+      "assessment": "test-only finding; no runtime security sink"
+    }
+  ],
+  "reproductions": {
+    "host_misattribution": [
+      "https://example.org/box.com/file",
+      "https://box.com.example.org/file",
+      "https://notbox.com/file",
+      "https://box.com@example.org/file",
+      "https://example.org/ihacpa.gov.au/file"
+    ],
+    "year_alias": "junk25 selected the same directory as 2025",
+    "symlink_escape": "a synthetic NEP25_SAS_NWAU_calculator symlink outside the source pack was returned by the donor helper",
+    "logging": "invented password in URL userinfo and invented authorization field in probe checks both survive evaluate_package for stdout, exit0",
+    "network_requests_made_by_reproduction": false
+  },
+  "repairs": [
+    "Use parsed hostname and exact-domain or dot-delimited subdomain matching for Box and IHACPA.",
+    "Use exact fixture host or production classifier in test helpers instead of unsafe substring predicates.",
+    "Require a four-ASCII-digit year, derive the suffix numerically, and enforce resolved source/archive/edition containment while retaining valid relative return paths.",
+    "Reject credential-bearing endpoint URLs; emit only generated operator diagnostics and at most two allowlisted probe records. Never echo supplied URL, operator fields, probe errors/authorization/custom fields, parser errors or file paths. Retain strict booleans, allowlisted statuses, HTTP status codes 100-599 and known JSON content type."
+  ],
+  "local_validation": {
+    "python": "3.15.2",
+    "command": "python -m pytest tests/test_archive_ihacpa_sources.py tests/test_ihacpa_source_scanner.py tests/test_utils.py tests/test_migration_source_paths.py tests/test_power_platform_service_boundary_endpoint.py -q",
+    "working_directory": "providers/mchs",
+    "passed": 79,
+    "failed": 0,
+    "skipped": 0,
+    "ruff": "passed for all eight changed files",
+    "format": "passed for all eight changed files",
+    "whitespace": "passed",
+    "installed_wheel_verification": "Requires parent rebuild after source ledger refresh; prior wheel receipt does not qualify modified package bytes."
+  },
+  "gate_or_alert_suppression": false,
+  "numerical_formula_changes": false,
+  "hosted_resolution": "Pending amended receiving source and hosted CodeQL run; local tests are not a replacement for the gate.",
+  "query_references": [
+    "https://codeql.github.com/codeql-query-help/python/py-incomplete-url-substring-sanitization/",
+    "https://codeql.github.com/codeql-query-help/python/py-path-injection/",
+    "https://codeql.github.com/codeql-query-help/python/py-clear-text-logging-sensitive-data/"
+  ],
+  "modified_files": [
+    {
+      "path": "providers/mchs/nwau_py/provenance.py",
+      "sha256": "372f4cb481eda4bf51cd6808262a37c84034a80d7378877afa80cba591d4560a"
+    },
+    {
+      "path": "providers/mchs/nwau_py/source_scanner.py",
+      "sha256": "d2a7bef7dcf0261ce454643889e24c7fe0a829bb01fa9d3b2ebdcc3ae5525c66"
+    },
+    {
+      "path": "providers/mchs/nwau_py/utils.py",
+      "sha256": "947e378f53726c162e4dbd593d7402c0c07567f7d7e4eb9283195579e0236224"
+    },
+    {
+      "path": "providers/mchs/scripts/preflight_power_platform_service_boundary_endpoint_operator_package.py",
+      "sha256": "0b5458725c2388d144bc876eb7afc6cd1165612bf4c28c6210ed547f732e413c"
+    },
+    {
+      "path": "providers/mchs/tests/test_archive_ihacpa_sources.py",
+      "sha256": "baad5a85614feaefef4a74d13f29472a5256cd7aa1179ad8713717c658b3b93a"
+    },
+    {
+      "path": "providers/mchs/tests/test_ihacpa_source_scanner.py",
+      "sha256": "e466a9c208bfe7ee366aab6df96cef9497d6cd05626b1be0df8d93aa637236ed"
+    },
+    {
+      "path": "providers/mchs/tests/test_utils.py",
+      "sha256": "b71bf376df9bad2bd620c099895318f8e99db9aeaf9b793172cfa860149d9c1c"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_service_boundary_endpoint.py",
+      "sha256": "7c59ea5c6131effd2122e8cadce48af3eff9e5c8b932830050dfb71b16e3129f"
+    }
+  ],
+  "source_changes_complete": true,
+  "commit_or_push_performed": false
+}

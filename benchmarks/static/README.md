@@ -3,16 +3,29 @@
 This is the bounded F1/F2.1–2 implementation for
 [the existing benchmark track](../../conductor/tracks/frontier_benchmarks_20261108/index.md).
 
-**Current registration:** [protocol v1.3](PROTOCOL.md) receives the reviewed Serde
-security dependency update at runtime `b960432dac16427c8c96ecdd9c5b5f80171f47a6`.
-It preserves the numerical methods and all fixed expectations. Fresh
-local execution at `66792b686c2e9970d80779d0356da70c3ffacde5` passed all sixteen
+**Current registration:** [protocol v1.4](PROTOCOL.md) receives the MCHS migration
+attribution notices at merged runtime
+`64088dcbfaf91a16a48becf811181be9010bdfbc`. Only the three crate `NOTICE` files
+differ from the v1.3 runtime pin. The lockfile, manifests, toolchain, Rust source,
+numerical methods and all fixed expectations remain unchanged. Fresh local
+qualification at `1eb36b70515ec46a2841cf764bd0c67c58d4cf80` passed all sixteen
+checks, 32 tests without skips, 24 mutation cases and 24 paired comparisons.
+The [v1.4 receipt](evidence/protocol-v1.4-1eb36b7-qualification.json) binds that
+source and runtime to the [complete raw bundle](evidence/protocol-v1.4-1eb36b7-results.tar.gz).
+Independent verification checked 144 pairs and 70 distinct request/report
+combinations. A receiving head still requires fresh hosted checks.
+[History](HISTORY.md#mchs-migration-runtime-reception--v14) records the reviewed
+boundary and preserves the previous registration byte-for-byte.
+
+**Previous v1.3 execution:** source
+`66792b686c2e9970d80779d0356da70c3ffacde5` passed all sixteen
 qualification checks, 32 tests, 24 mutation cases and 24 paired comparisons.
 The [receipt](evidence/protocol-v1.3-66792b6-qualification.json) identifies the
 [complete raw protocol bundle](evidence/protocol-v1.3-66792b6-results.tar.gz),
 including 144 verified pairs and 70 distinct request/report checks. A receiving
-head still requires its own hosted checks. [History](HISTORY.md#serde-security-runtime-reception--v13)
-records the reason and preserves the earlier protocol and receipts.
+head still requires its own hosted checks. The
+[v1.3 history](HISTORY.md#serde-security-runtime-reception--v13) records the Serde
+security reception and preserves the earlier protocol and receipts.
 
 **Historical formatting source:** `7137bb5e87b7e79e8c780e9c0576434606072065` passed
 local and hosted 23-test acceptance, the offline native build, fixed protocol and

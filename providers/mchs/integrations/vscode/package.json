@@ -1,0 +1,56 @@
+{
+  "name": "mchs-tools",
+  "displayName": "MCHS Tools",
+  "description": "VS Code helper extension scaffold for MCHS contract, MCP, and CLI workflows.",
+  "version": "0.1.1",
+  "publisher": "edithatogo",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edithatogo/dapane.git"
+  },
+  "engines": {
+    "vscode": "^1.92.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:mchs.showRegistryStatus"
+  ],
+  "main": "./extension.js",
+  "files": [
+    "extension.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "mchs.showRegistryStatus",
+        "title": "MCHS: Show Registry Status"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package --no-dependencies",
+    "publish:openvsx": "ovsx publish",
+    "publish:vsmarketplace": "vsce publish"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.2.2",
+    "ovsx": "^0.10.4"
+  },
+  "homepage": "https://github.com/edithatogo/dapane/blob/main/docs/mchs/index.md",
+  "bugs": {
+    "url": "https://github.com/edithatogo/dapane/issues"
+  },
+  "keywords": [
+    "mchs",
+    "nwau",
+    "health-economics",
+    "mcp",
+    "registry"
+  ],
+  "qna": "marketplace"
+}

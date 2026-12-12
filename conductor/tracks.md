@@ -29,6 +29,7 @@ A completed planning task does not change a runtime capability from planned to q
 | [x] | [Serde and canonicalization equivalence qualification](./tracks/serde_canonicalization_qualification_20261118/index.md) | completed | RQ-01, RQ-02, RQ-03 |
 | [-] | [Genomics legacy quality-control costing](./tracks/genomics_legacy_qc_20261124/index.md) | archived | RQ-02, RQ-03, RQ-04 |
 | [x] | [Full genomics workbook and feature incorporation](./tracks/genomics_full_incorporation_20261124/index.md) | completed | RQ-02, RQ-03, RQ-04, RQ-07, RQ-11, RQ-12 |
+| [~] | [MCHS repository migration into Dapane](./tracks/mchs_repository_migration_20261212/index.md) | in_progress | RQ-04, RQ-05, RQ-12 |
 
 ## Genomics incorporation
 
@@ -38,7 +39,7 @@ links the workbook and feature receipts and the two roadmap outcomes.
 
 ## Track disposition
 
-Ten tracks are archived and seven are completed. The [ownership map](parallel-ownership.md) records the integrator and lane assignments.
+Ten tracks are archived, seven are completed and the MCHS repository migration is in progress. The [ownership map](parallel-ownership.md) records the integrator and lane assignments.
 
 The [installed core and two-provider qualification](../docs/python-provider-verification.md), [fiscal handoff](tracks/tobac_regulatory_fiscal_valuation_20261110/plan.md), [decision-provider runs](tracks/decision_integrations_20261108/plan.md) and [canonicalization qualification](tracks/serde_canonicalization_qualification_20261118/plan.md) record the delivered numerical and integration scopes. The latest fiscal comparisons cover New Zealand and Australian synthetic policy cases. The decision runs include an installed adoption model.
 

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "inspected_head": "11457701a8d422659deadae8881d74ff819b147b",
+  "alert_url": "https://github.com/edithatogo/dapane/security/code-scanning/6",
+  "check_id": 150551284052,
+  "observed_remaining_alerts": 1,
+  "trace_observed_via": "authenticated GitHub alert Show paths",
+  "source_expression": "boundary.get(\"apiKeySecretConfigured\") is True",
+  "source_local_name": "api_key_secret_configured",
+  "source_line": 250,
+  "sink_line": 377,
+  "classification": "false positive on a generated boolean after the prior real logging repair",
+  "assessment": "Both displayed password/secret classifications begin at the comparison result assigned to a credential-like local name. The emitted field can contain only a JSON boolean, never the supplied value. No alert dismissal or scanner suppression is used.",
+  "refinement": "Name the generated readiness boolean authentication_configured; preserve the input/output field name and literal-true requirement.",
+  "targeted_tests": {
+    "passed": 30,
+    "failed": 0,
+    "skipped": 0,
+    "command": "python -m pytest tests/test_power_platform_service_boundary_endpoint.py -q"
+  },
+  "additional_cases": [
+    "false",
+    "null",
+    "integer one",
+    "string true",
+    "synthetic token string",
+    "object containing a synthetic token"
+  ],
+  "hosted_result_after_refinement": "pending"
+}

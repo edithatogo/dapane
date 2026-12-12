@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "evidenceType": "power_platform_custom_connector_registration",
+  "asOf": "2026-05-20",
+  "tenantName": "NSW Health Department",
+  "environmentName": "Historical environment (identifiers redacted)",
+  "environmentId": "226c0c27-1370-5659-820f-d5f7b54ca1ce",
+  "solutionUniqueName": "mchs_alm_orchestration",
+  "connectorId": "90afe69e-aa62-5e82-b73c-410ea2acb5ce",
+  "connectorName": "new_mchs-20service-20boundary",
+  "displayName": "MCHS Service Boundary",
+  "connectorType": "CustomConnector",
+  "sourceDefinition": "power-platform/connectors/mchs-service-boundary/apiDefinition.swagger2.json",
+  "firstAttempt": {
+    "sourceDefinition": "power-platform/connectors/mchs-service-boundary/apiDefinition.swagger.json",
+    "status": "failed_expected_platform_limitation",
+    "errorCode": "OpenApi3NotSupportedForCustomConnectors",
+    "correlationId": "853cad81-d4f6-5890-9151-a5fa59aeaff6"
+  },
+  "generatedCanvasAppArtifact": {
+    "path": "dist/power-platform/apps/mchs-orchestration.msapp",
+    "sha256": "baeec10504d1e4c5706c242575693e7eaba0f2bb364d4026b51efb36eb4519c9"
+  },
+  "claimBoundary": {
+    "connectorRegistered": true,
+    "connectionConfigured": false,
+    "canvasAppPublished": false,
+    "flowPublished": false,
+    "productionReadinessClaimed": false
+  }
+}

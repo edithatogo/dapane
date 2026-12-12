@@ -1,0 +1,170 @@
+name: MCHS provider migration
+
+on:
+  pull_request:
+    paths:
+      - 'providers/mchs/**'
+      - 'scripts/verify_mchs_provider.py'
+      - 'scripts/verify_mchs_migration.py'
+      - 'scripts/mchs_*continuity.py'
+      - 'scripts/mchs_history_recovery.py'
+      - 'tests/tooling/test_mchs_continuity.py'
+      - '.github/workflows/mchs-historical-release-continuity.yml'
+      - 'tests/tooling/test_mchs_migration.py'
+      - 'tests/tooling/test_mchs_provider_verification.py'
+      - 'conductor/tracks/mchs_repository_migration_20261212/**'
+      - '.github/workflows/mchs-provider.yml'
+      - '.github/actions/project-python/**'
+      - '.python-version'
+  push:
+    branches: [main]
+    paths:
+      - 'providers/mchs/**'
+      - 'scripts/verify_mchs_provider.py'
+      - 'scripts/verify_mchs_migration.py'
+      - 'scripts/mchs_*continuity.py'
+      - 'scripts/mchs_history_recovery.py'
+      - 'tests/tooling/test_mchs_continuity.py'
+      - '.github/workflows/mchs-historical-release-continuity.yml'
+      - 'tests/tooling/test_mchs_migration.py'
+      - 'tests/tooling/test_mchs_provider_verification.py'
+      - 'conductor/tracks/mchs_repository_migration_20261212/**'
+      - '.github/workflows/mchs-provider.yml'
+      - '.github/actions/project-python/**'
+      - '.python-version'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mchs-provider-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  installed-python:
+    name: MCHS installed Python compatibility
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: providers/mchs
+    env:
+      SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+    steps:
+      - name: Harden the runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.SOURCE_SHA }}
+          persist-credentials: false
+          submodules: false
+      - uses: ./.github/actions/project-python
+      - name: Verify migration inventory
+        run: python "$GITHUB_WORKSPACE/scripts/verify_mchs_migration.py"
+      - name: Verify fail-closed evidence checks
+        run: python -m unittest discover -s "$GITHUB_WORKSPACE/tests/tooling" -p 'test_mchs*.py' -v
+      - name: Build standalone provider wheel and install locked dependencies
+        run: |
+          set -euo pipefail
+          python -m pip install build==1.6.1 setuptools==84.2.1 wheel==0.48.0
+          python -m build --no-isolation --wheel --outdir "$RUNNER_TEMP/mchs-wheels" .
+          cp requirements-runtime-cp315-linux.txt "$RUNNER_TEMP/mchs-runtime-requirements.txt"
+          python -m venv "$RUNNER_TEMP/mchs-consumer"
+          consumer="$RUNNER_TEMP/mchs-consumer/bin/python"
+          "$consumer" -m pip install --only-binary=:all: --require-hashes \
+            -r "$RUNNER_TEMP/mchs-runtime-requirements.txt"
+          wheels=("$RUNNER_TEMP/mchs-wheels/"*.whl)
+          test "${#wheels[@]}" -eq 1
+          "$consumer" -m pip install --no-deps --no-index "${wheels[0]}"
+          "$consumer" -m pip check
+      - name: Verify installed behavior outside the checkout
+        run: |
+          set -euo pipefail
+          wheels=("$RUNNER_TEMP/mchs-wheels/"*.whl)
+          "$RUNNER_TEMP/mchs-consumer/bin/python" -I \
+            "$GITHUB_WORKSPACE/scripts/verify_mchs_provider.py" \
+            --wheel "${wheels[0]}" --source-root "$GITHUB_WORKSPACE" \
+            --runtime-lock "$RUNNER_TEMP/mchs-runtime-requirements.txt" \
+            --source-commit "$SOURCE_SHA" --output "$RUNNER_TEMP/mchs-evidence/installed-python.json"
+      - name: Retain provider qualification evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: mchs-provider-python-${{ env.SOURCE_SHA }}
+          path: |
+            ${{ runner.temp }}/mchs-evidence/installed-python.json
+            ${{ runner.temp }}/mchs-wheels/*.whl
+            ${{ runner.temp }}/mchs-runtime-requirements.txt
+          if-no-files-found: error
+
+  rust-contracts:
+    name: MCHS Rust contract tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: providers/mchs
+    env:
+      CARGO_INCREMENTAL: '0'
+    steps:
+      - name: Harden the runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+          submodules: false
+      - name: Install the pinned Rust toolchain
+        run: rustup toolchain install 1.99.1 --profile minimal
+      - name: Run bounded CPU contract qualification
+        env:
+          CARGO_TARGET_DIR: ${{ runner.temp }}/mchs-rust-target
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/mchs-evidence"
+          cargo +1.99.1 test --locked --no-default-features --manifest-path rust/Cargo.toml \
+            -p nwau-core --lib --test acute_2025_contract --test ed_mh_contracts \
+            --test outpatient_subacute_contracts --test phase2_promotion_gate \
+            2>&1 | tee "$RUNNER_TEMP/mchs-evidence/rust-contracts.log"
+      - name: Retain Rust contract results
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: mchs-provider-rust-${{ github.event.pull_request.head.sha || github.sha }}
+          path: ${{ runner.temp }}/mchs-evidence/rust-contracts.log
+          if-no-files-found: error
+
+  go-compatibility:
+    name: MCHS Go module compatibility
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+        working-directory: providers/mchs/bindings/go
+    steps:
+      - name: Harden the runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+          submodules: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        with:
+          go-version: '1.27.5'
+          cache: false
+      - name: Verify the migrated module and examples
+        env:
+          GOPROXY: 'off'
+          GOSUMDB: 'off'
+        run: go test ./...

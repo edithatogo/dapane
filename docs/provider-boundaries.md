@@ -138,6 +138,13 @@ Dapane's core dependencies.
 
 ## MCHS: activity and funding are separate from resource use
 
+**Maintenance update, 12 December 2026:** the provider source is received under
+[`providers/mchs`](../providers/mchs/README.md), with the original component
+notices and calculator boundaries. [ADR-015](../conductor/decisions.md#adr-015--maintain-the-mchs-provider-inside-dapane)
+and the [migration receipt](../conductor/tracks/mchs_repository_migration_20261212/verification.md)
+supersede the separate-repository ownership assumption. The snapshot below
+remains historical provenance; it is not an active runtime download dependency.
+
 Snapshot: [`f6e2e4646e60dd369924a46559e1fbd0f44d6ed6`](https://github.com/edithatogo/mchs/tree/f6e2e4646e60dd369924a46559e1fbd0f44d6ed6),
 default branch `master`.
 

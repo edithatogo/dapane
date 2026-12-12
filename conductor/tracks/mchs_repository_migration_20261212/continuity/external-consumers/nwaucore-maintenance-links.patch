@@ -1,0 +1,20 @@
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -5,13 +5,13 @@
+ `NwauCore` is the earlier package name. The registered package is
+ [`NationalWeightedActivityUnitWrapper.jl`](https://github.com/edithatogo/NationalWeightedActivityUnitWrapper.jl),
+ and ongoing wrapper development is being consolidated in
+-[`mchs/julia-binding`](https://github.com/edithatogo/mchs/tree/master/julia-binding).
++[`dapane/providers/mchs/julia-binding`](https://github.com/edithatogo/dapane/tree/main/providers/mchs/julia-binding).
+-The [owning Conductor track](https://github.com/edithatogo/mchs/tree/master/conductor/tracks/julia_monorepo_consolidation_20261101)
++The [owning Conductor track](https://github.com/edithatogo/dapane/tree/main/providers/mchs/conductor/tracks/julia_monorepo_consolidation_20261101)
+ records the compatibility and registry handoff gates.
+ 
+ This repository remains available for existing direct-Git consumers. Its UUID,
+ module name, source and historical tags are unchanged. New shared-wrapper work
+-should be proposed in MCHS; a necessary fix for an existing `NwauCore` consumer
++should be proposed in Dapane's MCHS provider; a necessary fix for an existing `NwauCore` consumer
+ must still preserve that consumer's contract.
+ 
+ The registered package and the monorepo candidate are **not interchangeable**:

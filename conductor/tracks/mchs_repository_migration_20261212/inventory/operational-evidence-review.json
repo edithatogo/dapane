@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-12",
+  "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "scope": "Concrete identifiers from authenticated Power Platform evidence and adjacent text; source-only binary inspection. This is not a full secret/security audit.",
+  "source_values_included": false,
+  "matching_text_paths": [
+    {
+      "path": "power-platform/apps/mchs-orchestration-app/visual-performance-contract.json",
+      "source_sha256": "24bd919a430687f4fbb246051d5b30b7a05858bd884fd8a8899611076c5a631f",
+      "replacement_occurrences": 6,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/dataverse/mcp-server-readiness.json",
+      "source_sha256": "49a67efb6fa1867883a85d81d4618641085a588a422cb31adf84ab23529f739c",
+      "replacement_occurrences": 2,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/deployment/nsw/readiness.md",
+      "source_sha256": "3c2257d515f4d4987410a3491d8254571e16c075fceea70c9f1700bcbd3ea0a0",
+      "replacement_occurrences": 13,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/README.md",
+      "source_sha256": "0c3fb224e381c9aceedafe21f5b9d0a579a63dddf56c7016cf427d7651a974b9",
+      "replacement_occurrences": 20,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/canvas-app-publication-20260520.json",
+      "source_sha256": "fa16e263ebf203b8b999fe7221e78e479b116685f5e0ec534b8bfd7da5d430fe",
+      "replacement_occurrences": 14,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/connection-reference-evidence-template.json",
+      "source_sha256": "1e5587a4bc5745502ff4a056b8e11137588c39d63efb08f87da7ab87bb865471",
+      "replacement_occurrences": 3,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/custom-connector-registration-20260520.json",
+      "source_sha256": "40a81aab4c9eb95150b09d6d6a54f029a0c9720722359f223bd12e8865da9833",
+      "replacement_occurrences": 4,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/deployment-status.json",
+      "source_sha256": "ba7589cb6ce61ea30fc45e17f3dd9dc757269c111954c89233166a52f0dba4c9",
+      "replacement_occurrences": 17,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/dlp-monitoring-policy-evidence-20260521.json",
+      "source_sha256": "7e2b351998e62cb7d41560a1c590b505a2be2d7ec88d937d568689f8de9e7dfc",
+      "replacement_occurrences": 1,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/flow-smoke-evidence-template.json",
+      "source_sha256": "0683fd23444c1a11d3479f1dcfb9c3960fd3db40b7559288f4d24649c0ea514b",
+      "replacement_occurrences": 8,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/live-service-boundary-smoke-20260521.json",
+      "source_sha256": "af5f1dd567cb1fddde4326d93ecc5da5dd7292499cca84f20d75182d2a1ede82",
+      "replacement_occurrences": 4,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/live-tenant-browser-sweep-20260524.json",
+      "source_sha256": "8f9bc3c9e0be7f976f0557fe28f58fcd9c645142045011cdf6fb213625d7f458",
+      "replacement_occurrences": 20,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/mchs-orchestration-operations-optimized-publish-blocker-20260521.json",
+      "source_sha256": "ce00696bb0bf254815f4aee5fcaf4d94f9d16ca10521034b737b0eb7ba5942eb",
+      "replacement_occurrences": 4,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/monitoring-dlp-evidence-template.json",
+      "source_sha256": "368e859dce0f964fc41dbb04b46909d9ec4d8b29abaf5c3f8a66acb82baa36dd",
+      "replacement_occurrences": 4,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/nsw-managed-import-20260520.json",
+      "source_sha256": "05ac87eb84258fc5423ba9ff1a6b1a5e15551ebeb9da012231ae7973c66eaac6",
+      "replacement_occurrences": 7,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/nsw-operational-readiness-bundle-template.json",
+      "source_sha256": "5aae49153dfda74394f4fbe84b150a939059678a94414f429c5f5fb98c999c92",
+      "replacement_occurrences": 5,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/pac-observation-capture-20260521.json",
+      "source_sha256": "498f511cf5297389b398ee2529495bcc11c9607c6224ca2cbeb276b424679bd4",
+      "replacement_occurrences": 3,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/pac-operator-package-20260521.json",
+      "source_sha256": "fcfbc36df38c2a74f6931706501ea958991425038a1ae26779507f530ecaade1",
+      "replacement_occurrences": 3,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/platform-test-status.json",
+      "source_sha256": "12b0a1d2b962fbd6674bae523887e2cae70e9ef68d8e3a06be04b6231ed46ba6",
+      "replacement_occurrences": 9,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/power-automate-flow-smoke-20260521.json",
+      "source_sha256": "e0bf5da2b4720c558988eb1f2ea8d973b61eef855933e43f8f11e9cd4fd16d8d",
+      "replacement_occurrences": 4,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/powerapp-runtime-launch-20260525.json",
+      "source_sha256": "a3e87a6837b4e71a08ab2d6d19abc41f264a658675f8587a939e4da64aaa75be",
+      "replacement_occurrences": 8,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/runtime-smoke-evidence-template.json",
+      "source_sha256": "e2fc58bfd13f0f28ee27786ba074103ee3110ee337689671334a85b159b72b6f",
+      "replacement_occurrences": 12,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/service-boundary-endpoint-template.json",
+      "source_sha256": "5e6280601c6b271b3d1794f9c5cf248957a11df8bb74bfb0b9ff036bf8628326",
+      "replacement_occurrences": 3,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/tenant-cli-and-secret-audit-20260612.json",
+      "source_sha256": "4e506fe5d98fda65a76082351c0300fed4f1476a4aca56050febd16a1716c91c",
+      "replacement_occurrences": 11,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/tenant-cli-observation-20260525.json",
+      "source_sha256": "dac697f87931405b0e37aedf69e4b994b656b7fd945bf048c67dd9f2f85cff29",
+      "replacement_occurrences": 9,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/evidence/tenant-cli-observation-20260526.json",
+      "source_sha256": "89db71daf11bed27fcd8fa0b9c65572f33a2ce5794d16b0f4715369535496467",
+      "replacement_occurrences": 7,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/pipelines/native-pipelines-manifest.json",
+      "source_sha256": "3026749ebd1f587eb2ec76a02bf1943088b0c9c39779bc791ebe2ac3b407609f",
+      "replacement_occurrences": 2,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/repository/subrepo-manifest.json",
+      "source_sha256": "8344ceec2edbdfefa8d3df31d296c390ccbe5a5722dd5235424262922cbeb93e",
+      "replacement_occurrences": 4,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/solution/runtime-evidence-20260525.md",
+      "source_sha256": "4e412ce1276f38ac80804ab4e405a90f7c66a22010aa5145c347d5dc4159e8e4",
+      "replacement_occurrences": 8,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "power-platform/solution/solution-manifest.md",
+      "source_sha256": "40b0c5c70fe967862d13e30403fa2634d30a441e9237a107b3e40cfae460508c",
+      "replacement_occurrences": 1,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "scripts/capture_power_platform_pac_observations.py",
+      "source_sha256": "72bb79e44d9417643672ddbcf0865701a8e69de6e37b409fe454a364ea32f76f",
+      "replacement_occurrences": 3,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "tests/test_power_platform_deployment_evidence.py",
+      "source_sha256": "3c80045e318ac0282948b133024baea74889ff6df99c33bb1c166400222d99c3",
+      "replacement_occurrences": 4,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "tests/test_power_platform_pac_observation_capture.py",
+      "source_sha256": "08a16dac57b506faedb350400f3aec0689ca71a64c5f73d00e1aa6771fdb549f",
+      "replacement_occurrences": 6,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "tests/test_power_platform_platform_tests.py",
+      "source_sha256": "edfa1e1d417f5ff9a91c8f23a6ed829c89900bb26b86ae31a25f1788938e3da6",
+      "replacement_occurrences": 3,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    },
+    {
+      "path": "tests/test_power_platform_toolchain_and_visual_contract.py",
+      "source_sha256": "b269bb4f80966dfcc58526a1ee52017ddeb2d68eeee87032b32cfc07e4a7f87a",
+      "replacement_occurrences": 1,
+      "required_disposition": "sanitize_exact_observed_values_and_label_historical_non_deployable; retain original provenance"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "power-platform/evidence/screenshots/mchs-orchestration-health-click-20260520.png",
+      "bytes": 70892,
+      "source_sha256": "3d0cd011b594fb60415abbd76562abf594e6278aabb72ea4f587d9ae06d79333",
+      "required_disposition": "exclude_from_public_receiving_source; retain source identity and donor recovery"
+    },
+    {
+      "path": "power-platform/evidence/screenshots/mchs-orchestration-optimized-play-20260520.png",
+      "bytes": 431531,
+      "source_sha256": "b7d6c95154c63222a1417ad6407f1e98cb1e4e0afeb0e521e1a755d37fdf5237",
+      "required_disposition": "exclude_from_public_receiving_source; retain source identity and donor recovery"
+    },
+    {
+      "path": "power-platform/evidence/screenshots/mchs-orchestration-play-20260520.png",
+      "bytes": 178298,
+      "source_sha256": "1c62becbe821ad9a26a0717a65986c0b9ac471864be146714c69983f1461bbc9",
+      "required_disposition": "exclude_from_public_receiving_source; retain source identity and donor recovery"
+    },
+    {
+      "path": "power-platform/evidence/screenshots/mchs-powerapp-runtime-auth-required-20260525.png",
+      "bytes": 7092,
+      "source_sha256": "e4ff14732e82d7604f7d3af9f0b7ba2f7ec3e3aa818f48e3344cdfda36d23318",
+      "required_disposition": "exclude_from_public_receiving_source; retain source identity and donor recovery"
+    },
+    {
+      "path": "power-platform/evidence/screenshots/powerapps-studio-generated-app-20260520.png",
+      "bytes": 174572,
+      "source_sha256": "a065e03edf255bcad17b968f230c39d552c27e3a20e17086cc3d2390c32978e3",
+      "required_disposition": "exclude_from_public_receiving_source; retain source identity and donor recovery"
+    },
+    {
+      "path": "power-platform/evidence/screenshots/powerapps-target-apps-20260524.png",
+      "bytes": 21486,
+      "source_sha256": "a5b2ac91afcd77a67a2a0e189655ff16439a3d2c1598e07fd0ac84c0731331a1",
+      "required_disposition": "exclude_from_public_receiving_source; retain source identity and donor recovery"
+    },
+    {
+      "path": "power-platform/evidence/screenshots/powerapps-target-connections-20260524.png",
+      "bytes": 98421,
+      "source_sha256": "a8515df16580d29a4141be9d94c3cf3b9ae42855600d2ed2284cc0d76dc05e2c",
+      "required_disposition": "exclude_from_public_receiving_source; retain source identity and donor recovery"
+    },
+    {
+      "path": "power-platform/evidence/screenshots/powerautomate-target-flows-20260524.png",
+      "bytes": 72833,
+      "source_sha256": "b5bd1d8ca1e55a203a7b2e3ba9da5d45c689fcdb60c2996efb754865cb6ced81",
+      "required_disposition": "exclude_from_public_receiving_source; retain source identity and donor recovery"
+    }
+  ],
+  "findings": [
+    "Eight operational screenshots are excluded from the public receiving source. Inspected examples show an authenticated organisational tenant, account and unrelated service topology.",
+    "Concrete identifiers also occur in populated templates, manifests, a capture script and tests. Retain their structure using consistent non-deployable substitutions, preserving original hashes.",
+    "No secret bodies were found in the inspected records; the review does not certify their absence elsewhere.",
+    "Original issue bodies and comments contain several of the same identifiers and an account email; durable snapshots use the same redaction policy."
+  ],
+  "source_binary_disposition": [
+    {
+      "path": "tests/fixtures/bundles/acute_2025/*.parquet",
+      "decision": "retain_synthetic_fixture",
+      "reason": "Existing synthetic calculation/format fixtures, required for bounded verification."
+    },
+    {
+      "path": "bindings/matlab/*.zip; bindings/stata/*.zip; contracts/mcp/registry/smithery/*.mcpb",
+      "decision": "retain_historical_source_package",
+      "reason": "ZIP inspection found source/text content, with no native runtime payload. Preserve hashes/licences and historical status; these files are not newly qualified releases."
+    }
+  ]
+}
