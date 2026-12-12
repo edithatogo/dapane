@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-12",
+  "receiving_repository": "edithatogo/dapane",
+  "receiving_baseline": "ca20be9ea528f1aedaad9e0d96a468a269b55119",
+  "scope": "Public MCHS-related repository delivery/retirement audit; no repository-state mutation or private-content read",
+  "repositories": [
+    {
+      "repository": "edithatogo/mchs",
+      "visibility": "private",
+      "archived": false,
+      "inspection": "repository_metadata_only",
+      "private_content_read": false,
+      "role": "migrated_provider_donor",
+      "existing_acceptance": "continuity/retirement-readiness.json",
+      "new_retirement_acceptance": false,
+      "owner_action": "Retain intact donor as the authorised recovery origin; archive decision remains with the existing owner retirement packet."
+    },
+    {
+      "repository": "edithatogo/NationalWeightedActivityUnitWrapper.jl",
+      "visibility": "public",
+      "archived": false,
+      "default_head": "6be2560f1b8068104286797c67335d89e10a580d",
+      "role": "registered_package_source",
+      "owner_lane": "existing Julia consolidation / registered package owner",
+      "privacy_acceptance": "not_established",
+      "archive_acceptance": "not_established",
+      "missing_receipts": [
+        "Original Git object and historical tree preservation in a qualified successor",
+        "Production registry/source-route acceptance and rollback",
+        "Consumer and release-maintenance disposition"
+      ],
+      "evidence": [
+        "https://github.com/JuliaRegistries/General/blob/master/N/NationalWeightedActivityUnitWrapper/Package.toml",
+        "https://github.com/JuliaRegistries/General/blob/master/N/NationalWeightedActivityUnitWrapper/Versions.toml",
+        "https://github.com/edithatogo/NationalWeightedActivityUnitWrapper.jl/pull/12"
+      ]
+    },
+    {
+      "repository": "edithatogo/NwauCore.jl",
+      "visibility": "public",
+      "archived": false,
+      "default_head": "acc17c25b51daa1af60711de227913c07f55d164",
+      "role": "distinct_direct_git_package_compatibility_origin",
+      "owner_lane": "existing Julia consolidation / NwauCore consumer owner",
+      "privacy_acceptance": "not_established",
+      "archive_acceptance": "not_established",
+      "missing_receipts": [
+        "Exact-ref consumer disposition",
+        "Distinct package/module/UUID and source/history continuity",
+        "Separate owner retirement acceptance"
+      ],
+      "evidence": [
+        "https://github.com/edithatogo/NwauCore.jl/pull/14",
+        "https://github.com/edithatogo/NwauCore.jl/blob/acc17c25b51daa1af60711de227913c07f55d164/README.md",
+        "https://github.com/edithatogo/NwauCore.jl/blob/acc17c25b51daa1af60711de227913c07f55d164/Project.toml"
+      ]
+    },
+    {
+      "repository": "edithatogo/mchs-swift",
+      "visibility": "public",
+      "archived": false,
+      "default_head": "028da6e1c320be1bfa629a1c02997c953965d84a",
+      "role": "deprecated_standalone_swift_interface_package",
+      "owner_lane": "existing Swift/package lane; security PR4 preserved",
+      "privacy_acceptance": "not_established",
+      "archive_acceptance": "not_established",
+      "missing_receipts": [
+        "Exact released interface source and history preservation or deliberate public retention",
+        "Public SwiftPM URL and PackageList disposition",
+        "Consumer continuity or supported withdrawal",
+        "Separate owner archive/privacy acceptance"
+      ],
+      "evidence": [
+        "https://github.com/edithatogo/mchs-swift/releases/tag/v0.1.0",
+        "https://github.com/edithatogo/mchs-swift/pull/4",
+        "https://github.com/SwiftPackageIndex/PackageList/blob/bb29a7b9222bbbb26b0caf846c00e3065c625b02/packages.json#L3112"
+      ]
+    },
+    {
+      "repository": "edithatogo/homebrew-mchs",
+      "visibility": "public",
+      "archived": false,
+      "default_head": "54b5ff3bdd4a28c815ec0950ddce3a154491f56d",
+      "role": "active_public_distribution_tap",
+      "owner_lane": "existing Homebrew/package owner; security PR5 preserved",
+      "privacy_acceptance": "not_established",
+      "archive_acceptance": "not_established",
+      "missing_receipts": [
+        "Qualified successor tap/install route if current tap is withdrawn",
+        "Consumer and ongoing-maintenance disposition"
+      ],
+      "existing_handoff": "https://github.com/edithatogo/homebrew-mchs/pull/11",
+      "evidence": [
+        "https://github.com/edithatogo/homebrew-mchs/blob/54b5ff3bdd4a28c815ec0950ddce3a154491f56d/Formula/nwau-py.rb"
+      ]
+    },
+    {
+      "repository": "edithatogo/microcosting_healthworkforce",
+      "visibility": "public",
+      "archived": false,
+      "default_head": "83324e995dfbfdb1effc5d27f9c9e3e7d3eec8f9",
+      "role": "separate_active_specialist_provider",
+      "retirement_candidate_in_this_scope": false,
+      "owner_lane": "https://github.com/edithatogo/dapane/pull/135"
+    },
+    {
+      "repository": "edithatogo/f7fztfn9vz",
+      "visibility": "public",
+      "archived": false,
+      "inspection": "repository_metadata_only",
+      "role": "shared_sonatype_namespace_verification",
+      "retirement_candidate_in_this_scope": false,
+      "owner_action": "Shared publishing owner determines whether public verification presence remains required."
+    }
+  ],
+  "julia_identities": [
+    {
+      "name": "NationalWeightedActivityUnitWrapper",
+      "uuid": "58dad789-f56a-4ab3-a66f-c15139bf9cbe",
+      "registered_version": "0.1.0",
+      "registered_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+      "general_package_blob": "2a84cd45ab8bd5df561d20c12bbf9c38d8ed3160",
+      "general_versions_blob": "ce218fa01667392daa22a00ceeb00edc107749d7"
+    },
+    {
+      "name": "NwauCore",
+      "uuid": "69dd8659-98b3-47a3-b428-c6dad20e2275",
+      "version": "0.1.0",
+      "project_blob": "5ebdfbfc89e8345916bdedfecb98f09bcdc7b618"
+    }
+  ],
+  "swift_receipt": {
+    "package_list_commit": "bb29a7b9222bbbb26b0caf846c00e3065c625b02",
+    "package_list_tree": "dc4bca3b7aad90dd5c6e8df5e3cf72263b34e9f9",
+    "package_list_blob": "4d0c911216705d9997b90e34c0c99fa16833c8e3",
+    "package_list_entries": 12776,
+    "exact_repository_matches": 1,
+    "entry": "https://github.com/edithatogo/mchs-swift.git",
+    "membership_only": true,
+    "current_tree": "c42f7e6c99b8bc98b8baa52a005554f6c26504c8",
+    "release_ref": "v0.1.0",
+    "release_commit": "9fe5dfb794da1f2cb6b2582b7dd85605af6833a7",
+    "release_tree": "67072e96c662f20d0ff769381fa5b7671f3f092a",
+    "manifest_blob": "8d69a14baa7b69dc058dc33511be260f22e4d726",
+    "adapter_blob": "d4f015f7ddb69786ff766d03c4e78c0d5e812c13",
+    "release_and_main_package_source_identical": true,
+    "test_target_present": false,
+    "concrete_calculator_or_transport_implementation": false,
+    "swift_files_in_receiving_committed_tree": 0,
+    "released_blobs_in_receiving_committed_tree": false,
+    "historical_receiving_git_objects_fully_audited": false,
+    "installed_or_build_acceptance": false
+  },
+  "unprovisioned_boundary": {
+    "name": "mchs-power-platform-alm",
+    "standalone_remote": null,
+    "remote_provisioning_status": "not_provisioned",
+    "source": "providers/mchs/power-platform/repository/subrepo-manifest.json"
+  },
+  "separate_existing_conditional_candidates": [
+    "hwcc",
+    "cobra-costing",
+    "careops-costing",
+    "careops-costing-public",
+    "tutorial_microcosting_genomics",
+    "checklist_microcosting"
+  ],
+  "separate_candidates_current_settings_rechecked": false,
+  "remaining_owner_issues": {
+    "testing": "https://github.com/edithatogo/dapane/issues/149",
+    "native_rights": "https://github.com/edithatogo/dapane/issues/142",
+    "security_privacy": "https://github.com/edithatogo/dapane/issues/148"
+  },
+  "repository_settings_changed": false,
+  "registry_changes": false,
+  "consumer_repins": false,
+  "tag_uuid_or_licence_changes": false,
+  "native_publication": false,
+  "external_contacts": false,
+  "new_retirement_acceptance": false,
+  "limits": [
+    "No private content was read.",
+    "No builds, installs or historical replays were performed for this audit.",
+    "Bounded public metadata/indexed searches do not establish absence of unindexed, local or inaccessible consumers.",
+    "MCHS accepted migration/retirement evidence remains distinct from the unexecuted receiving Julia follow-up."
+  ]
+}
