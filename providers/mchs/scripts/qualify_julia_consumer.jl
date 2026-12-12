@@ -4,7 +4,7 @@
 # julia --startup-file=no scripts/qualify_julia_consumer.jl registered RECEIPT.toml
 # julia --startup-file=no scripts/qualify_julia_consumer.jl nwaucore RECEIPT.toml URL SHA TREE
 # LIBNWAU_C_ABI_PATH=/path/to/library NWAU_NATIVE_SOURCE_REV=SHA NWAU_NATIVE_SHA256=HASH julia --startup-file=no \
-#   scripts/qualify_julia_consumer.jl candidate RECEIPT.toml URL SHA SUBDIR_TREE
+#   scripts/qualify_julia_consumer.jl candidate RECEIPT.toml URL SHA SUBDIR_TREE [CANDIDATE_SUBDIR]
 #
 # Candidate mode first qualifies registered 0.1.0, then tests the candidate and
 # restores the disposable baseline's exact Project/Manifest in a fresh process.
@@ -16,6 +16,9 @@ using SHA
 using TOML
 using Test
 using UUIDs
+
+include(joinpath(@__DIR__, "julia_qualification_paths.jl"))
+using .JuliaQualificationPaths: validated_candidate_subdir
 
 const REGISTERED_NAME = "NationalWeightedActivityUnitWrapper"
 const REGISTERED_UUID = UUID("58dad789-f56a-4ab3-a66f-c15139bf9cbe")
@@ -172,10 +175,13 @@ function installed_evidence(mode, project, depot, expected_tree, script, after_f
 end
 
 function main(args)
-    length(args) in (2, 5) || error("usage: registered RECEIPT | (nwaucore|candidate) RECEIPT URL SHA TREE")
+    length(args) in (2, 5, 6) || error("usage: registered RECEIPT | nwaucore RECEIPT URL SHA TREE | candidate RECEIPT URL SHA TREE [CANDIDATE_SUBDIR]")
     mode, receipt_path = args[1], abspath(args[2])
     mode in ("registered", "nwaucore", "candidate") || error("unknown route: $mode")
-    length(args) == (mode == "registered" ? 2 : 5) || error("wrong argument count for $mode")
+    allowed_counts = mode == "registered" ? (2,) : mode == "candidate" ? (5, 6) : (5,)
+    length(args) in allowed_counts || error("wrong argument count for $mode")
+    candidate_subdir = mode == "candidate" ?
+        validated_candidate_subdir(length(args) == 6 ? args[6] : "julia-binding") : ""
     script = abspath(@__FILE__)
     source = mode == "registered" ? "General" : (isdir(args[3]) ? abspath(args[3]) : args[3])
     revision = mode == "registered" ? "0.1.0" : args[4]
@@ -195,6 +201,9 @@ function main(args)
         "scope" => "installed package contracts; real-consumer migration and native distribution remain separate",
         "status" => "started",
     )
+    if mode == "candidate"
+        receipt["candidate_subdir"] = candidate_subdir
+    end
     try
         mktempdir(; prefix="nwau-installed-consumer-") do scratch
             depot, project = joinpath(scratch, "depot"), joinpath(scratch, "consumer")
@@ -234,7 +243,7 @@ function main(args)
                     project_snapshot = read(joinpath(project, "Project.toml"))
                     manifest_snapshot = read(joinpath(project, "Manifest.toml"))
                     ENV["NWAU_PYTHON"], ENV["NWAU_MODULE"] = before_fixture, "synthetic.before"
-                    Pkg.add(PackageSpec(url=source, rev=revision, subdir="julia-binding"))
+                    Pkg.add(PackageSpec(url=source, rev=revision, subdir=candidate_subdir))
                 else
                     Pkg.add(PackageSpec(url=source, rev=revision))
                 end
