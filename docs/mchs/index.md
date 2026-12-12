@@ -27,8 +27,9 @@ boundaries and source-data requirements.
 The retained [Starlight source](../../providers/mchs/docs-site/src/content/docs/index.mdx)
 contains the tutorials and versioned material. Dapane's receiving
 [documentation workflow](../../.github/workflows/mchs-docs.yml) renders it at
-`https://edithatogo.github.io/dapane/mchs/`; its public availability is established
-only by the [deployment and anonymous readback procedure](../../conductor/tracks/mchs_repository_migration_20261212/continuity/docs-pages.md).
+[the public MCHS guides](https://edithatogo.github.io/dapane/mchs/).
+The [deployment and anonymous readback record](../../conductor/tracks/mchs_repository_migration_20261212/continuity/docs-pages.md)
+binds the live pages to the successful protected-main build and its exact bytes.
 The nested donor workflow remains historical. The former
 `edithatogo.github.io/mchs` address may stop being public when the donor becomes
 private. The receiving source guides and this front door stay readable in Dapane.
@@ -36,9 +37,10 @@ private. The receiving source guides and this front door stay readable in Dapane
 ## Releases and notices
 
 The [historical recovery plan](../../conductor/tracks/mchs_repository_migration_20261212/continuity/release-mirror-plan.json)
-preserves all 16 published donor assets byte-for-byte. Planned successor URLs are
-not published downloads; use the anonymous readback receipt described in
-[continuity](continuity.md) to establish availability.
+preserves all 16 published donor assets byte-for-byte. The five historical
+releases are now public under Dapane, and every asset passed an anonymous
+checksum readback. [Continuity](continuity.md) lists their tags, the published Go
+module and the completed consumer handoffs.
 
 The [MIT licence](../../providers/mchs/LICENSE), Rust declarations and third-party
 notices are retained. Native redistribution work in

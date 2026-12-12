@@ -1,7 +1,8 @@
 # Moving MCHS to Dapane
 
-Decision: **12 December 2026**. Source migration is in progress in
-[PR #141](https://github.com/edithatogo/dapane/pull/141).
+Decision and public cutover: **12 December 2026**. The source migration was
+accepted in [PR #141](https://github.com/edithatogo/dapane/pull/141), followed by
+the release-readback repair in [PR #178](https://github.com/edithatogo/dapane/pull/178).
 The [migration track](../conductor/tracks/mchs_repository_migration_20261212/index.md)
 owns implementation and the separate privacy/archive decision.
 
@@ -16,9 +17,12 @@ the provider owns classification and funding equations. The
 [existing adapter](../adapters/mchs_sources/README.md) remains optional.
 
 The new Go module path is
-`github.com/edithatogo/dapane/providers/mchs/bindings/go`. A source path change
-is not a published tagged Go release. The old tagged module and other historical
-packages need public recovery before MCHS can become private.
+`github.com/edithatogo/dapane/providers/mchs/bindings/go`, published as `v0.1.0`
+with the subdirectory tag `providers/mchs/bindings/go/v0.1.0`. A fresh anonymous
+consumer verified the tag, exact source, original MIT notice, module tests and
+synthetic CLI roundtrip. Consumers must update their import prefix; the old
+module path does not redirect. The [continuity guide](mchs/continuity.md) links
+the public release, documentation and consumer receipts.
 
 ## Install from the receiving source
 
@@ -99,19 +103,32 @@ retained donor and its source digests.
 
 ## When MCHS can be retired
 
-Read the live [verification and readiness receipt](../conductor/tracks/mchs_repository_migration_20261212/verification.md).
-Both flags start false and change only after the corresponding evidence exists.
+Read the [verification and readiness receipt](../conductor/tracks/mchs_repository_migration_20261212/verification.md).
+Its separate archive/private decisions apply once the final receipt and recipe
+changes are accepted on protected `main` with their required checks. The owner
+retains both repository-setting changes.
 
 | Gate | Required evidence |
 | --- | --- |
 | Receiving source | Reviewed PR merged and current required security/privacy checks passed |
-| Installation | Fresh Dapane-only build/install, supported interfaces and native/provider replay verified |
+| Installation | Fresh Dapane-only build/install and the stated bounded Python, Rust and Go surfaces verified; inherited native gaps remain explicit |
 | Source recovery | Required external source packs restored and checked against retained hashes |
 | Open work and history | Issues, discussions, every retained branch/tag and recovery locations accounted for |
 | Public distribution | Releases, Conan/vcpkg URLs, Go tags, docs and registry/source links have working public successors |
 | Final donor readback | No unreviewed donor changes or consumers still needing the repository |
 
-Archiving a public donor preserves access to its public historical source and
-downloads. Making it private changes that access. Accordingly, readiness to
-archive and readiness to make private are recorded separately. Do not perform
-either while the receipt says false. The owner retains the settings decision.
+The handover preserves 36 receiving issues and 24 attributed comment snapshots,
+all 16 historical published assets, the public guides and the Go wrapper. Conan
+and vcpkg now use the verified Dapane source archive with the original checksums.
+Homebrew and NwauCore.jl guidance has been updated in their own repositories.
+
+Keep MCHS intact after making it private and archiving it. It remains the durable
+authorised recovery origin for original branches, tags, raw inputs and
+operational history. The separately verified local bundle is a transient copy;
+an independent durable backup is not claimed. Old MCHS source, issue, Pages and
+download URLs may cease to be public. The receiving routes provide continuity
+for the inventoried active uses, not a redirect for every historical URL.
+
+This migration does not qualify a new native binary, the optional Python native
+extension or every historical calculator case. Those limits and the retained
+backlog are recorded in the receipt; they do not disappear when ownership moves.

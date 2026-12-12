@@ -1,5 +1,27 @@
 # Public consumer handoff patches
 
+## Accepted handoff — 12 December 2026
+
+[Homebrew #11](https://github.com/edithatogo/homebrew-mchs/pull/11) and
+[NwauCore.jl #14](https://github.com/edithatogo/NwauCore.jl/pull/14) are merged.
+The [final acceptance receipt](../external-consumers-merged.json) verifies their
+exact receiving commits/blobs and all six public receiving links. Package
+identities, downloads and dependency pins remain unchanged.
+
+The [central retirement receipt](../central-retirement.json) records the final
+four-field [Repository Standards #430](https://github.com/edithatogo/repository-standards/pull/430) change, including the real receiving quality
+issue [Dapane #148](https://github.com/edithatogo/dapane/issues/148), and its
+separate [policy-source qualification #431](https://github.com/edithatogo/repository-standards/pull/431). The original proposal below changed only
+three fields and predates that receiving-issue handoff. Actual public/unarchived
+settings remain as observed until the owner changes them.
+
+## Historical proposal and initial checks
+
+The following records the initial preparation checkpoint, before the receiving
+migration and public handover. Its draft/unmerged statements are historical;
+use the acceptance receipts above for the completed state. Original patch files
+and their baseline receipts are preserved as prepared.
+
 Prepared on **12 December 2026**. Two authorised guidance patches now have public
 **draft PRs**: [Homebrew #11](https://github.com/edithatogo/homebrew-mchs/pull/11)
 and [NwauCore.jl #14](https://github.com/edithatogo/NwauCore.jl/pull/14). Their
@@ -12,7 +34,7 @@ The Repository Standards lifecycle patch remains a local proposal and was not
 applied. [The cutover record](proposed-cutover.json) preserves all source baselines
 and the separate acceptance conditions.
 
-## Changes and application conditions
+### Changes and application conditions
 
 | Patch | Concrete change | Merge/apply to the default branch when |
 | --- | --- | --- |
@@ -25,7 +47,7 @@ package identities, dependency versions, source hashes, historical tags and
 consumer-compatibility conditions. The registry patch records a later lifecycle
 decision; it does not make that decision or qualify Dapane.
 
-## Verified source identities
+### Verified source identities
 
 | Repository | Default-branch commit | Changed file blob |
 | --- | --- | --- |
@@ -40,7 +62,7 @@ heads, their contribution guidance and PR templates before submission; neither
 tree contains an AGENTS.md. A later unrelated head is a reason to rebase the
 small patch, not to overwrite intervening work.
 
-## Homebrew boundary
+### Homebrew boundary
 
 The checked formula fetches `nwau_py-0.2.2.tar.gz` from `files.pythonhosted.org`
 with SHA-256
@@ -52,7 +74,7 @@ this patch does not claim that the newly imported CPython 3.15 provider was
 qualified through Homebrew. `brew tap edithatogo/mchs` refers to the separate
 `homebrew-mchs` repository, so it should not be renamed as part of this handoff.
 
-## Julia boundary
+### Julia boundary
 
 The NwauCore notice retains the registered
 [`NationalWeightedActivityUnitWrapper.jl`](https://github.com/edithatogo/NationalWeightedActivityUnitWrapper.jl)
@@ -61,7 +83,7 @@ requirement to retain each consumer's exact dependency until its own migration
 checks pass. No UUID, module name, tag, registry entry, dependency pin or executable
 source changes. The changed links identify where shared-wrapper work should go.
 
-## Registry boundary
+### Registry boundary
 
 The [live schema](https://github.com/edithatogo/repository-standards/blob/ea335c0cead1a710bd6696f468538c7509ad277c/schemas/repository-entry.schema.json)
 defines all three proposed enum values. The patch adds no successor, redirect,
@@ -83,7 +105,7 @@ before privacy. Do not replace that URL with an unrelated PR merely to eliminate
 an old-repository string. The receiving migration inventory preserves open work;
 this patch does not close or transfer issues.
 
-## Rights and release qualification
+### Rights and release qualification
 
 [MCHS #432](https://github.com/edithatogo/mchs/issues/432) explicitly holds public
 native delivery pending source/binary rights, applicable notices, actual locked
@@ -94,7 +116,7 @@ release, or establish Julia package interchangeability. The release hold is not
 an intrinsic blocker for preparing or applying the two guidance patches once
 their receiving URLs exist; it remains relevant to any actual native release.
 
-## Applying and checking a proposal
+### Applying and checking a proposal
 
 In a clean checkout of the corresponding external repository, first read its
 current `AGENTS.md`, open PRs and relevant track. Recheck the baseline file blob

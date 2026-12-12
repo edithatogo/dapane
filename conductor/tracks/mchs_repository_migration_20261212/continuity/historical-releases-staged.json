@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "action": "stage-drafts",
+  "manifest_sha256": "a3a0c54458f345364f60032c0a6391d768f02d34dfdc72a4ec09267f068f71f2",
+  "asset_count": 16,
+  "public_successor_verified": false,
+  "native_build_or_promotion": false,
+  "releases": [
+    {
+      "tag": "mchs-legacy-nwau-c-abi-v0.1.0",
+      "release_id": 479340790,
+      "draft": true,
+      "receiving_commit": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98"
+    },
+    {
+      "tag": "mchs-legacy-language-interop-v0.1.0",
+      "release_id": 479350775,
+      "draft": true,
+      "receiving_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb"
+    },
+    {
+      "tag": "mchs-legacy-v0.2.2",
+      "release_id": 479350873,
+      "draft": true,
+      "receiving_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb"
+    },
+    {
+      "tag": "mchs-legacy-v0.2.1",
+      "release_id": 479350990,
+      "draft": true,
+      "receiving_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb"
+    },
+    {
+      "tag": "mchs-legacy-v0.2.0",
+      "release_id": 479351073,
+      "draft": true,
+      "receiving_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb"
+    }
+  ]
+}

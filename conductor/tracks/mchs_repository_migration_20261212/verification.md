@@ -1,32 +1,125 @@
 # Migration verification and retirement receipt
 
-Qualification date: **12 December 2026**. Source import and bounded runtime
-verification have been executed. Receiving integration and retirement are still
-open in [PR #141](https://github.com/edithatogo/dapane/pull/141).
+Decision date: **12 December 2026**. The maintained MCHS provider is accepted in
+Dapane. Historical downloads, the Go module, rendered documentation, receiving
+issues and external guidance have completed their public handover.
 
-| Check | Observation |
+**Retirement decision:** `ready_to_archive: true` and
+`ready_to_make_private: true`, effective only after the central registry and its following exact-source
+policy qualification are accepted, and this final receipt and the two recipe
+URL changes are accepted on protected Dapane `main` with the required checks. The [machine-readable decision](continuity/retirement-readiness.json)
+records the evidence and this acceptance condition. An unmerged copy of this
+receipt is not the go-ahead. The owner retains both repository-setting changes;
+MCHS was still public and unarchived at the final donor observation.
+
+## Accepted source and qualification
+
+| Surface | Accepted result and evidence |
 | --- | --- |
-| MCHS source | `269d6441bcf45d516cf7c76e12066ce068f6900f`, public, unarchived |
-| Dapane baseline | `d291ef20e48938692ef0712df04d8d69211e16a4`, public, unarchived |
-| Source scope | 7,765 tracked entries including one gitlink; 1,733 source files imported, 93 deliberately changed, seven added; 1,740 receiving files |
-| External source archive | 6,020 files / 1,240,166,944 bytes, including the original Excel workbook, inventoried rather than republished |
-| Operational records | Eight screenshots withheld; 35 text files sanitised with original source hashes retained |
-| Open donor work | 36 receiving issues #142–#177 created and read back, with all 24 comments attributed; no donor issue changed or closed; handoff PR #438 merged with all six workflows successful |
-| Destination protection | PR required; offline security, Conductor validation and privacy checks required; no bypass |
-| Existing required security check | Standards PR #427 accepted; fresh image/model/installed-byte review passed. The new route passed actual Dapane dependency head db540e6 and is received by the integrated migration candidate. Its own final head still needs checks. |
-| Source inventory verification | All receiving hashes/modes, declared changes/exclusions and the complete pinned donor tree verified |
-| Installed Python | Fresh CPython 3.15.2 consumer, 17 hash-locked binary dependencies, 85 installed package files match wheel; 10 tests passed, zero skipped |
-| Rust | 64 bounded CPU/library/contract tests passed using Rust 1.99.1; optional Python native extension not qualified |
-| Go | Go 1.27.5 module tests passed after module/import path migration |
-| Integrity/qualification guards | 39 tests passed, including exact release/Go provenance, original MIT notice, symlink escape, tamper, unrecorded files, empty suite, archive payload and dependency-drift rejection |
-| Release recovery | All 16 published assets / 879,934 bytes downloaded locally; reported sizes and SHA-256 hashes matched; five checksum-file targets verified |
-| Full Python regression | Receiving 858 passed, three failed, 17 skipped, three collection errors; donor 850 passed, one failed, 17 skipped, three errors |
+| Original MCHS source | `269d6441bcf45d516cf7c76e12066ce068f6900f`; every tracked entry has an explicit disposition in the [source manifest](source-manifest.json). |
+| Receiving migration | [PR #141](https://github.com/edithatogo/dapane/pull/141) merged at `d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98`, preserving the exact qualified `819718c` tree and ancestry. All 41 candidate checks completed: 38 successful and three conditional skips. [Hosted qualification](evidence/hosted-integrated-migration-819718c.json) |
+| Publication repair | [PR #178](https://github.com/edithatogo/dapane/pull/178) merged at `424d059faa6efeb39692d8ad84e0441921d6a9fb` after 23 successful checks and ten conditional skips. [Exact candidate receipt](evidence/hosted-release-readback-repair-4852ebc.json) |
+| Accepted-main gates | Required offline security, Conductor validation and privacy checks passed on both [d28dfdb](evidence/accepted-main-d28-required-gates.json) and [424d059](evidence/accepted-main-424-required-gates.json). The final packet must pass its own checks. No protection or scanner gate was bypassed. |
+| Source accounting | 7,765 donor entries including one gitlink; 1,733 imported source files, 95 deliberately adapted files and seven additions, giving 1,740 receiving files. The final two adaptations change verified download URLs only. Original source hashes are retained. |
+| Installed Python | Ten installed tests with zero skips; all 85 installed package files and 17 locked dependencies verified in an isolated CPython 3.15.2 consumer. G's hosted provider checks passed. |
+| Rust and Go | 64 bounded Rust library/contract tests and Go wrapper tests passed. The public Go tag separately passed fresh anonymous consumer verification. Optional native-extension qualification is not implied. |
+| Final readback repair | The Go tag verifier tolerates only temporarily absent post-publication reads; visible wrong identity, provenance and duplicate refs still fail. Six added controls give 28 continuity tests and 51 combined migration guards. [Repair receipt](evidence/go-tag-visibility-repair.json); [unchanged pinned SAST](evidence/go-tag-readback-pinned-sast.json) reports zero findings/errors/parser failures on both changed files. |
+| Security and privacy | G's downloaded hosted offline artifact was independently digest- and manifest-verified. Its privacy gate had zero blockers, one exact reviewed synthetic finding, 54 exact numeric reviews, 1,155 advisories and seven skipped files. Coverage is explicitly incomplete; a passing gate is not a claim that every byte was independently reviewed. |
 
-`ready_to_archive: false`
+## Completed public continuity
 
-`ready_to_make_private: false`
+| Handover | Executed result |
+| --- | --- |
+| Historical releases | Five public `mchs-legacy-*` releases, all 16 original assets and 879,934 bytes. Every anonymous successor download matches its recorded size and SHA-256. Original filenames, notices and checksums are retained. [Publication receipt](continuity/historical-releases-public.json); [successful run](https://github.com/edithatogo/dapane/actions/runs/48959921727) |
+| Conan and vcpkg | Both source-r2 URLs point to the verified Dapane release. SHA-256 and SHA-512 are unchanged. All 16 public assets were rechecked before editing; both changed provider hashes and the manifest shard were updated. [Recipe cutover](continuity/recipes-public-cutover.json) |
+| Public Go module | `github.com/edithatogo/dapane/providers/mchs/bindings/go@v0.1.0`, source `424d059`, public prerelease/tag verified. Fresh local and hosted receipts are byte-identical and verify the original MIT notice, tests and synthetic CLI. [Hosted receipt](continuity/go-module-public-hosted.json); [run](https://github.com/edithatogo/dapane/actions/runs/48960363143) |
+| Public documentation | [Dapane MCHS guides](https://edithatogo.github.io/dapane/mchs/) deployed from accepted `d28dfdb`. All 307 built files, 138 HTML files and 9,994 local path targets were checked; eleven anonymous public samples and the build manifest match the trusted same-run artifacts. [Independent verification](continuity/pages-published-verification.json) |
+| External guidance | [Homebrew #11](https://github.com/edithatogo/homebrew-mchs/pull/11) merged at `54b5ff3`; [NwauCore.jl #14](https://github.com/edithatogo/NwauCore.jl/pull/14) at `acc17c2`. Exact final blobs and six public receiving links verified; package identities and downloads are unchanged. [Acceptance receipt](continuity/external-consumers-merged.json) |
+| Maintenance ownership | [Repository Standards #430](https://github.com/edithatogo/repository-standards/pull/430) records MCHS as unsupported, historical and superseded, and moves its quality issue pointer to [Dapane #148](https://github.com/edithatogo/dapane/issues/148). The [central acceptance receipt](continuity/central-retirement.json) records the protected registry integration and subsequent [exact-source policy qualification #431](https://github.com/edithatogo/repository-standards/pull/431). |
+| Open work | All 36 receiving issues #142–#177 and all 24 dated, attributed comment snapshots verified. Donor issues were neither changed nor closed. [Issue handoff](inventory/issue-handoff.md) |
+| Donor notice and reconciliation | [MCHS #438](https://github.com/edithatogo/mchs/pull/438) merged at `223dd2be45d89bf42d1bcb135eff0aaa8c03897b`; all six workflows passed. The [final donor reconciliation](continuity/donor-final-reconciliation.json) verifies refs, issues/comments, releases/assets and the original accepted source. |
 
-## What the checks establish
+Central acceptance followed its existing linear-history process: source-only
+#430 received `6adc694`, then #431 pinned that actual ancestor and passed all
+12 checks, including both complete image qualifications. Final main `a8fdc929`
+has the exact qualified candidate tree; the unchanged selector resolves
+`6adc694`. Branch protections, source selection, scanners and consumer pins were
+not weakened or bypassed. The central receipt distinguishes actual job/step
+success from artifact metadata that was not independently downloaded. The
+[final central-main readback](continuity/central-retirement-postmerge-checks.json)
+subsequently completed with 16 successful checks and three expected observer
+skips; its protection remained unchanged.
+
+The [publication run record](continuity/publication-runs.json) retains two real
+failures. The initial historical staging read missed a newly created empty
+draft; PR #178 repaired bounded release readback, and subsequent staging and
+publication succeeded. The first Go publication created the correct public
+release/tag but its immediate anonymous tag lookup was empty. Publication was
+not repeated. Fresh local and hosted read-only checks then passed, and the final
+packet adds bounded absent-tag readback. Neither failed run is relabelled green.
+
+## Retained history and limits
+
+Keep MCHS intact as the private archived recovery origin. Independent local
+restoration verified 48 refs, every one of the 7,764 original regular files and
+`git fsck --full --strict`. A privately restored 976-file selected source pack
+reproduced three retained acute-2025 synthetic cases without a donor checkout or
+network. [History receipt](continuity/history-recovery-local.json);
+[source-pack check](continuity/source-pack-calculator-check.json).
+
+The extra bundle is transient: `durable_backup_verified: false`. Making the
+intact donor private and archived retains its authorised history; this decision
+does not authorise deleting it or claim a separate durable backup. Git bundles
+do not include the separate Conductor submodule repository, all GitHub-native
+records or Actions logs. Those historical records remain with the retained
+repository. Required public work and provenance have receiving copies.
+
+The external raw-source archive has 6,020 files / 1,240,166,944 bytes and is
+inventoried rather than republished. Eight operational screenshots remain
+withheld, and 35 copied text files are sanitised. Original source identities
+remain recorded. Source rights, component licences and calculator/year support
+boundaries are unchanged.
+
+**The broad Python regression suite is not fully green.** The recorded donor
+run had 850 passes, one failure, 17 skips and three collection errors; the
+receiving run had 858 passes, three failures, 17 skips and three collection
+errors. The optional `nwau_py._rust` gap is inherited, and two additional failures
+relate to deliberately withheld operational screenshots. The passing installed,
+Rust and Go results qualify only their stated bounded surfaces. This migration
+makes no new whole-calculator, clinical or native-distribution claim.
+
+New native delivery and its rights/notices/platform criteria remain in
+[Dapane #142](https://github.com/edithatogo/dapane/issues/142), together with the
+inherited native package-name collision and other feature work. Historical
+asset recovery is not a new binary build. ConanCenter and vcpkg submissions
+remain closed/unmerged; URL continuity is not registry or platform acceptance.
+
+Old MCHS source, issue, Pages, release and Go module URLs are not guaranteed
+public redirects after privacy. Known active uses have public successors. Go
+consumers must update their import prefix. Immutable published metadata and
+historical references retain their original meaning, with authorised recovery
+through the donor. The independent [completeness review](evidence/retirement-completeness-review.json)
+found no additional migration blocker beyond the cutover gates now recorded
+above; its earlier pending-state statements are historical checkpoints.
+
+## Owner action after final acceptance
+
+Once the final packet is on protected `main` and its required checks have
+passed, the owner can change MCHS to **private**, then **archive** it. Keep the
+repository and its history; continue maintenance, new issues and feature work
+in Dapane. No donor visibility or archive setting was changed during execution.
+The readiness decision is scoped to the inventoried consumers and retained
+recovery arrangement, not universal compatibility for unobserved external users.
+
+## Historical qualification record
+
+The following is the preserved pre-integration working record. Its future-tense
+steps, pending gates and false readiness statements describe those earlier
+checkpoints, not the completed decision above. Original evidence files retain
+their recorded heads, counts and limitations; they are not rewritten to imply
+later qualification.
+
+### What the checks establish
 
 The complete [source manifest](source-manifest.json) records each donor entry's
 Git object, source SHA-256, mode, size and disposition. Receiving changes have
@@ -62,7 +155,7 @@ extension. Numerical expectations and skip conditions were not changed.
 installed/Rust/Go qualification; no whole-calculator, clinical or deployment
 promotion is implied.
 
-## Remaining blockers and next actions
+### Remaining blockers and next actions
 
 | Gate | Current evidence and required action |
 | --- | --- |
@@ -86,7 +179,7 @@ access to old source/release/evidence URLs, while archiving it would prevent
 normal maintenance and updates. Keep it public and writable during the remaining
 cutover. The user retains the final settings changes after these gates pass.
 
-## First hosted review and corrective verification
+### First hosted review and corrective verification
 
 The initial receiving commit `2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c`
 exposed eight CodeQL findings in inherited host classification, year-to-path
@@ -108,7 +201,7 @@ actionlint and the 67 release-assurance tests passed. Hosted execution remains
 a separate gate. Shared privacy and offline-image review findings are being
 repaired centrally without disabling the checks.
 
-## Hosted provider and continuity follow-through
+### Hosted provider and continuity follow-through
 
 The [actual hosted provider receipt](evidence/hosted-provider-1145770.json)
 binds commit `11457701a8d422659deadae8881d74ff819b147b` to passing installed
@@ -133,7 +226,7 @@ Actionlint and Conductor validation also passed. A prepared operation is not
 evidence of publication: protected-main execution and anonymous readback remain
 open. Neither retirement flag changes at this checkpoint.
 
-## Integrated receiving candidate and publication preparation
+### Integrated receiving candidate and publication preparation
 
 Dependency/security PR #140 is merged with its original source ancestry. Its
 [actual offline receipt](evidence/dependency-hosted-security-db540e6.json) binds
@@ -172,7 +265,7 @@ and no registry publication. Homebrew #11 and NwauCore.jl #14 remain draft
 handoffs until their receiving main links resolve. Both retirement flags remain
 false pending protected migration acceptance and the public cutover.
 
-## Exact submitted history for the privacy gate
+### Exact submitted history for the privacy gate
 
 The final candidate `21f74d9` passed hosted CodeQL, the MCHS provider jobs,
 documentation build and integrated static qualification. Its privacy failure
@@ -222,7 +315,7 @@ is intentionally narrowed and documented in CLI help. Twenty focused tests pass,
 including real synthetic HTTP response sentinels and preservation of explicit
 report detail. No scanner suppression or alternate output API is introduced.
 
-## Repaired receiving candidate security replay
+### Repaired receiving candidate security replay
 
 The [pinned full non-Rust replay](evidence/pinned-sast-replay.json) covers all
 609 tracked supported sources with unchanged policy/rules: zero findings, scanner

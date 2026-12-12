@@ -10,6 +10,7 @@ import os
 import re
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 from urllib.parse import quote
 from urllib.request import Request, urlopen
@@ -207,6 +208,14 @@ def verify_release(actual: dict) -> str:
     ):
         raise ValueError("Prepared Go source, provenance or asset scope differs")
     matching = tag_refs()
+    if not actual["draft"] and not matching:
+        # Publication can become visible before its tag reaches anonymous reads.
+        # Retry only absence; any visible ref must pass the unchanged checks below.
+        for delay in (1, 2, 4, 8):
+            time.sleep(delay)
+            matching = tag_refs()
+            if matching:
+                break
     if not actual["draft"] and not matching:
         raise ValueError("Published Go release is missing its expected tag")
     if matching and (

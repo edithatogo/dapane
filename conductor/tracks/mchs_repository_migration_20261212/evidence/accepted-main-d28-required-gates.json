@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "kind": "mchs-migration-main-required-gate-readback",
+  "observed_at_utc": "2026-12-12T09:41:48.826Z",
+  "repository": "edithatogo/dapane",
+  "commit": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+  "tree": "f1c24c97c73639c1a443e24b4646b6232e9bb06c",
+  "parents": [
+    "8ecfa4658e073691532b7f0f88690f18571aee69",
+    "819718c6e3eb56284ee4003ecdc32dcbca36a822"
+  ],
+  "same_tree_as_candidate": true,
+  "ruleset": {
+    "id": 28132375,
+    "name": "Protect main",
+    "target": "branch",
+    "source_type": "Repository",
+    "source": "edithatogo/dapane",
+    "enforcement": "active",
+    "conditions": {
+      "ref_name": {
+        "exclude": [],
+        "include": [
+          "refs/heads/main"
+        ]
+      }
+    },
+    "rules": [
+      {
+        "type": "deletion"
+      },
+      {
+        "type": "non_fast_forward"
+      },
+      {
+        "type": "pull_request",
+        "parameters": {
+          "required_approving_review_count": 0,
+          "dismiss_stale_reviews_on_push": false,
+          "required_reviewers": [],
+          "require_code_owner_review": false,
+          "require_last_push_approval": false,
+          "required_review_thread_resolution": false,
+          "require_extra_approval_for_unattributed_changes": true,
+          "allowed_merge_methods": [
+            "merge",
+            "squash",
+            "rebase"
+          ]
+        }
+      },
+      {
+        "type": "required_status_checks",
+        "parameters": {
+          "strict_required_status_checks_policy": false,
+          "do_not_enforce_on_create": false,
+          "required_status_checks": [
+            {
+              "context": "offline-ai-security / offline-security",
+              "integration_id": 15368
+            },
+            {
+              "context": "validate",
+              "integration_id": 15368
+            },
+            {
+              "context": "privacy-and-secrets",
+              "integration_id": 15368
+            }
+          ]
+        }
+      }
+    ],
+    "node_id": "RRS_lACqUmVwb3NpdG9yec5WbH1PzgGtRBc",
+    "created_at": "2026-11-26T14:09:27.955+11:00",
+    "updated_at": "2026-11-26T14:09:28.084+11:00",
+    "bypass_actors": [],
+    "current_user_can_bypass": "never",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/edithatogo/dapane/rulesets/28132375"
+      },
+      "html": {
+        "href": "https://github.com/edithatogo/dapane/rules/28132375"
+      }
+    }
+  },
+  "required_checks": [
+    {
+      "id": 150580807725,
+      "name": "offline-ai-security / offline-security",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958128012/job/150580807725",
+      "completed_at": "2026-12-12T09:41:04Z"
+    },
+    {
+      "id": 150580806684,
+      "name": "privacy-and-secrets",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958127778/job/150580806684",
+      "completed_at": "2026-12-12T09:32:13Z"
+    },
+    {
+      "id": 150580806537,
+      "name": "validate",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958127786/job/150580806537",
+      "completed_at": "2026-12-12T09:31:50Z"
+    }
+  ],
+  "privacy": {
+    "run_id": 48958127778,
+    "job_id": 150580806684,
+    "url": "https://github.com/edithatogo/dapane/actions/runs/48958127778/job/150580806684",
+    "gitleaks": {
+      "scanner": "gitleaks",
+      "mode": "commit_range",
+      "status": "reviewed_nonsecret",
+      "detected_finding_count": 1,
+      "finding_count": 0,
+      "reviewed_nonsecret_count": 1,
+      "summary_truncated": false
+    },
+    "presidio": {
+      "engine": "presidio",
+      "status": "incomplete",
+      "blocking_findings": 0,
+      "reviewed_nonidentifier_count": 54,
+      "advisory_findings": 1155,
+      "files_scanned": 1877,
+      "files_selected": 1884,
+      "skipped_count": 7,
+      "coverage_complete": false,
+      "findings_omitted": 187,
+      "skipped_omitted": 0
+    }
+  },
+  "required_gates_passed": true,
+  "offline_job": {
+    "id": 150580807725,
+    "run_id": 48958128012,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/edithatogo/dapane/actions/runs/48958128012/job/150580807725",
+    "completed_steps": [
+      {
+        "number": 1,
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 2,
+        "name": "Check the Dapane hosted review scope",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 3,
+        "name": "Checkout consumer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 4,
+        "name": "Checkout the Dapane consumer policy without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 5,
+        "name": "Checkout the reviewed image producer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 6,
+        "name": "Run actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 7,
+        "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 8,
+        "name": "Run dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 9,
+        "name": "Run astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 10,
+        "name": "Verify the hosted source and runtime",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 11,
+        "name": "Rebuild the reviewed image and exercise all eight controls",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 12,
+        "name": "Inventory the tested image",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 13,
+        "name": "Collect image vulnerability evidence for review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 14,
+        "name": "Enforce the Wolfi vulnerability review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 15,
+        "name": "Require the rebuilt image review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 16,
+        "name": "Export the immutable consumer policy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 17,
+        "name": "Prepare the locked hosted SAST assets",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 18,
+        "name": "Scan the exact source without container networking",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 19,
+        "name": "Bind the reviewed image and exact Dapane source",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 20,
+        "name": "Retain hosted offline evidence",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 35,
+        "name": "Post Run astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 36,
+        "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 37,
+        "name": "Post Run actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 38,
+        "name": "Post Checkout the reviewed image producer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 39,
+        "name": "Post Checkout the Dapane consumer policy without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 40,
+        "name": "Post Checkout consumer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 41,
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "scope": "Focused exact-main privacy and active required-gate readback; does not qualify publication actions.",
+  "separate_publication_repair": {
+    "observed_failed_run": 48958223529,
+    "observed_failed_job": 150581116620,
+    "url": "https://github.com/edithatogo/dapane/actions/runs/48958223529/job/150581116620",
+    "failure": "Post-create release metadata visibility race before historical asset upload",
+    "repair_pull_request": "https://github.com/edithatogo/dapane/pull/178",
+    "repair_head": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+    "repair_qualification_at_observation": "pending"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "source_repository": "edithatogo/mchs",
+  "receiving_repository": "edithatogo/dapane",
+  "state": "qualified_for_owner_retirement_after_final_protected_packet_acceptance",
+  "ready_to_archive": true,
+  "ready_to_make_private": true,
+  "decision_effective_when": "The central registry and its following exact-source policy qualification are accepted, and the commit containing this final packet and both verified recipe URL changes is accepted on protected Dapane main with required offline security, validate and privacy-and-secrets checks passed. An unmerged copy is not a retirement go-ahead.",
+  "donor_settings_reserved_for_owner": true,
+  "donor_settings_changed": false,
+  "retained_donor_required": true,
+  "durable_backup_verified": false,
+  "recovery_arrangement": "Keep the intact MCHS GitHub repository as the private archived durable recovery origin. The independently verified local bundle is transient and is not a separate verified durable backup. Deletion is not authorised.",
+  "source_inventory_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "accepted_donor_handoff_master": "223dd2be45d89bf42d1bcb135eff0aaa8c03897b",
+  "accepted_migration_commit": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+  "accepted_publication_repair_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+  "current_source_counts": {
+    "donor_entries": 7765,
+    "source_imports": 1733,
+    "adapted_source_files": 95,
+    "receiving_additions": 7,
+    "receiving_files": 1740
+  },
+  "gates": {
+    "accepted_source_and_bounded_runtime": true,
+    "original_component_notices_and_source_dispositions": true,
+    "five_historical_releases_and_sixteen_anonymous_asset_hashes": true,
+    "public_go_tag_fresh_anonymous_consumer_and_original_mit": true,
+    "pages_publication_and_trusted_same_run_byte_readback": true,
+    "external_homebrew_and_julia_handoffs_merged": true,
+    "thirty_six_receiving_issues_and_twenty_four_attributed_comments": true,
+    "complete_donor_ref_blob_restoration_and_bounded_source_pack_use": true,
+    "final_donor_fingerprints_without_unexpected_drift": true,
+    "central_registry_and_following_policy_qualification_accepted": true,
+    "recipe_url_edits_and_source_ledger_verified_in_this_packet": true,
+    "final_packet_protected_acceptance": "required_before_owner_action"
+  },
+  "central_retirement": {
+    "source_pr": "https://github.com/edithatogo/repository-standards/pull/430",
+    "source_receiving_commit": "6adc694b984ea78c5edd88f23ad4788538a55743",
+    "pin_pr": "https://github.com/edithatogo/repository-standards/pull/431",
+    "qualified_pin_head": "bf86e978f6728827fdeabf3a296f47076762c0d0",
+    "actual_receiving_commit": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+    "actual_receiving_tree": "9de2721b2d57ca7a6bea48f7f8021e8be7f8049d",
+    "selected_ancestor_source": "6adc694b984ea78c5edd88f23ad4788538a55743",
+    "all_twelve_pin_head_checks_and_both_actual_image_jobs_passed": true,
+    "actual_receiving_tree_and_unchanged_selector_verified": true,
+    "branch_protection_unchanged": true,
+    "receipt": "central-retirement.json",
+    "postmerge_checks_receipt": "central-retirement-postmerge-checks.json"
+  },
+  "public_routes": {
+    "source": "https://github.com/edithatogo/dapane/tree/main/providers/mchs",
+    "documentation": "https://edithatogo.github.io/dapane/mchs/",
+    "historical_releases": "https://github.com/edithatogo/dapane/releases",
+    "go_module": "github.com/edithatogo/dapane/providers/mchs/bindings/go",
+    "go_version": "v0.1.0",
+    "go_tag": "providers/mchs/bindings/go/v0.1.0",
+    "go_source_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+    "receiving_issue_range": [
+      142,
+      177
+    ]
+  },
+  "retained_limitations": [
+    "The broad historical Python regression is not fully green: receiving 858 passed/3 failed/17 skipped/3 collection errors versus donor850/1/17/3. Two added failures relate to withheld operational screenshots; optional native-extension gaps are inherited.",
+    "Migration G privacy passed with zero blockers but 1,155 advisories and seven skipped files; coverage_complete is false. Subsequent required gates qualify their own sources and scopes.",
+    "No new native binary, clinical/calculator-wide promotion, package-registry overwrite or Conan/vcpkg platform acceptance is claimed. Native rights, notices, distribution-name collision and platform work remain under Dapane142 and the inherited backlog.",
+    "Eight operational screenshots and the raw 6,020-file external archive remain outside public Dapane. Thirty-five imported text files are sanitised; original source identities remain recorded.",
+    "Old MCHS source/issue/release/Pages/Go URLs are not universal public redirects after privacy. Known active uses have receiving routes, and Go consumers must update their import prefix.",
+    "The intact donor retains authorised historical recovery. Git bundles do not contain the separate Conductor submodule repository or all GitHub-native records and logs."
+  ],
+  "evidence": {
+    "evidence/hosted-integrated-migration-819718c.json": {
+      "sha256": "979e822d93e5773a1f6966272f5e9059f70475c4b39a73ade4c054e248e393bd",
+      "bytes": 43028
+    },
+    "evidence/accepted-main-d28-required-gates.json": {
+      "sha256": "c6e1009188f6598e96de163ae7f23322a1ad13d648e52d00ee0c28a3db38936a",
+      "bytes": 9746
+    },
+    "evidence/hosted-release-readback-repair-4852ebc.json": {
+      "sha256": "8a75c413db07b89ee693d98d2d39caa1fdd16368b73e2e15f43a7f2400a5da58",
+      "bytes": 24778
+    },
+    "evidence/accepted-main-424-required-gates.json": {
+      "sha256": "8a3b05ba18fbb95c87c32d9a77831dcc2b3da730c4c7c8bb9ebe681e4b45bb2a",
+      "bytes": 10067
+    },
+    "evidence/go-tag-visibility-repair.json": {
+      "sha256": "448754d70960b38c4b07402db4c6b40a8bf4a5989d01b16b2e51909887fdb3a8",
+      "bytes": 4956
+    },
+    "evidence/go-tag-readback-pinned-sast.json": {
+      "sha256": "433c80d162ea67df8c179dd5ef309e580ff1afb3d66d3803c85046b464451a11",
+      "bytes": 2910
+    },
+    "continuity/historical-releases-public.json": {
+      "sha256": "e8971dedb64d1f8f3f1b178c8c9a2533eefbfd33ff8ddf5462d25acf9b93e660",
+      "bytes": 5662
+    },
+    "continuity/go-module-public-hosted.json": {
+      "sha256": "37ce6a9ebc2123540048b9008141efe9438eb3f280322ba14117270863c1cdaa",
+      "bytes": 800
+    },
+    "continuity/go-module-public-local.json": {
+      "sha256": "37ce6a9ebc2123540048b9008141efe9438eb3f280322ba14117270863c1cdaa",
+      "bytes": 800
+    },
+    "continuity/pages-published-verification.json": {
+      "sha256": "23e7afef09e34406dca7ccb5a52589939df48806d7fa8b2a6a2bed60a406b845",
+      "bytes": 2649
+    },
+    "continuity/pages-published-build.json": {
+      "sha256": "678596b7d223f8b8a55bcb4c44631d15dd8bcf86cbffb04d4fbea06b1a982235",
+      "bytes": 36037
+    },
+    "continuity/pages-published-readback.json": {
+      "sha256": "9fd177e879a6d7b7218daec2cb648bef687df087694258a044f216ea5d0005c4",
+      "bytes": 1652
+    },
+    "continuity/recipes-public-cutover.json": {
+      "sha256": "f4ed63aac5807dbe8a10e072c2fb84ef2b921d67eedcf2b89c0597e2b7d220e4",
+      "bytes": 5406
+    },
+    "continuity/external-consumers-merged.json": {
+      "sha256": "ec15d4cf8735e1f687fa793e8b4e1f73be390c5d198d6e2f5010bb715a67b071",
+      "bytes": 12391
+    },
+    "continuity/donor-final-reconciliation.json": {
+      "sha256": "f7ff8aed857781ecd887ef4953e3f1b52fce111f3bd6f0924418204640b41fec",
+      "bytes": 4623
+    },
+    "continuity/public-dependency-final-readback.json": {
+      "sha256": "a9e70bc50ddb472529b2d4b31af588af9c0ccacde5bee36c978a2489273968af",
+      "bytes": 5817
+    },
+    "continuity/history-recovery-local.json": {
+      "sha256": "105085ac2daccf2ce5a8cb1c3d50ec2f62fc74a3674443ccb3ca1255cb2e82d0",
+      "bytes": 7051
+    },
+    "continuity/source-pack-calculator-check.json": {
+      "sha256": "e3fc2930873daaebcaf922ea536e6ecb082434a2e6b035dc752627b65d7c48de",
+      "bytes": 617
+    },
+    "inventory/issue-handoff.json": {
+      "sha256": "db3f4e3e8bfb8367cf55404398d2423c88dfcf4b6e6f5612106bd5d801d86005",
+      "bytes": 69572
+    },
+    "source-manifest.json": {
+      "sha256": "097601bf65ba5f12fafa534f092c5120e58975c5b4f2b05bff0fec0e6a200e5d",
+      "bytes": 9703
+    },
+    "evidence/retirement-completeness-review.json": {
+      "sha256": "50492a470f6f45e4aa7b2a5c6333229c6ece5a4c8b4bc5f3c1a00541da87ad3b",
+      "bytes": 11904
+    },
+    "evidence/full-regression-comparison.json": {
+      "sha256": "b779d29af0ecfc97bba2e1befb32435fb7bca55fcecf094f9d59ffe3e3fd4017",
+      "bytes": 4670
+    },
+    "continuity/publication-runs.json": {
+      "sha256": "1d9088aedbca62ea625e9c58288efc239874b577f6ce1f6e1ad8d376449ce707",
+      "bytes": 7807
+    },
+    "continuity/central-retirement.json": {
+      "sha256": "183dfb353d7d23b59fc0dc249650de98aa9cddca9fb02e975559b03bb3c14ee5",
+      "bytes": 27698
+    },
+    "evidence/final-local-verification.json": {
+      "sha256": "bef3bc3ccee06a8fdb3723d0d2ab9186e88bbe8f898b312360c75f11a5e6c749",
+      "bytes": 2566
+    },
+    "continuity/central-retirement-postmerge-checks.json": {
+      "sha256": "8c4e95f4bffaa50b4c0750e6f9824e9d87cc90ddf697ca3cca8d24b74a00632c",
+      "bytes": 7866
+    }
+  }
+}

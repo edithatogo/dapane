@@ -1,12 +1,22 @@
 # Rendered MCHS documentation continuity
 
-Status: **local candidate verified; receiving Pages deployment pending**.
+Status: **published and independently verified on 12 December 2026**.
 
-The receiving route is `https://edithatogo.github.io/dapane/mchs/`. The
+The receiving route is [https://edithatogo.github.io/dapane/mchs/](https://edithatogo.github.io/dapane/mchs/).
+The successful [protected-main deployment](https://github.com/edithatogo/dapane/actions/runs/48958287657)
+published `d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98` after Pages was configured
+to use GitHub Actions. The [independent verification](pages-published-verification.json)
+checked both downloaded artifact ZIP digests, the complete 307-file build
+manifest, the trusted build-receipt digest and eleven fresh anonymous public
+samples. The public build receipt and the hosted readback match the independently
+downloaded trusted artifacts. Later release/recipe/readiness changes do not
+change this rendered provider documentation payload.
+
+The earlier
 [before-deployment HTTP receipt](pages-public-before.json) records the donor
 `/mchs/` site returning HTTP 200 and both receiving routes returning HTTP 404.
-The receiving repository's Pages setting was also observed disabled. No settings
-or deployment were changed when preparing this packet.
+The receiving repository's Pages setting was disabled at that initial
+checkpoint. It is historical evidence, not the current availability result.
 
 The root [MCHS documentation workflow](../../../../.github/workflows/mchs-docs.yml)
 builds the imported Starlight site on relevant pull requests and main pushes.
@@ -16,7 +26,7 @@ Actions. Pull requests and ordinary pushes have read-only build permissions.
 Only the dedicated deployment job has Pages and identity-token write permissions.
 The nested donor workflow under `providers/mchs/.github/` remains inert.
 
-## Prepared and verified locally
+## Earlier local preparation
 
 The candidate uses the existing package lock: Astro 7.4.12, Starlight 0.42.8,
 the existing link validator and versions plugin, with Node 24.24.0. Dependency

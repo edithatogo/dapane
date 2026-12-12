@@ -1,6 +1,6 @@
 # MCHS repository migration into Dapane
 
-Status: in_progress
+Status: completed
 
 Track: `mchs_repository_migration_20261212`
 
@@ -13,7 +13,8 @@ boundary and existing public interfaces.
 - [Specification](spec.md)
 - [Execution plan and retirement gates](plan.md)
 - [Metadata](metadata.json)
-- [Verification](verification.md)
+- [Verification and owner retirement decision](verification.md)
+- [Machine-readable readiness receipt](continuity/retirement-readiness.json)
 - [User migration guide](../../../docs/mchs-migration.md)
 - [Complete source disposition manifest](source-manifest.json)
 - [Open work, releases and public consumers](inventory/issues-and-releases.md)

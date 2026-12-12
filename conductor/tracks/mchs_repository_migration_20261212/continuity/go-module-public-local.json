@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "action": "verify-go-module",
+  "qualification": {
+    "module": "github.com/edithatogo/dapane/providers/mchs/bindings/go",
+    "revision": "v0.1.0",
+    "resolved_version": "v0.1.0",
+    "source_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+    "module_sum": "h1:/kbssFk8+Lam9FzEES+140KpyjUNQhGE65X8MIs4iIE=",
+    "go_mod_sum": "h1:485Uk9Ci9NhqoBwd6bd1Y66sfvVkpgjWN5dLhmOJF7s=",
+    "fresh_public_download": true,
+    "anonymous_go_list_verified": true,
+    "exact_go_mod_identity_verified": true,
+    "original_provider_license_sha256": "318658ba8658ed8276f41bc17c63c13ce6a1dfdbe393ad1d7140539b81bca728",
+    "module_tests_passed": true,
+    "synthetic_cli_roundtrip_passed": true,
+    "native_calculator_qualification": false
+  },
+  "public_tag_verified": true
+}

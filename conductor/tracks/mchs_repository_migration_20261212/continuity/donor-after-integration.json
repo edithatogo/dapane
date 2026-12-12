@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "source_repository": "edithatogo/mchs",
+  "observed_at_utc": "2026-12-12 09:41:55 UTC",
+  "receipt_generated_at_utc": "2026-12-12T09:44:09.933440+00:00",
+  "status": "unchanged_except_previously_accepted_handoff",
+  "source_inventory_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "accepted_handoff_master": "223dd2be45d89bf42d1bcb135eff0aaa8c03897b",
+  "accepted_deltas_from_original_inventory": [
+    {
+      "ref": "refs/heads/master",
+      "from_inventory": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+      "accepted_current": "223dd2be45d89bf42d1bcb135eff0aaa8c03897b",
+      "reason": "Previously accepted donor PR438 handoff, restricted to README.md and docs/migration-to-dapane.md."
+    },
+    {
+      "release_id": 323822084,
+      "tag": "v0.2.3",
+      "reason": "Exactly one PR438 handoff annotation in the still-empty unpublished draft.",
+      "body_sha256": "ac5158abfc4b023b9684bc272f9fbb2bd2817334edaac824c4904737f7e228ec",
+      "matching_handoff_reference_lines": 1,
+      "body_sha256_after_removing_pr438_line": "5dff3747a6f74b6e695bad5209b242166528b368c5a069a7eae104360b40b416",
+      "updated_at": "2026-12-12T07:41:13Z"
+    }
+  ],
+  "observed_counts": {
+    "heads": 17,
+    "tags": 6,
+    "open_pull_requests": 0,
+    "open_issues": 36,
+    "comments": 24,
+    "published_releases": 5,
+    "published_assets": 16,
+    "draft_releases": 1,
+    "draft_assets": 0
+  },
+  "repository_state": {
+    "private": false,
+    "visibility": "public",
+    "archived": false,
+    "disabled": false,
+    "default_branch": "master"
+  },
+  "baseline_sha256": {
+    "source-audit.json": "b0fd9cc3f71e656435958a3124c0b34f459788c1463ac5cd78b463ae50dd6556",
+    "open-issue-comments.json": "da4e778fb52b819f577684274ee5a8d96e7b47dc7c488cc1e10c6ad0de80fa0d",
+    "refs-and-history.json": "297ac2789d79b5bd869f4aa405a3824b17f42e189650520eeaa250e809772f70",
+    "release-recovery.json": "06e14ad1b82e85773489817355be236c66add72492654e247429946871b18561"
+  },
+  "prior_frozen_receipt_sha256": "0deb75f05f47f366fff747a66c559278a08e9ed4dfeba70a8aadb892b2b37146",
+  "prior_frozen_live_sha256": "b09a0cc459b0e17282ea6a56f99b17f768d621f9291209e966ace3f2510173b4",
+  "canonical_fingerprints": {
+    "canonicalization": "UTF-8 JSON; sort_keys=true; separators=(comma,colon); ensure_ascii=false; no terminal newline in hashed bytes. Components normalized by reference name, issue number, (issue number,numeric comment id), numeric release id; assets by numeric asset id; issue labels by name_sha256.",
+    "component_sha256": {
+      "repository": "7ecc0f178a08cdcb9a5afb788e9e4061818db799d835e14a4ccafbff25cb73ae",
+      "heads": "053a1213f215b5db7aa9b5b842d3436dd367b2115dcd76073fdcc07df283465f",
+      "tags": "045066373cde4df84706759a3013912b3087058186566b3562c034720681193f",
+      "open_pull_requests": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "issues": "d0a40ea3d8d7bd45c04a44a73aef58844750360f9954006c2bea76a905296837",
+      "comments": "a9333f5d87774b9927b7cdf3b475d2174ee881572d6e97d83765f32d102f2622",
+      "releases": "ad67f9b5e328e8d2d28e9b64d4a84c1554e0a70b0a2c8475d4f8316dd92d8501",
+      "issue_metadata": "633813dc3ff9612b2d87cce96850a9046307ad74e1d92752929dc3829cef3e1c"
+    },
+    "aggregate_sha256": "ae670cb0e3c2ac9a618fcb7440e4e87851912244f3a7e5da9f7aed513e901f7b"
+  },
+  "evidence_files": {
+    "mchs-post-cutover-donor-live.json": "7cb62c73d3ecd77f00624aeba92585ab3cb47d6272327a73c0e9a1317e947bf8",
+    "mchs-post-cutover-donor-extended.json": "ae3fd9969d1afb11e82a7cae7ecaed82a566728a62a969bdb1d5b8a6ec33db29",
+    "mchs-post-cutover-donor-canonical.json": "432f0e69dd61c7ab78d75aafc9346eb6792b0df6312be303f860032df004dfc2",
+    "mchs-post-cutover-donor-fingerprints.json": "d98557f23df0f31f7dc8a06cc7e3e45f4e42201cbe743cccd29659f554a0551d"
+  },
+  "unexpected_mismatch_count": 0,
+  "unexpected_mismatches": [],
+  "comparison_scope": "Every field in the frozen sanitized refs/issues/comments/releases snapshot; original issue identity, labels, milestone, assignees and author; original inventory digests; published asset identity/size/SHA-256/URL and original byte-verified recovery. Release asset bytes were not downloaded again.",
+  "excluded_volatile_fields": [
+    "release asset download_count",
+    "repository activity counters"
+  ],
+  "privacy": "No raw issue/comment bodies, raw titles or operational identifiers are present; original free text and actors use SHA-256 fingerprints.",
+  "remote_mutations_performed": false,
+  "receiving_repository_files_changed": false,
+  "retirement_readiness_assessed": false
+}

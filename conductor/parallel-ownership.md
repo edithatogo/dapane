@@ -4,8 +4,12 @@
 
 The owner's current migration instruction is implemented in
 [the MCHS repository migration track](tracks/mchs_repository_migration_20261212/index.md)
-and [PR #141](https://github.com/edithatogo/dapane/pull/141), based on main
-`d291ef20e48938692ef0712df04d8d69211e16a4`. The migration integrator owns the new
+and accepted [PR #141](https://github.com/edithatogo/dapane/pull/141), merged at
+`d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98`. The release-readback repair was
+accepted in [PR #178](https://github.com/edithatogo/dapane/pull/178), producing
+`424d059faa6efeb39692d8ad84e0441921d6a9fb`. The
+[retirement receipt](tracks/mchs_repository_migration_20261212/verification.md)
+records the public handover and final acceptance conditions. The migration integrator owns the new
 `providers/mchs/` tree, source/issue/release inventories, installation verifier,
 dedicated provider CI and bounded receiving documentation changes. The existing
 MCHS/Atlas adapter implementation remains unchanged. Other open workstreams and

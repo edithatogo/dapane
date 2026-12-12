@@ -1,0 +1,753 @@
+{
+  "schema_version": 1,
+  "scope": "Central MCHS maintenance retirement and exact-source policy qualification",
+  "repository": "edithatogo/repository-standards",
+  "observed_at_utc": "2026-12-12 10:33:05 UTC",
+  "status": "accepted",
+  "central_retirement_accepted": true,
+  "overall_migration_readiness": "Governed by the receiving Dapane protected final record; this receipt changes no donor setting.",
+  "source_stage": {
+    "pull_request": 430,
+    "url": "https://github.com/edithatogo/repository-standards/pull/430",
+    "base": "c69192654a517bec998b00ef4c2b18753e1570c1",
+    "qualified_head": "22c9f4bd4f9f02e84a53c31c848a3e158997434e",
+    "accepted_tree": "a6ab31030ba9b86a84670a9cd21b326753ca3026",
+    "method": "protected_squash",
+    "actual_receiving_commit": "6adc694b984ea78c5edd88f23ad4788538a55743",
+    "actual_receiving_parents": [
+      "c69192654a517bec998b00ef4c2b18753e1570c1"
+    ],
+    "actual_receiving_tree": "a6ab31030ba9b86a84670a9cd21b326753ca3026",
+    "merged_at": "2026-12-12T10:16:35Z",
+    "actual_selector_result": "rejected_pending_pin_only_followup",
+    "check_runs": [
+      {
+        "name": "reconcile-estate",
+        "id": 150592993570,
+        "app_id": 15368,
+        "conclusion": "skipped",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961767743/job/150592993570"
+      },
+      {
+        "name": "publish-aggregate",
+        "id": 150592993280,
+        "app_id": 15368,
+        "conclusion": "skipped",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961767743/job/150592993280"
+      },
+      {
+        "name": "CodeQL",
+        "id": 150592539357,
+        "app_id": 57789,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/runs/150592539357"
+      },
+      {
+        "name": "zizmor",
+        "id": 150592483837,
+        "app_id": 57789,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/runs/150592483837"
+      },
+      {
+        "name": "community-standards",
+        "id": 150592376219,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961767794/job/150592376219"
+      },
+      {
+        "name": "zizmor",
+        "id": 150592376174,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961767727/job/150592376174"
+      },
+      {
+        "name": "policy-gate",
+        "id": 150592375781,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961767794/job/150592375781"
+      },
+      {
+        "name": "validate-policy",
+        "id": 150592375721,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961767743/job/150592375721"
+      },
+      {
+        "name": "privacy-and-secrets",
+        "id": 150592375653,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961767696/job/150592375653"
+      },
+      {
+        "name": "Analyze (rust)",
+        "id": 150592366999,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961763588/job/150592366999"
+      },
+      {
+        "name": "Analyze (actions)",
+        "id": 150592366987,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961763588/job/150592366987"
+      },
+      {
+        "name": "Analyze (python)",
+        "id": 150592366920,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961763588/job/150592366920"
+      },
+      {
+        "name": "Analyze (javascript-typescript)",
+        "id": 150592366729,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48961763588/job/150592366729"
+      }
+    ],
+    "full_policy_suite": {
+      "discovered": 2319,
+      "passed": 2267,
+      "skipped": 52,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 126.17,
+      "run_id": 48961767794,
+      "job_id": 150592375781
+    },
+    "estate_suite": {
+      "discovered": 2319,
+      "passed": 2267,
+      "skipped": 52,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 93.509,
+      "run_id": 48961767743,
+      "job_id": 150592375721,
+      "schema_acceptance_passed": 4
+    },
+    "hosted_checkout": {
+      "sha": "26aaa4e50d102c3565344bf6d78b44217d6617d4",
+      "tree": "a6ab31030ba9b86a84670a9cd21b326753ca3026",
+      "parents": [
+        "c69192654a517bec998b00ef4c2b18753e1570c1",
+        "22c9f4bd4f9f02e84a53c31c848a3e158997434e"
+      ]
+    },
+    "delta_paths": [
+      "registry/repositories.json"
+    ],
+    "exact_registry_fields": [
+      "quality_issue",
+      "support_status",
+      "maintenance_tier",
+      "canonical_status"
+    ],
+    "registry_blob": "871a44492f53fc96ef7d2e390d977a2142d33137",
+    "registry_sha256": "7dd1cf8d27ad3f86b0016696c1fb38c5c26c88eae79fff160f50d78632ed9588",
+    "crlf_lines": 5828,
+    "bare_lf": 0,
+    "registry_entries_validated": 183,
+    "workflow_exactly_matches_base": true,
+    "all_unrelated_source_preserved": true,
+    "independent_tree_review_passed": true,
+    "runtime_qualified_at_source_merge": false
+  },
+  "pin_only_stage": {
+    "pull_request": 431,
+    "url": "https://github.com/edithatogo/repository-standards/pull/431",
+    "candidate": "bf86e978f6728827fdeabf3a296f47076762c0d0",
+    "candidate_parent": "6adc694b984ea78c5edd88f23ad4788538a55743",
+    "candidate_tree": "9de2721b2d57ca7a6bea48f7f8021e8be7f8049d",
+    "old_pin": "9f270cc0baf1bc6dc8842b8b93f826a923c4ba28",
+    "new_pin": "6adc694b984ea78c5edd88f23ad4788538a55743",
+    "changed_paths": [
+      ".github/workflows/reusable-ai-sec-pipeline.yml"
+    ],
+    "only_40_source_sha_bytes_changed": true,
+    "independent_scope_review_passed": true,
+    "actual_selector_cli_passed": true,
+    "focused_selector_regressions": {
+      "passed": 12,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0
+    },
+    "full_policy_suite": {
+      "discovered": 2319,
+      "passed": 2267,
+      "skipped": 52,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 128.091,
+      "run_id": 48962384068,
+      "job_id": 150594328559,
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384068/job/150594328559"
+    },
+    "hosted_policy_checkout": {
+      "sha": "18c7f891e6afaabdc2571534f620d3b0e2cdd2b7",
+      "tree": "9de2721b2d57ca7a6bea48f7f8021e8be7f8049d",
+      "parents": [
+        "6adc694b984ea78c5edd88f23ad4788538a55743",
+        "bf86e978f6728827fdeabf3a296f47076762c0d0"
+      ]
+    },
+    "check_count": 12,
+    "all_checks_terminal_success": true,
+    "check_runs": [
+      {
+        "name": "CodeQL",
+        "id": 150594468277,
+        "app_id": 57789,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/runs/150594468277"
+      },
+      {
+        "name": "zizmor",
+        "id": 150594423775,
+        "app_id": 57789,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/runs/150594423775"
+      },
+      {
+        "name": "dapane-image-controls",
+        "id": 150594328697,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384064/job/150594328697"
+      },
+      {
+        "name": "policy-gate",
+        "id": 150594328559,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384068/job/150594328559"
+      },
+      {
+        "name": "image-controls",
+        "id": 150594328411,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384064/job/150594328411"
+      },
+      {
+        "name": "community-standards",
+        "id": 150594328317,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384068/job/150594328317"
+      },
+      {
+        "name": "zizmor",
+        "id": 150594328030,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384020/job/150594328030"
+      },
+      {
+        "name": "privacy-and-secrets",
+        "id": 150594327883,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384031/job/150594327883"
+      },
+      {
+        "name": "Analyze (python)",
+        "id": 150594325399,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962381896/job/150594325399"
+      },
+      {
+        "name": "Analyze (actions)",
+        "id": 150594325396,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962381896/job/150594325396"
+      },
+      {
+        "name": "Analyze (rust)",
+        "id": 150594325363,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962381896/job/150594325363"
+      },
+      {
+        "name": "Analyze (javascript-typescript)",
+        "id": 150594325122,
+        "app_id": 15368,
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962381896/job/150594325122"
+      }
+    ],
+    "merge_method": "protected_squash",
+    "merged_at": "2026-12-12T10:29:44Z",
+    "actual_receiving_commit": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+    "actual_receiving_parents": [
+      "6adc694b984ea78c5edd88f23ad4788538a55743"
+    ],
+    "actual_receiving_tree": "9de2721b2d57ca7a6bea48f7f8021e8be7f8049d"
+  },
+  "actual_receiving_verification": {
+    "commit": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+    "tree": "9de2721b2d57ca7a6bea48f7f8021e8be7f8049d",
+    "sole_parent": "6adc694b984ea78c5edd88f23ad4788538a55743",
+    "qualified_candidate_tree_matches": true,
+    "actual_selector_function_passed": true,
+    "actual_selector_cli_passed": true,
+    "selected_source": "6adc694b984ea78c5edd88f23ad4788538a55743",
+    "source_is_ancestor": true,
+    "only_source_sha_bytes_differ_from_source": true,
+    "all_four_retirement_fields_preserved": true,
+    "all_unrelated_source_and_modes_preserved_by_exact_tree_identity": true,
+    "checkout_clean": true,
+    "selector_sha256": "ec25e9276191379ae69b3b4cbf08e63c3d252275d3783d16f32a2995b6344a5d",
+    "verification_receipt_sha256": "83ae0cfaad50e6382fefe653656680b6950b9c772094c7c9c0c66ca48aea97b0"
+  },
+  "accepted_registry": {
+    "repository": "edithatogo/mchs",
+    "blob": "871a44492f53fc96ef7d2e390d977a2142d33137",
+    "sha256": "7dd1cf8d27ad3f86b0016696c1fb38c5c26c88eae79fff160f50d78632ed9588",
+    "replacements": {
+      "quality_issue": {
+        "before": "https://github.com/edithatogo/mchs/issues/367",
+        "after": "https://github.com/edithatogo/dapane/issues/148"
+      },
+      "support_status": {
+        "before": "active",
+        "after": "unsupported"
+      },
+      "maintenance_tier": {
+        "before": "review_required",
+        "after": "historical"
+      },
+      "canonical_status": {
+        "before": "review_required",
+        "after": "superseded"
+      }
+    },
+    "visibility_field_remains": "public",
+    "other_fields_and_other_entries_unchanged": true,
+    "validated_entry_count": 183,
+    "crlf_lines": 5828,
+    "bare_lf": 0
+  },
+  "image_qualification": {
+    "run_id": 48962384064,
+    "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384064",
+    "head_sha": "bf86e978f6728827fdeabf3a296f47076762c0d0",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "general": {
+      "job_id": 150594328411,
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384064/job/150594328411",
+      "selected_policy_source": "6adc694b984ea78c5edd88f23ad4788538a55743",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Select the immutable runtime policy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Prepare verified assets and execute offline controls",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Inventory the tested image",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Collect image vulnerability evidence for review",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Retain qualification evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    "dapane": {
+      "job_id": 150594328697,
+      "url": "https://github.com/edithatogo/repository-standards/actions/runs/48962384064/job/150594328697",
+      "immutable_producer_commit": "bd1f5ef0168cb303d0ebaa2f1aeedad05a94bf0d",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Checkout the reviewed Dapane image producer",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Rebuild the reviewed producer and execute all eight controls",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Inventory the tested Dapane image",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Collect all-layer Dapane image vulnerabilities",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Verify installed backport bytes and reject unresolved findings",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Retain Dapane producer qualification evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    "retained_artifacts": [
+      {
+        "id": 16612101493,
+        "name": "offline-image-evidence-48962384064-1",
+        "size_in_bytes": 16474452,
+        "digest": "sha256:bff99fe255df3e3e37bb68dbe397417c8ce1fb200aea1906a535eb0a58753fb2",
+        "expired": false,
+        "created_at": "2026-12-12T10:25:43Z",
+        "expires_at": "2026-12-26T10:25:41Z",
+        "workflow_run_id": 48962384064,
+        "head_sha": "bf86e978f6728827fdeabf3a296f47076762c0d0",
+        "evidence_scope": "GitHub artifact API metadata only",
+        "archive_bytes_downloaded": false,
+        "independent_archive_digest_verification": false
+      },
+      {
+        "id": 16611064642,
+        "name": "dapane-image-evidence-48962384064-1",
+        "size_in_bytes": 16142975,
+        "digest": "sha256:765e75c4b47ae9a0c593e94c3633126594c886dd093df4db5d0df7108740a36f",
+        "expired": false,
+        "created_at": "2026-12-12T10:28:24Z",
+        "expires_at": "2026-12-26T10:28:22Z",
+        "workflow_run_id": 48962384064,
+        "head_sha": "bf86e978f6728827fdeabf3a296f47076762c0d0",
+        "evidence_scope": "GitHub artifact API metadata only",
+        "archive_bytes_downloaded": false,
+        "independent_archive_digest_verification": false
+      }
+    ],
+    "evidence_boundary": "Actual hosted job/step outcomes and artifact API metadata were read. Evidence ZIP bytes were not downloaded or independently rehashed. No image release/publication or general-image vulnerability-free claim is made."
+  },
+  "protection_and_acceptance": {
+    "exposed_branch_protected": true,
+    "exposed_protection_record": {
+      "enabled": true,
+      "required_status_checks": {
+        "enforcement_level": "everyone",
+        "contexts": [
+          "policy-gate",
+          "Analyze (actions)",
+          "Analyze (python)"
+        ],
+        "checks": [
+          {
+            "context": "policy-gate",
+            "app_id": 15368
+          },
+          {
+            "context": "Analyze (actions)",
+            "app_id": 15368
+          },
+          {
+            "context": "Analyze (python)",
+            "app_id": 15368
+          }
+        ]
+      }
+    },
+    "exposed_record_identical_before_and_after": true,
+    "classic_rule_id_observed_in_parent_live_ui": 81147593,
+    "required_linear_history_observed": true,
+    "required_pr_observed": true,
+    "required_status_checks_observed": true,
+    "require_up_to_date_observed": true,
+    "conversation_resolution_observed": true,
+    "no_bypass_observed": true,
+    "settings_mutations_performed": false,
+    "selector_or_guard_weakening": false,
+    "direct_main_push": false,
+    "rebase": false,
+    "consumer_repin": false,
+    "mchs_visibility_or_archive_mutation": false,
+    "required_acceptance_checks_satisfied_on_exact_pin_head": true,
+    "required_app_id": 15368,
+    "final_tree_equals_qualified_candidate": true,
+    "policy_gate_trigger_boundary": "policy-gate.yml runs for pull_request/workflow_dispatch, not push. Its required acceptance evidence is the successful exact PR check and protected merge plus identical receiving tree. No absent push check is reported as executed.",
+    "actual_receiving_push_snapshot": {
+      "head_sha": "a8fdc929dd6b609ee4d27fe80849db6306ae789c",
+      "observed_at_utc": "2026-12-12 10:33:05 UTC",
+      "checks": [
+        {
+          "name": "reconcile / reconcile",
+          "id": 150598106923,
+          "app_id": 15368,
+          "conclusion": null,
+          "status": "in_progress",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963548556/job/150598106923"
+        },
+        {
+          "name": "reconcile / reconcile",
+          "id": 150598033684,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963539747/job/150598033684"
+        },
+        {
+          "name": "reconcile / reconcile",
+          "id": 150597938768,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963498437/job/150597938768"
+        },
+        {
+          "name": "observe-public-tests",
+          "id": 150597918272,
+          "app_id": 15368,
+          "conclusion": "skipped",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485367/job/150597918272"
+        },
+        {
+          "name": "observe",
+          "id": 150597908315,
+          "app_id": 15368,
+          "conclusion": "skipped",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485367/job/150597908315"
+        },
+        {
+          "name": "recover",
+          "id": 150597874783,
+          "app_id": 15368,
+          "conclusion": "skipped",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485367/job/150597874783"
+        },
+        {
+          "name": "reconcile / reconcile",
+          "id": 150597873891,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485437/job/150597873891"
+        },
+        {
+          "name": "snapshot-canary",
+          "id": 150597873775,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963485350/job/150597873775"
+        },
+        {
+          "name": "attest",
+          "id": 150597817532,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436608/job/150597817532"
+        },
+        {
+          "name": "Analyze (rust)",
+          "id": 150597731649,
+          "app_id": 15368,
+          "conclusion": null,
+          "status": "in_progress",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963435715/job/150597731649"
+        },
+        {
+          "name": "Analyze (python)",
+          "id": 150597731558,
+          "app_id": 15368,
+          "conclusion": null,
+          "status": "in_progress",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963435715/job/150597731558"
+        },
+        {
+          "name": "Analyze (javascript-typescript)",
+          "id": 150597731528,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963435715/job/150597731528"
+        },
+        {
+          "name": "Analyze (actions)",
+          "id": 150597731434,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963435715/job/150597731434"
+        },
+        {
+          "name": "zizmor",
+          "id": 150597730373,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436696/job/150597730373"
+        },
+        {
+          "name": "reconcile / reconcile",
+          "id": 150597730213,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436636/job/150597730213"
+        },
+        {
+          "name": "analysis",
+          "id": 150597730003,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436639/job/150597730003"
+        },
+        {
+          "name": "privacy-and-secrets",
+          "id": 150597729994,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436617/job/150597729994"
+        },
+        {
+          "name": "plan",
+          "id": 150597729949,
+          "app_id": 15368,
+          "conclusion": "success",
+          "status": "completed",
+          "url": "https://github.com/edithatogo/repository-standards/actions/runs/48963436608/job/150597729949"
+        }
+      ],
+      "interpretation": "Fresh post-merge snapshot; any in-progress post-merge jobs are recorded honestly. They do not replace the successful exact-candidate required checks, protected acceptance, receiving tree identity or actual receiving selector verification."
+    }
+  },
+  "integration_history": {
+    "preexisting_main": {
+      "head": "c69192654a517bec998b00ef4c2b18753e1570c1",
+      "literal_pin": "9f270cc0baf1bc6dc8842b8b93f826a923c4ba28",
+      "actual_strict_selector": "rejected",
+      "reason": "nine already accepted source paths differ beyond the workflow",
+      "receipt_sha256": "973b8ea26c7dc1662fe0f59cf37de90c6780d071536716f54d84268d9676cd18"
+    },
+    "failed_normal_merge": {
+      "head": "18fa8ffa82bde45bf3f8e7bfc6c36f8835ada8ef",
+      "http_status": 405,
+      "message": "Merge commits are not allowed on this repository.",
+      "governing_reason": "Active main branch linear-history protection observed in live settings; repository-level merge methods alone did not override that rule.",
+      "outcome": "PR restored to draft; no merge or setting change",
+      "receipt_sha256": "d9ed6903c5fd2cf382f90359096628224a4ddf5e7490852249d49c0975e9baa7"
+    },
+    "resolved_source_stage_conversation": {
+      "initial_squash_rejection": "All comments must be resolved.",
+      "thread_id": "PRRT_kwDOTo_Doc7DPY_F",
+      "reply_comment_id": 4898072984,
+      "disposition": "One outdated workflow-pin ancestry concern was explicitly superseded by the reviewed registry-only source stage; its final ancestor-bound qualification requirement remained the mandatory second stage. No unaddressed concern was blanket-resolved."
+    },
+    "documented_process": "https://github.com/edithatogo/repository-standards/blob/6adc694b984ea78c5edd88f23ad4788538a55743/security/offline-ai/provision/README.md#L91-L95",
+    "isolated_linear_process_proof_sha256": "36a116cd5c97e72673ae21b26cc0d7cdf2968d590379329262e0a664e0ecff07"
+  }
+}
