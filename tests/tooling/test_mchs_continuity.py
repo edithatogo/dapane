@@ -148,6 +148,92 @@ class ReleaseContinuityTests(unittest.TestCase):
                 RELEASE.main()
             edit.assert_not_called()
 
+    def test_staging_waits_for_created_draft_and_uploaded_asset_visibility(self):
+        release = RELEASE.load_plan()["releases"][0]
+        tag = release["target_tag"]
+        empty = {"draft": True, "assets": []}
+        complete = {"draft": True, "assets": release["assets"]}
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            (output / tag).mkdir()
+            with (
+                patch.object(RELEASE, "recover"),
+                patch.object(
+                    RELEASE,
+                    "all_releases",
+                    side_effect=[{}, {}, {tag: empty}, {tag: empty}, {tag: complete}],
+                ),
+                patch.object(RELEASE.time, "sleep") as sleep,
+                patch.object(RELEASE, "gh", return_value="[]") as command,
+                patch.object(RELEASE, "verify_release_metadata") as metadata,
+                patch.object(RELEASE, "verify_uploaded_assets") as assets,
+                patch.object(RELEASE, "release_state", return_value=[{"tag": tag}]),
+            ):
+                self.assertEqual(
+                    RELEASE.stage_drafts({"releases": [release]}, output, "a" * 40),
+                    [{"tag": tag}],
+                )
+            calls = [call.args for call in command.call_args_list]
+            self.assertEqual(sum(args[:2] == ("release", "create") for args in calls), 1)
+            self.assertEqual(
+                sum(args[:2] == ("release", "upload") for args in calls),
+                len(release["assets"]),
+            )
+            self.assertEqual(sleep.call_count, 2)
+            self.assertEqual(metadata.call_count, 2)
+            assets.assert_called_once_with(complete, release)
+
+    def test_readback_timeout_is_bounded_and_never_repeats_a_mutation(self):
+        with (
+            patch.object(RELEASE, "all_releases", return_value={}) as read,
+            patch.object(RELEASE.time, "sleep") as sleep,
+            patch.object(RELEASE, "gh") as write,
+            self.assertRaisesRegex(RuntimeError, "bounded readback window"),
+        ):
+            RELEASE.readback_release("mchs-legacy-v0.2.2")
+        self.assertEqual(read.call_count, 5)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [1, 2, 4, 8])
+        write.assert_not_called()
+
+    def test_readback_rejects_unexpected_or_duplicate_assets_without_retry(self):
+        for names in (["expected", "unexpected"], ["expected", "expected"]):
+            with (
+                self.subTest(names=names),
+                patch.object(
+                    RELEASE,
+                    "all_releases",
+                    return_value={
+                        "tag": {"assets": [{"name": name} for name in names]},
+                    },
+                ) as read,
+                patch.object(RELEASE.time, "sleep") as sleep,
+                self.assertRaises(ValueError),
+            ):
+                RELEASE.readback_release("tag", asset_names={"expected"})
+            read.assert_called_once()
+            sleep.assert_not_called()
+
+    def test_public_state_is_not_reported_until_draft_flag_clears(self):
+        release = RELEASE.load_plan()["releases"][0]
+        tag = release["target_tag"]
+        public = {"id": 1, "draft": False, "target_commitish": "a" * 40}
+        with (
+            patch.object(
+                RELEASE,
+                "all_releases",
+                side_effect=[
+                    {tag: {**public, "draft": True}},
+                    {tag: public},
+                ],
+            ),
+            patch.object(RELEASE.time, "sleep") as sleep,
+            patch.object(RELEASE, "verify_release_metadata") as verify,
+        ):
+            result = RELEASE.release_state({"releases": [release]}, published=True)
+        self.assertFalse(result[0]["draft"])
+        sleep.assert_called_once_with(1)
+        verify.assert_called_once_with(public, release)
+
 
 class GoContinuityTests(unittest.TestCase):
     def test_go_module_retains_original_provider_license(self):
@@ -198,6 +284,41 @@ class GoContinuityTests(unittest.TestCase):
                 self.assertRaises(ValueError),
             ):
                 GO.handoff("verify-go-module", Path(directory))
+
+    def test_go_creation_uses_bounded_readback_before_provenance_verification(self):
+        actual = {"id": 1, "draft": True}
+        with tempfile.TemporaryDirectory() as directory:
+            with (
+                patch.object(GO, "workflow_guard", return_value="a" * 40),
+                patch.object(GO, "all_releases", return_value={}),
+                patch.object(GO, "qualify", return_value={"source_commit": "a" * 40}),
+                patch.object(GO, "tag_refs", return_value=[]),
+                patch.object(GO, "gh") as write,
+                patch.object(GO, "readback_release", return_value=actual) as read,
+                patch.object(GO, "verify_release", return_value="a" * 40) as verify,
+            ):
+                result = GO.handoff("stage-go-module", Path(directory))
+        read.assert_called_once_with(GO.TAG)
+        verify.assert_called_once_with(actual)
+        self.assertEqual(write.call_count, 1)
+        self.assertEqual(write.call_args.args[:2], ("release", "create"))
+        self.assertFalse(result["public_tag_verified"])
+
+    def test_go_publication_rejects_changed_source_after_readback(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with (
+                patch.object(GO, "workflow_guard", return_value="a" * 40),
+                patch.object(GO, "all_releases", return_value={GO.TAG: {"draft": True}}),
+                patch.object(GO, "verify_release", side_effect=["a" * 40, "b" * 40]),
+                patch.object(GO, "qualify", return_value={"source_commit": "a" * 40}) as qualify,
+                patch.object(GO, "gh") as write,
+                patch.object(GO, "readback_release", return_value={"draft": False}) as read,
+                self.assertRaisesRegex(ValueError, "changed its prepared source"),
+            ):
+                GO.handoff("publish-go-module", Path(directory))
+        read.assert_called_once_with(GO.TAG, published=True)
+        self.assertEqual(write.call_count, 1)
+        qualify.assert_called_once_with("a" * 40)
 
 
 class HistoryRecoveryTests(unittest.TestCase):

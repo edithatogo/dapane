@@ -14,6 +14,7 @@ import os
 import re
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
@@ -174,6 +175,28 @@ def all_releases() -> dict[str, dict]:
     return result
 
 
+def readback_release(
+    tag: str, *, asset_names: set[str] | None = None, published: bool = False
+) -> dict:
+    """Wait briefly for a completed mutation to appear; never repeat a write."""
+    for delay in (0, 1, 2, 4, 8):
+        if delay:
+            time.sleep(delay)
+        actual = all_releases().get(tag)
+        if actual is None:
+            continue
+        if asset_names is not None:
+            names = [asset["name"] for asset in actual["assets"]]
+            if len(set(names)) != len(names) or not set(names) <= asset_names:
+                raise ValueError("Unexpected or duplicate assets on historical mirror")
+            if set(names) != asset_names:
+                continue
+        if published and actual["draft"]:
+            continue
+        return actual
+    raise RuntimeError("Release metadata did not converge within the bounded readback window")
+
+
 def workflow_guard() -> str:
     if (
         os.environ.get("GITHUB_REPOSITORY") != REPOSITORY
@@ -316,8 +339,9 @@ def stage_drafts(plan: dict, output: Path, receiving_sha: str) -> list[dict]:
                 "--notes-file",
                 str(body),
             )
-            observed = all_releases()
-        actual = observed[tag]
+            actual = readback_release(tag)
+        else:
+            actual = observed[tag]
         verify_release_metadata(actual, release)
         present = {asset["name"] for asset in actual["assets"]}
         for asset in release["assets"]:
@@ -332,22 +356,26 @@ def stage_drafts(plan: dict, output: Path, receiving_sha: str) -> list[dict]:
                     "--repo",
                     REPOSITORY,
                 )
-        actual = all_releases()[tag]
+        actual = readback_release(tag, asset_names={asset["name"] for asset in release["assets"]})
+        verify_release_metadata(actual, release)
         verify_uploaded_assets(actual, release)
     return release_state(plan)
 
 
-def release_state(plan: dict) -> list[dict]:
-    observed = all_releases()
-    return [
-        {
-            "tag": release["target_tag"],
-            "release_id": observed[release["target_tag"]]["id"],
-            "draft": observed[release["target_tag"]]["draft"],
-            "receiving_commit": observed[release["target_tag"]]["target_commitish"],
-        }
-        for release in plan["releases"]
-    ]
+def release_state(plan: dict, *, published: bool = False) -> list[dict]:
+    results = []
+    for release in plan["releases"]:
+        actual = readback_release(release["target_tag"], published=published)
+        verify_release_metadata(actual, release)
+        results.append(
+            {
+                "tag": release["target_tag"],
+                "release_id": actual["id"],
+                "draft": actual["draft"],
+                "receiving_commit": actual["target_commitish"],
+            }
+        )
+    return results
 
 
 def publish_verified(plan: dict) -> list[dict]:
@@ -361,7 +389,7 @@ def publish_verified(plan: dict) -> list[dict]:
         tag = release["target_tag"]
         if observed[tag]["draft"]:
             gh("release", "edit", tag, "--repo", REPOSITORY, "--draft=false", "--latest=false")
-    return release_state(plan)
+    return release_state(plan, published=True)
 
 
 def verify_public(plan: dict) -> list[dict]:
