@@ -1284,7 +1284,8 @@
     "source_sha256": "07ae3ef998fe705eabf60d47b537bfbbb9327b4a361bc3b5f8d9af01841a0ee7",
     "disposition": "imported",
     "destination": "providers/mchs/scripts/archive_ihacpa_sources.py",
-    "destination_sha256": "07ae3ef998fe705eabf60d47b537bfbbb9327b4a361bc3b5f8d9af01841a0ee7"
+    "destination_sha256": "b42e46c8d4cbaf7789b5f8515caf49fa1c5ad23305487376df69f36a550b1348",
+    "change_reason": "Constrain routine logs to declared acquisition status labels and numeric counts; retain complete source provenance in explicit manifests."
   },
   {
     "source_path": "scripts/bootstrap-power-platform-alm-checks.md",
@@ -1406,7 +1407,8 @@
     "source_sha256": "cc56b2fd828a26da67b7f251676bffe8b9de5ec5eff4def126df9d7bd527169c",
     "disposition": "imported",
     "destination": "providers/mchs/scripts/language_registry_external_gate_report.py",
-    "destination_sha256": "cc56b2fd828a26da67b7f251676bffe8b9de5ec5eff4def126df9d7bd527169c"
+    "destination_sha256": "072c69f1480a6912099a31e0acf819480832ea727c8c8e8e3d819b464236b688",
+    "change_reason": "Constrain console output to finite registry/status labels, counts and booleans; retain the rich programmatic report and explicitly requested full JSON artifact."
   },
   {
     "source_path": "scripts/local_tool_output.py",

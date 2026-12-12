@@ -5,11 +5,14 @@ from __future__ import annotations
 import json
 from collections.abc import Callable
 from pathlib import Path
-from typing import IO, Any, Protocol, cast, overload
+from typing import IO, Any, Protocol, TypeVar, cast, overload
 
 import click
 
 from nwau_py.calculators import acute as acute_calculator
+
+# Keep generic annotations compatible with the pinned offline SAST parser.
+F = TypeVar("F", bound=Callable[..., Any])
 
 
 class _CsvFrame(Protocol):
@@ -131,7 +134,7 @@ def _run(
         raise
 
 
-def _common_options[F: Callable[..., Any]](func: F) -> F:
+def _common_options(func: F) -> F:  # noqa: UP047
     func = click.argument("input_csv", type=click.Path(exists=True))(func)
     func = click.option(
         "--params",
@@ -311,7 +314,7 @@ def _source_scan_input_options(func: Callable[..., Any]) -> Callable[..., Any]:
 
 
 @overload
-def _scan_output_options[F: Callable[..., Any]](
+def _scan_output_options(  # noqa: UP047
     func: F, *, include_year: bool = True
 ) -> F: ...
 

@@ -21,7 +21,7 @@
     "initialPlayUrlStatus": 200,
     "finalTitle": "Sign in to your account",
     "finalUrlHost": "login.microsoftonline.com",
-    "authenticationTenant": "a627c869-322d-5e3d-b1cc-b8c588d30969",
+    "authenticationTenant": "[redacted nonsecret synthetic identifier]",
     "bodyTextCaptured": "",
     "screenshot": "power-platform/evidence/screenshots/mchs-powerapp-runtime-auth-required-20260525.png"
   },

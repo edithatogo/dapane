@@ -5,6 +5,9 @@ The default mode reads the checked-in language registry contract. ``--live`` add
 small public HTTP probes for known registry/submission URLs, but it does not
 promote a registry to complete unless the public response contains the expected
 package version.
+
+Console text and ``--json`` provide bounded status summaries. ``--output`` keeps
+the complete report, including raw public responses, at the explicit local path.
 """
 
 from __future__ import annotations
@@ -29,6 +32,43 @@ CONTRACT = (
 COMPLETE_STATUSES = {"published_verified", "complete", "completed", "verified"}
 SUBMITTED_MARKERS = ("submitted", "open", "pending_review", "review")
 BLOCK_MARKERS = ("blocked", "pending", "required", "credential", "cla", "agreement")
+PROMOTION_GROUPS = (
+    "completed",
+    "completion_candidates",
+    "partial_publications",
+    "submitted_review_items",
+    "publication_follow_up_items",
+    "external_blocks",
+)
+CONSOLE_REGISTRY_IDS = (
+    "python_pypi",
+    "rust_crates_io",
+    "typescript_npm",
+    "dotnet_nuget",
+    "r_cran",
+    "julia_general",
+    "go_module_proxy",
+    "swift_package_index",
+    "jvm_maven_central",
+    "conda_forge",
+    "homebrew",
+    "vscode_openvsx",
+    "matlab_file_exchange",
+    "stata_ssc",
+    "c_cpp_vcpkg_conan",
+)
+CONSOLE_PROBE_NAMES = (
+    "public_probe",
+    "openvsx_probe",
+    "marketplace_probe",
+    "submission_probe",
+    "repodata_probe",
+    "anaconda_api",
+    "anaconda_page",
+    "crandb",
+    "package_page",
+    "archive",
+)
 
 PUBLIC_PROBES = {
     "python_pypi": "https://pypi.org/pypi/nwau-py/0.2.2/json",
@@ -304,21 +344,95 @@ def build_report(contract: dict[str, Any], live: bool) -> dict[str, Any]:
     }
 
 
+def console_summary(report: dict[str, Any]) -> dict[str, Any]:
+    """Project observations into finite labels, counts and booleans for logging.
+
+    Detailed contract fields and raw public responses remain available only in
+    the explicitly requested JSON artifact. They are never copied into this
+    console schema, including through dictionary keys or error messages.
+    """
+    groups: dict[str, list[dict[str, Any]]] = {}
+    unknown_entries = 0
+    for group in PROMOTION_GROUPS:
+        groups[group] = []
+        for item in report.get("groups", {}).get(group, []):
+            for registry_id in CONSOLE_REGISTRY_IDS:
+                if item.get("id") == registry_id:
+                    has_submission = False
+                    has_blocker = False
+                    if item.get("submission_url"):
+                        has_submission = True
+                    if item.get("blocker"):
+                        has_blocker = True
+                    groups[group].append(
+                        {
+                            "id": registry_id,
+                            "has_submission": has_submission,
+                            "has_blocker": has_blocker,
+                        }
+                    )
+                    break
+            else:
+                unknown_entries += 1
+    observations = {}
+    raw_observations = report.get("liveObservations") or {}
+    for registry_id in CONSOLE_REGISTRY_IDS:
+        if registry_id not in raw_observations:
+            continue
+        observation = raw_observations[registry_id]
+        visible = None
+        if observation.get("target_version_visible") is True:
+            visible = True
+        elif observation.get("target_version_visible") is False:
+            visible = False
+        probes = {}
+        for name in CONSOLE_PROBE_NAMES:
+            probe = observation.get(name)
+            if probe is None:
+                probe = observation.get("public_probes", {}).get(name)
+            if not isinstance(probe, dict):
+                continue
+            status = None
+            # Select a valid protocol code; never echo a supplied scalar or a
+            # custom object's string representation as a status diagnostic.
+            if type(probe.get("http_status")) is int:
+                for code in range(100, 600):
+                    if probe.get("http_status") == code:
+                        status = code
+                        break
+            request_failed = False
+            if probe.get("error"):
+                request_failed = True
+            probes[name] = {
+                "http_status": status,
+                "request_failed": request_failed,
+            }
+        observations[registry_id] = {
+            "target_version_visible": visible,
+            "probes": probes,
+        }
+    return {
+        "schemaVersion": 1,
+        "reportKind": "console_summary",
+        "groups": groups,
+        "unrecognized_registry_entries": unknown_entries,
+        "liveObservations": observations,
+    }
+
+
 def print_text(report: dict[str, Any]) -> None:
-    print(
-        f"Language registry gate report (contract as of {report.get('contractAsOf')})"
-    )
-    print(f"Source: {report.get('source')}")
+    summary = console_summary(report)
+    print("Language registry gate summary")
     print()
-    for name, items in report["groups"].items():
+    for name, items in summary["groups"].items():
         print(f"## {name} ({len(items)})")
         for item in items:
-            blocker = f" blocker={item['blocker']}" if item.get("blocker") else ""
-            url = f" url={item['submission_url']}" if item.get("submission_url") else ""
-            line = f"- {item['id']}: {item['package']} {item['version']}"
-            line += f" status={item['status']}{url}{blocker}"
-            print(line)
+            print(
+                f"- {item['id']}: submission={item['has_submission']} "
+                f"blocker={item['has_blocker']}"
+            )
         print()
+    print(f"Unrecognized registry entries: {summary['unrecognized_registry_entries']}")
 
 
 def main(argv: list[str]) -> int:
@@ -333,9 +447,18 @@ def main(argv: list[str]) -> int:
         action="store_true",
         help="Add public HTTP probes for known registries and submission URLs.",
     )
-    parser.add_argument("--output", type=Path, help="Write JSON report to this path.")
     parser.add_argument(
-        "--json", action="store_true", help="Print JSON instead of text."
+        "--output",
+        type=Path,
+        help=(
+            "Write the detailed JSON report, including raw public responses, "
+            "to this explicit path."
+        ),
+    )
+    parser.add_argument(
+        "--json",
+        action="store_true",
+        help="Print the bounded JSON status summary instead of text.",
     )
     args = parser.parse_args(argv)
 
@@ -349,7 +472,7 @@ def main(argv: list[str]) -> int:
         )
 
     if args.json or args.output:
-        print(json.dumps(report, indent=2, sort_keys=True))
+        print(json.dumps(console_summary(report), indent=2, sort_keys=True))
     else:
         print_text(report)
     return 0

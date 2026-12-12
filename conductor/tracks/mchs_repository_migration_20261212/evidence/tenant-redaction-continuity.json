@@ -1,0 +1,58 @@
+{
+  "kind": "local-only-mchs-historical-identifier-redaction-proposal",
+  "source_sha": "21f74d91203d81bdf7bee73a543b721a5f5211a4",
+  "base_sha": "c5d1f24ffdb55c65e74dec35cc87314157c56fe0",
+  "path": "providers/mchs/power-platform/evidence/powerapp-runtime-launch-20260525.json",
+  "field": "observedRuntimeState.authenticationTenant",
+  "replacement": "[redacted nonsecret synthetic identifier]",
+  "prior_value_classification": "Previously reviewed deterministic synthetic tenant identifier; no credential or token",
+  "only_one_json_value_changed": true,
+  "operational_blocked_status_and_all_readiness_false_claims_unchanged": true,
+  "candidate_file_sha256": "b464737c7cda6219e17673d5d164e3df2a38f7e37d46f655f8d2bca29696dd59",
+  "candidate_tree": "98f87a6491238c66be9a9592f7cf549c89ffaeb8",
+  "policy_sha": "dd5573873243149c3b97721d693ee4098a13e304",
+  "scanner_version": "8.30.1",
+  "scans": [
+    {
+      "kind": "candidate_with_one_field_marker",
+      "head_sha": "b2c25d3aa6b587ca7f0ebda07088f8e72f2a79ae",
+      "exit_code": 0,
+      "summary": {
+        "scanner": "gitleaks",
+        "status": "reviewed_nonsecret",
+        "finding_count": 0,
+        "counts_by_rule": {},
+        "findings": [],
+        "summary_truncated": false,
+        "detected_finding_count": 1,
+        "reviewed_nonsecret_count": 1,
+        "mode": "commit_range"
+      }
+    },
+    {
+      "kind": "simulated_permanent_merge",
+      "head_sha": "4b224a7cb9509921857c8cb4bfb9a45eabaac190",
+      "exit_code": 0,
+      "summary": {
+        "scanner": "gitleaks",
+        "status": "reviewed_nonsecret",
+        "finding_count": 0,
+        "counts_by_rule": {},
+        "findings": [],
+        "summary_truncated": false,
+        "detected_finding_count": 1,
+        "reviewed_nonsecret_count": 1,
+        "mode": "commit_range"
+      }
+    }
+  ],
+  "consumer_probe": {
+    "cases": 14,
+    "passed": 14,
+    "scope": "Existing validator invoked with original and marker fields, plus unchanged negative readiness/host controls",
+    "limitation": "Uses a labelled synthetic temporary file only for the screenshot-existence precondition. Does not qualify missing withheld screenshot, live tenant or operational evidence."
+  },
+  "registry_or_scanner_changes": false,
+  "history_rewrite": false,
+  "published": false
+}

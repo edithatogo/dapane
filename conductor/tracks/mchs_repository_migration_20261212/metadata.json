@@ -61,7 +61,15 @@
       "evidence/dependency-hosted-security-db540e6.json",
       "evidence/mutable-support-metadata.json",
       "continuity/pages-local-build.json",
-      "evidence/pages-independent-review.json"
+      "evidence/pages-independent-review.json",
+      "evidence/privacy-history-head.json",
+      "evidence/tenant-redaction-continuity.json",
+      "evidence/pages-console-boundary.json",
+      "continuity/final-donor-reconciliation.json",
+      "evidence/parser-installed-verification.json",
+      "evidence/rust-pinned-rule-review.json",
+      "evidence/report-console-boundaries.json",
+      "evidence/pinned-sast-replay.json"
     ],
     "ready_to_archive": false,
     "ready_to_make_private": false

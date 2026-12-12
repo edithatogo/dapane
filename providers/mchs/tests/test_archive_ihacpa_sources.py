@@ -242,3 +242,46 @@ def test_box_hosted_html_share_is_recorded_without_direct_download(
     assert artifact.path.endswith(".html")
     assert artifact.downloaded_at == ""
     assert artifact.bytes == 0
+
+
+def test_acquisition_summary_uses_only_declared_status_labels():
+    items = [
+        _artifact("Synthetic workbook", "https://example.invalid/source.xls")
+        for _ in range(4)
+    ]
+    for item, status in zip(
+        items,
+        ("listed", "downloaded", "failed", "SYNTHETIC_ONLY_REMOTE_STATUS"),
+        strict=True,
+    ):
+        item.status = status
+        item.error = "SYNTHETIC_ONLY_REMOTE_ERROR"
+        item.label = "SYNTHETIC_ONLY_REMOTE_LABEL"
+    summary = archive.acquisition_summary(items)
+    assert summary == {
+        "items": 4,
+        "statuses": {"listed": 1, "downloaded": 1, "failed": 1, "unrecognized": 1},
+    }
+    assert "SYNTHETIC_ONLY" not in json.dumps(summary)
+
+
+def test_archiver_console_does_not_copy_remote_status_or_metadata(monkeypatch, capsys):
+    artifact = _artifact(
+        "SYNTHETIC_ONLY_REMOTE_LABEL", "https://example.invalid/source.xls"
+    )
+    artifact.status = "SYNTHETIC_ONLY_REMOTE_STATUS"
+    snapshot = archive.SourcePageSnapshot(
+        path="snapshot.html",
+        sha256="synthetic",
+        byte_count=1,
+        captured_at="2026-12-12T00:00:00+00:00",
+    )
+    monkeypatch.setattr(
+        archive, "parse_artifacts", lambda *_: ([artifact], snapshot, {})
+    )
+    monkeypatch.setattr(archive, "write_manifests", lambda *_, **__: None)
+    monkeypatch.setattr(sys, "argv", ["archive_ihacpa_sources.py", "--list-only"])
+    archive.main()
+    captured = capsys.readouterr()
+    assert json.loads(captured.out) == {"items": 1, "statuses": {"unrecognized": 1}}
+    assert "SYNTHETIC_ONLY" not in captured.out + captured.err

@@ -244,15 +244,11 @@ def main() -> None:
         result = verify_public(args.commit, args.source, args.expected_receipt_sha256)
     args.receipt.parent.mkdir(parents=True, exist_ok=True)
     args.receipt.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
-    print(
-        json.dumps(
-            {
-                key: value
-                for key, value in result.items()
-                if key not in {"files_sha256", "anonymous_readback_files_sha256"}
-            }
-        )
-    )
+    # Structured evidence is retained in the receipt; logs need only completion.
+    if args.action == "stage":
+        print("MCHS documentation artifact verified and staged.")
+    else:
+        print("MCHS documentation publication verified.")
 
 
 if __name__ == "__main__":

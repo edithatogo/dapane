@@ -386,6 +386,25 @@ def write_manifests(
     write_manifest_csv(manifest, manifest_paths.csv_path)
 
 
+def acquisition_summary(items: list[SourceArtifact]) -> dict[str, object]:
+    """Expose declared status counts without copying source strings to logs."""
+    counts = {status.value: 0 for status in AcquisitionStatus}
+    total = 0
+    unrecognized = 0
+    for item in items:
+        total += 1
+        for status in AcquisitionStatus:
+            if item.status == status.value:
+                counts[status.value] += 1
+                break
+        else:
+            unrecognized += 1
+    statuses = {name: count for name, count in counts.items() if count}
+    if unrecognized:
+        statuses["unrecognized"] = unrecognized
+    return {"items": total, "statuses": statuses}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--page-url", default=PAGE_URL)
@@ -420,10 +439,7 @@ def main() -> None:
         run_started_at=run_started_at,
     )
 
-    counts: dict[str, int] = {}
-    for item in items:
-        counts[item.status] = counts.get(item.status, 0) + 1
-    print(json.dumps({"items": len(items), "statuses": counts}, sort_keys=True))
+    print(json.dumps(acquisition_summary(items), sort_keys=True))
 
 
 def _download_item(item: SourceArtifact, root: Path, timeout: int) -> Exception | None:

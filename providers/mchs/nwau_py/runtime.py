@@ -42,7 +42,8 @@ def open_output_stream(output: str | Path) -> TextIO:
     return open(Path(output), "w", newline="", encoding="utf-8")
 
 
-def run_csv_calculation[InputTableT, ParamsT, OutputTableT](
+# Use the equivalent module TypeVars for the pinned offline SAST parser.
+def run_csv_calculation(  # noqa: UP047
     input_csv: str | Path,
     output: str | Path,
     calculator: CalculatorCallable[InputTableT, ParamsT, OutputTableT],

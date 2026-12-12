@@ -923,8 +923,8 @@
     "source_sha256": "6a60ed0fc209135ffbb82c05ac65bd378c8ca8b6d7d5d5a91197063ef6f9049f",
     "disposition": "imported",
     "destination": "providers/mchs/tests/test_archive_ihacpa_sources.py",
-    "destination_sha256": "baad5a85614feaefef4a74d13f29472a5256cd7aa1179ad8713717c658b3b93a",
-    "change_reason": "Use the production source-host classifier and add adversarial domain attribution regressions."
+    "destination_sha256": "30b98daf335119cf6ed33991a6c60ae8922f1e0455b84e54e2aaf912872580bd",
+    "change_reason": "Use the production source-host classifier and add adversarial domain attribution regressions. Reject arbitrary source strings in acquisition console summaries while preserving complete explicit manifests."
   },
   {
     "source_path": "tests/test_browser_delivery_boundaries.py",
@@ -1556,7 +1556,8 @@
     "source_sha256": "16162d4f50d0fb47a09ec5c26eace7330dafa8ee34da8c1ac6b29853ec32a92c",
     "disposition": "imported",
     "destination": "providers/mchs/tests/test_language_registry_external_gate_report.py",
-    "destination_sha256": "16162d4f50d0fb47a09ec5c26eace7330dafa8ee34da8c1ac6b29853ec32a92c"
+    "destination_sha256": "4f549f22904a097463143cd59ec8d2ca3181f5816258e3a716ff0a4a390a93ec",
+    "change_reason": "Exercise real synthetic HTTP responses and prove raw response, exception, URL and arbitrary-key sentinels stay out of console summaries while explicit report detail remains intact."
   },
   {
     "source_path": "tests/test_lazyframe_and_loader.py",

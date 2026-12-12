@@ -96,8 +96,8 @@
     "source_sha256": "21c982ed2b6b105816cc47163f7cd3210b384ef1f6e66b1cef214306cf038f93",
     "disposition": "imported",
     "destination": "providers/mchs/nwau_py/cli/main.py",
-    "destination_sha256": "12dc6013a172f83fe69e19e3d14e96d395a12af2ea6b3ac6d61d9ab410425265",
-    "change_reason": "Package and resolve the existing CLI interoperability contract from installed resources."
+    "destination_sha256": "5ce3553e81fa802362a1083456a29633bc2e68d0524f18b8ab3d02f5bd3eaf88",
+    "change_reason": "Package and resolve the existing CLI interoperability contract from installed resources. Use equivalent TypeVar declarations accepted by the pinned offline SAST parser; retain every function body, argument, annotation and decorator."
   },
   {
     "source_path": "nwau_py/coding_set_registry.py",
@@ -617,7 +617,8 @@
     "source_sha256": "5a3fdfcf0a5f488b1a919eaf268c0abbb6c2d235a2a6313bbc407d362366236b",
     "disposition": "imported",
     "destination": "providers/mchs/nwau_py/runtime.py",
-    "destination_sha256": "5a3fdfcf0a5f488b1a919eaf268c0abbb6c2d235a2a6313bbc407d362366236b"
+    "destination_sha256": "76b9e0f20d5820a0eee53c6c654dad03efcb06a309263902953c553be6a625c8",
+    "change_reason": "Use equivalent module TypeVars accepted by the pinned offline SAST parser; retain every function body, argument, annotation and decorator."
   },
   {
     "source_path": "nwau_py/rust_bridge.py",
@@ -1501,8 +1502,8 @@
     "source_sha256": "a3e87a6837b4e71a08ab2d6d19abc41f264a658675f8587a939e4da64aaa75be",
     "disposition": "imported",
     "destination": "providers/mchs/power-platform/evidence/powerapp-runtime-launch-20260525.json",
-    "destination_sha256": "4489ad5fddbbc230020d9ebdf5d0723a59a7439cdc8aa27359bafaf905d19da1",
-    "change_reason": "Replace live tenant/account/app values with explicit synthetic placeholders; retain historical evidence only."
+    "destination_sha256": "b464737c7cda6219e17673d5d164e3df2a38f7e37d46f655f8d2bca29696dd59",
+    "change_reason": "Replace live tenant/account/app values with explicit synthetic placeholders; retain historical evidence only. Replace the already-synthetic historical tenant UUID with an explicit nonsecret redaction marker; preserve blocked evidence semantics and the original reviewed import history."
   },
   {
     "source_path": "power-platform/evidence/preflight-readiness-20260612.json",

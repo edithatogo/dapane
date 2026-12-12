@@ -1,8 +1,12 @@
 from __future__ import annotations
 
 import importlib.util
+import io
 import json
+import urllib.error
 from pathlib import Path
+
+import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "language_registry_external_gate_report.py"
@@ -213,3 +217,126 @@ def test_vscode_registry_contract_records_marketplace_0_1_1_completion():
         registry["publicationEvidence"]["visualStudioMarketplaceVsixSha256"]
         == "1d20feaa22e66978d5259dfb7b83467ed803a776d3fcb101792f2f164a2807ad"
     )
+
+
+SENTINEL = "SYNTHETIC_ONLY_REMOTE_VALUE"
+
+
+def test_console_projection_rejects_payloads_keys_and_noninteger_statuses():
+    module = _module()
+    report = {
+        "source": SENTINEL,
+        "contractAsOf": SENTINEL,
+        "groups": {
+            "external_blocks": [
+                {
+                    "id": "python_pypi",
+                    "package": SENTINEL,
+                    "version": SENTINEL,
+                    "status": SENTINEL,
+                    "blocker": SENTINEL,
+                    "submission_url": SENTINEL,
+                },
+                {"id": SENTINEL, "blocker": SENTINEL},
+            ],
+            SENTINEL: [{"id": SENTINEL}],
+        },
+        "liveObservations": {
+            "python_pypi": {
+                "target_version_visible": SENTINEL,
+                "public_probe": {
+                    "http_status": SENTINEL,
+                    "body": SENTINEL,
+                    "error": SENTINEL,
+                    "message": SENTINEL,
+                },
+                "marketplace_probe": {"http_status": 200, "body": SENTINEL},
+                "public_probes": {
+                    "anaconda_api": {"http_status": True, "body": SENTINEL}
+                },
+                SENTINEL: {"body": SENTINEL},
+            },
+            SENTINEL: {"body": SENTINEL},
+        },
+    }
+    summary = module.console_summary(report)
+    assert SENTINEL not in json.dumps(summary)
+    assert summary["unrecognized_registry_entries"] == 1
+    item = summary["groups"]["external_blocks"][0]
+    assert item == {"id": "python_pypi", "has_blocker": True, "has_submission": True}
+    observation = summary["liveObservations"]["python_pypi"]
+    assert observation["target_version_visible"] is None
+    assert observation["probes"]["public_probe"] == {
+        "http_status": None,
+        "request_failed": True,
+    }
+    assert observation["probes"]["marketplace_probe"]["http_status"] == 200
+    assert observation["probes"]["anaconda_api"]["http_status"] is None
+
+
+@pytest.mark.parametrize("mode", ["text", "json", "output"])
+@pytest.mark.parametrize("http_status", [200, 403])
+def test_cli_keeps_raw_response_detail_only_in_explicit_artifact(
+    tmp_path, monkeypatch, capsys, mode, http_status
+):
+    module = _module()
+    contract = {
+        "asOf": SENTINEL,
+        "claimBoundary": {"note": SENTINEL},
+        "registries": [
+            {
+                "id": "python_pypi",
+                "package": "synthetic-package",
+                "version": "0.2.2",
+                "current_status": "submitted",
+                "blocker": SENTINEL,
+            },
+        ],
+    }
+    contract_file = tmp_path / "contract.json"
+    contract_file.write_text(json.dumps(contract))
+    monkeypatch.setattr(module, "ROOT", tmp_path)
+    monkeypatch.setattr(module, "CONTRACT", contract_file)
+    body = json.dumps({"version": "0.2.2", "token": SENTINEL}).encode()
+
+    class Response(io.BytesIO):
+        status = 200
+
+    def open_response(*_args, **_kwargs):
+        if http_status == 403:
+            raise urllib.error.HTTPError(
+                "https://example.invalid/probe", 403, SENTINEL, {}, io.BytesIO(body)
+            )
+        return Response(body)
+
+    monkeypatch.setattr(module.urllib.request, "urlopen", open_response)
+    arguments = ["--live"]
+    output = tmp_path / "explicit-report.json"
+    if mode == "json":
+        arguments.append("--json")
+    elif mode == "output":
+        arguments.extend(["--output", str(output)])
+    assert module.main(arguments) == 0
+    captured = capsys.readouterr()
+    assert SENTINEL not in captured.out + captured.err
+    group = "completion_candidates" if http_status == 200 else "submitted_review_items"
+    if mode == "text":
+        assert "python_pypi" in captured.out
+        assert group in captured.out
+    else:
+        summary = json.loads(captured.out)
+        assert summary["reportKind"] == "console_summary"
+        assert summary["groups"][group][0]["id"] == "python_pypi"
+        observation = summary["liveObservations"]["python_pypi"]
+        assert observation["target_version_visible"] is (http_status == 200)
+        assert observation["probes"]["public_probe"]["http_status"] == http_status
+    if mode == "output":
+        complete = json.loads(output.read_text())
+        assert complete["contractAsOf"] == SENTINEL
+        assert (
+            SENTINEL
+            in complete["liveObservations"]["python_pypi"]["public_probe"]["body"]
+        )
+        assert complete["groups"][group][0]["package"] == "synthetic-package"
+    else:
+        assert not output.exists()

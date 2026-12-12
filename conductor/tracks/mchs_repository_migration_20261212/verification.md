@@ -8,7 +8,7 @@ open in [PR #141](https://github.com/edithatogo/dapane/pull/141).
 | --- | --- |
 | MCHS source | `269d6441bcf45d516cf7c76e12066ce068f6900f`, public, unarchived |
 | Dapane baseline | `d291ef20e48938692ef0712df04d8d69211e16a4`, public, unarchived |
-| Source scope | 7,765 tracked entries including one gitlink; 1,733 source files imported, 89 deliberately changed, seven added; 1,740 receiving files |
+| Source scope | 7,765 tracked entries including one gitlink; 1,733 source files imported, 93 deliberately changed, seven added; 1,740 receiving files |
 | External source archive | 6,020 files / 1,240,166,944 bytes, including the original Excel workbook, inventoried rather than republished |
 | Operational records | Eight screenshots withheld; 35 text files sanitised with original source hashes retained |
 | Open donor work | 36 receiving issues #142–#177 created and read back, with all 24 comments attributed; no donor issue changed or closed; handoff PR #438 merged with all six workflows successful |
@@ -171,3 +171,71 @@ records seven bounded metadata files, preserved package IDs/versions/checksums
 and no registry publication. Homebrew #11 and NwauCore.jl #14 remain draft
 handoffs until their receiving main links resolve. Both retirement flags remain
 false pending protected migration acceptance and the public cutover.
+
+## Exact submitted history for the privacy gate
+
+The final candidate `21f74d9` passed hosted CodeQL, the MCHS provider jobs,
+documentation build and integrated static qualification. Its privacy failure
+was reproduced as a generated-merge-only duplicate of an already reviewed
+synthetic identifier: the exact same complete file blob and value hash occurred
+at GitHub's temporary merge commit. The [paired replay](evidence/privacy-history-head.json)
+uses the unchanged pinned policy and Gitleaks binary. The submitted head passes
+with one detected/one reviewed nonsecret record; the generated merge adds one
+unreviewed occurrence of those same bytes. The caller now explicitly checks out
+the submitted PR head, retaining the declared base and complete history. No
+scanner, rule, detector or review registry is weakened. The receiving head also
+preserves the two accepted genomics container updates from main `99948a3`.
+Final hosted qualification of that exact candidate remains required.
+
+The [Pages console follow-up](evidence/pages-console-boundary.json) retains all
+verification functions and complete receipt serialization, while emitting only
+fixed completion messages to routine logs. All seven Pages rejection tests and
+the unchanged pinned SAST rules pass for that verifier.
+
+The [tenant redaction follow-up](evidence/tenant-redaction-continuity.json) replaces
+one already-synthetic historical tenant value with an explicit redaction marker.
+Its consumers do not require a UUID shape; the blocked sign-in status and all
+five false readiness claims are unchanged. Fourteen focused probes and both
+exact-candidate/permanent-merge history scans pass without a new exception.
+
+The [08:58 UTC donor reconciliation](continuity/final-donor-reconciliation.json)
+confirms 17 heads, six tags, zero open PRs, all 36 issue originals and 24 comment
+originals, and all five published releases/16 assets. The sole release-metadata
+difference is one handoff-PR line added to the empty unpublished v0.2.3 draft;
+removing that line restores its original body hash. The donor remains public
+and unarchived. This observation does not complete the outstanding public cutover.
+
+The [independent rebuilt-package check](evidence/parser-installed-verification.json)
+qualifies the TypeVar syntax repair: all 85 package files match the source and
+installed wheel, all 17 locked dependency pins match, and all 10 installed
+checks pass with no failures or skips. The three function declarations retain
+their executable bodies, arguments, annotations and decorators; their typing
+reflection representation changes explicitly. No affected runtime consumer uses
+that metadata. This preserves numerical behavior; hosted final-head security
+qualification remains a separate gate.
+
+The [report console repair](evidence/report-console-boundaries.json) constrains
+acquisition logs to declared statuses/counts and registry logs to fixed registry
+identities, groups, protocol statuses and booleans. Rich programmatic reports and
+explicit output artifacts retain their detail. The registry console/--json schema
+is intentionally narrowed and documented in CLI help. Twenty focused tests pass,
+including real synthetic HTTP response sentinels and preservation of explicit
+report detail. No scanner suppression or alternate output API is introduced.
+
+## Repaired receiving candidate security replay
+
+The [pinned full non-Rust replay](evidence/pinned-sast-replay.json) covers all
+609 tracked supported sources with unchanged policy/rules: zero findings, scanner
+errors, parser failures or missing targets. The two generic declarations files
+use equivalent explicit TypeVars; a complete function AST comparison preserves
+the executable bodies and callable bounds. Thirty-seven existing CLI, runtime
+and source-scanner tests pass. The [Rust rule review](evidence/rust-pinned-rule-review.json)
+finds no source for the three pinned environment-egress rules in any of the 75
+tracked Rust files; fresh hosted engine execution is still required.
+
+The complete staged change passes the unchanged Gitleaks policy with zero
+detected findings. All 39 migration/continuity/docs guards, provider Ruff and
+Conductor validation pass. The donor/receiving manifest now verifies 93 adapted
+source files among the unchanged total of 1,733 imports plus seven additions.
+The candidate preserves the accepted genomics container, Actions and font asset
+updates through receiving main `8ecfa4658e073691532b7f0f88690f18571aee69`.
