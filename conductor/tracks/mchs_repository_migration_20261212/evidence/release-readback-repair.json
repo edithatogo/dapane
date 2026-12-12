@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-12T09:37:33.342093+00:00",
+  "receiving_parent": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+  "observed_failure": {
+    "run_id": 48958223529,
+    "job_id": 150581116620,
+    "url": "https://github.com/edithatogo/dapane/actions/runs/48958223529",
+    "action": "stage-drafts",
+    "exception": "KeyError at stage_drafts immediate release collection readback",
+    "created_draft_id": 479340790,
+    "created_tag": "mchs-legacy-nwau-c-abi-v0.1.0",
+    "created_at": "2026-12-12T09:32:46Z",
+    "target_commit": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+    "draft": true,
+    "assets_at_followup_read": 0,
+    "published_at": null,
+    "assessment": "The immediate collection read omitted the successfully created draft; a fresh authenticated read found the exact draft. Delayed metadata visibility is inferred; no server-internal cause is claimed."
+  },
+  "repair": {
+    "read_attempts": 5,
+    "delays_seconds": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "total_deliberate_delay_seconds": 15,
+    "request_time_excluded_from_delay_total": true,
+    "mutation_retries": false,
+    "created_draft_readback": true,
+    "complete_asset_set_readback": true,
+    "published_state_readback": true,
+    "unexpected_or_duplicate_asset_rejection": "immediate",
+    "original_metadata_ancestry_plan_and_asset_hash_checks": "retained",
+    "go_prepared_source_rechecked_after_publication": true,
+    "workflow_guard_or_permissions_changed": false
+  },
+  "local_verification": {
+    "continuity_tests": {
+      "passed": 22,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "combined_migration_tests": {
+      "passed": 45,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "ruff": "passed",
+    "pinned_sast": {
+      "tracked": 3,
+      "scanned": 3,
+      "findings": 0,
+      "errors": 0,
+      "parse_failures": 0,
+      "failures": 0,
+      "uninitialized_submodules": 0,
+      "status": 0
+    },
+    "sast_policy_commit": "d71c7e8614a6e570b4970600a8a65307958d4d9b",
+    "sast_scope": [
+      "scripts/mchs_release_continuity.py",
+      "scripts/mchs_go_continuity.py",
+      "tests/tooling/test_mchs_continuity.py"
+    ],
+    "sast_binary_sha256": "37e93f4da5fd04a18c5c1febbdd12f7e98dfccd4d0c9cf2593bcb25eeb462da0"
+  },
+  "independent_review": {
+    "reviewer": "ci_and_retirement",
+    "blocking_findings": 0,
+    "scope": "Three-file diff, observed hosted failure, preservation of strict provenance/hash/main-workflow guards, six added regression cases; no edits or duplicate broad test run."
+  },
+  "files": {
+    "scripts/mchs_release_continuity.py": "242f732022380c5ee6da571a2f17e279b105d1cf4c79f130638968bed903e33e",
+    "scripts/mchs_go_continuity.py": "47c3ffd5f44cd4e7e77ca5eb25e73c9a6dc20ecf61e6d53d130992d187aa4270",
+    "tests/tooling/test_mchs_continuity.py": "71b92a0bb257fe25a63abe788caf5783749b16f21de7203a76fe631997736e04"
+  },
+  "publication_or_retirement_completed_by_this_receipt": false
+}

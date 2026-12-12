@@ -14,7 +14,14 @@ from pathlib import Path
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
-from mchs_release_continuity import REPOSITORY, ROOT, all_releases, gh, workflow_guard
+from mchs_release_continuity import (
+    REPOSITORY,
+    ROOT,
+    all_releases,
+    gh,
+    readback_release,
+    workflow_guard,
+)
 
 MODULE = "github.com/edithatogo/dapane/providers/mchs/bindings/go"
 DIRECTORY = "providers/mchs/bindings/go"
@@ -245,14 +252,18 @@ def handoff(action: str, output: Path) -> dict:
             "--notes-file",
             str(body),
         )
-        observed = all_releases()
-    actual = observed[TAG]
+        actual = readback_release(TAG)
+    else:
+        actual = observed[TAG]
     target = verify_release(actual)
     if qualification is None:
         qualification = qualify(target)
     if action == "publish-go-module":
         if actual["draft"]:
             gh("release", "edit", TAG, "--repo", REPOSITORY, "--draft=false", "--latest=false")
+            actual = readback_release(TAG, published=True)
+            if verify_release(actual) != target:
+                raise ValueError("Published Go release changed its prepared source commit")
         qualification = qualify("v0.1.0")
         if qualification["source_commit"] != target:
             raise ValueError("Published Go tag resolved to a different source commit")
