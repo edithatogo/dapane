@@ -55,3 +55,42 @@ paths. There is no published timing or memory result.
 No production files, expected shared fixtures, registry, credentials,
 infrastructure, CI or security/release gates were changed. The draft PR and
 track handoff retain the unresolved acceptance steps.
+
+## Serde security runtime reception — v1.3
+
+Registered on 2026-12-12 before new paired execution. The security update in
+[PR #140](https://github.com/edithatogo/dapane/pull/140) produced runtime source
+`b960432dac16427c8c96ecdd9c5b5f80171f47a6`. The existing static job correctly
+[stopped at its runtime identity gate](https://github.com/edithatogo/dapane/actions/runs/48950001859/job/150554757727).
+The prior pin was `b4bee6b482ead4fe936a89e5152c561af0d4396f`; the changed
+runtime files are `Cargo.lock` and the three crate third-party notices. The
+native evaluator and its numerical methods did not change.
+
+Protocol v1.3 explicitly receives Serde 1.0.230 and serde_json 1.0.157. It retains
+the same cases, literals, 8/32-request portfolios, twelve scenarios, warmup and
+measurement counts, and acceptance rules. The mutation inventory changes only
+its protocol identifier. The [previous registration](evidence/protocol-v1.2-before-serde-security-update.json)
+is preserved byte-for-byte; earlier receipts and adverse/null observations remain
+historical evidence. This runtime revision requires a fresh committed-source
+build, tests, complete result bundle and verification. It does not relax the
+runtime-file or clean-source guards or establish a performance claim.
+
+The frozen v1.3 source `66792b686c2e9970d80779d0356da70c3ffacde5` subsequently
+passed the unchanged standalone qualification command on Linux with CPython
+3.15.2 and Rust 1.99.1: all sixteen checks, 32 tests without skips, 24 mutation
+expectations and 24 paired comparisons. The independent verifier checked 144
+pairs including warmups, 70 distinct request/report combinations and all 24
+mutation cases. The runtime and clean-source guards passed before and after
+execution. All twelve contract defects were rejected, all seven controls were
+accepted, and none of the five source-truth defects was detected; that limitation
+remains explicit. No positive speed effect was required or claimed.
+
+The [dated receipt](evidence/protocol-v1.3-66792b6-qualification.json) binds source,
+runtime, executable, lockfile and protocol hashes to the
+[complete raw bundle](evidence/protocol-v1.3-66792b6-results.tar.gz). The archive
+contains the original `results.json`, `inputs.json`, `reports.json` and
+`checksums.json` bytes. Extract it into an unused directory and run
+`python -m benchmarks.static.verify <directory>` to recheck the retained data.
+The local result is not a hosted job or timing attestation, and later receiving
+heads require fresh hosted checks. The frozen registration and older receipts
+remain unchanged.

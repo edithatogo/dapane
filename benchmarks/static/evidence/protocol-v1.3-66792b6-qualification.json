@@ -1,0 +1,158 @@
+{
+  "acceptance_condition_changes": false,
+  "binary_sha256": "sha256:b30be9d97be783885f8107e197dd6f58504bd9355a19979627bc30b67373bbd9",
+  "cargo_lock_sha256": "sha256:d5410200b00dd8d220fd33e2a0c828c0ff6daa1e21f4c614ca606306c69b72e0",
+  "command": "python scripts/qualify_roadmap.py run --lane static --expected-source 66792b686c2e9970d80779d0356da70c3ffacde5 --output <fresh external directory>",
+  "comparisons": 24,
+  "empirical_or_clinical_validation": false,
+  "finished_at": "2026-12-12T08:14:35.236222+00:00",
+  "kind": "dapane-static-protocol-runtime-revision-qualification",
+  "literal_changes": false,
+  "mutation_summary": {
+    "all_defects": {
+      "count": 17,
+      "rejected": 12,
+      "sensitivity": 0.7058823529411765
+    },
+    "contract": {
+      "count": 12,
+      "rejected": 12,
+      "rejection_fraction": 1.0
+    },
+    "control": {
+      "count": 7,
+      "rejected": 0,
+      "rejection_fraction": 0.0
+    },
+    "interpretation": "Native rejection only; authored truth is not an engine capability",
+    "source_truth": {
+      "count": 5,
+      "rejected": 0,
+      "rejection_fraction": 0.0
+    }
+  },
+  "numerical_formula_changes": false,
+  "performance_claim": false,
+  "previous_protocol_sha256": "ec732e310370330e5f10f5d1701168130985e2326378ea9d61c919e624df5398",
+  "protocol_id": "dapane-static-synthetic-v1.3",
+  "protocol_sha256": "42f60b84b84e1ea2e0c216a14d8b779ac27c17f3ece22c84eef8019fb3422cf6",
+  "qualification_checks": [
+    {
+      "name": "source-before",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "rust-install",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "rust-version",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "cargo-version",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "python-tools",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "build-packages",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "python-lint",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "python-format",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "static-fetch",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "static-build",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "static-cli",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "static-process-build",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "static-tests",
+      "status": "passed",
+      "test_count": 32
+    },
+    {
+      "name": "static-protocol",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "static-verify",
+      "status": "passed",
+      "test_count": null
+    },
+    {
+      "name": "source-after",
+      "status": "passed",
+      "test_count": null
+    }
+  ],
+  "registered_before_execution": true,
+  "release_qualified": false,
+  "result_bundle": {
+    "bytes": 79702,
+    "files": {
+      "checksums.json": "cbb5eab0d91e0535983e4b76a2395d1afd22885d19b3a32267e8e6ad607962eb",
+      "inputs.json": "8d2d6eca361e0e53f234823ce53cb1574ee42d8248ee7f9d251fbfc7e3360c3b",
+      "reports.json": "2dde0bfb728b6dac4264004ecc6c695457f967a2b2de52e8f12b06cd76b6cb9d",
+      "results.json": "96625f32a8f4c1b60ead515b83ec4a56e358c72ecf266b94ba600604566c7249"
+    },
+    "format": "gzip-compressed tar of the four unchanged UTF-8 bundle files",
+    "path": "protocol-v1.3-66792b6-results.tar.gz",
+    "sha256": "26c267d8dcb7068d89ac3e07bb580efeda1333e1b745227a88cd9cede73fbb2a"
+  },
+  "runtime": {
+    "python": "3.15.2",
+    "rust": "1.99.1",
+    "target": "x86_64-unknown-linux-gnu"
+  },
+  "runtime_source_sha": "b960432dac16427c8c96ecdd9c5b5f80171f47a6",
+  "schema_version": 1,
+  "scope": "Local Linux synthetic static qualification; receiving-head hosted gates remain separate",
+  "source_commit": "66792b686c2e9970d80779d0356da70c3ffacde5",
+  "source_tree": "abb1fff8334741147e6dac3e8d687ab0deff77c3",
+  "started_at": "2026-12-12T08:13:44.955989+00:00",
+  "status": "passed",
+  "tests": {
+    "failed": 0,
+    "passed": 32,
+    "skipped": 0
+  },
+  "verification": {
+    "distinct_request_report_checks": 70,
+    "mutation_cases": 24,
+    "scope": "Offline consistency and independent arithmetic; no execution/timing attestation",
+    "verified_pairs_including_warmups": 144
+  }
+}
