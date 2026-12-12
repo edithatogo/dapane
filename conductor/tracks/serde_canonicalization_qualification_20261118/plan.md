@@ -22,3 +22,15 @@ Status: completed
   **Executed 2026-11-24.** The earlier drop-in replacement decision stands. The optional crate uses a separate domain and accepts the lossless safe-integer subset of JCS. Five historical point requests and one capacity request matched in the native CLI and installed Python. Their independently calculated v2 fingerprints matched the adapter. [Adapter contract and checks](../../../adapters/canonicalization_v2/README.md)
 - [x] Run exact-head locked Rust build/test/clippy, available independent references and central offline-security gate; integrator reviews and owns merge.   
   **Executed 2026-11-19:** `cargo fmt --all --check` passes, `cargo clippy --locked --all-targets -- -D warnings` passes, `cargo test --locked --package dapane-core --lib` passes (13 tests: 12 canonical regression + 1 canonicalizer comparison), `cargo test --locked --test canonicalization` passes (12 tests). Full `cargo test --locked` passes except pre-existing macOS APFS `non_utf8_arguments` failure (EILSEQ errno 92, documented in newborn track). `cargo build --locked --release --no-default-features -p dapane-cli` passes. Conductor validation passes.
+
+## Dependency security maintenance — 12 December 2026
+
+The owner-authorised MCHS receiving migration exposed the existing Serde
+security update's stale dependency inventory and distribution notices. The
+[maintenance receipt](dependency-security-20261212.json) records the corrected
+root and standalone locks, matching notices, and executed checks. The v1
+canonical format and the separate v2 fingerprint contract are unchanged.
+The existing [PR #140](https://github.com/edithatogo/dapane/pull/140) remains the
+receiving change; its hosted checks and shared offline image gate must pass
+before integration. This increment does not revise the completed original
+canonicalization comparison or qualify a new package release.
