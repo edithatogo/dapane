@@ -651,8 +651,8 @@
     "source_sha256": "92538430033afde0ba89a100fe790a4f8dbfd5a14b70d93acec2ed03265ab015",
     "disposition": "imported",
     "destination": "providers/mchs/README.md",
-    "destination_sha256": "46003115c9d00924c26add5b1e326f4a9257f5309f23e0b0263e11dc8205a5ac",
-    "change_reason": "Link the current Dapane migration ownership and preserve dated donor claims as history. Document the receiving source, support and verified historical-release cutover procedures."
+    "destination_sha256": "78be6b6e338bf105e6d6a0e398bf0a9d4783896b3f78ab8367394e11810927be",
+    "change_reason": "Link the current Dapane migration ownership and preserve dated donor claims as history. Document the receiving source, support and verified historical-release cutover procedures. Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts. Connect the receiving documentation workflow and publication/readback runbook."
   },
   {
     "source_path": "ROADMAP.md",

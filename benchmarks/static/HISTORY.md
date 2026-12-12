@@ -116,9 +116,30 @@ exact copy of the registration at
 [raw bundle](evidence/protocol-v1.3-66792b6-results.tar.gz), along with all older
 receipts and adverse/null observations, remain unchanged.
 
-The new registration is pending fresh qualification of its committed source.
-It preserves the runtime-file and clean-source guards and requires a native
-build, the complete test suite, fixed paired protocol and independent bundle
-verification. The v1.3 result is not inherited by v1.4. No numerical method,
+At registration, fresh qualification of the committed source was pending.
+The revision preserves the runtime-file and clean-source guards and requires a
+native build, the complete test suite, fixed paired protocol and independent
+bundle verification. The v1.3 result is not inherited by v1.4. No numerical method,
 performance, empirical, clinical or release-readiness claim follows from this
 notice-only runtime revision.
+
+The frozen v1.4 source `1eb36b70515ec46a2841cf764bd0c67c58d4cf80` subsequently
+passed the unchanged full static qualification on Linux with CPython 3.15.2 and
+Rust 1.99.1. All sixteen checks passed, including 32 tests without skips, 24
+mutation cases, 24 paired comparisons and clean-source checks before and after
+execution. The independent verifier checked 144 pairs including warmups and 70
+distinct request/report combinations. The executable SHA256 matches the prior
+v1.3 build; the new receipt binds its fresh build to this source and runtime.
+
+All twelve contract defects were rejected and all seven valid controls were
+accepted. None of the five source-truth defects was detected. Timing samples,
+nulls and slower observations remain in the original raw bundle; no speed
+threshold or positive performance claim was introduced.
+
+The [v1.4 receipt](evidence/protocol-v1.4-1eb36b7-qualification.json) identifies
+the [complete raw bundle](evidence/protocol-v1.4-1eb36b7-results.tar.gz).
+Extract its four unchanged JSON files into an unused directory and run
+`python -m benchmarks.static.verify <directory>` to recheck the retained data.
+The frozen registration and all prior receipts remain unchanged. This local
+qualification does not substitute for the receiving head's hosted security,
+privacy, provider or release checks.

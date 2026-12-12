@@ -43,7 +43,7 @@ test:
     - pip
 
 about:
-  home: https://github.com/edithatogo/mchs
+  home: https://github.com/edithatogo/dapane/tree/main/providers/mchs
   summary: Utilities for calculating IHACPA National Weighted Activity Units
   license: MIT
   license_file: LICENSE
@@ -51,8 +51,8 @@ about:
     nwau-py provides Python utilities for calculating IHACPA National Weighted
     Activity Units across acute, emergency department, mental health,
     subacute, outpatient, HAC, and AHR adjustment paths.
-  doc_url: https://edithatogo.github.io/mchs/
-  dev_url: https://github.com/edithatogo/mchs
+  doc_url: https://github.com/edithatogo/dapane/blob/main/docs/mchs/index.md
+  dev_url: https://github.com/edithatogo/dapane/tree/main/providers/mchs
 
 extra:
   recipe-maintainers:

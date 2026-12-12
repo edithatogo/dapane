@@ -17,6 +17,7 @@ boundary and existing public interfaces.
 - [User migration guide](../../../docs/mchs-migration.md)
 - [Complete source disposition manifest](source-manifest.json)
 - [Open work, releases and public consumers](inventory/issues-and-releases.md)
+- [Receiving issue handoff and preserved discussions](inventory/issue-handoff.md)
 - [Source and history preservation](inventory/source-and-history.md)
 - [Existing source adapter](../mchs_source_adapters_20261108/index.md)
 

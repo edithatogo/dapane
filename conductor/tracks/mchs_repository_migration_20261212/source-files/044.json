@@ -1480,7 +1480,8 @@
     "source_sha256": "0f4e9494704489f7db1c8705b4e9e8e86c99db23ac99584047bff8de7d6378f3",
     "disposition": "imported",
     "destination": "providers/mchs/integrations/vscode/package.json",
-    "destination_sha256": "0f4e9494704489f7db1c8705b4e9e8e86c99db23ac99584047bff8de7d6378f3"
+    "destination_sha256": "b16abe2ee3447648ebca7797daeefe8433e895a8f14a3bd100130a300eb67343",
+    "change_reason": "Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts."
   },
   {
     "source_path": "julia-binding/LICENSE",

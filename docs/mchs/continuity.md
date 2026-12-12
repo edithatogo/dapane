@@ -178,7 +178,8 @@ registered identities. Repository Standards changes lifecycle metadata only
 after retirement acceptance; those descriptive flags do not stop every audit job.
 
 These documentation and historical-recovery steps do not require new native
-binary delivery under #432. Preserve that issue's rights, notice, dependency and
+binary delivery under [Dapane #142](https://github.com/edithatogo/dapane/issues/142)
+(originally MCHS #432). Preserve that issue's rights, notice, dependency and
 platform acceptance criteria separately. The licence discrepancy remains visible
 in the recovered C-ABI source and release notes; no relicensing is inferred.
 

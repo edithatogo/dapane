@@ -51,7 +51,7 @@ tests:
   - python -c "import sys; assert sys.version_info[:2] == (3, 15)"
   - funding-calculator --help
 about:
-  homepage: https://github.com/edithatogo/mchs
+  homepage: https://github.com/edithatogo/dapane/tree/main/providers/mchs
   summary: IHACPA National Weighted Activity Unit utilities
   license: MIT
   license_file: LICENSE

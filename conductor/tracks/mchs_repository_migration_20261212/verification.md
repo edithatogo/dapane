@@ -8,17 +8,17 @@ open in [PR #141](https://github.com/edithatogo/dapane/pull/141).
 | --- | --- |
 | MCHS source | `269d6441bcf45d516cf7c76e12066ce068f6900f`, public, unarchived |
 | Dapane baseline | `d291ef20e48938692ef0712df04d8d69211e16a4`, public, unarchived |
-| Source scope | 7,765 tracked entries including one gitlink; 1,733 source files imported, 82 deliberately changed, seven added; 1,740 receiving files |
+| Source scope | 7,765 tracked entries including one gitlink; 1,733 source files imported, 89 deliberately changed, seven added; 1,740 receiving files |
 | External source archive | 6,020 files / 1,240,166,944 bytes, including the original Excel workbook, inventoried rather than republished |
 | Operational records | Eight screenshots withheld; 35 text files sanitised with original source hashes retained |
-| Open donor work | 36 issues and all 24 current comments preserved; no open PRs at initial inspection; handoff PR #438 subsequently merged with all six workflows successful |
+| Open donor work | 36 receiving issues #142–#177 created and read back, with all 24 comments attributed; no donor issue changed or closed; handoff PR #438 merged with all six workflows successful |
 | Destination protection | PR required; offline security, Conductor validation and privacy checks required; no bypass |
-| Existing required security check | Shared repair published in repository-standards PR #427; fresh central image and receiving checks required before merge |
+| Existing required security check | Standards PR #427 accepted; fresh image/model/installed-byte review passed. The new route passed actual Dapane dependency head db540e6 and is received by the integrated migration candidate. Its own final head still needs checks. |
 | Source inventory verification | All receiving hashes/modes, declared changes/exclusions and the complete pinned donor tree verified |
 | Installed Python | Fresh CPython 3.15.2 consumer, 17 hash-locked binary dependencies, 85 installed package files match wheel; 10 tests passed, zero skipped |
 | Rust | 64 bounded CPU/library/contract tests passed using Rust 1.99.1; optional Python native extension not qualified |
 | Go | Go 1.27.5 module tests passed after module/import path migration |
-| Integrity/qualification guards | 32 tests passed, including exact release/Go provenance, original MIT notice, symlink escape, tamper, unrecorded files, empty suite, archive payload and dependency-drift rejection |
+| Integrity/qualification guards | 39 tests passed, including exact release/Go provenance, original MIT notice, symlink escape, tamper, unrecorded files, empty suite, archive payload and dependency-drift rejection |
 | Release recovery | All 16 published assets / 879,934 bytes downloaded locally; reported sizes and SHA-256 hashes matched; five checksum-file targets verified |
 | Full Python regression | Receiving 858 passed, three failed, 17 skipped, three collection errors; donor 850 passed, one failed, 17 skipped, three errors |
 
@@ -67,7 +67,7 @@ promotion is implied.
 | Gate | Current evidence and required action |
 | --- | --- |
 | Protected merge | [Standards PR #427](https://github.com/edithatogo/repository-standards/pull/427) adds an immutable Dapane scanner route and exact numerical-data reviews. Fresh central image qualification, receiving pins and passing checks remain required. Existing protection is unchanged. |
-| Existing dependency assurance | [PR #140](https://github.com/edithatogo/dapane/pull/140) now reconciles Serde locks, inventories, notices and the canonicalization adapter. Release, supply-chain, native/Python, privacy and CodeQL checks passed on `b960432`; static protocol v1.3 is registered at `66792b6` to requalify the changed runtime. Merge remains pending its actual receiving checks. |
+| Existing dependency assurance | [PR #140](https://github.com/edithatogo/dapane/pull/140) merged at `c5d1f24ffdb55c65e74dec35cc87314157c56fe0` after all 37 checks completed without failure, including the required offline scan. The integrated migration preserves those changes. Static v1.4 separately receives the three MCHS notice files and passes all 16 qualification checks at `1eb36b7`. |
 | Native/package scope | Preserve open MCHS #432 component-rights qualification, the native Python distribution-name collision and optional native-extension host qualification. Moving source does not authorise new native release claims. |
 | Public releases and sources | All 16 historical assets are locally verified and a bounded five-release mirror workflow is prepared. Fresh private history restoration checked 48 refs and all 7,764 donor blobs; a selected 976-file source pack reproduced three synthetic calculator cases. The retained intact donor remains the durable private recovery origin. Public release publication/readback is still required. |
 | Docs and publishers | The receiving front door, fixed Go tag workflow and external consumer patches are prepared. A fresh anonymous module fetch must verify the final receiving source and its original MIT notice. Conan/vcpkg download URLs change only after anonymous mirror readback. Immutable published packages retain historical metadata; known active download routes require current verification. |
@@ -132,3 +132,42 @@ binds the reviewed workflow, scripts, plan, tests and exact nested Go MIT notice
 Actionlint and Conductor validation also passed. A prepared operation is not
 evidence of publication: protected-main execution and anonymous readback remain
 open. Neither retirement flag changes at this checkpoint.
+
+## Integrated receiving candidate and publication preparation
+
+Dependency/security PR #140 is merged with its original source ancestry. Its
+[actual offline receipt](evidence/dependency-hosted-security-db540e6.json) binds
+the reviewed image, policy, manifest, vulnerability disposition and consumer scan
+to `db540e6`. All 37 receiving checks completed with no failing or pending check.
+The migration integration at `64088dc` receives those exact dependencies while
+retaining the MCHS project notices. Protocol v1.4 at `1eb36b7` independently passed
+all 16 qualification checks, 32 tests with zero skips, 24 cases and 24 paired
+comparisons; verification checked 144 pairs and 70 distinct request/report
+combinations. The CLI byte hash is unchanged from v1.3. The
+[complete static receipt and bundle](../../../benchmarks/static/evidence/protocol-v1.4-1eb36b7-qualification.json)
+preserve the limitations and exact runtime identity.
+
+CodeQL at `b0334e3` reports no new alerts. The hosted provider again passed the
+32 then-current guard tests, all ten installed cases and Rust/Go checks. The
+current integrated source now passes 39 migration/continuity/documentation
+guard tests; final-head hosted qualification remains separate.
+
+All [36 receiving issues](inventory/issue-handoff.md) are open and independently
+read back. Twenty-four comments are retained as dated, attributed snapshots.
+Native rights/notice work is now [Dapane #142](https://github.com/edithatogo/dapane/issues/142);
+its acceptance criteria and the other inherited features remain open. Completing
+this repository migration does not require a new native distribution.
+
+The [Pages build receipt](continuity/pages-local-build.json) records 137 generated
+routes plus one 404 alias, 307 staged files and 9,994 validated local links.
+[Independent review](evidence/pages-independent-review.json) verified all 307 artifact hashes and seven negative/positive controls. The receiving workflow
+binds its public readback to the same-run build receipt digest.
+[Publication instructions](continuity/docs-pages.md) require Pages source
+configuration, accepted-main manual deployment and anonymous byte readback.
+The recorded pre-cutover destination remains 404; deployment is not yet claimed.
+
+The [mutable support metadata receipt](evidence/mutable-support-metadata.json)
+records seven bounded metadata files, preserved package IDs/versions/checksums
+and no registry publication. Homebrew #11 and NwauCore.jl #14 remain draft
+handoffs until their receiving main links resolve. Both retirement flags remain
+false pending protected migration acceptance and the public cutover.

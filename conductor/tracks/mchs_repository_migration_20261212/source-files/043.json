@@ -514,7 +514,8 @@
     "source_sha256": "1750f7b4cbce33435237dae47ab0f2599b855dd8c0b352f761a880c3fa403a66",
     "disposition": "imported",
     "destination": "providers/mchs/contracts/mcp/registry/server.json",
-    "destination_sha256": "1750f7b4cbce33435237dae47ab0f2599b855dd8c0b352f761a880c3fa403a66"
+    "destination_sha256": "06166d0ca9656b5460cb994d36b9762bc979247150ad081d556e19c359327ba8",
+    "change_reason": "Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts."
   },
   {
     "source_path": "contracts/mcp/registry/smithery-readiness-contract.md",
@@ -580,7 +581,8 @@
     "source_sha256": "f27d7e34abdc5c1468e7deaf5d243efb238a5ce336b119ad5fea561184f23032",
     "disposition": "imported",
     "destination": "providers/mchs/contracts/mcp/registry/smithery/mcpb/manifest.json",
-    "destination_sha256": "f27d7e34abdc5c1468e7deaf5d243efb238a5ce336b119ad5fea561184f23032"
+    "destination_sha256": "3150d5e02aead6e0949e672703e3006c7eeb600ed4d6ef980e408e40c85d7abd",
+    "change_reason": "Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts."
   },
   {
     "source_path": "contracts/mcp/registry/smithery/publish.md",
@@ -1216,7 +1218,8 @@
     "source_sha256": "16836a1b97a4d0150c79dc43b9d10097190056be37862dcb8416eaf9873103fc",
     "disposition": "imported",
     "destination": "providers/mchs/docs-site/astro.config.mjs",
-    "destination_sha256": "16836a1b97a4d0150c79dc43b9d10097190056be37862dcb8416eaf9873103fc"
+    "destination_sha256": "50122b47c4acfb1179676e3565bf416016685d9cb360d23f8e265226b591c492",
+    "change_reason": "Render the retained versioned guides at the receiving /dapane/mchs/ namespace, preserve schema/source identities and repair verified current-source and local navigation targets without changing content source."
   },
   {
     "source_path": "docs-site/package-lock.json",

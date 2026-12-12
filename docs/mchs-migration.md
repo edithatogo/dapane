@@ -88,7 +88,7 @@ qualification.
 
 The imported provider retains its MIT root licence, Apache-2.0 Rust declarations
 and component notices. The previously recorded native redistribution discrepancy
-in [MCHS #432](https://github.com/edithatogo/mchs/issues/432) remains an open
+in [Dapane #142](https://github.com/edithatogo/dapane/issues/142) (originally MCHS #432) remains an open
 release gate. Dapane's root Apache licence does not change these statements.
 
 Operational screenshots are retained only in the donor. Tenant-specific values

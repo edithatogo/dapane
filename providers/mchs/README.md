@@ -4,8 +4,8 @@
 > current ownership, installation and retirement status. The dated releases,
 > deployment records and MCHS links below retain their historical meaning.
 
-[![PR CI](https://github.com/edithatogo/mchs/actions/workflows/pr-ci.yml/badge.svg?branch=master)](https://github.com/edithatogo/mchs/actions/workflows/pr-ci.yml)
-[![Docs Site](https://github.com/edithatogo/mchs/actions/workflows/docs-site.yml/badge.svg?branch=master)](https://github.com/edithatogo/mchs/actions/workflows/docs-site.yml)
+[![MCHS provider](https://github.com/edithatogo/dapane/actions/workflows/mchs-provider.yml/badge.svg?branch=main)](https://github.com/edithatogo/dapane/actions/workflows/mchs-provider.yml)
+[![MCHS documentation](https://github.com/edithatogo/dapane/actions/workflows/mchs-docs.yml/badge.svg?branch=main)](https://github.com/edithatogo/dapane/actions/workflows/mchs-docs.yml)
 [![PyPI](https://img.shields.io/pypi/v/nwau-py.svg)](https://pypi.org/project/nwau-py/)
 [![Python](https://img.shields.io/pypi/pyversions/nwau-py.svg)](https://pypi.org/project/nwau-py/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -25,8 +25,12 @@ allows it. A lightweight command line interface is available via the
 
 The receiving [documentation front door](../../docs/mchs/index.md) links to
 installation, contracts, historical guides and release/source recovery.
-The Starlight source in `docs-site/` and its nested donor workflow are retained
-historical material; they do not deploy a Dapane Pages site. The former
+The retained Starlight source is rendered by Dapane's
+[MCHS documentation workflow](../../.github/workflows/mchs-docs.yml). The
+[publication runbook](../../conductor/tracks/mchs_repository_migration_20261212/continuity/docs-pages.md)
+requires protected-main deployment and anonymous byte verification before the
+receiving site is treated as live. The nested donor workflow remains historical.
+The former
 <https://edithatogo.github.io/mchs/> address is historical and may stop being
 public when the donor becomes private.
 

@@ -1,0 +1,130 @@
+name: MCHS documentation
+
+on:
+  pull_request:
+    paths:
+      - 'providers/mchs/docs-site/**'
+      - 'providers/mchs/conductor/**'
+      - 'providers/mchs/docs/adr/**'
+      - 'scripts/verify_mchs_docs.py'
+      - 'tests/tooling/test_mchs_docs.py'
+      - '.github/workflows/mchs-docs.yml'
+      - '.github/actions/project-python/**'
+      - '.python-version'
+  push:
+    branches: [main]
+    paths:
+      - 'providers/mchs/docs-site/**'
+      - 'providers/mchs/conductor/**'
+      - 'providers/mchs/docs/adr/**'
+      - 'scripts/verify_mchs_docs.py'
+      - 'tests/tooling/test_mchs_docs.py'
+      - '.github/workflows/mchs-docs.yml'
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Deploy verified MCHS documentation after Pages is configured for GitHub Actions
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  ASTRO_TELEMETRY_DISABLED: '1'
+  SITE_URL: https://edithatogo.github.io/dapane/mchs/
+  SITE_BASE: /dapane/mchs/
+
+concurrency:
+  group: mchs-documentation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      receipt_sha256: ${{ steps.stage.outputs.receipt_sha256 }}
+    steps:
+      - name: Audit runner egress
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/project-python
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6
+        with:
+          node-version: '24.24.0'
+          cache: npm
+          cache-dependency-path: providers/mchs/docs-site/package-lock.json
+      - name: Check documentation artifact rejection cases
+        run: python -m unittest discover -s tests/tooling -p test_mchs_docs.py -v
+      - name: Install the locked documentation dependencies
+        working-directory: providers/mchs/docs-site
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Render versioned guides and search
+        working-directory: providers/mchs/docs-site
+        run: npm run build
+      - name: Verify every rendered link and stage only the MCHS namespace
+        id: stage
+        run: |
+          python scripts/verify_mchs_docs.py stage \
+            --commit "$GITHUB_SHA" \
+            --dist providers/mchs/docs-site/dist \
+            --output "$RUNNER_TEMP/mchs-pages" \
+            --receipt "$RUNNER_TEMP/mchs-docs-local.json"
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import hashlib
+          import os
+          from pathlib import Path
+          receipt = (Path(os.environ['RUNNER_TEMP']) / 'mchs-docs-local.json').read_bytes()
+          print('receipt_sha256=' + hashlib.sha256(receipt).hexdigest())
+          PY
+      - name: Upload the verified Pages artifact
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: ${{ runner.temp }}/mchs-pages
+
+  deploy:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy && github.repository == 'edithatogo/dapane' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: https://edithatogo.github.io/dapane/mchs/
+    steps:
+      - name: Audit runner egress
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - name: Deploy the verified namespace
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: ./.github/actions/project-python
+      - name: Independently read the public guides and assets without credentials
+        env:
+          EXPECTED_DOCS_RECEIPT_SHA256: ${{ needs.build.outputs.receipt_sha256 }}
+        run: |
+          python scripts/verify_mchs_docs.py verify-public \
+            --commit "$GITHUB_SHA" \
+            --expected-receipt-sha256 "$EXPECTED_DOCS_RECEIPT_SHA256" \
+            --receipt "$RUNNER_TEMP/mchs-docs-public.json"
+      - name: Retain the public readback receipt
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: mchs-docs-public-${{ github.run_id }}
+          path: ${{ runner.temp }}/mchs-docs-public.json
+          if-no-files-found: error
+          retention-days: 30

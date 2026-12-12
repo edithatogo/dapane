@@ -7,7 +7,7 @@
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
-    "url": "https://github.com/edithatogo/mchs.git"
+    "url": "https://github.com/edithatogo/dapane.git"
   },
   "engines": {
     "vscode": "^1.92.0"
@@ -41,9 +41,9 @@
     "@vscode/vsce": "^3.2.2",
     "ovsx": "^0.10.4"
   },
-  "homepage": "https://github.com/edithatogo/mchs#readme",
+  "homepage": "https://github.com/edithatogo/dapane/blob/main/docs/mchs/index.md",
   "bugs": {
-    "url": "https://github.com/edithatogo/mchs/issues"
+    "url": "https://github.com/edithatogo/dapane/issues"
   },
   "keywords": [
     "mchs",

@@ -7,8 +7,13 @@ This is the bounded F1/F2.1–2 implementation for
 attribution notices at merged runtime
 `64088dcbfaf91a16a48becf811181be9010bdfbc`. Only the three crate `NOTICE` files
 differ from the v1.3 runtime pin. The lockfile, manifests, toolchain, Rust source,
-numerical methods and all fixed expectations remain unchanged. Fresh qualification
-of the committed v1.4 source is pending; earlier receipts are not inherited.
+numerical methods and all fixed expectations remain unchanged. Fresh local
+qualification at `1eb36b70515ec46a2841cf764bd0c67c58d4cf80` passed all sixteen
+checks, 32 tests without skips, 24 mutation cases and 24 paired comparisons.
+The [v1.4 receipt](evidence/protocol-v1.4-1eb36b7-qualification.json) binds that
+source and runtime to the [complete raw bundle](evidence/protocol-v1.4-1eb36b7-results.tar.gz).
+Independent verification checked 144 pairs and 70 distinct request/report
+combinations. A receiving head still requires fresh hosted checks.
 [History](HISTORY.md#mchs-migration-runtime-reception--v14) records the reviewed
 boundary and preserves the previous registration byte-for-byte.
 
