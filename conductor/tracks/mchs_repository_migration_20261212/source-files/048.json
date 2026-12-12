@@ -132,8 +132,8 @@
     "source_sha256": "e27dd5cc970b31139741b22a8ed9c55a25aa1a4c6c7d5034df34ef9e6495f797",
     "disposition": "imported",
     "destination": "providers/mchs/tests/test_power_platform_service_boundary_endpoint.py",
-    "destination_sha256": "7c59ea5c6131effd2122e8cadce48af3eff9e5c8b932830050dfb71b16e3129f",
-    "change_reason": "Verify valid readiness and prevent synthetic secret values escaping through actual CLI output, malformed URLs and arbitrary probe fields."
+    "destination_sha256": "26162ff138765b33c8b7d0af616df3186df51b06c19b1e76d8a9b24e497d49f2",
+    "change_reason": "Verify valid readiness and prevent synthetic secret values escaping through actual CLI output, malformed URLs and arbitrary probe fields. Verify bounded endpoint diagnostics and six nonboolean or false authentication-configuration inputs without raw input propagation."
   },
   {
     "source_path": "tests/test_power_platform_solution_assets.py",

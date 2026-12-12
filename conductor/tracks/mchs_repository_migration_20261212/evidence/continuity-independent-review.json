@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "review_scope": "MCHS fixed historical release, Go source identity and private history/source recovery",
+  "review_mode": "independent read-only; no repository edits or remote mutations",
+  "reviewed_files": {
+    ".github/workflows/mchs-historical-release-continuity.yml": "e0dee49626fbc04807300c8279f2293d198310b98a488b66f9b57d0b0f9aac96",
+    "scripts/mchs_release_continuity.py": "05c5b9b3b12200c1dd45cebd828c2c84da8446c6b02895b6890f86f7a80f1351",
+    "scripts/mchs_history_recovery.py": "b622b7e96fc956d81a9c3c3102fcf770e52eef11bf13adc58b7c7682fdc58825",
+    "scripts/mchs_go_continuity.py": "14fb3603ca465e157d2c84298230a268a7f09f361bfcd35086f0e38146796a56",
+    "tests/tooling/test_mchs_continuity.py": "f938b09d749ade5c447c1c6f9839619d402148ff2828e7e9d46096af43446f5a",
+    "conductor/tracks/mchs_repository_migration_20261212/continuity/release-mirror-plan.json": "a3a0c54458f345364f60032c0a6391d768f02d34dfdc72a4ec09267f068f71f2",
+    "providers/mchs/bindings/go/LICENSE": "318658ba8658ed8276f41bc17c63c13ce6a1dfdbe393ad1d7140539b81bca728"
+  },
+  "status": "no_remaining_code_findings_in_reviewed_scope",
+  "verification": {
+    "interpreter": "CPython3.15.2",
+    "command": "python -m unittest discover -s tests/tooling -p test_mchs_continuity.py -v",
+    "tests": 16,
+    "passed": 16,
+    "skipped": 0,
+    "symlink_escape_probe": "Reproduced against earlier helper with disposable synthetic data; final helper rejects it.",
+    "license": "Nested Go LICENSE exactly equals original provider MIT notice; SHA256318658ba8658ed8276f41bc17c63c13ce6a1dfdbe393ad1d7140539b81bca728; test rejects Dapane root Apache text."
+  },
+  "resolved_findings": [
+    {
+      "id": "R1",
+      "finding": "Plan asset hashes did not independently bind donor tag-object and source-commit provenance.",
+      "resolution": "Plan now checks existing recovery and refs inventories, tag objects, peeled commits and source inventory commit."
+    },
+    {
+      "id": "R2",
+      "finding": "History verify compared refs only with caller-supplied receipt.",
+      "resolution": "Inventory digest and each pinned baseline ref/object/peeled commit/tree independently checked."
+    },
+    {
+      "id": "R3",
+      "finding": "Go verify-only returned public_tag_verified without approved release/tag/source-commit binding.",
+      "resolution": "Anonymous release/tag metadata checked and module Origin.Hash required to match approved receiving target."
+    },
+    {
+      "id": "R4",
+      "finding": "Local recovery followed a symlinked tag-directory outside declared output.",
+      "resolution": "Output/root ancestors and tag directory checked for symlinks and resolved containment."
+    },
+    {
+      "id": "R5",
+      "finding": "Workflow used runner-default Python rather than repository-qualified interpreter.",
+      "resolution": "Existing project-python action selects and verifies CPython3.15.2."
+    },
+    {
+      "id": "R6",
+      "finding": "Go nested module would inherit receiving root Apache LICENSE rather than donor MIT context.",
+      "resolution": "Author added exact donor/provider MIT LICENSE in nested module; public qualifier verifies exact bytes. Independently confirmed Go1.27.5 module ZIP fallback behavior."
+    }
+  ],
+  "scope_controls_retained": {
+    "fixed_release_count": 5,
+    "fixed_asset_count": 16,
+    "fixed_total_bytes": 879934,
+    "overwrite_existing_assets": false,
+    "rewrite_existing_tags": false,
+    "new_native_calculator_build_or_promotion": false,
+    "all_drafts_verified_before_publication": true,
+    "anonymous_public_readback_before_recipe_activation": true,
+    "private_history_uploaded_by_tools": false
+  },
+  "remaining_execution_gates": [
+    "Run final protected-main staging/publishing and all16anonymous asset readbacks; review is not evidence these actions executed.",
+    "Requalify final receiving Go source SHA with retained MIT LICENSE before draft creation, then verify version/tag Origin.Hash and synthetic CLI after publication. Earlier1145770 receipt qualifies earlier bytes only.",
+    "Activate only the two reviewed consumer recipe URLs after successful public readback, keeping existing archive checksum values unchanged."
+  ],
+  "primary_implementation_reference": "https://github.com/cli/cli/blob/trunk/pkg/cmd/release/shared/fetch.go"
+}

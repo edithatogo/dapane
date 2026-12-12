@@ -8,6 +8,16 @@ Its source module is now
 should update that import prefix; the adapter types and command name are
 unchanged. This relocation does not publish a module version.
 
+The receiving release tag must be `providers/mchs/bindings/go/v0.1.0`.
+Follow the [continuity procedure](../../../../docs/mchs/continuity.md#go-module-continuity)
+to verify a fresh public consumer before adopting a tagged version. The old
+module identity remains historical; retaining the donor privately provides
+owner recovery but no public module redirect.
+
+The module includes the unchanged [MCHS MIT notice](LICENSE). This prevents
+Go's subdirectory-module packaging fallback from inserting Dapane's different
+repository-root licence into the receiving module ZIP.
+
 Scope:
 
 - Typed spreadsheet-shaped structs
@@ -35,7 +45,7 @@ Out of scope:
 ## Usage
 
 ```bash
-cd bindings/go
+cd providers/mchs/bindings/go
 go run ./cmd/mchsbind load --path ./sample.json
 go run ./cmd/mchsbind save --path ./sample.json < ./input.json
 go run ./cmd/mchsbind execute --request ./service-request.json --output ./response.json

@@ -1,0 +1,16 @@
+{
+  "five_scanner_packet_files_identical_to_tested_hashes": true,
+  "fresh_hosted_qualification": false,
+  "parent_and_ref_only_invariant": "passed",
+  "published": "c2b5142d1cdc95f69247da6ace303c58fbcd9fd8",
+  "published_tree": "420eae6ce05b8a024e03b907796838d738454ee0",
+  "scanner_file_sha256": {
+    ".github/workflows/offline-image-qualification.yml": "4ec24287cbf25c1242fa0857886548f5e71d6edd99af1b5c7f1a1974de4c95f6",
+    ".github/workflows/reusable-ai-sec-dapane.yml": "437bf5bda614f30a69c3e730126b66d375109efe0c3fcb4bfe24d060df8d5215",
+    "security/offline-ai/provision/DAPANE_HOSTED.md": "647384b6a076e9e8b02fb6f477e361cfd6d70f485c27e6b4cb17c700d09637e1",
+    "tests/test_dapane_hosted_workflow.py": "3421086fc8f549709b1307b358cfebceeca560e1967f912e6cce837eb271c483",
+    "tests/test_offline_vendor_preparation.py": "b2280521c7a4da438dbf346924681e94869258a379064924109e72ebaedfe2fc"
+  },
+  "source": "bda7bcb6fc35ec2694ba18385a90ad133b89ce65",
+  "source_tree": "3715d349b0139a788283a79cf4bad579490cf28f"
+}

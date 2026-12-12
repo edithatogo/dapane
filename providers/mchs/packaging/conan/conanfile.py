@@ -11,8 +11,8 @@ class NwauCAbiConan(ConanFile):
     version = "0.1.0"
     license = "Apache-2.0"
     author = "edithatogo"
-    url = "https://github.com/edithatogo/mchs"
-    homepage = "https://github.com/edithatogo/mchs"
+    url = "https://github.com/edithatogo/dapane/tree/main/providers/mchs/packaging/conan"
+    homepage = "https://github.com/edithatogo/dapane/blob/main/docs/mchs/index.md"
     description = "C ABI scaffold for MCHS/NWAU interoperability."
     topics = ("health-economics", "nwau", "c-abi", "rust")
     settings = "os", "arch", "compiler", "build_type"

@@ -697,7 +697,8 @@
     "source_sha256": "bc1d59f9dceb939b39f5fcd81e3b1337a534640b7f0885e429d85e0ece014699",
     "disposition": "imported",
     "destination": "providers/mchs/packaging/README.md",
-    "destination_sha256": "bc1d59f9dceb939b39f5fcd81e3b1337a534640b7f0885e429d85e0ece014699"
+    "destination_sha256": "5ee6b695ae74c95607323a119d8877dc769975d518583e2c7cc1bfa6b3ebe9f2",
+    "change_reason": "Record actual upstream submission status and preserve pending native qualification during release URL handoff."
   },
   {
     "source_path": "packaging/conan/conandata.yml",
@@ -719,7 +720,8 @@
     "source_sha256": "b455f1e01be9ca16e7c28cebf5a236d2cfb96e2e9d5bd031105708797411e010",
     "disposition": "imported",
     "destination": "providers/mchs/packaging/conan/conanfile.py",
-    "destination_sha256": "b455f1e01be9ca16e7c28cebf5a236d2cfb96e2e9d5bd031105708797411e010"
+    "destination_sha256": "196e4bb4090e838a93a2772dcdd60fac7f49d00db7117b60289332abb0a69459",
+    "change_reason": "Move maintained homepage metadata to Dapane; keep the original download URL and checksum until public mirror readback."
   },
   {
     "source_path": "packaging/conan/test_package/CMakeLists.txt",
@@ -807,7 +809,8 @@
     "source_sha256": "d55f1799a6acb1cc56de36c18834a138b0f7181721c06e4a104c7e869a7efc34",
     "disposition": "imported",
     "destination": "providers/mchs/packaging/vcpkg/ports/nwau-c-abi/vcpkg.json",
-    "destination_sha256": "d55f1799a6acb1cc56de36c18834a138b0f7181721c06e4a104c7e869a7efc34"
+    "destination_sha256": "c6b75976e05add521a7b0519d8d36ac4ed622b720272a84c9fb534dc565ada98",
+    "change_reason": "Move maintained homepage metadata to Dapane without changing package identity or download qualification."
   },
   {
     "source_path": "packaging/vcpkg/versions/baseline.json",

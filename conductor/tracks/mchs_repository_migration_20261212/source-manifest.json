@@ -67,12 +67,18 @@
       "git_mode": "100644",
       "destination_sha256": "ecccca932d5e110dce0366165d22b639db6c1d4b54de36a385dbcfa046cec4c0",
       "change_reason": "Hash-locked CPython 3.15.2/Linux runtime with two binary-wheel availability fixes; inherited developer lock unchanged."
+    },
+    {
+      "destination": "providers/mchs/bindings/go/LICENSE",
+      "git_mode": "100644",
+      "destination_sha256": "318658ba8658ed8276f41bc17c63c13ce6a1dfdbe393ad1d7140539b81bca728",
+      "change_reason": "Preserve the exact MCHS MIT notice inside the nested Go module ZIP instead of inheriting Dapane root licensing."
     }
   ],
   "file_manifests": [
     {
       "path": "source-files/000.json",
-      "sha256": "ed07c9acd17f1f231281a1624ab216f65f40cff72c2404b1c40b3e5ed6f856a6"
+      "sha256": "4ab64df658e1cbaa06cce982fbd5506beb5957390937b61173a20819cb9b0b04"
     },
     {
       "path": "source-files/001.json",
@@ -224,7 +230,7 @@
     },
     {
       "path": "source-files/038.json",
-      "sha256": "44b6119f2cd9982f5fa8ffe3002e71c2195ceca3e202dd39cf3fb6a83a3bcad9"
+      "sha256": "6b0fc1753e42ee463b782df4f2033510bfd4a2eb6a5c7cc667c839cfd151a805"
     },
     {
       "path": "source-files/039.json",
@@ -252,11 +258,11 @@
     },
     {
       "path": "source-files/045.json",
-      "sha256": "4366eb0b3893d05307f5e003b6357e3ca0dbcbca6db172268e22c51d4cb42e70"
+      "sha256": "69fcb318ab9663f00d86415ac772a0b38d040945ceeca98def7df796ba1d85a7"
     },
     {
       "path": "source-files/046.json",
-      "sha256": "2674eaa9d2e79c76b2c5eddcb6cc5b09fcf07a36cf48ca4b87848c7f9748ac60"
+      "sha256": "466e0a554f8f78f97532debb6c45b329983dbd492e8ee1a9766532175b540554"
     },
     {
       "path": "source-files/047.json",
@@ -264,7 +270,7 @@
     },
     {
       "path": "source-files/048.json",
-      "sha256": "08cbd4e1d331ecfcae5db207f9f9331faa013b130bf10aeced1fdaa52ce32e95"
+      "sha256": "07d8d7e18e184fea02f6a35e1171fffa93a76b97ef7afcd7dd011b083d4f64ee"
     }
   ]
 }

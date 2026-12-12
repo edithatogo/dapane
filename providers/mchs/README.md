@@ -23,21 +23,21 @@ stack is moving toward Arrow-backed interchange and Polars where parity work
 allows it. A lightweight command line interface is available via the
 `funding-calculator` script.
 
-The public documentation site is published from the Starlight scaffold in
-`docs-site/` and serves as the canonical docs front door.
-The GitHub Pages deployment path is wired through
-[`.github/workflows/docs-site.yml`](.github/workflows/docs-site.yml).
-Open the docs at <https://edithatogo.github.io/mchs/>.
+The receiving [documentation front door](../../docs/mchs/index.md) links to
+installation, contracts, historical guides and release/source recovery.
+The Starlight source in `docs-site/` and its nested donor workflow are retained
+historical material; they do not deploy a Dapane Pages site. The former
+<https://edithatogo.github.io/mchs/> address is historical and may stop being
+public when the donor becomes private.
 
 ## Releases
 
-Releases are tag-driven and start from `v0.2.0`-style tags.
-The repo uses release drafts for notes and a release workflow to build
-distributions and publish GitHub Releases from tagged commits.
-Tagged releases also trigger Python package publishing to PyPI through
-trusted publishing.
-The Rust GA workflow also publishes Rust artifacts to GitHub Releases,
-but crates.io submission is not wired in this repository yet.
+Historical donor releases use `v0.2.0`-style tags. Their nested publishing
+workflows are inactive in Dapane. The receiving
+[historical continuity procedure](../../docs/mchs/continuity.md) preserves the
+16 existing assets byte-for-byte under a separate tag namespace. New builds,
+trusted publishing and native releases require their own qualification.
+A prepared mirror URL is not a published download.
 The conda-forge recipe draft is maintained under `conda/recipe/`; new conda
 packages are currently recipe-only until a staged-recipes PR is accepted and
 the package appears on the public channel; users should treat conda-forge as

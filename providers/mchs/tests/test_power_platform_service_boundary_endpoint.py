@@ -318,3 +318,30 @@ def test_preflight_cli_hides_file_and_json_errors(
     assert json.loads(captured.out)["status"] == "blocked_package_invalid"
     assert "SYNTHETIC_ONLY" not in captured.out
     assert captured.err == ""
+
+
+@pytest.mark.parametrize(
+    "configuration_value",
+    [
+        False,
+        None,
+        1,
+        "true",
+        "SYNTHETIC_ONLY_TOKEN",
+        {"secret": "SYNTHETIC_ONLY_TOKEN"},
+    ],
+)
+def test_preflight_configuration_flag_never_copies_supplied_values(configuration_value):
+    module = _load_precheck_module()
+    exit_code, summary = module.evaluate_package(
+        {
+            "httpsBaseUrl": "https://api.example.org",
+            "apiKeySecretConfigured": configuration_value,
+        },
+        _passed_probe(),
+    )
+
+    assert exit_code == 2
+    assert summary["status"] == "blocked_operator_input_invalid"
+    assert summary["operatorInput"]["apiKeySecretConfigured"] is False
+    assert "SYNTHETIC_ONLY" not in json.dumps(summary)

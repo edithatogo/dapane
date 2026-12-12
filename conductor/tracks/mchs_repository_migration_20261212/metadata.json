@@ -33,7 +33,7 @@
   ],
   "verification": {
     "status": "partial",
-    "scope": "Complete source disposition and bounded installed Python/Rust/Go checks passed locally; full-suite exceptions, protected merge and operational retirement remain open.",
+    "scope": "Complete source disposition, fresh private history/source restoration and bounded installed Python/Rust/Go checks passed; hosted provider receipt at1145770 retained. Protected integration, current security qualification and public distribution cutover remain open.",
     "commands": [
       "python scripts/verify_mchs_migration.py --source-checkout <pinned donor checkout>",
       "python -m unittest discover -s tests/tooling -p test_mchs*.py -v",
@@ -51,7 +51,12 @@
       "evidence/installed-python.json",
       "evidence/provider-verification.json",
       "evidence/full-regression-comparison.json",
-      "inventory/release-recovery.json"
+      "inventory/release-recovery.json",
+      "evidence/hosted-provider-1145770.json",
+      "evidence/continuity-independent-review.json",
+      "continuity/history-recovery-local.json",
+      "continuity/source-pack-calculator-check.json",
+      "continuity/release-mirror-plan.json"
     ],
     "ready_to_archive": false,
     "ready_to_make_private": false

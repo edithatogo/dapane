@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "source_repository": "edithatogo/mchs",
+  "target_repository": "edithatogo/dapane",
+  "source_inventory_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "asset_count": 16,
+  "asset_bytes": 879934,
+  "publication_state": "prepared_not_published",
+  "policy": {
+    "copy_original_bytes_only": true,
+    "overwrite_assets": false,
+    "rewrite_existing_tags": false,
+    "native_build_or_promotion": false,
+    "publish_only_verified_drafts": true,
+    "independent_public_readback_required": true
+  },
+  "releases": [
+    {
+      "source_tag": "nwau-c-abi-v0.1.0",
+      "source_tag_object": "7bdc452328f9a4491183b4d7160df270f2fd7fe1",
+      "source_commit": "7bdc452328f9a4491183b4d7160df270f2fd7fe1",
+      "target_tag": "mchs-legacy-nwau-c-abi-v0.1.0",
+      "target_title": "MCHS historical recovery: nwau-c-abi-v0.1.0",
+      "classification": "unchanged historical assets; no new native build or package qualification",
+      "assets": [
+        {
+          "name": "nwau-c-abi-0.1.0-source-r2.checksums.txt",
+          "bytes": 253,
+          "sha256": "743c11ed8bf8b2a0eb0ef9cd65094007b921d47e8626f6c1254c856538ed66a4",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.checksums.txt",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.checksums.txt"
+        },
+        {
+          "name": "nwau-c-abi-0.1.0-source-r2.tar.gz",
+          "bytes": 9328,
+          "sha256": "e42c7948828a7ea8b581782817a342db577588d9398ba683b34c45ca49ef2bf1",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.tar.gz",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.tar.gz"
+        },
+        {
+          "name": "nwau-c-abi-0.1.0-source.checksums.txt",
+          "bytes": 250,
+          "sha256": "2ede12e60c0741354c10d69e33a40b929ffa3227114c056462eedb17f0871dd0",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.checksums.txt",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.checksums.txt"
+        },
+        {
+          "name": "nwau-c-abi-0.1.0-source.tar.gz",
+          "bytes": 9328,
+          "sha256": "e42c7948828a7ea8b581782817a342db577588d9398ba683b34c45ca49ef2bf1",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.tar.gz",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.tar.gz"
+        }
+      ]
+    },
+    {
+      "source_tag": "language-interop-v0.1.0",
+      "source_tag_object": "c500b8ab860917b125bbf07f030b0dd36e46fd61",
+      "source_commit": "c500b8ab860917b125bbf07f030b0dd36e46fd61",
+      "target_tag": "mchs-legacy-language-interop-v0.1.0",
+      "target_title": "MCHS historical recovery: language-interop-v0.1.0",
+      "classification": "unchanged historical assets; no new native build or package qualification",
+      "assets": [
+        {
+          "name": "mchs-matlab-interop-0.1.0.zip",
+          "bytes": 8114,
+          "sha256": "7e4b0e628fa72b7f21f133e89d321d64291a8e4c087e34c207c7040610765f3c",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/language-interop-v0.1.0/mchs-matlab-interop-0.1.0.zip",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-language-interop-v0.1.0/mchs-matlab-interop-0.1.0.zip"
+        },
+        {
+          "name": "mchs-stata-interop-0.1.0.zip",
+          "bytes": 2371,
+          "sha256": "ba2bb2b43b92c8eda0b20ee7f7de888e69be8e2a0abd3480100db6a216ec6bb2",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/language-interop-v0.1.0/mchs-stata-interop-0.1.0.zip",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-language-interop-v0.1.0/mchs-stata-interop-0.1.0.zip"
+        }
+      ]
+    },
+    {
+      "source_tag": "v0.2.2",
+      "source_tag_object": "4f879e4d9e8209c4fa69d8bbb406df7186c3eede",
+      "source_commit": "ff72bdb4b435734c88eafb9f2c2c1caf432291f4",
+      "target_tag": "mchs-legacy-v0.2.2",
+      "target_title": "MCHS historical recovery: v0.2.2",
+      "classification": "unchanged historical assets; no new native build or package qualification",
+      "assets": [
+        {
+          "name": "checksums.txt",
+          "bytes": 279,
+          "sha256": "3cdc3e140442eb552cf738017fbeee415a52347182123c85317b57aa83cf09ca",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/checksums.txt",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.2/checksums.txt"
+        },
+        {
+          "name": "nwau_py-0.2.2-py3-none-any.whl",
+          "bytes": 178346,
+          "sha256": "3b2567e25550d84104530247d89cf65247afc7bf6138f8321d5bcd2ed48c0228",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/nwau_py-0.2.2-py3-none-any.whl",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.2/nwau_py-0.2.2-py3-none-any.whl"
+        },
+        {
+          "name": "nwau_py-0.2.2.tar.gz",
+          "bytes": 150282,
+          "sha256": "8fda1fbf6f889ff64f180542ed4a203208b452838052ab92645c4146bc2c9ae1",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/nwau_py-0.2.2.tar.gz",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.2/nwau_py-0.2.2.tar.gz"
+        },
+        {
+          "name": "sbom.cdx.json",
+          "bytes": 192,
+          "sha256": "41fedca94c0e7cdb0865c7806ebddf4cf7f2b682c874e23d1f5a24fbc575eb7f",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/sbom.cdx.json",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.2/sbom.cdx.json"
+        }
+      ]
+    },
+    {
+      "source_tag": "v0.2.1",
+      "source_tag_object": "96a7c990ede81fc39ad725348c950b1e88fb8e11",
+      "source_commit": "131ac20de4ce608febf0a6653499babfe5c072c2",
+      "target_tag": "mchs-legacy-v0.2.1",
+      "target_title": "MCHS historical recovery: v0.2.1",
+      "classification": "unchanged historical assets; no new native build or package qualification",
+      "assets": [
+        {
+          "name": "default.gitignore",
+          "bytes": 1,
+          "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.1/default.gitignore",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.1/default.gitignore"
+        },
+        {
+          "name": "nwau_py-0.2.1-py3-none-any.whl",
+          "bytes": 149832,
+          "sha256": "9f1eaf45ef77452f25c133fe681b55d651b0558983b3270e7d6ab7db78099e7a",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.1/nwau_py-0.2.1-py3-none-any.whl",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.1/nwau_py-0.2.1-py3-none-any.whl"
+        },
+        {
+          "name": "nwau_py-0.2.1.tar.gz",
+          "bytes": 110869,
+          "sha256": "6ae056d188a59d668481e225649ffb954f7180cbff5ce1255d02bc6dcbd63790",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.1/nwau_py-0.2.1.tar.gz",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.1/nwau_py-0.2.1.tar.gz"
+        }
+      ]
+    },
+    {
+      "source_tag": "v0.2.0",
+      "source_tag_object": "85752b67502c628a793bca087023f2ca28f4b267",
+      "source_commit": "39087afa7648a29abbaeaec6a229ba412ab5e077",
+      "target_tag": "mchs-legacy-v0.2.0",
+      "target_title": "MCHS historical recovery: v0.2.0",
+      "classification": "unchanged historical assets; no new native build or package qualification",
+      "assets": [
+        {
+          "name": "default.gitignore",
+          "bytes": 1,
+          "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.0/default.gitignore",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.0/default.gitignore"
+        },
+        {
+          "name": "nwau_py-0.2.0-py3-none-any.whl",
+          "bytes": 149751,
+          "sha256": "fb163753eac86aee9e41a94d473e2d6c1b2073da74489fa07ccd60b49b8775ab",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.0/nwau_py-0.2.0-py3-none-any.whl",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.0/nwau_py-0.2.0-py3-none-any.whl"
+        },
+        {
+          "name": "nwau_py-0.2.0.tar.gz",
+          "bytes": 110737,
+          "sha256": "1c14e1c4109176b93d20d5f1d386a9a287a5fdc99d7a1bfc6691c08a330cf597",
+          "source_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.0/nwau_py-0.2.0.tar.gz",
+          "target_url": "https://github.com/edithatogo/dapane/releases/download/mchs-legacy-v0.2.0/nwau_py-0.2.0.tar.gz"
+        }
+      ]
+    }
+  ]
+}

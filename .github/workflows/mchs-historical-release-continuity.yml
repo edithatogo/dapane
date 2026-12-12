@@ -1,0 +1,76 @@
+name: MCHS historical release continuity
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: Fixed historical asset or Go module handoff operation
+        type: choice
+        required: true
+        default: stage-drafts
+        options:
+          - stage-drafts
+          - publish-verified
+          - verify-public
+          - stage-go-module
+          - publish-go-module
+          - verify-go-module
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mchs-historical-release-continuity
+  cancel-in-progress: false
+
+jobs:
+  continuity:
+    if: github.repository == 'edithatogo/dapane' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Audit runner egress
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: ./.github/actions/project-python
+      - name: Verify the fixed mirror plan and rejection cases
+        run: python -m unittest discover -s tests/tooling -p test_mchs_continuity.py -v
+      - name: Install the qualified Go toolchain for module handoff
+        if: contains(inputs.action, 'go-module')
+        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        with:
+          go-version: '1.27.5'
+          cache: false
+      - name: Execute bounded historical continuity
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MCHS_CONTINUITY_ACTION: ${{ inputs.action }}
+        run: |
+          set -euo pipefail
+          case "$MCHS_CONTINUITY_ACTION" in
+            stage-go-module|publish-go-module|verify-go-module)
+              python scripts/mchs_go_continuity.py "$MCHS_CONTINUITY_ACTION" \
+                --output "$RUNNER_TEMP/mchs-release-continuity"
+              ;;
+            stage-drafts|publish-verified|verify-public)
+              python scripts/mchs_release_continuity.py "$MCHS_CONTINUITY_ACTION" \
+                --output "$RUNNER_TEMP/mchs-release-continuity"
+              ;;
+            *) exit 2 ;;
+          esac
+      - name: Retain verification receipt
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: mchs-release-continuity-${{ github.run_id }}
+          path: ${{ runner.temp }}/mchs-release-continuity/receipt.json
+          if-no-files-found: error
+          retention-days: 30

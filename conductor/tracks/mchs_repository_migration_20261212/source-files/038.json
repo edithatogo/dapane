@@ -115,8 +115,8 @@
     "source_sha256": "1ab6c5413a84813b9d261c01fddd9dc180892597ac9be424b36cedbd5134366b",
     "disposition": "imported",
     "destination": "providers/mchs/bindings/go/README.md",
-    "destination_sha256": "2553ab03001f1075c489acc28d7487aa9f301611f6bf767ba9b253452287cf96",
-    "change_reason": "Move the maintained Go module/import path and source guidance into Dapane; retain wire contract."
+    "destination_sha256": "3affa3e65b5cf4eea65a556e2d18c2b8f2326e93af8e23a77908bf35a5f6ad94",
+    "change_reason": "Move the maintained Go module/import path and source guidance into Dapane; retain wire contract. Document the receiving Go import prefix, fixed subdirectory tag and repository-relative consumer commands."
   },
   {
     "source_path": "bindings/go/cmd/mchsbind/main.go",

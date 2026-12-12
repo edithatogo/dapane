@@ -3,6 +3,19 @@
 This directory tracks the local readiness state for downstream package
 submission.
 
+## Receiving repository and historical downloads
+
+Maintained source is now under `providers/mchs/` in Dapane. Read the
+[receiving documentation](../../../docs/mchs/index.md) and
+[release continuity procedure](../../../docs/mchs/continuity.md).
+The original source-archive URLs remain active donor URLs until public readback
+verifies the exact bytes at their Dapane successors. At the Dapane root,
+`scripts/mchs_release_continuity.py activate-recipes` performs that verification
+before changing the two recipe URLs, retaining their download hashes.
+
+Evidence below is historical platform-specific validation. It has not been
+rerun against a receiving release and does not qualify new native delivery.
+
 ## C ABI registry readiness policy
 
 - `nwau-core` is published on crates.io, so vcpkg and ConanCenter readiness
@@ -10,7 +23,11 @@ submission.
   local-only crate.
 - `nwau-c-abi` is locally validated for archive-based Conan and vcpkg overlay
   packaging, but not yet published to vcpkg or ConanCenter.
-- Upstream registry submissions are open. Publication still requires
+- The historical upstream submissions are closed and unmerged:
+  [ConanCenter #30262](https://github.com/conan-io/conan-center-index/pull/30262)
+  closed on 2 December 2026, and
+  [vcpkg #51965](https://github.com/microsoft/vcpkg/pull/51965)
+  closed on 26 May 2026. New publication requires a new accepted submission,
   maintainer review/merge, ConanCenter job approval, vcpkg Rust/Cargo
   toolchain policy resolution, and Microsoft CLA acceptance by the authorized
   contributor.
@@ -64,7 +81,8 @@ registry recipes.
 - ConanCenter `test_package` harness exists under `packaging/conan/test_package`
   and has been mirrored to the upstream ConanCenter PR branch.
 - vcpkg usage guidance exists under `packaging/vcpkg/ports/nwau-c-abi/usage`.
-- Wait for ConanCenter maintainer job approval and review.
+- Establish a new accepted ConanCenter submission before waiting for job
+  approval and review; the previous PR is closed and unmerged.
 - Resolve vcpkg Rust/Cargo toolchain policy or move to an accepted
   self-contained artifact strategy; current vcpkg CI images do not provide
   `cargo` for all tested triplets and vcpkg has no first-class Rust/Cargo
@@ -110,6 +128,5 @@ and port definitions without pushing anything upstream.
 - vcpkg fork commit `58ff86fe` updates the upstream PR branch with target-aware
   Cargo invocation, linkage-aware artifact installation, generated CMake config
   target, Android exclusion, and regenerated version metadata.
-- Upstream PRs are open at `https://github.com/microsoft/vcpkg/pull/51965`
-  and `https://github.com/conan-io/conan-center-index/pull/30262`; no upstream
-  publication is claimed until those registry workflows accept/merge.
+- The preceding validations and fork commits are historical. Both upstream PRs
+  are now closed and unmerged; no upstream registry publication is claimed.

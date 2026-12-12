@@ -247,7 +247,8 @@ def evaluate_package(
 ) -> tuple[int, dict]:
     boundary = _operator_boundary(operator_input)
     raw_base_url = boundary.get("httpsBaseUrl")
-    api_key_secret_configured = boundary.get("apiKeySecretConfigured") is True
+    # This is a generated boolean readiness flag, never an API key or secret.
+    authentication_configured = boundary.get("apiKeySecretConfigured") is True
 
     base_url = None
     operator_reasons: list[str] = []
@@ -270,7 +271,7 @@ def evaluate_package(
         operator_status = "blocked"
         if not operator_reasons:
             operator_reasons.append("service boundary base URL is missing")
-    if not api_key_secret_configured:
+    if not authentication_configured:
         operator_status = "blocked"
         operator_reasons.append("service boundary API key secret is not configured")
 
@@ -288,7 +289,7 @@ def evaluate_package(
             "httpsBaseUrlProvided": isinstance(raw_base_url, str)
             and bool(raw_base_url.strip()),
             "httpsBaseUrlValid": base_url is not None,
-            "apiKeySecretConfigured": api_key_secret_configured,
+            "apiKeySecretConfigured": authentication_configured,
             "healthzPath": HEALTHZ_PATH,
             "serverCardPath": SERVER_CARD_PATH,
             "valueStatus": operator_status,
