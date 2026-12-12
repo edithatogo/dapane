@@ -6,9 +6,13 @@ This is the bounded F1/F2.1–2 implementation for
 **Current registration:** [protocol v1.3](PROTOCOL.md) receives the reviewed Serde
 security dependency update at runtime `b960432dac16427c8c96ecdd9c5b5f80171f47a6`.
 It preserves the numerical methods and all fixed expectations. Fresh
-committed-source execution is required; prior v1.2 receipts do not qualify this
-runtime. [History](HISTORY.md#serde-security-runtime-reception--v13) records the
-reason and preserves the earlier protocol.
+local execution at `66792b686c2e9970d80779d0356da70c3ffacde5` passed all sixteen
+qualification checks, 32 tests, 24 mutation cases and 24 paired comparisons.
+The [receipt](evidence/protocol-v1.3-66792b6-qualification.json) identifies the
+[complete raw protocol bundle](evidence/protocol-v1.3-66792b6-results.tar.gz),
+including 144 verified pairs and 70 distinct request/report checks. A receiving
+head still requires its own hosted checks. [History](HISTORY.md#serde-security-runtime-reception--v13)
+records the reason and preserves the earlier protocol and receipts.
 
 **Historical formatting source:** `7137bb5e87b7e79e8c780e9c0576434606072065` passed
 local and hosted 23-test acceptance, the offline native build, fixed protocol and

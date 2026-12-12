@@ -74,3 +74,23 @@ is preserved byte-for-byte; earlier receipts and adverse/null observations remai
 historical evidence. This runtime revision requires a fresh committed-source
 build, tests, complete result bundle and verification. It does not relax the
 runtime-file or clean-source guards or establish a performance claim.
+
+The frozen v1.3 source `66792b686c2e9970d80779d0356da70c3ffacde5` subsequently
+passed the unchanged standalone qualification command on Linux with CPython
+3.15.2 and Rust 1.99.1: all sixteen checks, 32 tests without skips, 24 mutation
+expectations and 24 paired comparisons. The independent verifier checked 144
+pairs including warmups, 70 distinct request/report combinations and all 24
+mutation cases. The runtime and clean-source guards passed before and after
+execution. All twelve contract defects were rejected, all seven controls were
+accepted, and none of the five source-truth defects was detected; that limitation
+remains explicit. No positive speed effect was required or claimed.
+
+The [dated receipt](evidence/protocol-v1.3-66792b6-qualification.json) binds source,
+runtime, executable, lockfile and protocol hashes to the
+[complete raw bundle](evidence/protocol-v1.3-66792b6-results.tar.gz). The archive
+contains the original `results.json`, `inputs.json`, `reports.json` and
+`checksums.json` bytes. Extract it into an unused directory and run
+`python -m benchmarks.static.verify <directory>` to recheck the retained data.
+The local result is not a hosted job or timing attestation, and later receiving
+heads require fresh hosted checks. The frozen registration and older receipts
+remain unchanged.
