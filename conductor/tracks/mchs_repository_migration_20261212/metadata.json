@@ -1,0 +1,28 @@
+{
+  "track_id": "mchs_repository_migration_20261212",
+  "type": "migration",
+  "status": "in_progress",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "description": "Move the maintained MCHS provider into Dapane and qualify privacy and archival readiness without losing source or release provenance.",
+  "repositories": [".", "edithatogo/mchs"],
+  "dependencies": ["mchs_source_adapters_20261108"],
+  "external_dependencies": [
+    "Third-party archive rights and checksum-verified source artifact restoration.",
+    "Existing package registries, release downloads and documentation routes.",
+    "Passing protected-branch security and privacy checks."
+  ],
+  "owners": ["edithatogo"],
+  "decisions": [
+    "The 12 December 2026 owner instruction supersedes the separate-repository boundary recorded in Dapane issue 123.",
+    "Keep an optional standalone provider under providers/mchs, with original API and package identities.",
+    "Retain component licences and raw-source restrictions; no raw archive republication is inferred.",
+    "Keep MCHS public and unarchived until the evidence-backed retirement gates pass."
+  ],
+  "requirement_ids": ["RQ-04", "RQ-05", "RQ-12"],
+  "verification": {
+    "status": "in_progress",
+    "commands": [],
+    "evidence": ["verification.md"]
+  }
+}
