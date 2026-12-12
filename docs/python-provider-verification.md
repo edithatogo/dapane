@@ -4,9 +4,23 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Workforce first-pay-period source refresh on 4 December 2026
+
+The candidate pins Workforce `e11822be8b2f714b5ab8b3f35fd27d76d61966bc`.
+The provider preserves a published first-pay-period trigger separately from a
+first-full-pay-period trigger. A caller-reviewed interpretation and payroll
+boundary, bound to the complete candidate fingerprint, is required before
+the former becomes an unaccepted quote. The provider's private South Australian
+award-minimum candidate contains 125 rows checked against two PDF extractors;
+its source rights, worker applicability and actual payroll boundary remain unresolved.
+The installed Workforce and Dapane wheels and previously qualified native CLI
+passed the existing Workforce consumer verifier on Python 3.15.2. Dapane does
+not select an entitlement or reproduce the provider's review logic. Hosted
+qualification, including offline security, remains separate.
+
 ## Workforce on-call major-day refresh on 4 December 2026
 
-The candidate pins Workforce `0b40b09581fed0a7eefa477c28c447b5cdfce0f5`.
+The earlier candidate pinned Workforce `0b40b09581fed0a7eefa477c28c447b5cdfce0f5`.
 Its installed Python 3.15.2 wheel checks the strict-majority local day of a
 continuous reviewed on-call period before reusing its existing started-unit
 pricer. A fictional source-bound Saturday example produced exactly AUD 43.17;
