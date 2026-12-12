@@ -1486,7 +1486,8 @@
     "source_sha256": "b6576ed023c4a3e91fae685ba6789a437768f286d9028c2abeaf43d6a3a3572c",
     "disposition": "imported",
     "destination": "providers/mchs/scripts/qualify_julia_consumer.jl",
-    "destination_sha256": "b6576ed023c4a3e91fae685ba6789a437768f286d9028c2abeaf43d6a3a3572c"
+    "destination_sha256": "90360b0bbccb085e2dc9bf9f3d1271ce657b39bbce8cb7a5b829a54d87deaee4",
+    "change_reason": "Receiving validation follow-up: accept and record an explicit allowlisted candidate subdirectory while preserving registered baseline, native digest, installed tests and rollback checks."
   },
   {
     "source_path": "scripts/rehearse_julia_native_transfer.py",
@@ -1508,7 +1509,8 @@
     "source_sha256": "321ed622459377be76b5c47427ca35167ee316cf0547525765ea51112c4a122f",
     "disposition": "imported",
     "destination": "providers/mchs/scripts/rehearse_julia_registry_history.sh",
-    "destination_sha256": "321ed622459377be76b5c47427ca35167ee316cf0547525765ea51112c4a122f"
+    "destination_sha256": "58576e95163413dacc9c665995153c5877702261d649ffbe293415a2d33b1e5e",
+    "change_reason": "Receiving validation follow-up: discover the provider prefix and bind receiving Git identities; add a read-only layout preflight; refresh the strict donor main pin after a verified security-maintenance-only commit, preserving the original registered tag, commit, tree and disposable history/registry semantics."
   },
   {
     "source_path": "scripts/rehearse_julia_registry_resolution.jl",
@@ -1519,7 +1521,8 @@
     "source_sha256": "84b8bc0b1c9711273ad8472ffcbe222689d05b33656b1701f9102d1cfe022777",
     "disposition": "imported",
     "destination": "providers/mchs/scripts/rehearse_julia_registry_resolution.jl",
-    "destination_sha256": "84b8bc0b1c9711273ad8472ffcbe222689d05b33656b1701f9102d1cfe022777"
+    "destination_sha256": "c97a1406662ca7e258693970d5d04bf683520b92f5394044f9ad5ba5a5f06746",
+    "change_reason": "Receiving validation follow-up: use and record the allowlisted candidate subdirectory in disposable registry metadata; preserve package UUID, versions and registered tree."
   },
   {
     "source_path": "scripts/render_power_platform_readiness_checklist.py",

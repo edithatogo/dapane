@@ -3,6 +3,9 @@ using Pkg
 using TOML
 using UUIDs
 
+include(joinpath(@__DIR__, "julia_qualification_paths.jl"))
+using .JuliaQualificationPaths: validated_candidate_subdir
+
 const NAME = "NationalWeightedActivityUnitWrapper"
 const PACKAGE_UUID = UUID("58dad789-f56a-4ab3-a66f-c15139bf9cbe")
 const REGISTRY_UUID = UUID("ddfd5d84-b8ac-4faa-96b0-b3d9658d7155")
@@ -15,8 +18,9 @@ function write_toml(path, data)
 end
 
 function main(args)
-    length(args) == 6 || error("expected route, scratch, donor, fresh clone, candidate tree, receipt")
-    route, scratch, donor, fresh, candidate_tree, receipt = args
+    length(args) in (6, 7) || error("expected route, scratch, donor, fresh clone, candidate tree, receipt, and optional candidate subdirectory")
+    route, scratch, donor, fresh, candidate_tree, receipt = args[1:6]
+    candidate_subdir = validated_candidate_subdir(length(args) == 7 ? args[7] : "julia-binding")
     route in ("original", "relocated_old", "relocated_candidate", "restored_original") ||
         error("unknown route")
     @assert get(ENV, "JULIA_PKG_SERVER", "unset") == ""
@@ -41,7 +45,7 @@ function main(args)
     versions = Dict("0.1.0" => Dict("git-tree-sha1" => OLD_TREE))
     compat = Dict("0.1" => Dict("julia" => "1.10.0 - 1"))
     if relocated
-        package["subdir"] = "julia-binding"
+        package["subdir"] = candidate_subdir
         versions["0.2.0"] = Dict("git-tree-sha1" => candidate_tree)
         compat["0.2"] = Dict("julia" => "1.11.0 - 1", "Downloads" => "1")
         write_toml(joinpath(package_dir, "Deps.toml"), Dict("0.2" => Dict(
@@ -69,7 +73,8 @@ function main(args)
     @assert Base.pkgversion(package_module) == version
     write_toml(receipt, Dict(
         "route" => route, "uuid" => string(PACKAGE_UUID), "version" => string(version),
-        "git_tree_sha1" => expected_tree, "package_server_disabled" => true,
+        "git_tree_sha1" => expected_tree, "candidate_subdir" => candidate_subdir,
+        "package_server_disabled" => true,
         "isolated_depot" => true, "load_passed" => true,
         "registry_mutation" => false, "actual_history_import" => false,
         "migration_accepted" => false,

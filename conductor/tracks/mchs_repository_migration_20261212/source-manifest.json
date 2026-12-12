@@ -73,6 +73,12 @@
       "git_mode": "100644",
       "destination_sha256": "318658ba8658ed8276f41bc17c63c13ce6a1dfdbe393ad1d7140539b81bca728",
       "change_reason": "Preserve the exact MCHS MIT notice inside the nested Go module ZIP instead of inheriting Dapane root licensing."
+    },
+    {
+      "destination": "providers/mchs/scripts/julia_qualification_paths.jl",
+      "git_mode": "100644",
+      "destination_sha256": "92fc0676126f7c7a441fdd59492a62b9917556b9b1f0df005e157d4ce9f8d28c",
+      "change_reason": "Share the exact donor/receiving Julia qualification subdirectory allowlist; no numerical or package-identity change."
     }
   ],
   "file_manifests": [
@@ -262,7 +268,7 @@
     },
     {
       "path": "source-files/046.json",
-      "sha256": "46da09d73267693223a2e3f911173de455cc371b6e3eb1c0cdf637fb8d49d527"
+      "sha256": "de54ae07261f6447f790c4e5a9a185871329ecdd7f4cc4fc60901563206d62fc"
     },
     {
       "path": "source-files/047.json",

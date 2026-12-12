@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "baseline_commit": "ca20be9ea528f1aedaad9e0d96a468a269b55119",
+  "scope": "Retained MCHS Julia qualification transfer within the existing migration and issue 149 lane",
+  "status": "local_candidate_prepared_hosted_not_run",
+  "candidate_commit": null,
+  "candidate_runtime_accepted": false,
+  "prior_receiving_main": {
+    "commit": "ca20be9ea528f1aedaad9e0d96a468a269b55119",
+    "checks_successful": 42,
+    "failed": 0,
+    "pending": 0,
+    "skipped": 0,
+    "mchs_provider_run": 48965297860,
+    "qualifies": "bounded installed Python, Rust CPU contracts and Go; not receiving Julia or complete provider validation"
+  },
+  "source_ledger": {
+    "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+    "source_entries": 7765,
+    "imported_source_files": 1733,
+    "documented_adaptations": 98,
+    "added_files": 8,
+    "receiving_files_verified": 1741,
+    "donor_tree_verified": true
+  },
+  "receiving_workflows": [
+    {
+      "path": ".github/workflows/mchs-julia-qualification.yml",
+      "scope": "Installed Julia and ephemeral native C ABI",
+      "platforms": [
+        {
+          "os": "ubuntu-latest",
+          "julia": "1.11.9"
+        },
+        {
+          "os": "macos-latest",
+          "julia": "1.13.4"
+        },
+        {
+          "os": "windows-latest",
+          "julia": "1.13.4"
+        }
+      ],
+      "hosted_result": "not_run",
+      "native_upload": false
+    },
+    {
+      "path": ".github/workflows/mchs-julia-registry-history.yml",
+      "scope": "Four disposable registry/history routes",
+      "hosted_result": "not_run",
+      "production_registry_mutation": false,
+      "actual_history_import": false
+    },
+    {
+      "path": ".github/workflows/mchs-julia-synthetic-transfer.yml",
+      "scope": "Fixed synthetic text transfer between separate jobs",
+      "hosted_result": "not_run",
+      "compiled_library_transport": false
+    }
+  ],
+  "local_checks": [
+    {
+      "check": "MCHS tooling unittest suite",
+      "passed": true,
+      "tests": 61,
+      "skips": 0
+    },
+    {
+      "check": "Ten receiving workflow/preflight guards",
+      "passed": true,
+      "baseline_rejected_without_executing_legacy_rehearsal": true,
+      "negative_check_scope": "Original nine guards rejected the baseline without executing the legacy rehearsal; the added toolchain and trigger assertions produced three expected failures before correction."
+    },
+    {
+      "check": "Three new receiving workflows and updated provider workflow, actionlint 1.7.12",
+      "passed": true
+    },
+    {
+      "check": "New Python guard Ruff 0.17.6 lint and format",
+      "passed": true
+    },
+    {
+      "check": "Shell syntax and read-only inputs preflight",
+      "passed": true
+    },
+    {
+      "check": "Complete donor/receiving source ledger",
+      "passed": true
+    },
+    {
+      "check": "Conductor validation",
+      "passed": true,
+      "tracks": 18,
+      "requirements": 12,
+      "tasks": 226,
+      "local_links": 1185
+    },
+    {
+      "check": "Original acceptance/retirement, Julia identity, native manifests, licence and historical workflow invariants",
+      "passed": true
+    },
+    {
+      "check": "git diff --check",
+      "passed": true
+    }
+  ],
+  "not_executed": [
+    "Julia helper tests (Julia unavailable locally)",
+    "PowerShell staging (PowerShell unavailable locally)",
+    "Native build or installed consumer replay",
+    "Disposable history/registry rehearsal",
+    "Hosted synthetic producer/consumer",
+    "Candidate hosted checks or receiving-main acceptance"
+  ],
+  "remaining_owner_records": {
+    "testing_ci": "https://github.com/edithatogo/dapane/issues/149",
+    "security_privacy_coverage": "https://github.com/edithatogo/dapane/issues/148",
+    "operational_evidence": "https://github.com/edithatogo/dapane/issues/167",
+    "capability_truth": "https://github.com/edithatogo/dapane/issues/174",
+    "year_stream_scope": "https://github.com/edithatogo/dapane/issues/175",
+    "native_rights_notices": "https://github.com/edithatogo/dapane/issues/142"
+  },
+  "complete_retained_validation_transfer": false,
+  "publication_or_deployment_performed": false,
+  "registry_tags_uuids_licenses_or_retirement_changed": false,
+  "donor_pin_refresh": {
+    "repository": "edithatogo/NationalWeightedActivityUnitWrapper.jl",
+    "previous_head": "5a7851d20f6f8f8fa39ff0519563b0412811c3a4",
+    "current_head": "6be2560f1b8068104286797c67335d89e10a580d",
+    "comparison": "https://github.com/edithatogo/NationalWeightedActivityUnitWrapper.jl/compare/5a7851d20f6f8f8fa39ff0519563b0412811c3a4...6be2560f1b8068104286797c67335d89e10a580d",
+    "ahead_by": 1,
+    "behind_by": 0,
+    "changed_paths": [
+      ".github/dependabot.yml",
+      ".github/workflows/privacy-secrets.yml",
+      ".pre-commit-config.yaml"
+    ],
+    "registered_tag_object": "b351c6ed230d164e37a608d6c3764e9efd72e11b",
+    "registered_commit": "56ddec5ae29513e80717d4625f82c024a211c949",
+    "registered_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+    "registered_identity_unchanged": true,
+    "full_rehearsal_executed": false
+  }
+}

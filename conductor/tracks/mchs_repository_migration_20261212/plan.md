@@ -1,10 +1,12 @@
 # MCHS repository migration execution plan
 
-Status: completed
+Status: in_progress
 
-Completion applies when this final packet is accepted on protected `main` with
-its required checks. The [retirement receipt](verification.md) records the
-actual source, public routes, exact qualification and owner decision.
+P1–P4 retain their accepted source/public-continuity results. The track is
+reopened for the receiving Julia validation follow-up below; its candidate
+requires separate exact-head hosted qualification. The unchanged
+[retirement receipt](verification.md) records the prior source, public routes,
+exact qualification and owner decision.
 
 ## P1 — Plan and inventory
 
@@ -36,3 +38,20 @@ No skipped, failing or unexecuted result is relabelled as passing. Migration
 completion does not promote unqualified numerical, clinical or native-release
 surfaces. The accepted source and public continuity receipts preserve the
 original boundaries and the transferred backlog.
+
+## Receiving Julia validation follow-up — 12 December 2026
+
+This continues the existing migration/#149 lane. It does not reopen or repeat
+the accepted P1–P4 source/public-continuity work. See the separate
+[validation-transfer record](validation-transfer.md).
+
+- [x] Identify inactive historical Julia validation and receiving-layout assumptions.
+- [x] Audit related public repositories and delivery routes; record exact identities, existing owners and missing retirement receipts without changing repository settings.
+- [x] Prepare receiving installed-consumer, disposable registry/history and fixed synthetic-transfer workflows with exact source/tree binding and text-only native evidence uploads.
+- [x] Preserve original package identities, registered baseline, numerical code and rollback checks; verify local source/preflight guards and the updated ledger.
+- [ ] Execute the Julia helper tests and qualify all three installed platforms, four isolated registry routes and separate synthetic producer/consumer on the actual receiving candidate.
+- [ ] Receive the reviewed candidate with applicable checks passed, then record exact receiving-main acceptance.
+
+Broader property/native-extension/hardware/CLI-MCP gaps remain under #149;
+operational evidence, capability truth and native rights retain their existing
+receiving owners and acceptance criteria.

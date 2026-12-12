@@ -1,7 +1,7 @@
 {
   "track_id": "mchs_repository_migration_20261212",
   "type": "migration",
-  "status": "completed",
+  "status": "in_progress",
   "created_at": "2026-12-12",
   "updated_at": "2026-12-12",
   "description": "Move the maintained MCHS provider into Dapane and qualify privacy and archival readiness without losing source or release provenance.",
@@ -94,5 +94,25 @@
     "ready_to_make_private": true,
     "decision_effective_when": "The central registry and its following exact-source policy qualification are accepted, and the commit containing this final packet and both verified recipe URL changes is accepted on protected Dapane main with required offline security, validate and privacy-and-secrets checks passed. An unmerged copy is not a retirement go-ahead.",
     "durable_backup_verified": false
+  },
+  "validation_transfer_followup": {
+    "status": "local_candidate_prepared_hosted_not_run",
+    "owner_lane": "existing migration integrator / Dapane #149",
+    "scope": "Receiving qualification for retained Julia lanes; original migration acceptance remains historical",
+    "evidence": [
+      "validation-transfer.md",
+      "validation-transfer.json"
+    ],
+    "candidate_runtime_accepted": false,
+    "complete_retained_validation_transfer": false
+  },
+  "related_repository_audit": {
+    "date": "2026-12-12",
+    "evidence": [
+      "related-repositories.md",
+      "related-repositories.json"
+    ],
+    "repository_settings_changed": false,
+    "new_retirement_acceptance": false
   }
 }

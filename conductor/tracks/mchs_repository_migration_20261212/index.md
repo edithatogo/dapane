@@ -1,6 +1,6 @@
 # MCHS repository migration into Dapane
 
-Status: completed
+Status: in_progress
 
 Track: `mchs_repository_migration_20261212`
 
@@ -21,6 +21,13 @@ boundary and existing public interfaces.
 - [Receiving issue handoff and preserved discussions](inventory/issue-handoff.md)
 - [Source and history preservation](inventory/source-and-history.md)
 - [Existing source adapter](../mchs_source_adapters_20261108/index.md)
+- [Receiving Julia validation follow-up and remaining coverage](validation-transfer.md)
+- [Related repository delivery and retirement audit](related-repositories.md)
+
+The source migration and bounded receiving surfaces above remain accepted.
+This track is reopened for the Julia validation follow-up, which is prepared
+locally and still requires its own exact-head hosted acceptance; broader retained
+validation stays with the linked receiving issues.
 
 The migration integrator owns `providers/mchs/`, this track and the necessary
 shared documentation/CI integration. Other open workstreams remain independent.
