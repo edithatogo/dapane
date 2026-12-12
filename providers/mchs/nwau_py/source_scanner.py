@@ -289,7 +289,7 @@ def _extract_year(url: str, label: str) -> tuple[str | None, int | None]:
 
 def _infer_host(url: str) -> str:
     parsed = urlsplit(url)
-    return parsed.netloc.lower()
+    return (parsed.hostname or "").lower().rstrip(".")
 
 
 def _infer_filename(url: str) -> str:
@@ -349,7 +349,7 @@ def _make_discovery(
             year_start = int(pricing_year)
         except ValueError:
             year_start = None
-    review_required = host.endswith("box.com") or ".box.com" in host
+    review_required = host == "box.com" or host.endswith(".box.com")
     notes = []
     if review_required:
         notes.append("external-hosted content discovered without download")

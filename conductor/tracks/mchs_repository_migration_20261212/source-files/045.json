@@ -583,7 +583,8 @@
     "source_sha256": "5fedf25c427cb09eb467251b0d3a2038379fa83e3f2f98323dc898abfe236525",
     "disposition": "imported",
     "destination": "providers/mchs/nwau_py/provenance.py",
-    "destination_sha256": "5fedf25c427cb09eb467251b0d3a2038379fa83e3f2f98323dc898abfe236525"
+    "destination_sha256": "372f4cb481eda4bf51cd6808262a37c84034a80d7378877afa80cba591d4560a",
+    "change_reason": "Match trusted source hosts using parsed hostname and exact domain labels; reject path, userinfo and lookalike-domain misclassification."
   },
   {
     "source_path": "nwau_py/reference_data.py",
@@ -672,7 +673,8 @@
     "source_sha256": "3f406081ca81ea5083bed8a16f2b7ce993436b0955f8ab9ff60c13e5a097f055",
     "disposition": "imported",
     "destination": "providers/mchs/nwau_py/source_scanner.py",
-    "destination_sha256": "3f406081ca81ea5083bed8a16f2b7ce993436b0955f8ab9ff60c13e5a097f055"
+    "destination_sha256": "d2a7bef7dcf0261ce454643889e24c7fe0a829bb01fa9d3b2ebdcc3ae5525c66",
+    "change_reason": "Use parsed hostname with exact Box domain labels for external-source review classification."
   },
   {
     "source_path": "nwau_py/utils.py",
@@ -683,8 +685,8 @@
     "source_sha256": "d42603e9cb3cce971fa189c4b509aaf8d712c7868591f0f12ce514bd6c756914",
     "disposition": "imported",
     "destination": "providers/mchs/nwau_py/utils.py",
-    "destination_sha256": "a6876dc7879e5d1f3c9ba36fa1807055e1a38fe1e18ec77185d7c93726be67ac",
-    "change_reason": "Support explicit external source-root configuration while preserving legacy defaults and missing-source failures."
+    "destination_sha256": "947e378f53726c162e4dbd593d7402c0c07567f7d7e4eb9283195579e0236224",
+    "change_reason": "Support explicit external source-root configuration while preserving legacy defaults and missing-source failures. Validate four-digit ASCII pricing years and resolved source/archive/edition containment, including symlink escapes."
   },
   {
     "source_path": "packaging/README.md",

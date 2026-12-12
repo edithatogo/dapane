@@ -44,8 +44,15 @@ def sas_ref_dir(year: str = "2025") -> Path:
     ``sas_ref_dir`` therefore searches for possible directory patterns and
     returns the first match.
     """
-    suffix = str(year)[-2:]
-    base = source_root() / "archive" / "sas"
+    edition = str(year)
+    if len(edition) != 4 or not edition.isascii() or not edition.isdigit():
+        raise ValueError("SAS pricing year must contain exactly four ASCII digits")
+    suffix = f"{int(edition) % 100:02d}"
+    root = source_root()
+    base = root / "archive" / "sas"
+    resolved_base = base.resolve()
+    if not resolved_base.is_relative_to(root.resolve()):
+        raise ValueError("SAS reference directory escapes the source root")
 
     patterns = [
         f"NEP{suffix}_SAS_NWAU_calculator",
@@ -55,13 +62,19 @@ def sas_ref_dir(year: str = "2025") -> Path:
 
     for pattern in patterns:
         candidate = base / pattern
-        if candidate.exists():
+        resolved_candidate = candidate.resolve()
+        if not resolved_candidate.is_relative_to(resolved_base):
+            raise ValueError("SAS reference directory escapes archive/sas")
+        if candidate.is_dir():
             # Look for a subdirectory containing the calculator tables.  The
             # name has varied between releases (e.g. ``calculators``,
             # ``Calculator``, ``01 Calculators``).
             for sub in candidate.iterdir():
-                if sub.is_dir() and "calculator" in sub.name.lower():
-                    return sub
+                if "calculator" in sub.name.lower():
+                    if not sub.resolve().is_relative_to(resolved_candidate):
+                        raise ValueError("SAS calculator directory escapes its edition")
+                    if sub.is_dir():
+                        return sub
             return candidate
 
     raise FileNotFoundError(f"No SAS reference directory found for year {year}")

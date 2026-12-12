@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 from typing import Any, cast
 
+import pytest
 import yaml
 from click.testing import CliRunner
 
@@ -199,9 +200,51 @@ def test_source_scanner_module_discovers_sources_without_network_access():
     assert result.manifest.pricing_year == "2027"
     assert result.manifest.validation_status == "gap-explicit"
     assert len(result.manifest.discoveries) == 5
-    assert any(item.host.endswith("box.com") for item in result.manifest.discoveries)
+    assert any(item.host == "www.box.com" for item in result.manifest.discoveries)
     assert {gap.kind for gap in result.manifest.gaps} == {"license_unclear"}
     assert "discovery-only output" in result.manifest.notes[0]
+
+
+@pytest.mark.parametrize(
+    ("url", "expected_host", "is_box"),
+    [
+        ("https://box.com/file", "box.com", True),
+        ("https://files.box.com/file", "files.box.com", True),
+        ("https://BOX.COM.:443/file", "box.com", True),
+        ("https://notbox.com/file", "notbox.com", False),
+        ("https://box.com.example.org/file", "box.com.example.org", False),
+        ("https://www.box.com.example.org/file", "www.box.com.example.org", False),
+        ("https://example.org/box.com/file", "example.org", False),
+        ("https://example.org/?host=box.com", "example.org", False),
+        ("https://box.com@example.org/file", "example.org", False),
+        ("https://box.com:443/file", "box.com", True),
+    ],
+)
+def test_source_hosts_use_parsed_domain_boundaries(url, expected_host, is_box):
+    manifest = scan_sources(urls=(url,))
+    assert len(manifest.discoveries) == 1
+    discovery = manifest.discoveries[0]
+    assert discovery.host == expected_host
+    assert discovery.review_required is is_box
+    expected_source = (
+        provenance.SourceHost.BOX if is_box else provenance.SourceHost.OTHER
+    )
+    assert provenance.source_host_from_url(url) is expected_source
+
+
+@pytest.mark.parametrize(
+    ("url", "expected"),
+    [
+        ("https://ihacpa.gov.au/file", provenance.SourceHost.IHACPA),
+        ("https://WWW.IHACPA.GOV.AU.:443/file", provenance.SourceHost.IHACPA),
+        ("https://notihacpa.gov.au/file", provenance.SourceHost.OTHER),
+        ("https://ihacpa.gov.au.example.org/file", provenance.SourceHost.OTHER),
+        ("https://example.org/ihacpa.gov.au", provenance.SourceHost.OTHER),
+        ("https://ihacpa.gov.au@example.org/file", provenance.SourceHost.OTHER),
+    ],
+)
+def test_provenance_does_not_misattribute_lookalike_ihacpa_urls(url, expected):
+    assert provenance.source_host_from_url(url) is expected
 
 
 def test_sources_cli_scan_and_add_year_emit_review_only_json():

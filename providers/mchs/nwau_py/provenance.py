@@ -406,11 +406,10 @@ def git_commit() -> str:
 
 def source_host_from_url(url: str) -> SourceHost:
     """Infer the source host from a URL."""
-    lowered = url.lower()
-    netloc = urlparse(url).netloc.lower()
-    if "box.com" in lowered or "box.com" in netloc:
+    hostname = (urlparse(url).hostname or "").lower().rstrip(".")
+    if hostname == "box.com" or hostname.endswith(".box.com"):
         return SourceHost.BOX
-    if "ihacpa.gov.au" in lowered or "ihacpa.gov.au" in netloc:
+    if hostname == "ihacpa.gov.au" or hostname.endswith(".ihacpa.gov.au"):
         return SourceHost.IHACPA
     return SourceHost.OTHER
 

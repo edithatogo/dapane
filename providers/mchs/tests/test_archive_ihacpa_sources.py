@@ -8,6 +8,8 @@ from pathlib import Path
 
 import pytest
 
+from nwau_py.provenance import source_host_from_url
+
 SCRIPT_PATH = (
     Path(__file__).resolve().parents[1] / "scripts" / "archive_ihacpa_sources.py"
 )
@@ -85,9 +87,7 @@ def _artifact(
         label=label,
         source_page_url=archive.PAGE_URL,
         artifact_url=url,
-        source_host=(
-            archive.SourceHost.BOX if "box.com" in url else archive.SourceHost.IHACPA
-        ),
+        source_host=source_host_from_url(url),
     )
 
 

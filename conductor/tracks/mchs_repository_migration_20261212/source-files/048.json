@@ -132,7 +132,8 @@
     "source_sha256": "e27dd5cc970b31139741b22a8ed9c55a25aa1a4c6c7d5034df34ef9e6495f797",
     "disposition": "imported",
     "destination": "providers/mchs/tests/test_power_platform_service_boundary_endpoint.py",
-    "destination_sha256": "e27dd5cc970b31139741b22a8ed9c55a25aa1a4c6c7d5034df34ef9e6495f797"
+    "destination_sha256": "7c59ea5c6131effd2122e8cadce48af3eff9e5c8b932830050dfb71b16e3129f",
+    "change_reason": "Verify valid readiness and prevent synthetic secret values escaping through actual CLI output, malformed URLs and arbitrary probe fields."
   },
   {
     "source_path": "tests/test_power_platform_solution_assets.py",
@@ -739,8 +740,8 @@
     "source_sha256": "1e8760829d410179022006237261ead8f8323013e12f9c284a81b5060fe53ac4",
     "disposition": "imported",
     "destination": "providers/mchs/tests/test_utils.py",
-    "destination_sha256": "41904d7642ee2920b67a82abfe70e8e8a883cede6dd1356bd3e2dae300dc699d",
-    "change_reason": "Qualify migration packaging or honor explicit external source roots without changing numerical expectations."
+    "destination_sha256": "b71bf376df9bad2bd620c099895318f8e99db9aeaf9b793172cfa860149d9c1c",
+    "change_reason": "Qualify migration packaging or honor explicit external source roots without changing numerical expectations. Verify invalid year rejection and resolved source-pack containment without changing valid relative path behavior."
   },
   {
     "source_path": "tests/test_validation_tooling.py",

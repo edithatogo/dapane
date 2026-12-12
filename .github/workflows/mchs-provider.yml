@@ -102,7 +102,6 @@ jobs:
         shell: bash
         working-directory: providers/mchs
     env:
-      CARGO_TARGET_DIR: ${{ runner.temp }}/mchs-rust-target
       CARGO_INCREMENTAL: '0'
     steps:
       - name: Harden the runner
@@ -117,6 +116,8 @@ jobs:
       - name: Install the pinned Rust toolchain
         run: rustup toolchain install 1.99.1 --profile minimal
       - name: Run bounded CPU contract qualification
+        env:
+          CARGO_TARGET_DIR: ${{ runner.temp }}/mchs-rust-target
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/mchs-evidence"

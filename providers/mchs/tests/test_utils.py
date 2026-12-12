@@ -40,6 +40,48 @@ def test_sas_ref_dir_discovers_calculator_subdirectory_and_fails_closed(
     assert sas_ref_dir("2026") == pathlib.Path("archive/sas/NWAU26_SAS_Calculator")
 
 
+@pytest.mark.parametrize(
+    "year",
+    [
+        "25",
+        "junk25",
+        "../",
+        "/..",
+        "2025/",
+        "2025\\",
+        "2025\x00",
+        "\uff12\uff10\uff12\uff15",
+    ],
+)
+def test_sas_ref_dir_rejects_malformed_year_before_source_lookup(monkeypatch, year):
+    # An invalid explicit root would fail differently if lookup happened first.
+    monkeypatch.setenv("NWAU_SOURCE_ROOT", "")
+    with pytest.raises(ValueError, match="four ASCII digits"):
+        sas_ref_dir(year)
+
+
+@pytest.mark.parametrize("escape", ["archive-root", "edition", "calculator"])
+def test_sas_ref_dir_rejects_source_pack_symlink_escapes(tmp_path, monkeypatch, escape):
+    root = tmp_path / "source-pack"
+    root.mkdir()
+    outside = tmp_path / "outside-pack"
+    outside.mkdir()
+    monkeypatch.setenv("NWAU_SOURCE_ROOT", str(root))
+    base = root / "archive" / "sas"
+    edition = base / "NEP25_SAS_NWAU_calculator"
+    if escape == "archive-root":
+        base.parent.mkdir()
+        base.symlink_to(outside, target_is_directory=True)
+    elif escape == "edition":
+        base.mkdir(parents=True)
+        edition.symlink_to(outside, target_is_directory=True)
+    else:
+        edition.mkdir(parents=True)
+        (edition / "calculators").symlink_to(outside, target_is_directory=True)
+    with pytest.raises(ValueError, match="escapes"):
+        sas_ref_dir("2025")
+
+
 def test_impute_adjustment_weighted_average_and_empty_inputs():
     table = pd.DataFrame({"key": [1, 2], "value": [0.25, 0.5]})
 

@@ -1461,7 +1461,8 @@
     "source_sha256": "76ae939bfd742839b913184d0f26bded3ea53d9201a41c331b355d0159a34c4b",
     "disposition": "imported",
     "destination": "providers/mchs/scripts/preflight_power_platform_service_boundary_endpoint_operator_package.py",
-    "destination_sha256": "76ae939bfd742839b913184d0f26bded3ea53d9201a41c331b355d0159a34c4b"
+    "destination_sha256": "0b5458725c2388d144bc876eb7afc6cd1165612bf4c28c6210ed547f732e413c",
+    "change_reason": "Reject URL userinfo and emit generated allowlisted readiness diagnostics without raw operator, probe or parser input."
   },
   {
     "source_path": "scripts/privacy_scan.py",

@@ -26,6 +26,18 @@ DEFAULT_PROBE_RESULT = (
 )
 HEALTHZ_PATH = "/healthz"
 SERVER_CARD_PATH = "/.well-known/mcp/server-card.json"
+BASE_URL_REASONS = (
+    "baseUrl must be a string",
+    "baseUrl must be a valid HTTPS URL",
+    "baseUrl must use https",
+    "baseUrl must include a host",
+    "baseUrl must not include user information",
+    "baseUrl must not include a path",
+    "baseUrl must not include a query string or fragment",
+    "baseUrl must not use a placeholder host",
+    "baseUrl must not use a private or loopback address",
+    "baseUrl must not use a reserved address",
+)
 
 
 def _json(path: Path) -> dict | list:
@@ -68,16 +80,24 @@ def _is_placeholder_reason(reason: str) -> bool:
 def normalize_https_base_url(base_url: str | None) -> str | None:
     if base_url is None:
         return None
+    if not isinstance(base_url, str):
+        raise ValueError("baseUrl must be a string")
 
     candidate = base_url.strip()
     if not candidate:
         return None
 
-    parsed = urlparse(candidate)
+    try:
+        parsed = urlparse(candidate)
+    except ValueError:
+        # urllib may include the supplied authority in its exception message.
+        raise ValueError("baseUrl must be a valid HTTPS URL") from None
     if parsed.scheme != "https":
         raise ValueError("baseUrl must use https")
     if not parsed.netloc:
         raise ValueError("baseUrl must include a host")
+    if parsed.username is not None or parsed.password is not None:
+        raise ValueError("baseUrl must not include user information")
     if parsed.path not in ("", "/"):
         raise ValueError("baseUrl must not include a path")
     if parsed.query or parsed.fragment:
@@ -125,6 +145,32 @@ def _placeholder_probe_reason(check: dict) -> str | None:
     return None
 
 
+def _known_status(value: object, allowed: tuple[str, ...]) -> str | None:
+    if value is None:
+        return None
+    for status in allowed:
+        if value == status:
+            return status
+    return "unrecognized"
+
+
+def _check_diagnostic(check: dict | None, name: str) -> dict | None:
+    """Expose only bounded diagnostics, never arbitrary probe fields or errors."""
+    if check is None:
+        return None
+    diagnostic = {
+        "name": name,
+        "status": _known_status(check.get("status"), ("passed", "failed", "blocked")),
+        "placeholderDetected": _placeholder_probe_reason(check) is not None,
+    }
+    status_code = check.get("statusCode")
+    if type(status_code) is int and 100 <= status_code <= 599:
+        diagnostic["statusCode"] = status_code
+    if check.get("contentType") == "application/json":
+        diagnostic["contentType"] = "application/json"
+    return diagnostic
+
+
 def summarize_probe(probe_payload: dict | list) -> dict:
     source_status, checks = _coerce_checks(probe_payload)
     healthz = None
@@ -160,10 +206,26 @@ def summarize_probe(probe_payload: dict | list) -> dict:
     elif not required_checks_passed:
         derived_status = "blocked_probe_not_ready"
 
+    healthz_diagnostic = _check_diagnostic(healthz, "healthz")
+    server_card_diagnostic = _check_diagnostic(server_card, "server-card")
     return {
-        "sourceStatus": source_status,
+        "sourceStatus": _known_status(
+            source_status,
+            (
+                "probe_passed",
+                "probe_failed",
+                "ready_for_probe",
+                "blocked_pending_real_https_endpoint",
+                "passed",
+                "failed",
+            ),
+        ),
         "status": derived_status,
-        "checks": checks,
+        "checks": [
+            diagnostic
+            for diagnostic in (healthz_diagnostic, server_card_diagnostic)
+            if diagnostic is not None
+        ],
         "requiredChecksPresent": required_checks_present,
         "requiredChecksPassed": required_checks_passed,
         "placeholderDetected": placeholder_detected,
@@ -173,8 +235,8 @@ def summarize_probe(probe_payload: dict | list) -> dict:
         "healthzPassed": bool(healthz and healthz.get("status") == "passed"),
         "serverCardPassed": bool(server_card and server_card.get("status") == "passed"),
         "selectedChecks": {
-            "healthz": healthz,
-            "serverCard": server_card,
+            "healthz": healthz_diagnostic,
+            "serverCard": server_card_diagnostic,
         },
     }
 
@@ -185,11 +247,7 @@ def evaluate_package(
 ) -> tuple[int, dict]:
     boundary = _operator_boundary(operator_input)
     raw_base_url = boundary.get("httpsBaseUrl")
-    base_url_env = boundary.get("baseUrlEnvironmentVariable", "mchs_api_base_url")
-    logical_connection_reference = boundary.get(
-        "logicalConnectionReference", "mchs_service_boundary"
-    )
-    api_key_secret_configured = bool(boundary.get("apiKeySecretConfigured", False))
+    api_key_secret_configured = boundary.get("apiKeySecretConfigured") is True
 
     base_url = None
     operator_reasons: list[str] = []
@@ -197,8 +255,13 @@ def evaluate_package(
     try:
         base_url = normalize_https_base_url(raw_base_url)
     except ValueError as error:
-        operator_reasons.append(str(error))
-        placeholder_detected = _is_placeholder_reason(str(error))
+        reason = "baseUrl must be a valid HTTPS URL"
+        for allowed_reason in BASE_URL_REASONS:
+            if error.args == (allowed_reason,):
+                reason = allowed_reason
+                break
+        operator_reasons.append(reason)
+        placeholder_detected = _is_placeholder_reason(reason)
 
     probe_summary = summarize_probe(probe_payload)
 
@@ -222,12 +285,12 @@ def evaluate_package(
     summary = {
         "status": overall_status,
         "operatorInput": {
-            "logicalConnectionReference": logical_connection_reference,
-            "baseUrlEnvironmentVariable": base_url_env,
-            "httpsBaseUrl": raw_base_url,
+            "httpsBaseUrlProvided": isinstance(raw_base_url, str)
+            and bool(raw_base_url.strip()),
+            "httpsBaseUrlValid": base_url is not None,
             "apiKeySecretConfigured": api_key_secret_configured,
-            "healthzPath": boundary.get("healthzPath", HEALTHZ_PATH),
-            "serverCardPath": boundary.get("serverCardPath", SERVER_CARD_PATH),
+            "healthzPath": HEALTHZ_PATH,
+            "serverCardPath": SERVER_CARD_PATH,
             "valueStatus": operator_status,
             "reasons": operator_reasons,
         },
@@ -240,7 +303,7 @@ def evaluate_package(
             {
                 "name": "operatorInput",
                 "status": "passed",
-                "value": raw_base_url,
+                "baseUrlValid": base_url is not None,
             }
         )
         summary["checks"].append(
@@ -257,7 +320,7 @@ def evaluate_package(
         {
             "name": "operatorInput",
             "status": "blocked",
-            "value": raw_base_url,
+            "baseUrlValid": base_url is not None,
             "reasons": operator_reasons,
         }
     )
@@ -296,12 +359,21 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    operator_input = _json(args.operator_input)
-    probe_payload = _json(args.probe_result)
-    if not isinstance(operator_input, dict):
-        raise ValueError("operator input must be a JSON object")
-
-    exit_code, summary = evaluate_package(operator_input, probe_payload)
+    try:
+        operator_input = _json(args.operator_input)
+        probe_payload = _json(args.probe_result)
+        if not isinstance(operator_input, dict):
+            raise ValueError("operator input must be a JSON object")
+        exit_code, summary = evaluate_package(operator_input, probe_payload)
+    except OSError, UnicodeError, ValueError, TypeError:
+        # File paths, parser messages and raw input values can contain secrets.
+        exit_code = 2
+        summary = {
+            "status": "blocked_package_invalid",
+            "reasons": [
+                "operator package files must be readable JSON with supported structures"
+            ],
+        }
     print(json.dumps(summary, indent=2, sort_keys=True))
     return exit_code
 

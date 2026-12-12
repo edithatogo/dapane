@@ -116,14 +116,12 @@ def test_service_boundary_endpoint_preflight_blocks_example_payloads() -> None:
 
     assert exit_code == 2
     assert summary["status"] == "blocked_placeholder_detected"
-    assert (
-        summary["operatorInput"]["httpsBaseUrl"] == "https://service-boundary.example"
-    )
+    assert summary["operatorInput"]["httpsBaseUrlProvided"] is True
+    assert summary["operatorInput"]["httpsBaseUrlValid"] is False
     assert summary["operatorInput"]["valueStatus"] == "blocked"
     assert summary["probe"]["placeholderDetected"] is True
-    assert summary["probe"]["selectedChecks"]["healthz"]["error"].startswith(
-        "Example only"
-    )
+    assert summary["probe"]["selectedChecks"]["healthz"]["placeholderDetected"] is True
+    assert "Example only" not in json.dumps(summary)
 
 
 def test_service_boundary_endpoint_preflight_accepts_non_placeholder_probe_json() -> (
@@ -155,4 +153,168 @@ def test_service_boundary_endpoint_preflight_accepts_non_placeholder_probe_json(
 
     assert exit_code == 0
     assert summary["status"] == "operator_package_ready"
+    assert summary["operatorInput"]["httpsBaseUrlValid"] is True
+    assert summary["operatorInput"]["apiKeySecretConfigured"] is True
+    assert summary["probe"]["sourceStatus"] == "probe_passed"
     assert summary["probe"]["requiredChecksPassed"] is True
+    assert summary["probe"]["selectedChecks"]["healthz"]["statusCode"] == 200
+    assert summary["probe"]["selectedChecks"]["serverCard"]["contentType"] == (
+        "application/json"
+    )
+    assert operator_input["httpsBaseUrl"] not in json.dumps(summary)
+
+
+def _passed_probe() -> dict:
+    return {
+        "status": "probe_passed",
+        "checks": [
+            {"name": "healthz", "status": "passed", "statusCode": 200},
+            {"name": "server-card", "status": "passed", "statusCode": 200},
+        ],
+    }
+
+
+@pytest.mark.parametrize(
+    "base_url",
+    [
+        "https://synthetic-user:SYNTHETIC_ONLY_PASSWORD@api.example.org",
+        "https://SYNTHETIC_ONLY_PASSWORD@api.example.org",
+        "https://:SYNTHETIC_ONLY_PASSWORD@api.example.org",
+        "https://@api.example.org",
+    ],
+)
+def test_preflight_rejects_url_userinfo_without_logging_it(base_url: str) -> None:
+    module = _load_precheck_module()
+    probe = _passed_probe()
+    probe["checks"][0]["authorization"] = "SYNTHETIC_ONLY_TOKEN"
+
+    with pytest.raises(ValueError, match="must not include user information"):
+        module.normalize_https_base_url(base_url)
+    exit_code, summary = module.evaluate_package(
+        {"httpsBaseUrl": base_url, "apiKeySecretConfigured": True}, probe
+    )
+
+    assert exit_code == 2
+    assert summary["status"] == "blocked_operator_input_invalid"
+    assert summary["operatorInput"]["httpsBaseUrlValid"] is False
+    assert summary["probe"]["requiredChecksPassed"] is True
+    rendered = json.dumps(summary)
+    assert base_url not in rendered
+    assert "SYNTHETIC_ONLY" not in rendered
+
+
+def test_preflight_emits_only_bounded_probe_and_operator_diagnostics() -> None:
+    module = _load_precheck_module()
+    marker = "SYNTHETIC_ONLY_TOKEN"
+    operator_input = {
+        "serviceBoundary": {
+            "httpsBaseUrl": "https://api.example.org",
+            "apiKeySecretConfigured": True,
+            "logicalConnectionReference": marker,
+            "baseUrlEnvironmentVariable": marker,
+            "healthzPath": marker,
+            "serverCardPath": marker,
+        },
+        "authorization": marker,
+    }
+    probe = _passed_probe()
+    probe["status"] = marker
+    probe["checks"][0].update(
+        {"authorization": marker, "error": marker, "reason": marker, "url": marker}
+    )
+    probe["checks"][1]["contentType"] = marker
+    probe["checks"].extend(
+        {"name": marker, "status": marker, "statusCode": marker} for _ in range(100)
+    )
+
+    exit_code, summary = module.evaluate_package(operator_input, probe)
+
+    assert exit_code == 0
+    assert marker not in json.dumps(summary)
+    assert "https://api.example.org" not in json.dumps(summary)
+    assert summary["probe"]["sourceStatus"] == "unrecognized"
+    assert len(summary["probe"]["checks"]) == 2
+    assert summary["probe"]["selectedChecks"]["healthz"] == {
+        "name": "healthz",
+        "status": "passed",
+        "statusCode": 200,
+        "placeholderDetected": False,
+    }
+
+
+@pytest.mark.parametrize("status_code", [True, "200", "SYNTHETIC_ONLY_TOKEN", 99, 600])
+def test_preflight_omits_non_http_status_codes(status_code: object) -> None:
+    module = _load_precheck_module()
+    probe = _passed_probe()
+    probe["checks"][0]["statusCode"] = status_code
+
+    summary = module.summarize_probe(probe)
+
+    assert "statusCode" not in summary["selectedChecks"]["healthz"]
+    assert "SYNTHETIC_ONLY" not in json.dumps(summary)
+
+
+@pytest.mark.parametrize(
+    "base_url",
+    [
+        "https://[SYNTHETIC_ONLY_TOKEN",
+        "https://SYNTHETIC_ONLY_TOKEN\uff1a@api.example.org",
+        {"authorization": "SYNTHETIC_ONLY_TOKEN"},
+    ],
+)
+def test_preflight_never_echoes_invalid_url_or_parser_errors(base_url: object) -> None:
+    module = _load_precheck_module()
+
+    exit_code, summary = module.evaluate_package(
+        {"httpsBaseUrl": base_url, "apiKeySecretConfigured": True}, _passed_probe()
+    )
+
+    assert exit_code == 2
+    assert summary["operatorInput"]["httpsBaseUrlValid"] is False
+    assert "SYNTHETIC_ONLY" not in json.dumps(summary)
+
+
+def test_preflight_blocks_unknown_probe_status_without_echoing_it() -> None:
+    module = _load_precheck_module()
+    probe = _passed_probe()
+    probe["checks"][0]["status"] = "SYNTHETIC_ONLY_TOKEN"
+    probe["checks"][0]["error"] = "SYNTHETIC_ONLY_PASSWORD"
+
+    exit_code, summary = module.evaluate_package(
+        {"httpsBaseUrl": "https://api.example.org", "apiKeySecretConfigured": True},
+        probe,
+    )
+
+    assert exit_code == 2
+    assert summary["status"] == "blocked_probe_not_ready"
+    assert summary["probe"]["selectedChecks"]["healthz"]["status"] == "unrecognized"
+    assert "SYNTHETIC_ONLY" not in json.dumps(summary)
+
+
+@pytest.mark.parametrize("operator_json", [None, "{SYNTHETIC_ONLY_TOKEN", "[]"])
+def test_preflight_cli_hides_file_and_json_errors(
+    operator_json: str | None, tmp_path: Path, monkeypatch, capsys
+) -> None:
+    module = _load_precheck_module()
+    operator_path = tmp_path / "SYNTHETIC_ONLY_PASSWORD.json"
+    probe_path = tmp_path / "probe.json"
+    if operator_json is not None:
+        operator_path.write_text(operator_json, encoding="utf-8")
+    probe_path.write_text(json.dumps(_passed_probe()), encoding="utf-8")
+    monkeypatch.setattr(
+        "sys.argv",
+        [
+            str(PRECHECK),
+            "--operator-input",
+            str(operator_path),
+            "--probe-result",
+            str(probe_path),
+        ],
+    )
+
+    assert module.main() == 2
+    captured = capsys.readouterr()
+
+    assert json.loads(captured.out)["status"] == "blocked_package_invalid"
+    assert "SYNTHETIC_ONLY" not in captured.out
+    assert captured.err == ""

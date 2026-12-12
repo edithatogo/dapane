@@ -8,10 +8,10 @@ open in [PR #141](https://github.com/edithatogo/dapane/pull/141).
 | --- | --- |
 | MCHS source | `269d6441bcf45d516cf7c76e12066ce068f6900f`, public, unarchived |
 | Dapane baseline | `d291ef20e48938692ef0712df04d8d69211e16a4`, public, unarchived |
-| Source scope | 7,765 tracked entries including one gitlink; 1,733 source files imported, 73 deliberately changed, six added; 1,739 receiving files |
+| Source scope | 7,765 tracked entries including one gitlink; 1,733 source files imported, 79 deliberately changed, six added; 1,739 receiving files |
 | External source archive | 6,020 files / 1,240,166,944 bytes, including the original Excel workbook, inventoried rather than republished |
 | Operational records | Eight screenshots withheld; 35 text files sanitised with original source hashes retained |
-| Open donor work | 36 issues and all 24 current comments preserved; no open PRs at initial inspection; handoff PR #438 subsequently opened |
+| Open donor work | 36 issues and all 24 current comments preserved; no open PRs at initial inspection; handoff PR #438 subsequently merged with all six workflows successful |
 | Destination protection | PR required; offline security, Conductor validation and privacy checks required; no bypass |
 | Existing required security check | Baseline run 48912525744 failed; investigation required before merge |
 | Source inventory verification | All receiving hashes/modes, declared changes/exclusions and the complete pinned donor tree verified |
@@ -30,9 +30,12 @@ open in [PR #141](https://github.com/edithatogo/dapane/pull/141).
 
 The complete [source manifest](source-manifest.json) records each donor entry's
 Git object, source SHA-256, mode, size and disposition. Receiving changes have
-explicit reasons and new content digests. The
-[source binding](evidence/source-binding.json) binds the provider Git tree to
-the retained local evidence. These are precommit local checks; hosted results
+explicit reasons and new content digests. The initial
+[source binding](evidence/source-binding.json) binds the original imported provider
+Git tree to its retained local evidence. It remains an immutable historical
+receipt. The [security-repair binding](evidence/security-repair-binding.json)
+records the subsequent repaired provider and fresh installed-package check.
+These are precommit local checks; hosted results
 must be read back for the actual PR head before integration.
 
 The [installed receipt](evidence/installed-python.json) verifies the package
@@ -69,7 +72,7 @@ promotion is implied.
 | Public releases and sources | Local recovery is verified; no new public release mirror or independently hosted raw-source store has been established. Migrate the existing release URLs and checksum-verified source restoration before privacy. |
 | Docs and publishers | Existing GitHub Pages, registry/source links, Go tags and Conan/vcpkg download recipes still need an accepted public successor. Source metadata edits do not update already-published packages. |
 | History and consumers | All branch/tag identities and open work are retained. Keep the donor intact, resolve active maintenance registration and final consumer/readback checks, and verify durable recovery before cutover. |
-| Donor handoff | [MCHS PR #438](https://github.com/edithatogo/mchs/pull/438) announces the move and preserves compatibility/retirement gates; read back its checks before integration. |
+| Donor handoff | [MCHS PR #438](https://github.com/edithatogo/mchs/pull/438) merged at `223dd2be45d89bf42d1bcb135eff0aaa8c03897b`. All six workflows passed. The commit changes only README and the new handoff page; the pinned provider source remains `269d6441bcf45d516cf7c76e12066ce068f6900f`. |
 
 The [issue/release and consumer inventory](inventory/issues-and-releases.md),
 [release recovery receipt](inventory/release-recovery.json) and
@@ -82,3 +85,25 @@ Both readiness flags remain false. Making the donor private would remove public
 access to old source/release/evidence URLs, while archiving it would prevent
 normal maintenance and updates. Keep it public and writable during the remaining
 cutover. The user retains the final settings changes after these gates pass.
+
+## First hosted review and corrective verification
+
+The initial receiving commit `2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c`
+exposed eight CodeQL findings in inherited host classification, year-to-path
+lookup and endpoint diagnostics. The [finding record](evidence/security-repair.json)
+retains the exact alerts, bounded reproductions, repairs and path hashes.
+79 focused tests passed with no skips; the fixes do not change numerical formulas.
+Hosted CodeQL must verify the amended commit before closure is claimed.
+
+The repaired wheel was rebuilt and reinstalled with the same hash-locked runtime.
+The [fresh installed receipt](evidence/installed-python-security-repair.json)
+records ten passing tests, no skips and 85 installed package files matching the
+new wheel. The original whole-suite regression remains historical evidence for
+the initial import, not a claim that the entire repaired suite is green.
+
+The first hosted run also found a job-level `runner.temp` context error in the
+new MCHS workflow and three stale mirrored project notices. The runtime context
+is now set at step level, and the notices match the project notice. Local
+actionlint and the 67 release-assurance tests passed. Hosted execution remains
+a separate gate. Shared privacy and offline-image review findings are being
+repaired centrally without disabling the checks.

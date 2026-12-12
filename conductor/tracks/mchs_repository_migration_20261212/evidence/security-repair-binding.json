@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "scope": "precommit local security repair and fresh installed Python qualification; hosted checks separate",
+  "previous_receiving_commit": "2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c",
+  "donor_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "donor_documentation_handoff_commit": "223dd2be45d89bf42d1bcb135eff0aaa8c03897b",
+  "receiving_provider_tree": "67c38a8e82cc8616e1d002061bf7c52a556ba8f4",
+  "receiving_provider_files": 1739,
+  "source_manifest_sha256": "f9599649ba2bb2f1eac889cec0c63c4f9678fb38f4fc8f669e44524ae04c54f2",
+  "evidence_files": {
+    "security-repair.json": "c341dd10aef5566bb0238bdd18121556003cd347867d32e2294b65a7de739ca9",
+    "installed-python-security-repair.json": "5385e7af299fb75ab3dfe66f7b1ba9ccb05156ac3ace904847f7539ec597cdbf"
+  },
+  "full_suite_rerun": false,
+  "hosted_alert_resolution_verified": false,
+  "repository_retirement_qualified": false
+}
