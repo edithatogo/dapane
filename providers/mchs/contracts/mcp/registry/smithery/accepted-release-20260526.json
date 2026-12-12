@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "evidence_type": "smithery_mcpb_republish_evidence",
+  "as_of": "2026-05-26T02:42:54+10:00",
+  "qualified_name": "edithatogo/mchs",
+  "status": "published_verified_public_api_page_cli_smoke_and_metadata_passed_runtime_not_hosted_search_stale",
+  "publish_command": "smithery mcp publish /tmp/mchs-smithery-smithery-compatible.mcpb -n edithatogo/mchs --json",
+  "accepted_release": {
+    "deployment_id": "9eb5d712-5258-4d91-8eff-a0245bd40826",
+    "status": "SUCCESS",
+    "mcp_url": "https://mchs--edithatogo.run.tools",
+    "status_url": "https://smithery.ai/servers/edithatogo/mchs/releases"
+  },
+  "additional_accepted_republish_releases": [
+    "54be0e8b-a018-4fb1-b76f-3b89ff3e6ccd",
+    "06472680-7f3b-4a68-a56c-ed5a909e06be",
+    "4824a436-6bb3-4fe7-bcd4-671d956924db",
+    "355669d7-72a9-441e-87de-4682260335cc"
+  ],
+  "bundle": {
+    "path": "contracts/mcp/registry/smithery/mchs-0.2.2-smithery-20260525.mcpb",
+    "sha256": "bfb8a18041fdc7a601165ecef3f2dfe15280450777dd732b05516b4b88c3a38d",
+    "manifest_version": "0.4",
+    "tool_count": 6,
+    "tool_names": [
+      "mchs.list_calculators",
+      "mchs.get_schema",
+      "mchs.validate_input",
+      "mchs.calculate",
+      "mchs.explain_result",
+      "mchs.get_evidence"
+    ]
+  },
+  "public_registry_observation": {
+    "url": "https://registry.smithery.ai/servers/edithatogo/mchs",
+    "observed_at": "2026-05-26T00:32:00+10:00",
+    "http_cache_status": "HIT",
+    "cache_age_seconds": 4075,
+    "cache_max_age_seconds": 14400,
+    "still_returned_bundle_url": "bc30c556-4078-4961-9d71-077bf535225f/200f2fd3-86c4-4122-b3bf-98abe5aa62f1/server.mcpb",
+    "still_returned_tool_count": 0,
+    "propagation_complete": false
+  },
+  "cache_bypassed_registry_observation": {
+    "url": "https://registry.smithery.ai/servers/edithatogo/mchs?cacheBust=20260526-republish",
+    "observed_at": "2026-05-26T01:41:21+10:00",
+    "http_status": 200,
+    "returned_bundle_url": "bc30c556-4078-4961-9d71-077bf535225f/355669d7-72a9-441e-87de-4682260335cc/server.mcpb",
+    "returned_tool_count": 6,
+    "tool_names": [
+      "mchs.list_calculators",
+      "mchs.get_schema",
+      "mchs.validate_input",
+      "mchs.calculate",
+      "mchs.explain_result",
+      "mchs.get_evidence"
+    ],
+    "backend_registry_updated": true,
+    "plain_registry_cdn_still_may_be_stale": true
+  },
+  "runtime_url_observation": {
+    "url": "https://mchs--edithatogo.run.tools",
+    "observed_at": "2026-05-26T01:41:21+10:00",
+    "http_status": 404,
+    "smithery_error": "server_not_found",
+    "runtime_resolved": false,
+    "interpretation": "Expected for current stdio bundle publication because Smithery registry reports remote=false and deploymentUrl=null; no hosted runtime is claimed."
+  },
+  "smithery_web_observation": {
+    "url": "https://smithery.ai/servers/edithatogo/mchs/releases",
+    "observed_at": "2026-05-26T00:30:00+10:00",
+    "http_status": 200,
+    "unauthenticated_initial_deployments_empty": true
+  },
+  "search_observation": {
+    "command": "smithery mcp search mchs --json",
+    "observed_at": "2026-05-26T02:11:05+10:00",
+    "returned_qualified_name": false,
+    "note": "Search still returned unrelated results and did not include edithatogo/mchs; direct public API, public page, and CLI connection smoke remain authoritative discovery evidence."
+  },
+  "public_metadata_observation": {
+    "observed_at": "2026-05-26T02:42:54+10:00",
+    "update_endpoint": "PATCH https://api.smithery.ai/servers/edithatogo%2Fmchs",
+    "update_result": {
+      "success": true,
+      "namespace": "edithatogo",
+      "server": "mchs"
+    },
+    "direct_api_url": "https://api.smithery.ai/servers/edithatogo/mchs",
+    "display_name": "MCHS",
+    "description": "Model Context Protocol server for MCHS/NWAU calculator discovery, schema lookup, request validation, calculation delegation, result explanation, and registry evidence.",
+    "homepage": "https://github.com/edithatogo/mchs",
+    "license": "MIT",
+    "unlisted": false,
+    "direct_api_returned_refreshed_metadata": true,
+    "search_observed_after_metadata_refresh": {
+      "command": "smithery mcp search mchs --json",
+      "returned_qualified_name": false,
+      "interpretation": "Public metadata is refreshed on the direct server record, but Smithery search indexing still lags or ranks unrelated servers ahead of edithatogo/mchs."
+    }
+  },
+  "claim_boundary": {
+    "smithery_publish_accepted": true,
+    "public_registry_backend_updated_with_cache_bypass": true,
+    "public_metadata_refreshed": true,
+    "plain_public_registry_api_may_be_cached": true,
+    "runtime_mcp_url_resolved": false,
+    "search_listing_visible": false,
+    "hosted_streamable_http_published": false,
+    "docker_catalog_published": false,
+    "all_registry_publications_completed": false,
+    "smithery_connection_smoke_passed": true,
+    "temporary_connection_removed": true,
+    "public_api_discovery_verified": true,
+    "public_page_discovery_verified": true,
+    "smithery_stdio_publication_verified": true,
+    "legacy_registry_url_stale_non_blocking": true,
+    "smithery_support_issue_opened": true
+  },
+  "tracking_issue": "https://github.com/edithatogo/mchs/issues/151 (closed as publication/discovery blocker resolved; stale legacy/runtime surfaces documented)",
+  "connection_smoke_observation": {
+    "observed_at": "2026-05-26T02:11:05+10:00",
+    "connection_id": "mchs-ci-smoke",
+    "namespace": "edithatogo",
+    "command_environment": "smithery mcp add --id mchs-ci-smoke --namespace edithatogo --force -- uv run python -m nwau_py.mcp_server",
+    "mcp_url": "https://mcp.smithery.run/edithatogo/mchs-ci-smoke",
+    "rest_url": "https://smithery.run/edithatogo/mchs-ci-smoke",
+    "tool_list_command": "smithery tool list mchs-ci-smoke --namespace edithatogo --flat --limit 100",
+    "tool_list_returned_tool_count": 6,
+    "tool_names": [
+      "mchs.list_calculators",
+      "mchs.get_schema",
+      "mchs.validate_input",
+      "mchs.calculate",
+      "mchs.explain_result",
+      "mchs.get_evidence"
+    ],
+    "tool_call_command": "smithery tool call mchs-ci-smoke mchs.list_calculators {\"year\":\"2026\"} --namespace edithatogo",
+    "tool_call_result": "succeeded with empty calculator list payload []",
+    "cleanup": "temporary connection mchs-ci-smoke was absent after the foreground smoke process exited; no persistent connection remains to remove.",
+    "local_environment_note": "Initial default-command attempt failed because this machine defaulted to a conda Python with a pydantic/pydantic_core import mismatch; the project uv environment initialized the stdio MCP server successfully."
+  },
+  "public_api_observation": {
+    "observed_at": "2026-05-26T01:41:21+10:00",
+    "url": "https://api.smithery.ai/servers/edithatogo/mchs",
+    "authenticated": false,
+    "http_status": 200,
+    "returned_bundle_url": "bc30c556-4078-4961-9d71-077bf535225f/355669d7-72a9-441e-87de-4682260335cc/server.mcpb",
+    "returned_tool_count": 6,
+    "tool_names": [
+      "mchs.list_calculators",
+      "mchs.get_schema",
+      "mchs.validate_input",
+      "mchs.calculate",
+      "mchs.explain_result",
+      "mchs.get_evidence"
+    ],
+    "public_discovery_updated": true
+  },
+  "public_page_observation": {
+    "observed_at": "2026-05-26T01:15:41+10:00",
+    "url": "https://smithery.ai/servers/edithatogo/mchs",
+    "http_status": 200,
+    "page_included_all_tool_names": true,
+    "tool_names": [
+      "mchs.list_calculators",
+      "mchs.get_schema",
+      "mchs.validate_input",
+      "mchs.calculate",
+      "mchs.explain_result",
+      "mchs.get_evidence"
+    ]
+  },
+  "legacy_surface_observation": {
+    "observed_at": "2026-05-26T01:41:21+10:00",
+    "registry_url": "https://registry.smithery.ai/servers/edithatogo/mchs",
+    "registry_cache_bypassed_url": "https://registry.smithery.ai/servers/edithatogo/mchs?cacheBust=20260526-republish",
+    "registry_cache_bypassed_returned_latest_release": "355669d7-72a9-441e-87de-4682260335cc",
+    "runtime_url": "https://mchs--edithatogo.run.tools",
+    "runtime_http_status": 404,
+    "runtime_smithery_error": "server_not_found",
+    "closure_note": "Smithery stdio bundle publication is verified through accepted release, unauthenticated api.smithery.ai discovery, cache-bypassed registry discovery, public page discovery, and prior CLI connection smoke. Search indexing and hosted run.tools runtime are not claimed."
+  },
+  "latest_accepted_republish_release": {
+    "deployment_id": "355669d7-72a9-441e-87de-4682260335cc",
+    "status": "SUCCESS",
+    "mcp_url": "https://mchs--edithatogo.run.tools",
+    "status_url": "https://smithery.ai/servers/edithatogo/mchs/releases",
+    "observed_at": "2026-05-26T01:41:21+10:00",
+    "publish_command": "smithery mcp publish contracts/mcp/registry/smithery/mchs-0.2.2-smithery-20260525.mcpb -n edithatogo/mchs"
+  },
+  "smithery_support_issue": {
+    "url": "https://github.com/smithery-ai/cli/issues/780",
+    "opened_at": "2026-05-26T01:52:00+10:00",
+    "scope": "Direct API/page discovery works for stdio MCPB release 355669d7-72a9-441e-87de-4682260335cc, but Smithery search does not return edithatogo/mchs and run.tools runtime returns server_not_found."
+  },
+  "connection_runtime_observation": {
+    "observed_at": "2026-05-26T02:11:05+10:00",
+    "url": "https://mcp.smithery.run/edithatogo/mchs-ci-smoke",
+    "http_get_status": 405,
+    "http_get_error": "method_not_allowed",
+    "interpretation": "GET returning method_not_allowed shows the connection URL resolves; functional validation is the Smithery tool list and tool call smoke, not a plain GET."
+  }
+}

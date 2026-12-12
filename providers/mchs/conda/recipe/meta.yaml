@@ -1,0 +1,59 @@
+{% set name = "nwau-py" %}
+{% set version = "0.2.2" %}
+
+package:
+  name: {{ name|lower }}
+  version: {{ version }}
+
+source:
+  url: https://pypi.io/packages/source/n/nwau-py/nwau_py-{{ version }}.tar.gz
+  sha256: c0998035a2e0ceebe913717170994ef668159c6e384524932c55c18fc1ce0480
+
+build:
+  noarch: python
+  number: 0
+  script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
+  entry_points:
+    - funding-calculator = nwau_py.cli.main:cli
+
+requirements:
+  host:
+    - python >=3.15.1,<3.16
+    - pip
+    - setuptools >=61
+  run:
+    - python >=3.15.1,<3.16
+    - click
+    - lightgbm
+    - numpy
+    - pandas
+    - pyarrow
+    - pydantic
+    - polars
+    - pyreadstat
+    - pyxlsb
+    - pyyaml
+
+test:
+  imports:
+    - nwau_py
+  commands:
+    - funding-calculator --help
+  requires:
+    - pip
+
+about:
+  home: https://github.com/edithatogo/mchs
+  summary: Utilities for calculating IHACPA National Weighted Activity Units
+  license: MIT
+  license_file: LICENSE
+  description: |
+    nwau-py provides Python utilities for calculating IHACPA National Weighted
+    Activity Units across acute, emergency department, mental health,
+    subacute, outpatient, HAC, and AHR adjustment paths.
+  doc_url: https://edithatogo.github.io/mchs/
+  dev_url: https://github.com/edithatogo/mchs
+
+extra:
+  recipe-maintainers:
+    - edithatogo

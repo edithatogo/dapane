@@ -1,0 +1,15 @@
+# Active type-checker configuration for the current migration phase.
+[environment]
+python-version = "3.15"
+root = [".", "./src", "./excel_calculator/src"]
+
+[src]
+include = ["nwau_py", "src", "excel_calculator/src"]
+
+[analysis]
+replace-imports-with-any = [
+    "pandas.**",
+    "numpy.**",
+    "pyreadstat.**",
+    "lightgbm.**",
+]

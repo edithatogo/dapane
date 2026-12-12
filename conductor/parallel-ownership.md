@@ -1,5 +1,22 @@
 # Parallel roadmap ownership and integration
 
+## MCHS repository migration — 12 December 2026
+
+The owner's current migration instruction is implemented in
+[the MCHS repository migration track](tracks/mchs_repository_migration_20261212/index.md)
+and [PR #141](https://github.com/edithatogo/dapane/pull/141), based on main
+`d291ef20e48938692ef0712df04d8d69211e16a4`. The migration integrator owns the new
+`providers/mchs/` tree, source/issue/release inventories, installation verifier,
+dedicated provider CI and bounded receiving documentation changes. The existing
+MCHS/Atlas adapter implementation remains unchanged. Other open workstreams and
+the historical assignments below retain their scopes.
+
+This new instruction supersedes the historical prohibition on commencing MCHS
+repository consolidation. It does not authorise changing the donor's visibility
+or archive flag before the owner receives the completed retirement evidence.
+
+## Historical roadmap assignment
+
 Owner instruction recorded **15 November 2026**. This is the coordinating record
 for Dylan's seven existing Pro ChatGPT workstreams. The existing Dapane integration
 and release owner remains the **sole integrator**. This record creates no worker,

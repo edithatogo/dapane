@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "source_repository": "https://github.com/edithatogo/mchs",
+  "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "source_tree": "4f3ceb12a01a1447cda31d84f7dfa16167d97152",
+  "destination_prefix": "providers/mchs",
+  "source_entries": 7765,
+  "dispositions": {
+    "filesystem_metadata": {
+      "entries": 1,
+      "bytes": 6148
+    },
+    "donor_agent_submodule": {
+      "entries": 2,
+      "bytes": 153
+    },
+    "imported": {
+      "entries": 1733,
+      "bytes": 8102423
+    },
+    "external_source_archive": {
+      "entries": 6020,
+      "bytes": 1240166944
+    },
+    "generated_distribution": {
+      "entries": 1,
+      "bytes": 69868
+    },
+    "operational_evidence_retained_in_donor": {
+      "entries": 8,
+      "bytes": 1055125
+    }
+  },
+  "added_files": [
+    {
+      "destination": "providers/mchs/MIGRATION.md",
+      "git_mode": "100644",
+      "destination_sha256": "b878c32f5116993f3f0c572aec4ff0b23066273271d80fb60344f62145e6510a",
+      "change_reason": "Record receiving ownership, external sources and historical evidence boundaries."
+    },
+    {
+      "destination": "providers/mchs/nwau_py/source_paths.py",
+      "git_mode": "100644",
+      "destination_sha256": "b06c0c03cfd15a71315bfa0eb10b599ea52d28d856bb1d861b18358633d791ec",
+      "change_reason": "Resolve explicit external source packs without network access or implicit fallback."
+    },
+    {
+      "destination": "providers/mchs/nwau_py/mcp_assets/interop/cli-file-interop.contract.json",
+      "git_mode": "100644",
+      "destination_sha256": "db72a319b55299f9f171b2a2d04c70bf48f604bb5b6e46b37a14f04759365897",
+      "change_reason": "Package the unchanged existing CLI interoperability contract for installed consumers."
+    },
+    {
+      "destination": "providers/mchs/tests/test_migration_source_paths.py",
+      "git_mode": "100644",
+      "destination_sha256": "3231558be3c3c27b4882a5e6af79944ad3e22a7deb949f47aa9d971bfaa0898b",
+      "change_reason": "Verify explicit source paths, precedence and failure behavior."
+    },
+    {
+      "destination": "providers/mchs/tests/test_migration_packaging.py",
+      "git_mode": "100644",
+      "destination_sha256": "266e784c0677a29fa6adc2a0f74fe9c2bc82cdf23ca226dd5b92f782d744b8e9",
+      "change_reason": "Verify installed scorer and CLI contract without checkout-only paths."
+    },
+    {
+      "destination": "providers/mchs/requirements-runtime-cp315-linux.txt",
+      "git_mode": "100644",
+      "destination_sha256": "ecccca932d5e110dce0366165d22b639db6c1d4b54de36a385dbcfa046cec4c0",
+      "change_reason": "Hash-locked CPython 3.15.2/Linux runtime with two binary-wheel availability fixes; inherited developer lock unchanged."
+    }
+  ],
+  "file_manifests": [
+    {
+      "path": "source-files/000.json",
+      "sha256": "ed07c9acd17f1f231281a1624ab216f65f40cff72c2404b1c40b3e5ed6f856a6"
+    },
+    {
+      "path": "source-files/001.json",
+      "sha256": "ea9196db3351eb6513e5b8dbd428e5dbf1490973094af1cc3d52a4a586b88349"
+    },
+    {
+      "path": "source-files/002.json",
+      "sha256": "df40fc718700ca6a07530b6c9667ebd4faac30b75fccfc7e4c74e5bb8809b82e"
+    },
+    {
+      "path": "source-files/003.json",
+      "sha256": "bdd84a601488c3a28e27b35743dca73f6f154138ceecb2226e7f8325ed3f52c1"
+    },
+    {
+      "path": "source-files/004.json",
+      "sha256": "5cc36ba49732bdea711c4465a2bcef9658b44ff9688fba393bd2ec18023c5a37"
+    },
+    {
+      "path": "source-files/005.json",
+      "sha256": "33d1a5835dff38499ce8f31bea785c5b1966d55aef74230ab036a18b68c4a76d"
+    },
+    {
+      "path": "source-files/006.json",
+      "sha256": "37878aa05b3b29a38fa61f53b5143de794b156f5a0473f9484dd3756a824b769"
+    },
+    {
+      "path": "source-files/007.json",
+      "sha256": "60bfcc34bcf38ab6d8f2c4638f5321c3e0e88e6bcfc8e525042545e53ea07320"
+    },
+    {
+      "path": "source-files/008.json",
+      "sha256": "450c190a89f4a4a4b883a69226012663d4211be4e73d0a83dccb582f642774db"
+    },
+    {
+      "path": "source-files/009.json",
+      "sha256": "6b9c0a233f66910547afa2b1d7839fc66709ad1867f7954eff1c460fb00f213d"
+    },
+    {
+      "path": "source-files/010.json",
+      "sha256": "59a82dd37ad06b39fc373cdee0c890b5f0a31b1d1f8fad7361e8397d56440837"
+    },
+    {
+      "path": "source-files/011.json",
+      "sha256": "67508f69d990403baf82928e4ea87534cf5280ae9f8d31e103a682847437aa5d"
+    },
+    {
+      "path": "source-files/012.json",
+      "sha256": "df08bac548b7ae4ef5a98f902669ab1a9b8f41dad78b21f270069811fa154da4"
+    },
+    {
+      "path": "source-files/013.json",
+      "sha256": "2648aa749ce992f6bc991779d80d8afdc22829f665884207896913e8321321ad"
+    },
+    {
+      "path": "source-files/014.json",
+      "sha256": "001f97d370ad5e47b6e724e29da9508010214de9c6c14e93d1da197ff897f584"
+    },
+    {
+      "path": "source-files/015.json",
+      "sha256": "6a133536d695060317a623f344a5987da5d668708c61305fc114869d9124c50f"
+    },
+    {
+      "path": "source-files/016.json",
+      "sha256": "92b9d97132da64a827e89611a67d9f865fa6914fef7d18bc0440718b7012667d"
+    },
+    {
+      "path": "source-files/017.json",
+      "sha256": "97d6251cf386680f216aaf321778f31799a05cc52b41662e23d23de6a0538770"
+    },
+    {
+      "path": "source-files/018.json",
+      "sha256": "0f466f55268c90bc041ec0e035a141978a9b6ec6e362b18b8b95d52b9e97e8aa"
+    },
+    {
+      "path": "source-files/019.json",
+      "sha256": "e258252f16eb9362ac5089d9080933d195c82785509a53dffe1fe74d2b9d7b87"
+    },
+    {
+      "path": "source-files/020.json",
+      "sha256": "85cd7863e3b5e77b0253184d6a0700d7f5fc6757a4524bee5931454d6116f7d1"
+    },
+    {
+      "path": "source-files/021.json",
+      "sha256": "75b1cb3990ebe4dba0605f2d047902a8894706af02813203456106c8db521ef4"
+    },
+    {
+      "path": "source-files/022.json",
+      "sha256": "5c34b933f986e54d0a6eeadf9584fe0054092538f7c1e0c323f801b66479a265"
+    },
+    {
+      "path": "source-files/023.json",
+      "sha256": "4cc810f44b4aaf57292f6dc7773aba5f5431d260249db2160ea062730f3dc807"
+    },
+    {
+      "path": "source-files/024.json",
+      "sha256": "c5340d735d284a8a8d753b21edfee59c963ba5755ee2e2d4ab30478e279c2a5f"
+    },
+    {
+      "path": "source-files/025.json",
+      "sha256": "57313a280c6878f53a6154d7ee0d029b0305e8c2764cd6c2a45580bb2c728fa9"
+    },
+    {
+      "path": "source-files/026.json",
+      "sha256": "10822ba0f1c28fb151ad04a5a98c8e35e96aa0bc0a97315a5ec351745f60fd6c"
+    },
+    {
+      "path": "source-files/027.json",
+      "sha256": "7f9ddd56ea1c4b7647b2a1c20ae2c9e81b8a989d0022b33aa0efd3634dc03efc"
+    },
+    {
+      "path": "source-files/028.json",
+      "sha256": "84797568e9599a8a496794b7a3d02bd49085ad6adfc4c17123d2231ecbce4e55"
+    },
+    {
+      "path": "source-files/029.json",
+      "sha256": "acab914c5e0297b21514a601d3fe11ccb0bdf4ebb8d4a782b7da5923d5a266dd"
+    },
+    {
+      "path": "source-files/030.json",
+      "sha256": "b6106e03f538ebde4ec9b3dc931bacd796529332bb1ba0a0df8022bcf7a376c8"
+    },
+    {
+      "path": "source-files/031.json",
+      "sha256": "4af260eaad4a643ae6c4bdd45cdb9333724de07cfd392409bf68590c9c4e0371"
+    },
+    {
+      "path": "source-files/032.json",
+      "sha256": "d1d468f75cd19e359124db225827a78bdb6018e20601d2dfd61929c952b3518a"
+    },
+    {
+      "path": "source-files/033.json",
+      "sha256": "e1e1e7919852984399c0a5de7037515581761fc7ac1c759b8faacc2064e539aa"
+    },
+    {
+      "path": "source-files/034.json",
+      "sha256": "d705601f86259858219a7fe59796bd203ed6652991d6391519eb29ea4e6436cf"
+    },
+    {
+      "path": "source-files/035.json",
+      "sha256": "fede81d12fd48ee0d6c59a2a6a9ae32410264458e0d99f38ace9c86dae434469"
+    },
+    {
+      "path": "source-files/036.json",
+      "sha256": "bedbbcfc47ab7c5e9fc3cc38402757cdf9f789b6daab17926a873d6f6e18aa14"
+    },
+    {
+      "path": "source-files/037.json",
+      "sha256": "ebc5111e68fd3cc147eaee2b61b428282b8b3bdabb4a3da1abd2c98c2aadd9eb"
+    },
+    {
+      "path": "source-files/038.json",
+      "sha256": "44b6119f2cd9982f5fa8ffe3002e71c2195ceca3e202dd39cf3fb6a83a3bcad9"
+    },
+    {
+      "path": "source-files/039.json",
+      "sha256": "3d4cf5245ef3b06f6f375efc35d77fc365c09ead0d4d4b5f04ab8b70e005981b"
+    },
+    {
+      "path": "source-files/040.json",
+      "sha256": "ab18d4467f9bcf1b56d0cb139fea378530972f4c980000cdcfdb2dd6e36a29ed"
+    },
+    {
+      "path": "source-files/041.json",
+      "sha256": "0ed06ae1a010c8c465dfa9e0196c0a25ec16bf38d5e7ec052b276573693eadb8"
+    },
+    {
+      "path": "source-files/042.json",
+      "sha256": "1d49db7efe6f9c83d9717a10e7b368c5a90de74ad4f9eeec882b8ce2c764e78f"
+    },
+    {
+      "path": "source-files/043.json",
+      "sha256": "e845ae763a62b54310cd4b1f3da15bbbb63043923e15d27a568cb9b50eaf42e2"
+    },
+    {
+      "path": "source-files/044.json",
+      "sha256": "d7388a24529947d8037af2c2a95dcb31b10d3e771c3e80f1ee9519c2e47c8147"
+    },
+    {
+      "path": "source-files/045.json",
+      "sha256": "1891372ab5c56136e4a812c4292d54792d3645ea15cbf5ee4c6ad7f0ff82bf3e"
+    },
+    {
+      "path": "source-files/046.json",
+      "sha256": "f9a518b6eb20f3551e0e624fb73d11cb0094061c59827a36042a03869b69142b"
+    },
+    {
+      "path": "source-files/047.json",
+      "sha256": "d556071cb3a28ececff22da3b0d820e8dd54c01664d1d54f3286679758596dc7"
+    },
+    {
+      "path": "source-files/048.json",
+      "sha256": "04cedbb2e5c8446729874710a38d6c3e71a9b0cee69154c4f91cd31c27eec5c9"
+    }
+  ]
+}

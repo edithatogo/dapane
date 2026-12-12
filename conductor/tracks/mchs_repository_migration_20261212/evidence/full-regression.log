@@ -1,0 +1,446 @@
+.........s......F....................................................... [  8%]
+.........................................s.............................. [ 16%]
+........................................................................ [ 24%]
+........................................................................ [ 32%]
+........................................................................ [ 41%]
+........................................................................ [ 49%]
+.............s.......................................................... [ 57%]
+.......s.............................................F.....F............ [ 65%]
+........................................................................ [ 73%]
+........s..................................s........................sss. [ 82%]
+..ss...........s..........................s..............ss...s......... [ 90%]
+................................................................s....... [ 98%]
+..............                                                           [100%]
+==================================== ERRORS ====================================
+_____________ ERROR collecting tests/test_hardware_acceleration.py _____________
+ImportError while importing test module '/workspace/scratch/d9d0d982c536/dapane/providers/mchs/tests/test_hardware_acceleration.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/home/agent/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_hardware_acceleration.py:5: in <module>
+    from nwau_py import _rust
+E   ImportError: cannot import name '_rust' from 'nwau_py' (/workspace/scratch/d9d0d982c536/dapane/providers/mchs/nwau_py/__init__.py)
+________ ERROR collecting tests/test_polyglot_cross_language_parity.py _________
+ImportError while importing test module '/workspace/scratch/d9d0d982c536/dapane/providers/mchs/tests/test_polyglot_cross_language_parity.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/home/agent/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_polyglot_cross_language_parity.py:11: in <module>
+    from nwau_py import _rust
+E   ImportError: cannot import name '_rust' from 'nwau_py' (/workspace/scratch/d9d0d982c536/dapane/providers/mchs/nwau_py/__init__.py)
+____________ ERROR collecting tests/test_polyglot_polars_plugins.py ____________
+ImportError while importing test module '/workspace/scratch/d9d0d982c536/dapane/providers/mchs/tests/test_polyglot_polars_plugins.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/home/agent/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_polyglot_polars_plugins.py:12: in <module>
+    from nwau_py import _rust
+E   ImportError: cannot import name '_rust' from 'nwau_py' (/workspace/scratch/d9d0d982c536/dapane/providers/mchs/nwau_py/__init__.py)
+=================================== FAILURES ===================================
+_____________ test_calculate_acute_polars_native_input_and_output ______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f25b7aefe10>
+
+    def test_calculate_acute_polars_native_input_and_output(monkeypatch):
+        import polars as pl
+    
+        weights = pl.DataFrame(
+            {
+                "DRG": ["801A"],
+                "drg_inlier_lb": [2.0],
+                "drg_inlier_ub": [20.0],
+                "drg_adj_paed": [1.0],
+                "drg_samedaylist_flag": [0],
+                "drg_bundled_icu_flag": [0],
+                "drg_pw_sso_base": [1.0],
+                "drg_pw_sso_perdiem": [0.5],
+                "drg_pw_inlier": [5.0],
+                "drg_pw_lso_perdiem": [0.2],
+                "drg_adj_privpat_serv": [0.0],
+            }
+        )
+        monkeypatch.setattr(acute, "_load_price_weights", lambda *_: weights)
+    
+        df_pl = pl.DataFrame(
+            {
+                "DRG": ["801A"],
+                "LOS": [5],
+                "ICU_HOURS": [0],
+                "ICU_OTHER": [0],
+                "PAT_SAMEDAY_FLAG": [0],
+                "PAT_PRIVATE_FLAG": [0],
+                "PAT_COVID_FLAG": [0],
+            }
+        )
+    
+>       res_rust = acute.calculate_acute_rust_2025(
+            df_pl,
+            acute.AcuteParams(),
+            year="2025",
+            ref_dir=Path("tests/data/2025"),
+        )
+
+tests/test_acute.py:473: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+nwau_py/calculators/acute.py:359: in calculate_acute_rust_2025
+    rust_output = _rust_calculate_acute_2025_row(
+nwau_py/rust_bridge.py:137: in calculate_acute_2025_row
+    ext = load_rust_extension()
+          ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_rust_extension() -> ModuleType:
+        """Load the optional Rust extension.
+    
+        The bridge is intentionally opt-in. It first tries the installed
+        ``nwau_py._rust`` module. If that module is missing, it falls back to
+        known on-disk build artifacts under ``rust/target``. Any other import
+        failure from the installed module is surfaced immediately so callers can
+        distinguish a missing extension from a broken build.
+        """
+        try:
+            return _load_installed_extension()
+        except ModuleNotFoundError as exc:
+            if getattr(exc, "name", None) not in {"nwau_py._rust", "_rust"}:
+                raise ImportError(
+                    "installed Rust extension import failed before nwau_py._rust could load"
+                ) from exc
+            installed_failure = f"installed module missing: {exc}"
+        except Exception as exc:
+            raise ImportError(
+                "installed Rust extension import failed before nwau_py._rust could load"
+            ) from exc
+    
+        candidate_failures: list[str] = [installed_failure]
+        for candidate in _candidate_extension_paths():
+            module, failure = _load_module_if_available(candidate)
+            if module is not None:
+                return module
+            if failure is not None:
+                candidate_failures.append(failure)
+    
+        message = [
+            "Rust extension nwau_py._rust is not available.",
+            "Fallback order:",
+            "- installed module import",
+            "- on-disk build artifacts under rust/target/debug and rust/target/release",
+        ]
+        if candidate_failures:
+            message.append("Load diagnostics:")
+            message.extend(f"- {failure}" for failure in candidate_failures)
+>       raise ImportError("\n".join(message))
+E       ImportError: Rust extension nwau_py._rust is not available.
+E       Fallback order:
+E       - installed module import
+E       - on-disk build artifacts under rust/target/debug and rust/target/release
+E       Load diagnostics:
+E       - installed module missing: No module named 'nwau_py._rust'
+
+nwau_py/rust_bridge.py:99: ImportError
+________ test_power_platform_operational_evidence_contracts_are_precise ________
+
+    def test_power_platform_operational_evidence_contracts_are_precise():
+        runtime = _json(RUNTIME_SMOKE)
+        powerapp_runtime_launch = _json(POWERAPP_RUNTIME_LAUNCH)
+        tenant_cli_observation = _json(TENANT_CLI_OBSERVATION)
+        connections = _json(CONNECTIONS)
+        pac_package = _json(PAC_OPERATOR_PACKAGE)
+        monitoring = _json(MONITORING)
+        flow_smoke = _json(FLOW_SMOKE_TEMPLATE)
+        flow_smoke_runbook = _text(FLOW_SMOKE_RUNBOOK)
+        flow_smoke_sample = _json(FLOW_SMOKE_SAMPLE_CAPTURE)
+        flow_smoke_evidence = _json(FLOW_SMOKE_EVIDENCE)
+        current_preflight = _json(CURRENT_PREFLIGHT_READINESS)
+    
+        assert runtime["claimBoundary"]["runtimeSmokePassed"] is False
+        assert runtime["claimBoundary"]["productionReadinessClaimed"] is False
+        assert connections["claimBoundary"]["connectionsConfigured"] is False
+        assert pac_package["status"] == "blocked_pending_required_pac_observations"
+        assert pac_package["requiredEvidence"] == [
+            "appId",
+            "playUrl",
+            "connectionId",
+        ]
+        assert pac_package["currentAuthBlocker"]["missingRequiredObservations"] == [
+            "appId",
+            "playUrl",
+            "connectionId",
+        ]
+        assert pac_package["currentAuthBlocker"]["claimBoundary"] == {
+            "appPublished": False,
+            "connectionConfigured": False,
+            "productionReadinessClaimed": False,
+        }
+        assert monitoring["claimBoundary"]["monitoringConfigured"] is False
+        assert monitoring["claimBoundary"]["dlpEvidenceCaptured"] is False
+        assert current_preflight["asOf"] == "2026-07-03"
+        assert current_preflight["readinessClaimed"] is False
+        assert current_preflight["allChecksBlocked"] is True
+        assert current_preflight["archiveEligibility"]["eligible"] is False
+        assert current_preflight["claimBoundary"] == {
+            "productionReadinessClaimed": False,
+            "endpointConfigured": False,
+            "githubLiveGateCompleted": False,
+            "pacRuntimeObservationsCaptured": False,
+            "flowSmokeCaptured": False,
+            "dlpMonitoringCaptured": False,
+            "subrepoClosureComplete": False,
+        }
+        live_gate_template = _json(GITHUB_LIVE_GATE_TEMPLATE)
+        live_gate = _json(GITHUB_LIVE_GATE)
+        assert live_gate_template["requiredSecrets"] == [
+            "POWER_PLATFORM_ENVIRONMENT_URL",
+            "POWER_PLATFORM_APPLICATION_ID",
+            "POWER_PLATFORM_CLIENT_SECRET",
+            "POWER_PLATFORM_TENANT_ID",
+        ]
+        assert live_gate_template["requiredSecretChecks"] == [
+            {
+                "name": "POWER_PLATFORM_ENVIRONMENT_URL",
+                "source": "repository secret",
+                "check": "gh secret list",
+                "observed": False,
+            },
+            {
+                "name": "POWER_PLATFORM_APPLICATION_ID",
+                "source": "repository secret",
+                "check": "gh secret list",
+                "observed": False,
+            },
+            {
+                "name": "POWER_PLATFORM_CLIENT_SECRET",
+                "source": "repository secret",
+                "check": "gh secret list",
+                "observed": False,
+            },
+            {
+                "name": "POWER_PLATFORM_TENANT_ID",
+                "source": "repository secret",
+                "check": "gh secret list",
+                "observed": False,
+            },
+        ]
+        assert live_gate_template["workflowDispatchInputs"] == {
+            "workflowFile": ".github/workflows/power-platform-official-actions.yml",
+            "event": "workflow_dispatch",
+            "inputs": {
+                "run_live_checks": {
+                    "type": "boolean",
+                    "required": True,
+                    "expected": True,
+                },
+                "workflow": {
+                    "type": "string",
+                    "required": True,
+                    "expected": "Power Platform Official Actions",
+                },
+                "trigger": {
+                    "type": "string",
+                    "required": True,
+                    "expected": "workflow_dispatch",
+                },
+            },
+        }
+        assert "workflow run URL" in live_gate_template["requiredGateEvidence"]
+        assert (
+            "who-am-i target environment output"
+            in live_gate_template["requiredGateEvidence"]
+        )
+        assert "solution checker result" in live_gate_template["requiredGateEvidence"]
+        assert (
+            "packed managed solution artifact hash"
+            in live_gate_template["requiredGateEvidence"]
+        )
+        assert live_gate_template["claimBoundary"]["officialLiveGateCompleted"] is False
+        assert live_gate["status"] == "blocked_pending_repository_secrets_and_workflow_run"
+        assert live_gate["workflowDispatchInputs"] == {
+            "workflowFile": ".github/workflows/power-platform-official-actions.yml",
+            "event": "workflow_dispatch",
+            "inputs": {
+                "run_live_checks": {
+                    "type": "boolean",
+                    "required": True,
+                    "expected": True,
+                },
+                "workflow": {
+                    "type": "string",
+                    "required": True,
+                    "expected": "Power Platform Official Actions",
+                },
+                "trigger": {
+                    "type": "string",
+                    "required": True,
+                    "expected": "workflow_dispatch",
+                },
+            },
+        }
+        assert live_gate["run"]["status"] == "not_run"
+        assert live_gate["run"]["runUrl"] is None
+        assert (
+            live_gate["run"]["runUrlPattern"]
+            == r"^https://github\.com/[^/]+/[^/]+/actions/runs/\d+$"
+        )
+        assert live_gate["run"]["whoAmI"] == "not_run"
+        assert live_gate["run"]["solutionChecker"]["result"] == "not_run"
+        assert live_gate["run"]["solutionChecker"]["command"] == "pac solution checker run"
+        assert live_gate["run"]["solutionArtifactSha256"] is None
+        assert live_gate["run"]["solutionArtifactEvidence"] == {
+            "path": "dist/power-platform/mchs_alm_orchestration_managed.zip",
+            "hashAlgorithm": "sha256",
+            "hashPattern": r"^[a-f0-9]{64}$",
+            "hashCommand": (
+                "sha256sum dist/power-platform/mchs_alm_orchestration_managed.zip"
+            ),
+        }
+        assert live_gate["claimBoundary"]["officialLiveGatePassed"] is False
+        assert live_gate["claimBoundary"]["productionDeploymentSecretsConfigured"] is False
+        assert flow_smoke["claimBoundary"]["flowSmokePassed"] is False
+        assert flow_smoke_evidence["claimBoundary"]["flowSmokePassed"] is False
+        assert "do not claim" in flow_smoke_runbook.lower()
+        assert "flow-smoke-capture-sample.json" in flow_smoke_runbook
+        assert "update_power_platform_flow_smoke_evidence.py" in flow_smoke_runbook
+        assert flow_smoke_sample["status"] == "template_placeholder_only"
+        assert flow_smoke_sample["captureType"] == "power_automate_flow_smoke_capture"
+        assert (
+            powerapp_runtime_launch["evidenceType"]
+            == "power_platform_powerapp_runtime_launch_attempt"
+        )
+        assert powerapp_runtime_launch["status"] == "blocked_app_player_auth_required"
+        assert powerapp_runtime_launch["targetEnvironment"]["environmentId"] == (
+            "<redacted-uuid>"
+        )
+        assert powerapp_runtime_launch["targetApp"]["appId"] == (
+            "<redacted-uuid>"
+        )
+        assert (
+            powerapp_runtime_launch["observedRuntimeState"]["finalUrlHost"]
+            == "login.microsoftonline.com"
+        )
+        assert (
+            powerapp_runtime_launch["observedRuntimeState"]["finalTitle"]
+            == "Sign in to your account"
+        )
+        runtime_screenshot = (
+            ROOT / powerapp_runtime_launch["observedRuntimeState"]["screenshot"]
+        )
+>       assert runtime_screenshot.exists()
+E       AssertionError: assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/workspace/scratch/d9d0d982c536/dapane/providers/mchs/power-platform/evidence/screenshots/mchs-powerapp-runtime-auth-required-20260525.png').exists
+
+tests/test_power_platform_deployment_evidence.py:360: AssertionError
+__________ test_power_platform_operational_evidence_validator_passes ___________
+
+    def test_power_platform_operational_evidence_validator_passes():
+        import subprocess
+        import sys
+    
+>       result = subprocess.run(
+            [sys.executable, "scripts/validate_power_platform_operational_evidence.py"],
+            cwd=ROOT,
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+
+tests/test_power_platform_deployment_evidence.py:727: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = True, timeout = None, check = True
+popenargs = (['/workspace/scratch/d9d0d982c536/mchs-verify-env/bin/python', 'scripts/validate_power_platform_operational_evidence.py'],)
+kwargs = {'cwd': PosixPath('/workspace/scratch/d9d0d982c536/dapane/providers/mchs'), 'text': True, 'stdout': -1, 'stderr': -1}
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command ['/workspace/scratch/d9d0d982c536/mchs-verify-env/bin/python', 'scripts/validate_power_platform_operational_evidence.py'] returned non-zero exit status 1.
+
+/home/agent/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/subprocess.py:692: CalledProcessError
+=============================== warnings summary ===============================
+tests/test_mh.py::test_calculate_mh_polars_native_input_and_output
+  /workspace/scratch/d9d0d982c536/dapane/providers/mchs/nwau_py/calculators/mh.py:118: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+    tuple(df.columns),
+
+tests/test_outpatients.py::test_calculate_outpatients_polars_native_input_and_output
+  /workspace/scratch/d9d0d982c536/dapane/providers/mchs/nwau_py/calculators/outpatients.py:264: PerformanceWarning: Determining the column names of a LazyFrame requires resolving its schema, which is a potentially expensive operation. Use `LazyFrame.collect_schema().names()` to get the column names without this warning.
+    tuple(df.columns),
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_acute.py::test_calculate_acute_polars_native_input_and_output
+FAILED tests/test_power_platform_deployment_evidence.py::test_power_platform_operational_evidence_contracts_are_precise
+FAILED tests/test_power_platform_deployment_evidence.py::test_power_platform_operational_evidence_validator_passes
+ERROR tests/test_hardware_acceleration.py
+ERROR tests/test_polyglot_cross_language_parity.py
+ERROR tests/test_polyglot_polars_plugins.py
+3 failed, 858 passed, 17 skipped, 2 warnings, 3 errors in 3.28s

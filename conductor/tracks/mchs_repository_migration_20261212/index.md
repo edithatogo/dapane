@@ -14,6 +14,10 @@ boundary and existing public interfaces.
 - [Execution plan and retirement gates](plan.md)
 - [Metadata](metadata.json)
 - [Verification](verification.md)
+- [User migration guide](../../../docs/mchs-migration.md)
+- [Complete source disposition manifest](source-manifest.json)
+- [Open work, releases and public consumers](inventory/issues-and-releases.md)
+- [Source and history preservation](inventory/source-and-history.md)
 - [Existing source adapter](../mchs_source_adapters_20261108/index.md)
 
 The migration integrator owns `providers/mchs/`, this track and the necessary

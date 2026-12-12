@@ -1,0 +1,1257 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-12",
+  "source_repository": "edithatogo/mchs",
+  "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "scope": "Verified recovery of the 16 existing published GitHub release assets into transient local scratch. No new release, public mirror, package installation or redistribution acceptance.",
+  "method": {
+    "download": "HTTPS GET of recorded GitHub browser_download_url, following the server redirect; no authentication changes.",
+    "verification": "Compare actual byte count and SHA-256 with recorded GitHub asset metadata; additionally check published checksum text files.",
+    "inspection": "Read ZIP/wheel/tar members in memory without extraction or execution; classify UTF-8 software/metadata and scan for exact known operational identifiers from the bounded migration review.",
+    "redirect_handling": "Only the final host is recorded; signed redirect query strings and headers are not retained."
+  },
+  "asset_count": 16,
+  "total_bytes": 879934,
+  "all_asset_sizes_verified": true,
+  "all_asset_sha256_verified": true,
+  "all_published_checksum_targets_verified": true,
+  "native_executable_or_image_members_found": 0,
+  "known_operational_identifier_matches": 0,
+  "assets": [
+    {
+      "release": "nwau-c-abi-v0.1.0",
+      "asset": "nwau-c-abi-0.1.0-source-r2.checksums.txt",
+      "url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.checksums.txt",
+      "expected_bytes": 253,
+      "expected_digest": "sha256:743c11ed8bf8b2a0eb0ef9cd65094007b921d47e8626f6c1254c856538ed66a4",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 253,
+      "actual_sha256": "743c11ed8bf8b2a0eb0ef9cd65094007b921d47e8626f6c1254c856538ed66a4",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 1,
+        "uncompressed_bytes": 253,
+        "extensions": {
+          ".txt": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.checksums.txt",
+      "artifact_class": "historical_checksum_or_package_metadata",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "nwau-c-abi-v0.1.0",
+      "asset": "nwau-c-abi-0.1.0-source-r2.tar.gz",
+      "url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.tar.gz",
+      "expected_bytes": 9328,
+      "expected_digest": "sha256:e42c7948828a7ea8b581782817a342db577588d9398ba683b34c45ca49ef2bf1",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 9328,
+      "actual_sha256": "e42c7948828a7ea8b581782817a342db577588d9398ba683b34c45ca49ef2bf1",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 13,
+        "uncompressed_bytes": 33884,
+        "extensions": {
+          "": 1,
+          ".lock": 1,
+          ".toml": 5,
+          ".h": 1,
+          ".rs": 5
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.tar.gz",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "nwau-c-abi-v0.1.0",
+      "asset": "nwau-c-abi-0.1.0-source.checksums.txt",
+      "url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.checksums.txt",
+      "expected_bytes": 250,
+      "expected_digest": "sha256:2ede12e60c0741354c10d69e33a40b929ffa3227114c056462eedb17f0871dd0",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 250,
+      "actual_sha256": "2ede12e60c0741354c10d69e33a40b929ffa3227114c056462eedb17f0871dd0",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 1,
+        "uncompressed_bytes": 250,
+        "extensions": {
+          ".txt": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.checksums.txt",
+      "artifact_class": "historical_checksum_or_package_metadata",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "nwau-c-abi-v0.1.0",
+      "asset": "nwau-c-abi-0.1.0-source.tar.gz",
+      "url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.tar.gz",
+      "expected_bytes": 9328,
+      "expected_digest": "sha256:e42c7948828a7ea8b581782817a342db577588d9398ba683b34c45ca49ef2bf1",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 9328,
+      "actual_sha256": "e42c7948828a7ea8b581782817a342db577588d9398ba683b34c45ca49ef2bf1",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 13,
+        "uncompressed_bytes": 33884,
+        "extensions": {
+          "": 1,
+          ".lock": 1,
+          ".toml": 5,
+          ".h": 1,
+          ".rs": 5
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.tar.gz",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "language-interop-v0.1.0",
+      "asset": "mchs-matlab-interop-0.1.0.zip",
+      "url": "https://github.com/edithatogo/mchs/releases/download/language-interop-v0.1.0/mchs-matlab-interop-0.1.0.zip",
+      "expected_bytes": 8114,
+      "expected_digest": "sha256:7e4b0e628fa72b7f21f133e89d321d64291a8e4c087e34c207c7040610765f3c",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 8114,
+      "actual_sha256": "7e4b0e628fa72b7f21f133e89d321d64291a8e4c087e34c207c7040610765f3c",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 9,
+        "uncompressed_bytes": 16504,
+        "extensions": {
+          ".m": 5,
+          ".md": 3,
+          ".json": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "language-interop-v0.1.0/mchs-matlab-interop-0.1.0.zip",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "language-interop-v0.1.0",
+      "asset": "mchs-stata-interop-0.1.0.zip",
+      "url": "https://github.com/edithatogo/mchs/releases/download/language-interop-v0.1.0/mchs-stata-interop-0.1.0.zip",
+      "expected_bytes": 2371,
+      "expected_digest": "sha256:ba2bb2b43b92c8eda0b20ee7f7de888e69be8e2a0abd3480100db6a216ec6bb2",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 2371,
+      "actual_sha256": "ba2bb2b43b92c8eda0b20ee7f7de888e69be8e2a0abd3480100db6a216ec6bb2",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 3,
+        "uncompressed_bytes": 5402,
+        "extensions": {
+          ".ado": 1,
+          ".sthlp": 1,
+          ".pkg": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "language-interop-v0.1.0/mchs-stata-interop-0.1.0.zip",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.2",
+      "asset": "checksums.txt",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/checksums.txt",
+      "expected_bytes": 279,
+      "expected_digest": "sha256:3cdc3e140442eb552cf738017fbeee415a52347182123c85317b57aa83cf09ca",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 279,
+      "actual_sha256": "3cdc3e140442eb552cf738017fbeee415a52347182123c85317b57aa83cf09ca",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 1,
+        "uncompressed_bytes": 279,
+        "extensions": {
+          ".txt": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.2/checksums.txt",
+      "artifact_class": "historical_checksum_or_package_metadata",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.2",
+      "asset": "nwau_py-0.2.2-py3-none-any.whl",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/nwau_py-0.2.2-py3-none-any.whl",
+      "expected_bytes": 178346,
+      "expected_digest": "sha256:3b2567e25550d84104530247d89cf65247afc7bf6138f8321d5bcd2ed48c0228",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 178346,
+      "actual_sha256": "3b2567e25550d84104530247d89cf65247afc7bf6138f8321d5bcd2ed48c0228",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 81,
+        "uncompressed_bytes": 733637,
+        "extensions": {
+          ".py": 58,
+          ".md": 9,
+          ".csv": 1,
+          ".json": 7,
+          "": 4,
+          ".txt": 2
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.2/nwau_py-0.2.2-py3-none-any.whl",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.2",
+      "asset": "nwau_py-0.2.2.tar.gz",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/nwau_py-0.2.2.tar.gz",
+      "expected_bytes": 150282,
+      "expected_digest": "sha256:8fda1fbf6f889ff64f180542ed4a203208b452838052ab92645c4146bc2c9ae1",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 150282,
+      "actual_sha256": "8fda1fbf6f889ff64f180542ed4a203208b452838052ab92645c4146bc2c9ae1",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 87,
+        "uncompressed_bytes": 754319,
+        "extensions": {
+          "": 3,
+          ".in": 1,
+          ".md": 10,
+          ".py": 58,
+          ".csv": 1,
+          ".json": 7,
+          ".txt": 5,
+          ".toml": 1,
+          ".cfg": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.2/nwau_py-0.2.2.tar.gz",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.2",
+      "asset": "sbom.cdx.json",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/sbom.cdx.json",
+      "expected_bytes": 192,
+      "expected_digest": "sha256:41fedca94c0e7cdb0865c7806ebddf4cf7f2b682c874e23d1f5a24fbc575eb7f",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 192,
+      "actual_sha256": "41fedca94c0e7cdb0865c7806ebddf4cf7f2b682c874e23d1f5a24fbc575eb7f",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 1,
+        "uncompressed_bytes": 192,
+        "extensions": {
+          ".json": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.2/sbom.cdx.json",
+      "artifact_class": "historical_checksum_or_package_metadata",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.1",
+      "asset": "default.gitignore",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.1/default.gitignore",
+      "expected_bytes": 1,
+      "expected_digest": "sha256:684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 1,
+      "actual_sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 1,
+        "uncompressed_bytes": 1,
+        "extensions": {
+          ".gitignore": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.1/default.gitignore",
+      "artifact_class": "historical_checksum_or_package_metadata",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.1",
+      "asset": "nwau_py-0.2.1-py3-none-any.whl",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.1/nwau_py-0.2.1-py3-none-any.whl",
+      "expected_bytes": 149832,
+      "expected_digest": "sha256:9f1eaf45ef77452f25c133fe681b55d651b0558983b3270e7d6ab7db78099e7a",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 149832,
+      "actual_sha256": "9f1eaf45ef77452f25c133fe681b55d651b0558983b3270e7d6ab7db78099e7a",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 109,
+        "uncompressed_bytes": 449570,
+        "extensions": {
+          ".py": 102,
+          ".md": 1,
+          "": 4,
+          ".txt": 2
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.1/nwau_py-0.2.1-py3-none-any.whl",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.1",
+      "asset": "nwau_py-0.2.1.tar.gz",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.1/nwau_py-0.2.1.tar.gz",
+      "expected_bytes": 110869,
+      "expected_digest": "sha256:6ae056d188a59d668481e225649ffb954f7180cbff5ce1255d02bc6dcbd63790",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 110869,
+      "actual_sha256": "6ae056d188a59d668481e225649ffb954f7180cbff5ce1255d02bc6dcbd63790",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 114,
+        "uncompressed_bytes": 466249,
+        "extensions": {
+          "": 3,
+          ".md": 2,
+          ".py": 102,
+          ".txt": 5,
+          ".toml": 1,
+          ".cfg": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.1/nwau_py-0.2.1.tar.gz",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.0",
+      "asset": "default.gitignore",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.0/default.gitignore",
+      "expected_bytes": 1,
+      "expected_digest": "sha256:684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 1,
+      "actual_sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 1,
+        "uncompressed_bytes": 1,
+        "extensions": {
+          ".gitignore": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.0/default.gitignore",
+      "artifact_class": "historical_checksum_or_package_metadata",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.0",
+      "asset": "nwau_py-0.2.0-py3-none-any.whl",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.0/nwau_py-0.2.0-py3-none-any.whl",
+      "expected_bytes": 149751,
+      "expected_digest": "sha256:fb163753eac86aee9e41a94d473e2d6c1b2073da74489fa07ccd60b49b8775ab",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 149751,
+      "actual_sha256": "fb163753eac86aee9e41a94d473e2d6c1b2073da74489fa07ccd60b49b8775ab",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 109,
+        "uncompressed_bytes": 449151,
+        "extensions": {
+          ".py": 102,
+          ".md": 1,
+          "": 4,
+          ".txt": 2
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.0/nwau_py-0.2.0-py3-none-any.whl",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    },
+    {
+      "release": "v0.2.0",
+      "asset": "nwau_py-0.2.0.tar.gz",
+      "url": "https://github.com/edithatogo/mchs/releases/download/v0.2.0/nwau_py-0.2.0.tar.gz",
+      "expected_bytes": 110737,
+      "expected_digest": "sha256:1c14e1c4109176b93d20d5f1d386a9a287a5fdc99d7a1bfc6691c08a330cf597",
+      "status": "verified",
+      "content_type": "application/octet-stream",
+      "final_host": "release-assets.githubusercontent.com",
+      "actual_bytes": 110737,
+      "actual_sha256": "1c14e1c4109176b93d20d5f1d386a9a287a5fdc99d7a1bfc6691c08a330cf597",
+      "size_matches": true,
+      "digest_matches": true,
+      "content_inspection": {
+        "member_file_count": 114,
+        "uncompressed_bytes": 465739,
+        "extensions": {
+          "": 3,
+          ".md": 2,
+          ".py": 102,
+          ".txt": 5,
+          ".toml": 1,
+          ".cfg": 1
+        },
+        "native_or_image_member_paths": [],
+        "non_utf8_member_paths": [],
+        "unsafe_path_members": [],
+        "known_operational_identifier_matches": [],
+        "software_source_only": true,
+        "scope": "Archive members read in memory only; no package code executed or archive paths extracted."
+      },
+      "scratch_relative_path": "v0.2.0/nwau_py-0.2.0.tar.gz",
+      "artifact_class": "historical_software_source_package",
+      "public_successor_url": null,
+      "new_public_hosting_performed": false
+    }
+  ],
+  "checksum_file_checks": [
+    {
+      "checksum_asset": "nwau-c-abi-0.1.0-source-r2.checksums.txt",
+      "release": "nwau-c-abi-v0.1.0",
+      "target": "nwau-c-abi-0.1.0-source-r2.tar.gz",
+      "byte_count_verified": true,
+      "sha256_verified": true,
+      "sha512_verified": true,
+      "passed": true
+    },
+    {
+      "checksum_asset": "nwau-c-abi-0.1.0-source.checksums.txt",
+      "release": "nwau-c-abi-v0.1.0",
+      "target": "nwau-c-abi-0.1.0-source.tar.gz",
+      "byte_count_verified": true,
+      "sha256_verified": true,
+      "sha512_verified": true,
+      "passed": true
+    },
+    {
+      "checksum_asset": "checksums.txt",
+      "release": "v0.2.2",
+      "target": "nwau_py-0.2.2-py3-none-any.whl",
+      "sha256_verified": true,
+      "passed": true
+    },
+    {
+      "checksum_asset": "checksums.txt",
+      "release": "v0.2.2",
+      "target": "nwau_py-0.2.2.tar.gz",
+      "sha256_verified": true,
+      "passed": true
+    },
+    {
+      "checksum_asset": "checksums.txt",
+      "release": "v0.2.2",
+      "target": "sbom.cdx.json",
+      "sha256_verified": true,
+      "passed": true
+    }
+  ],
+  "storage": {
+    "kind": "transient_local_scratch",
+    "durable_backup_verified": false,
+    "public_successor_verified": false
+  },
+  "rights_and_acceptance": [
+    "Existing source-package licence and copyright notices remain part of the original bytes. Byte recovery does not resolve source or native redistribution rights.",
+    "C-ABI source archives contain the historical root MIT licence; preserve the separate Rust-manifest/licence provenance question and native distribution hold under MCHS issue 432.",
+    "No archive was installed or executed. No claim is made about historical package operability, complete privacy/security assurance, or newly qualified platforms.",
+    "The draft v0.2.3 release has no published assets and is excluded from this download set."
+  ],
+  "external_reference_audit": {
+    "files": [
+      {
+        "repository": "edithatogo/NwauCore.jl",
+        "path": "README.md",
+        "url": "https://github.com/edithatogo/NwauCore.jl/blob/011f7d390877f0bb85b79d9b06a02846d9ae3f2e/README.md",
+        "commit": "011f7d390877f0bb85b79d9b06a02846d9ae3f2e",
+        "blob_sha": "de8a9b9f65b174e973e68a29758224e2eeca0073",
+        "matching": [
+          {
+            "line": 8,
+            "text": "[`mchs/julia-binding`](https://github.com/edithatogo/mchs/tree/master/julia-binding)."
+          },
+          {
+            "line": 9,
+            "text": "The [owning Conductor track](https://github.com/edithatogo/mchs/tree/master/conductor/tracks/julia_monorepo_consolidation_20261101)"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "active_successor_notice",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Update current wrapper-development and owning-track links to the qualified Dapane provider; preserve standalone registry/history identities."
+        }
+      },
+      {
+        "repository": "edithatogo/mchs-swift",
+        "path": "README.md",
+        "url": "https://github.com/edithatogo/mchs-swift/blob/62dc7b15dc66581d92fedcc1cfa7217e7499f3da/README.md",
+        "commit": "62dc7b15dc66581d92fedcc1cfa7217e7499f3da",
+        "blob_sha": "dcb002de868b0f1149f6756a986ee76f06e672e4",
+        "matching": [],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "prefix_match_only",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Search matched another repository name; exclude from exact MCHS dependency count."
+        }
+      },
+      {
+        "repository": "edithatogo/careops-sim",
+        "path": "docs/library-discovery.md",
+        "url": "https://github.com/edithatogo/careops-sim/blob/b858a6fe70f3f1e69e14357242c8794470cb7ee1/docs/library-discovery.md",
+        "commit": "b858a6fe70f3f1e69e14357242c8794470cb7ee1",
+        "blob_sha": "bfa9c194a484fbf9fe4bba6f3f6a522936c5a67a",
+        "matching": [
+          {
+            "line": 38,
+            "text": "| [mchs](https://github.com/edithatogo/mchs/blob/master/README.md) | Python NWAU calculator including ED activity; support and parity depend on calculator and year | Candidate funding-output adapter. Choose the applicable year and inputs and check its evidence before use; funding and resource costs are distinct outputs. |"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "methods_reference_or_planned_adapter",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Retain pinned historical source evidence and update future provider guidance when cutover is qualified. The inspected references do not establish an active Git/package fetch."
+        }
+      },
+      {
+        "repository": "edithatogo/neocam-code",
+        "path": "docs/aggregate-multiscale-analysis.md",
+        "url": "https://github.com/edithatogo/neocam-code/blob/1e60c441149dbf162b9998f811bf52a798ea2ee1/docs/aggregate-multiscale-analysis.md",
+        "commit": "1e60c441149dbf162b9998f811bf52a798ea2ee1",
+        "blob_sha": "a2e1424bdc4ba38856d4bb73013a512cde1a9503",
+        "matching": [
+          {
+            "line": 51,
+            "text": "The owner's [mchs project](https://github.com/edithatogo/mchs) can supply a validated"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "methods_reference_or_planned_adapter",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Retain pinned historical source evidence and update future provider guidance when cutover is qualified. The inspected references do not establish an active Git/package fetch."
+        }
+      },
+      {
+        "repository": "edithatogo/homebrew-mchs",
+        "path": "Formula/nwau-py.rb",
+        "url": "https://github.com/edithatogo/homebrew-mchs/blob/52ef9fab01bafc0bc8b26b8640b0257538f13d78/Formula/nwau-py.rb",
+        "commit": "52ef9fab01bafc0bc8b26b8640b0257538f13d78",
+        "blob_sha": "0c4ff1f56fcb72f304683cf3dcd5f0092a880761",
+        "matching": [
+          {
+            "line": 5,
+            "text": "  homepage \"https://github.com/edithatogo/mchs\""
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "active_package_homepage",
+          "active_mchs_fetch_observed": false,
+          "package_source_host": "files.pythonhosted.org",
+          "disposition": "Update homepage/support metadata; the checked formula package source is independent of MCHS GitHub availability."
+        }
+      },
+      {
+        "repository": "edithatogo/mchs-swift",
+        "path": "CITATION.cff",
+        "url": "https://github.com/edithatogo/mchs-swift/blob/62dc7b15dc66581d92fedcc1cfa7217e7499f3da/CITATION.cff",
+        "commit": "62dc7b15dc66581d92fedcc1cfa7217e7499f3da",
+        "blob_sha": "085d46c23398af7d2480bea1bfd256d7565bbcb2",
+        "matching": [],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "prefix_match_only",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Search matched another repository name; exclude from exact MCHS dependency count."
+        }
+      },
+      {
+        "repository": "edithatogo/repository-standards",
+        "path": "docs/language-maintenance-assurance.md",
+        "url": "https://github.com/edithatogo/repository-standards/blob/03df51ccb1438da5ec20b25bf48a4bdb5e928fa6/docs/language-maintenance-assurance.md",
+        "commit": "03df51ccb1438da5ec20b25bf48a4bdb5e928fa6",
+        "blob_sha": "4e29bd420db80b1fa23b93043e327922b6561be5",
+        "matching": [
+          {
+            "line": 477,
+            "text": "- [MCHS #435](https://github.com/edithatogo/mchs/pull/435), head"
+          },
+          {
+            "line": 483,
+            "text": "  [Parent #428](https://github.com/edithatogo/mchs/pull/428) was reconciled"
+          },
+          {
+            "line": 487,
+            "text": "  [#436](https://github.com/edithatogo/mchs/pull/436) proposes the"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "historical_assurance_reference",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Preserve original issue/PR/commit evidence; provide an accessible successor evidence record where required. Do not rewrite historical claims as current validation."
+        }
+      },
+      {
+        "repository": "edithatogo/healthpoint-rs",
+        "path": "glama.json",
+        "url": "https://github.com/edithatogo/healthpoint-rs/blob/18de17db661cea66904e6a61c2ad6521c3105076/glama.json",
+        "commit": "18de17db661cea66904e6a61c2ad6521c3105076",
+        "blob_sha": "e7aafa538347e218be53a6c49ee1daf19f70d96f",
+        "matching": [
+          {
+            "line": 73,
+            "text": "    \"https://github.com/edithatogo/mchs\","
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "registry_cross_reference",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Glama metadata and its validation script list MCHS as a related repository. No MCHS source fetch appears in the inspected usage."
+        }
+      },
+      {
+        "repository": "edithatogo/repository-standards",
+        "path": "conductor/repository-consolidation-20261129.md",
+        "url": "https://github.com/edithatogo/repository-standards/blob/03df51ccb1438da5ec20b25bf48a4bdb5e928fa6/conductor/repository-consolidation-20261129.md",
+        "commit": "03df51ccb1438da5ec20b25bf48a4bdb5e928fa6",
+        "blob_sha": "09d1a41a84c3cd0b7e356d97b4652cf586fabeff",
+        "matching": [
+          {
+            "line": 36,
+            "text": "| 1. [NwauCore](https://github.com/edithatogo/NwauCore.jl), [registered Julia wrapper](https://github.com/edithatogo/NationalWeightedActivityUnitWrapper.jl), [MCHS](https://github.com/edithatogo/mchs) | Medium / low for notice, higher for release / low for docs, high for silent API cutover | Retire duplicated feature maintenance first. [NwauCore #13](https://github.com/edithatogo/NwauCore.jl/pull/13) and [MCHS #425](https://github.com/edithatogo/mchs/pull/425) preserve the registry route and add installed compatibility gates. |"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "historical_assurance_reference",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Preserve original issue/PR/commit evidence; provide an accessible successor evidence record where required. Do not rewrite historical claims as current validation."
+        }
+      },
+      {
+        "repository": "edithatogo/repository-standards",
+        "path": "conductor/tracks/fuzz_property_rollout_20261120/ledger.md",
+        "url": "https://github.com/edithatogo/repository-standards/blob/03df51ccb1438da5ec20b25bf48a4bdb5e928fa6/conductor/tracks/fuzz_property_rollout_20261120/ledger.md",
+        "commit": "03df51ccb1438da5ec20b25bf48a4bdb5e928fa6",
+        "blob_sha": "e31d7966091b333fff6b3938f10ebe93569b0e1f",
+        "matching": [
+          {
+            "line": 29,
+            "text": "| [mchs #418](https://github.com/edithatogo/mchs/pull/418) — draft | [d4b00389103f](https://github.com/edithatogo/mchs/commit/d4b00389103f0812adf5b6fe4ef12c67b580502a) | [Synthetic calculation property job passed](https://github.com/edithatogo/mchs/actions/runs/44605627036/job/135848420446). | Full dependency install encountered a killed NumPy compiler; full-suite, Rust, coverage and scientific gates remain open. |"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "historical_assurance_reference",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Preserve original issue/PR/commit evidence; provide an accessible successor evidence record where required. Do not rewrite historical claims as current validation."
+        }
+      },
+      {
+        "repository": "edithatogo/healthpoint-rs",
+        "path": "scripts/check-mcp-registry-submission.py",
+        "url": "https://github.com/edithatogo/healthpoint-rs/blob/18de17db661cea66904e6a61c2ad6521c3105076/scripts/check-mcp-registry-submission.py",
+        "commit": "18de17db661cea66904e6a61c2ad6521c3105076",
+        "blob_sha": "6848923cec57890fe6ece069acb2474e96e3803f",
+        "matching": [
+          {
+            "line": 137,
+            "text": "        \"https://github.com/edithatogo/mchs\","
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "registry_cross_reference",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Glama metadata and its validation script list MCHS as a related repository. No MCHS source fetch appears in the inspected usage."
+        }
+      },
+      {
+        "repository": "edithatogo/repository-standards",
+        "path": "conductor/tracks/grype_rollout_20261120/reconciliation-20261130.md",
+        "url": "https://github.com/edithatogo/repository-standards/blob/03df51ccb1438da5ec20b25bf48a4bdb5e928fa6/conductor/tracks/grype_rollout_20261120/reconciliation-20261130.md",
+        "commit": "03df51ccb1438da5ec20b25bf48a4bdb5e928fa6",
+        "blob_sha": "ab308cdad4d4edb5f5b2ef4c212348448115bb32",
+        "matching": [
+          {
+            "line": 22,
+            "text": "| [mchs #419](https://github.com/edithatogo/mchs/pull/419) | Merged | [28462ae0f38330afeb1ab7ec234555c35324dec7](https://github.com/edithatogo/mchs/commit/28462ae0f38330afeb1ab7ec234555c35324dec7) | [7f02e4a97d24cc05fe2b3d5ad78f663be17b6da0](https://github.com/edithatogo/mchs/commit/7f02e4a97d24cc05fe2b3d5ad78f663be17b6da0) | `master` [48e94ccd77bfc847332df0bfbb89d2c59197c6b1](https://github.com/edithatogo/mchs/commit/48e94ccd77bfc847332df0bfbb89d2c59197c6b1) | [90408fd8835ee62eb905a73631be1a3dcf27d6ea](https://github.com/edithatogo/mchs/commit/90408fd8835ee62eb905a73631be1a3dcf27d6ea) |"
+          },
+          {
+            "line": 71,
+            "text": "| [mchs #419](https://github.com/edithatogo/mchs/pull/419/checks) | 19 success; 2 skipped | Required source-candidate checks passed; released-asset scan skipped on PR. |"
+          },
+          {
+            "line": 116,
+            "text": "| mchs | Qualified PR and merge trees match (`d0320204044445e0de3204356e6f5a8907b70889`). Receiving [CI](https://github.com/edithatogo/mchs/actions/runs/44618773953) and [hardware matrix](https://github.com/edithatogo/mchs/actions/runs/44618773782) succeed; a later privacy run fails at that same merge. Current original-merge query: 15 success, two skips, one failure. | 29 raw records: 18 success, eight failure, three skips; latest per name: 16 success, five failure, three skips. Nine matching required jobs plus codecov status succeed; separate required CodeQL context is absent. [Released-SBOM acquisition](https://github.com/edithatogo/mchs/actions/runs/45216171988/job/137837794804) fails. |"
+          },
+          {
+            "line": 131,
+            "text": "| MCHS #419 | 21:26:19 | [No-findings summary](https://github.com/edithatogo/mchs/pull/419#issuecomment-7022669671) completed 21:28:31.184657 | No approving review or unresolved thread found. |"
+          },
+          {
+            "line": 190,
+            "text": "- **MCHS released inventory:** [language-interop-v0.1.0](https://github.com/edithatogo/mchs/releases/tag/language-interop-v0.1.0) contains MATLAB/Stata ZIPs and no `sbom.cdx.json`. The release owner retains first-asset/native/scientific acceptance. CI/privacy owners retain current profiling, property, mutation and privacy failures; cargo-deny #423, Julia #425–#431 and scientific #418 retain their own work."
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "historical_assurance_reference",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Preserve original issue/PR/commit evidence; provide an accessible successor evidence record where required. Do not rewrite historical claims as current validation."
+        }
+      },
+      {
+        "repository": "edithatogo/voiage",
+        "path": "conductor/tracks/agent_safe_engineering_20260907/repository-boundaries.md",
+        "url": "https://github.com/edithatogo/voiage/blob/2bcf9e6d27b5cabff2679f552dd10038d3df5a97/conductor/tracks/agent_safe_engineering_20260907/repository-boundaries.md",
+        "commit": "2bcf9e6d27b5cabff2679f552dd10038d3df5a97",
+        "blob_sha": "4849e4fc167c7da484d95f9ef652701181b30a5b",
+        "matching": [
+          {
+            "line": 45,
+            "text": "| Funding formulas | [mchs](https://github.com/edithatogo/mchs) | Cost/funding output with calculator/year provenance; no NWAU formulas in VOI | Deferred costing input |"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "methods_reference_or_planned_adapter",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Retain pinned historical source evidence and update future provider guidance when cutover is qualified. The inspected references do not establish an active Git/package fetch."
+        }
+      },
+      {
+        "repository": "edithatogo/neocam-code",
+        "path": "evidence/sources.csv",
+        "url": "https://github.com/edithatogo/neocam-code/blob/1e60c441149dbf162b9998f811bf52a798ea2ee1/evidence/sources.csv",
+        "commit": "1e60c441149dbf162b9998f811bf52a798ea2ee1",
+        "blob_sha": "77d9db5f7170acc9d87079b18719dab3185dc807",
+        "matching": [
+          {
+            "line": 11,
+            "text": "MCHS,Dylan Mordaunt GitHub,mchs README and NWAU interface,2026,https://github.com/edithatogo/mchs,Head9fc8d0f33df2aabaef8d4a10f25df12d41ff033e; README validates2024/2025 only; 2026 and QWAU not certified; optional interface rather than dependency"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "methods_reference_or_planned_adapter",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Retain pinned historical source evidence and update future provider guidance when cutover is qualified. The inspected references do not establish an active Git/package fetch."
+        }
+      },
+      {
+        "repository": "edithatogo/neocam-code",
+        "path": "sources/source_register.csv",
+        "url": "https://github.com/edithatogo/neocam-code/blob/1e60c441149dbf162b9998f811bf52a798ea2ee1/sources/source_register.csv",
+        "commit": "1e60c441149dbf162b9998f811bf52a798ea2ee1",
+        "blob_sha": "a59c6d90c8bb4a6f12cd9ccef96299c07062e968",
+        "matching": [
+          {
+            "line": 11,
+            "text": "MCHS,Dylan Mordaunt GitHub,mchs README and NWAU interface,2026,https://github.com/edithatogo/mchs,Head9fc8d0f33df2aabaef8d4a10f25df12d41ff033e; README validates2024/2025 only; 2026 and QWAU not certified; optional interface rather than dependency"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "methods_reference_or_planned_adapter",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Retain pinned historical source evidence and update future provider guidance when cutover is qualified. The inspected references do not establish an active Git/package fetch."
+        }
+      },
+      {
+        "repository": "edithatogo/repository-standards",
+        "path": "registry/repositories.json",
+        "url": "https://github.com/edithatogo/repository-standards/blob/03df51ccb1438da5ec20b25bf48a4bdb5e928fa6/registry/repositories.json",
+        "commit": "03df51ccb1438da5ec20b25bf48a4bdb5e928fa6",
+        "blob_sha": "576875dfd2f81669bd5a6d19dde0886164b5449e",
+        "matching": [
+          {
+            "line": 2346,
+            "text": "      \"quality_issue\": \"https://github.com/edithatogo/mchs/issues/367\","
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "active_maintenance_inventory",
+          "active_mchs_fetch_observed": false,
+          "disposition": "MCHS remains support_status active with master default branch. Reconcile maintenance automation and issue routing when donor retirement is accepted. This inspection reads metadata; it does not execute or qualify all registry consumers."
+        }
+      },
+      {
+        "repository": "edithatogo/closer-to-whom",
+        "path": "ecosystem/github-repositories.yaml",
+        "url": "https://github.com/edithatogo/closer-to-whom/blob/a08efa5be74f86c5808feb39fdc601bb28330e7c/ecosystem/github-repositories.yaml",
+        "commit": "a08efa5be74f86c5808feb39fdc601bb28330e7c",
+        "blob_sha": "58c73f47652ea75aa27f94587ed6ac1d75b4652d",
+        "matching": [
+          {
+            "line": 708,
+            "text": "  repository: https://github.com/edithatogo/mchs"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "optional_adapter_catalogue",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Catalogue selects an optional adapter; inspected capacity implementation/materialisation scripts do not import or fetch MCHS. Update current catalogue ownership without converting it into runtime acceptance."
+        }
+      },
+      {
+        "repository": "edithatogo/closer-to-whom",
+        "path": "release/github-ecosystem-audit.json",
+        "url": "https://github.com/edithatogo/closer-to-whom/blob/a08efa5be74f86c5808feb39fdc601bb28330e7c/release/github-ecosystem-audit.json",
+        "commit": "a08efa5be74f86c5808feb39fdc601bb28330e7c",
+        "blob_sha": "9361ea391c0e66ee64d253f43593610c9e4a2d41",
+        "matching": [
+          {
+            "line": 172,
+            "text": "      \"repository\": \"https://github.com/edithatogo/mchs\","
+          },
+          {
+            "line": 1975,
+            "text": "      \"repository\": \"https://github.com/edithatogo/mchs\","
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "optional_adapter_catalogue",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Catalogue selects an optional adapter; inspected capacity implementation/materialisation scripts do not import or fetch MCHS. Update current catalogue ownership without converting it into runtime acceptance."
+        }
+      },
+      {
+        "repository": "edithatogo/repository-standards",
+        "path": "registry/product-metadata-baseline-2026-07-31.json",
+        "url": "https://github.com/edithatogo/repository-standards/blob/03df51ccb1438da5ec20b25bf48a4bdb5e928fa6/registry/product-metadata-baseline-2026-07-31.json",
+        "commit": "03df51ccb1438da5ec20b25bf48a4bdb5e928fa6",
+        "blob_sha": "79115929deaf5fb9568a381442b537459efe6881",
+        "matching": [
+          {
+            "line": 4496,
+            "text": "      \"url\": \"https://github.com/edithatogo/mchs\","
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "historical_assurance_reference",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Preserve original issue/PR/commit evidence; provide an accessible successor evidence record where required. Do not rewrite historical claims as current validation."
+        }
+      },
+      {
+        "repository": "edithatogo/voiage",
+        "path": "conductor/tracks/agent_safe_engineering_20260907/github-integration-review.json",
+        "url": "https://github.com/edithatogo/voiage/blob/2bcf9e6d27b5cabff2679f552dd10038d3df5a97/conductor/tracks/agent_safe_engineering_20260907/github-integration-review.json",
+        "commit": "2bcf9e6d27b5cabff2679f552dd10038d3df5a97",
+        "blob_sha": "b1d7cbf1a8ef83484523b489273803a8d38063e2",
+        "matching": [
+          {
+            "line": 76,
+            "text": "      \"url\": \"https://github.com/edithatogo/mchs/blob/master/README.md\","
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "methods_reference_or_planned_adapter",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Retain pinned historical source evidence and update future provider guidance when cutover is qualified. The inspected references do not establish an active Git/package fetch."
+        }
+      },
+      {
+        "repository": "edithatogo/global-medicines-atlas",
+        "path": "docs/testing/github-test-acceleration-audit-20260826.md",
+        "url": "https://github.com/edithatogo/global-medicines-atlas/blob/889402aac321ee280bbd3bc2d777ae62deeb6223/docs/testing/github-test-acceleration-audit-20260826.md",
+        "commit": "889402aac321ee280bbd3bc2d777ae62deeb6223",
+        "blob_sha": "c26510629cf8cc8fa4ab52c9d96386a6d47d1970",
+        "matching": [
+          {
+            "line": 52,
+            "text": "- [mchs #373](https://github.com/edithatogo/mchs/issues/373)"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "historical_assurance_reference",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Preserve original issue/PR/commit evidence; provide an accessible successor evidence record where required. Do not rewrite historical claims as current validation."
+        }
+      },
+      {
+        "repository": "edithatogo/neocam-code",
+        "path": "docs/library-integration.md",
+        "url": "https://github.com/edithatogo/neocam-code/blob/1e60c441149dbf162b9998f811bf52a798ea2ee1/docs/library-integration.md",
+        "commit": "1e60c441149dbf162b9998f811bf52a798ea2ee1",
+        "blob_sha": "a4efced577b18fbf61bafce3425366832f2a1e93",
+        "matching": [
+          {
+            "line": 9,
+            "text": "| mchs [9fc8d0f33](https://github.com/edithatogo/mchs/commit/9fc8d0f33df2aabaef8d4a10f25df12d41ff033e) | Methods reference for NWAU and NEP. The reference review involved no execution or copying of mchs code. NEP26 parity awaits validation. QWAU and QEP are accounted for separately. |"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "methods_reference_or_planned_adapter",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Retain pinned historical source evidence and update future provider guidance when cutover is qualified. The inspected references do not establish an active Git/package fetch."
+        }
+      },
+      {
+        "repository": "edithatogo/homebrew-mchs",
+        "path": "README.md",
+        "url": "https://github.com/edithatogo/homebrew-mchs/blob/52ef9fab01bafc0bc8b26b8640b0257538f13d78/README.md",
+        "commit": "52ef9fab01bafc0bc8b26b8640b0257538f13d78",
+        "blob_sha": "6bdec654eeec0ce0ea9922d66b963b71aa19e108",
+        "matching": [
+          {
+            "line": 8,
+            "text": "brew tap edithatogo/mchs"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "homebrew_tap_alias",
+          "active_mchs_fetch_observed": false,
+          "disposition": "brew tap edithatogo/mchs resolves homebrew-mchs, not the donor mchs repository. Preserve the existing tap unless independently renamed."
+        }
+      },
+      {
+        "repository": "edithatogo/neocam-code",
+        "path": "conductor/v14-design.md",
+        "url": "https://github.com/edithatogo/neocam-code/blob/1e60c441149dbf162b9998f811bf52a798ea2ee1/conductor/v14-design.md",
+        "commit": "1e60c441149dbf162b9998f811bf52a798ea2ee1",
+        "blob_sha": "1f95232a69f7c7f49b3522948c6481e6a9c7cb2c",
+        "matching": [
+          {
+            "line": 157,
+            "text": "**`edithatogo/mchs`** — NWAU/NEP microcosting and activity-based-funding calculator library."
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "methods_reference_or_planned_adapter",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Retain pinned historical source evidence and update future provider guidance when cutover is qualified. The inspected references do not establish an active Git/package fetch."
+        }
+      },
+      {
+        "repository": "edithatogo/rac-conformance",
+        "path": "conductor/edithatogo-repo-boundaries.md",
+        "url": "https://github.com/edithatogo/rac-conformance/blob/a0cefdb10a9d32c795a79ab155a8b17988703f23/conductor/edithatogo-repo-boundaries.md",
+        "commit": "a0cefdb10a9d32c795a79ab155a8b17988703f23",
+        "blob_sha": "689d5a301aa89bd2a59eedbebcd4385fe893271f",
+        "matching": [
+          {
+            "line": 37,
+            "text": "| `edithatogo/mchs` | IHACPA/NWAU/microcosting rules and connector work. | `health_technology_pathways_20260714` or `camunda_portability_20260714` identifies an exact service-funding or orchestration consumer; no general code sharing by adjacency. |"
+          }
+        ],
+        "fetch_error": null,
+        "assessment": {
+          "classification": "methods_reference_or_planned_adapter",
+          "active_mchs_fetch_observed": false,
+          "disposition": "Retain pinned historical source evidence and update future provider guidance when cutover is qualified. The inspected references do not establish an active Git/package fetch."
+        }
+      }
+    ],
+    "private_result_file_count": 9,
+    "private_repository_count": 3,
+    "query_summaries": [
+      {
+        "query": "\"github.com/edithatogo/mchs\" user:edithatogo -repo:edithatogo/mchs -repo:edithatogo/dapane",
+        "total_count": 29,
+        "incomplete_results": false
+      },
+      {
+        "query": "\"edithatogo/mchs\" user:edithatogo -repo:edithatogo/mchs -repo:edithatogo/dapane",
+        "total_count": 34,
+        "incomplete_results": false
+      },
+      {
+        "query": "\"github.com/edithatogo/mchs\" user:edithatogo fork:true -repo:edithatogo/mchs -repo:edithatogo/dapane",
+        "total_count": 0,
+        "incomplete_results": false
+      },
+      {
+        "query": "\"edithatogo/mchs\" user:edithatogo fork:true -repo:edithatogo/mchs -repo:edithatogo/dapane",
+        "total_count": 0,
+        "incomplete_results": false
+      },
+      {
+        "query": "\"github.com/edithatogo/mchs/bindings/go\" user:edithatogo -repo:edithatogo/mchs -repo:edithatogo/dapane",
+        "total_count": 0,
+        "incomplete_results": false
+      }
+    ],
+    "repository_standards_entry": [
+      {
+        "repository": "edithatogo/mchs",
+        "fair_software": {
+          "enabled": true,
+          "assessment_status": "provisional",
+          "evidence": "docs/FAIR_SOFTWARE_ASSESSMENT.md",
+          "notes": "Advisory pilot from merged PR #420; manual ARDC and scientific acceptance remain separate"
+        },
+        "visibility": "public",
+        "archetype": "software",
+        "default_branch": "master",
+        "sole_developer": true,
+        "mandatory_human_approvals": 0,
+        "renovate": {
+          "current": "repository_config_detected",
+          "target": "hosted_app_plus_inherited_config",
+          "canonical_preset": "github>edithatogo/renovate-config",
+          "dependabot_detected": false,
+          "removal_gate": "Renovate first successful run"
+        },
+        "codecov": {
+          "current": "active",
+          "warranted": true,
+          "target": "active_oidc_upload_with_real_coverage"
+        },
+        "quality_issue": "https://github.com/edithatogo/mchs/issues/367",
+        "policy_version": 1,
+        "profile": "python",
+        "support_status": "active",
+        "maintenance_tier": "review_required",
+        "release_maturity": "review_required",
+        "canonical_status": "review_required",
+        "supply_chain_profile": "baseline",
+        "managed_files": "detect_and_issue",
+        "verification_receipt": "required",
+        "exceptions": []
+      }
+    ],
+    "extra_inspection": [
+      {
+        "repository": "edithatogo/closer-to-whom",
+        "path": "src/closer_to_whom/capacity.py",
+        "ref": "a08efa5be74f86c5808feb39fdc601bb28330e7c",
+        "url": "https://github.com/edithatogo/closer-to-whom/blob/a08efa5be74f86c5808feb39fdc601bb28330e7c/src/closer_to_whom/capacity.py",
+        "blob_sha": "902ac043559a8de7c0bb554d816271fde77e8716",
+        "inspection_summary": [
+          "from __future__ import annotations",
+          "from dataclasses import dataclass",
+          "import polars as pl"
+        ]
+      },
+      {
+        "repository": "edithatogo/closer-to-whom",
+        "path": "scripts/materialize_capacity_cost_perspective.py",
+        "ref": "a08efa5be74f86c5808feb39fdc601bb28330e7c",
+        "url": "https://github.com/edithatogo/closer-to-whom/blob/a08efa5be74f86c5808feb39fdc601bb28330e7c/scripts/materialize_capacity_cost_perspective.py",
+        "blob_sha": "96f132d341f0b9874b5c2020884313a74cb7ebbf",
+        "inspection_summary": [
+          "from __future__ import annotations",
+          "import argparse",
+          "import hashlib",
+          "import json",
+          "from pathlib import Path",
+          "from typing import Any",
+          "from closer_to_whom.pathways import default_synthetic_pathways, pathway_summary"
+        ]
+      },
+      {
+        "repository": "edithatogo/neocam-code",
+        "path": "conductor/v14-design.md",
+        "ref": "1e60c441149dbf162b9998f811bf52a798ea2ee1",
+        "url": "https://github.com/edithatogo/neocam-code/blob/1e60c441149dbf162b9998f811bf52a798ea2ee1/conductor/v14-design.md",
+        "blob_sha": "1f95232a69f7c7f49b3522948c6481e6a9c7cb2c",
+        "inspection_summary": [
+          "**`edithatogo/mchs`** — NWAU/NEP microcosting and activity-based-funding calculator library."
+        ]
+      }
+    ],
+    "upstream_prs": [
+      {
+        "url": "https://github.com/conan-io/conan-center-index/pull/30262",
+        "state": "closed",
+        "merged": false,
+        "closed_at": "2026-12-02T12:28:43Z",
+        "head_sha": "c635b0f9d2f1619d9149e4fa964185658c063f5d",
+        "head_repository_deleted": true
+      },
+      {
+        "url": "https://github.com/microsoft/vcpkg/pull/51965",
+        "state": "closed",
+        "merged": false,
+        "closed_at": "2026-05-26T23:55:31Z",
+        "head_sha": "58ff86fee9e2f4e2a84a2941be47422516ead0f3",
+        "head_repository_deleted": true
+      }
+    ],
+    "summary": {
+      "search_results_including_prefix_matches": 34,
+      "public_files": 25,
+      "public_exact_or_tap_alias_files": 23,
+      "public_repositories_with_exact_or_tap_alias_matches": 10,
+      "private_results_omitted_from_public_receipt": true,
+      "active_source_or_module_fetches_observed_in_inspected_external_hits": 0,
+      "active_maintenance_inventory_found": true,
+      "limitations": [
+        "Search is limited to the linked account and indexed code; results are not an exhaustive consumer census.",
+        "Two fork:true queries returned zero despite a nonempty baseline, so fork coverage is not established by this search.",
+        "Search does not establish unindexed branches, external installations, private downstream consumers, URLs assembled dynamically or non-GitHub registries.",
+        "Three private repositories yielded nine hits; their names, refs and contents are omitted from this public receipt and retained only in an internal scratch handoff.",
+        "No external repository, registry or automation was changed."
+      ]
+    }
+  },
+  "ready_to_archive": false,
+  "ready_to_make_private": false
+}

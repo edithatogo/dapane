@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-05-21",
+  "evidenceType": "live_service_boundary_smoke",
+  "status": "blocked_pending_https_endpoint_and_connection_reference",
+  "environment": {
+    "tenantName": "NSW Health Department",
+    "environmentName": "Historical environment (identifiers redacted)",
+    "environmentId": "226c0c27-1370-5659-820f-d5f7b54ca1ce",
+    "environmentUrl": "https://historical-tenant-17.invalid/"
+  },
+  "customConnector": {
+    "displayName": "MCHS Service Boundary",
+    "connectorId": "90afe69e-aa62-5e82-b73c-410ea2acb5ce",
+    "connectionReference": "mchs_service_boundary"
+  },
+  "requiredEndpoint": {
+    "httpsBaseUrl": null,
+    "apiKeySecretConfigured": false,
+    "publiclyReachableFromPowerPlatform": false,
+    "tlsTrusted": false
+  },
+  "operationSmokeMatrix": [
+    {
+      "operationId": "Health",
+      "status": "blocked",
+      "requiredEvidence": [
+        "HTTP 200",
+        "trace or session ID",
+        "screenshot"
+      ]
+    },
+    {
+      "operationId": "ListCalculators",
+      "status": "blocked",
+      "requiredEvidence": [
+        "calculator list response",
+        "trace_id",
+        "screenshot"
+      ]
+    },
+    {
+      "operationId": "GetCalculatorSchema",
+      "status": "blocked",
+      "requiredEvidence": [
+        "schema payload",
+        "trace_id",
+        "screenshot"
+      ]
+    },
+    {
+      "operationId": "ValidateInput",
+      "status": "blocked",
+      "requiredEvidence": [
+        "synthetic validation response",
+        "trace_id",
+        "screenshot"
+      ]
+    },
+    {
+      "operationId": "Calculate",
+      "status": "blocked",
+      "requiredEvidence": [
+        "synthetic calculation response",
+        "trace_id",
+        "screenshot"
+      ]
+    },
+    {
+      "operationId": "GetEvidence",
+      "status": "blocked",
+      "requiredEvidence": [
+        "evidence payload",
+        "trace_id",
+        "screenshot"
+      ]
+    }
+  ],
+  "claimBoundary": {
+    "liveServiceBoundarySmokePassed": false,
+    "calculationCorrectnessProvenFromPowerApps": false,
+    "productionReadinessClaimed": false,
+    "localServiceBoundarySmokePassed": true,
+    "publicHttpsServiceBoundarySmokePassed": false
+  },
+  "localPreviewSmoke": {
+    "status": "passed_local_only",
+    "healthz": {
+      "url": "http://127.0.0.1:8702/healthz",
+      "header": "x-api-key",
+      "responseStatus": "ok"
+    },
+    "productionEquivalent": false
+  },
+  "publicTunnelAttempt": {
+    "tool": "tailscale funnel",
+    "status": "blocked_tailnet_funnel_not_enabled",
+    "publicHttpsEndpointCreated": false
+  }
+}

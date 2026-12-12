@@ -1,0 +1,1442 @@
+[
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Hospital Acquired Complication Grouper.sas",
+    "git_mode": "100644",
+    "git_object": "4211258d84f0d2662e4fbb787c71d81dd674740c",
+    "kind": "blob",
+    "size_bytes": 23267,
+    "source_sha256": "2ef404b9dbcb2d81aa2e372e16ee6eca1b5e307712eaba5c0b454c6f471b414c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/NWAU22_ADJUSTED_CALCULATOR_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "1ae4c418acc6a365fc448801f638ddb0af36dbd2",
+    "kind": "blob",
+    "size_bytes": 7513,
+    "source_sha256": "3d1bcd77c0efe8b126c2215c67416df09b4fb0ba9435d2ac8704326a5c31a564",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/NWAU22_CALCULATOR_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "7084fe286ed0f288e308bc4c7781240dd2cf64a8",
+    "kind": "blob",
+    "size_bytes": 18555,
+    "source_sha256": "350c57d76ece71349d4824021f2a203a5495d9ff158c9dcf0b529a3c8bd31eda",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/NWAU22_CALCULATOR_ED.sas",
+    "git_mode": "100644",
+    "git_object": "316b051a826593fd7e1cdcf9c03e7d8a2f878b11",
+    "kind": "blob",
+    "size_bytes": 11077,
+    "source_sha256": "256418e17d598a77b66bbf28c2d58767e608f1db5be1d751a851350758493ea6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/NWAU22_CALCULATOR_MH.sas",
+    "git_mode": "100644",
+    "git_object": "a4476176b871d111945580cb88c32ae3dd7d1e36",
+    "kind": "blob",
+    "size_bytes": 20763,
+    "source_sha256": "8dbda68516c27b25c15615f104361ac0525c4ea509da01255063f59fccd3d691",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/NWAU22_CALCULATOR_OUTPATIENTS.sas",
+    "git_mode": "100644",
+    "git_object": "7aea003838d6f878f77d8cbcf249e71102d8b1f0",
+    "kind": "blob",
+    "size_bytes": 11400,
+    "source_sha256": "f3b39bc739bba85f67f8d8c6e5731c9c7f1443e21db5a0e5bb14116c3e8bbe35",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/NWAU22_CALCULATOR_SUBACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "65dafbc18434f8dbab6007b57e60977666ab8a28",
+    "kind": "blob",
+    "size_bytes": 17890,
+    "source_sha256": "f8bff95e90ae9e2f0ba1b5d246a9acaeb20d8917260efcecae91c508c22e1d6d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Prepare AHR Scores.sas",
+    "git_mode": "100644",
+    "git_object": "f12d39b61f1c0ac9bfb647c6307eadea985fa5a4",
+    "kind": "blob",
+    "size_bytes": 13123,
+    "source_sha256": "2a0664a5278ccd8bf8dfbb795d4b18d344a82146741c654aea18354bc643614c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Prepare HAC Scores.sas",
+    "git_mode": "100644",
+    "git_object": "eb6afc243f174ca7a1c5ba2e95680f9dd87c0eb9",
+    "kind": "blob",
+    "size_bytes": 6674,
+    "source_sha256": "51803eea9d22e5c3d7b10abcb520a0fac1028be4734018f8a847e43834104cbb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3.py",
+    "git_mode": "100644",
+    "git_object": "b1487adb45682fb80712fa707d8f118df583e065",
+    "kind": "blob",
+    "size_bytes": 4241,
+    "source_sha256": "28d86bf07755679cd7f46d93f1bd9c935327ed92a203b72e14db0aa2130490fe",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/Include/pyconfig.h",
+    "git_mode": "100644",
+    "git_object": "6e33f12e0df62a4f25ae95264ec876c0f69e7575",
+    "kind": "blob",
+    "size_bytes": 20056,
+    "source_sha256": "1b8d35282700537e5a990d6f150fdb70eb3bf0eae118bcb8981630b5f77d4fdb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/Scorer_v3.exe",
+    "git_mode": "100644",
+    "git_object": "21b0e3ccb7a48fd80c1a8ffc779c68dd9f2f1c41",
+    "kind": "blob",
+    "size_bytes": 8368746,
+    "source_sha256": "46c480200378f45836a424c57181b9035fa237f1b9e279c52d054c8d2ebca26f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/Scorer_v3.exe.manifest",
+    "git_mode": "100644",
+    "git_object": "a316b326b4ea9ff6f39ccacc095001a2bd9856c6",
+    "kind": "blob",
+    "size_bytes": 1244,
+    "source_sha256": "dd8da91d516e21a2174df591cb1459f28f078933ce734cbcbad65720f32fb8ad",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/VCOMP140.DLL",
+    "git_mode": "100644",
+    "git_object": "4b0b139d74251e22b1780751ce2c970e67bb146d",
+    "kind": "blob",
+    "size_bytes": 153840,
+    "source_sha256": "9d73c896b37dc8b06634ee07c8d2a4503a65fa3cb361362be0b0d5294a812a70",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/VCRUNTIME140.dll",
+    "git_mode": "100644",
+    "git_object": "64e50168864c0b2b145dbe9fb46e53c108fddc84",
+    "kind": "blob",
+    "size_bytes": 85232,
+    "source_sha256": "6cadb4fef773c23b511acc8b715a084815c6e41dd8c694bc70090a97b3b03fb9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_asyncio.pyd",
+    "git_mode": "100644",
+    "git_object": "1281d6fc55d60bea33f4d7076a434a30e61e8b34",
+    "kind": "blob",
+    "size_bytes": 65536,
+    "source_sha256": "a58ec98b9d6b6f2cd503790c48490d8c9b20ec263dee0ab7690fbcfc7fd71ec0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_bz2.pyd",
+    "git_mode": "100644",
+    "git_object": "7bd97ea3b5f2731928311d6a4e5335ca916754c6",
+    "kind": "blob",
+    "size_bytes": 81920,
+    "source_sha256": "19b312b06ff9b3af7c8dd3fab94facb9cf1f0e5bf0326a771f34d1d1b95524c5",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_ctypes.pyd",
+    "git_mode": "100644",
+    "git_object": "ccc61fd3574bb8fbb0462a9f4580087ecdaead2b",
+    "kind": "blob",
+    "size_bytes": 126976,
+    "source_sha256": "059e6d79776d5081ec6342e62d63725b07f0388787c5d7b250481729f63341f8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_decimal.pyd",
+    "git_mode": "100644",
+    "git_object": "a0be1b4e002d22615362ed089b3dba4a77d33c8c",
+    "kind": "blob",
+    "size_bytes": 261632,
+    "source_sha256": "e403cfa12beb42086ae806c5db11866726917dcef3444c368a3d5df9ea5c40d1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_hashlib.pyd",
+    "git_mode": "100644",
+    "git_object": "87bdf4d0221eb232c771eccb5b72eab8f6d843d9",
+    "kind": "blob",
+    "size_bytes": 31744,
+    "source_sha256": "df070837f91b2562e543f6d4b8429982ca175a8c65c8aebdc4acde8c1418c4d1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_lzma.pyd",
+    "git_mode": "100644",
+    "git_object": "19effe71ead33d36c7641f6b776085ec83f96bea",
+    "kind": "blob",
+    "size_bytes": 249856,
+    "source_sha256": "23fc4bca94408ab3d4746f12c323b25fe3674fb05c3cc2e0621533586be4bbe9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_multiprocessing.pyd",
+    "git_mode": "100644",
+    "git_object": "8a6f71b1013ad7199f9d8101f5d66ad1ce4bd2fe",
+    "kind": "blob",
+    "size_bytes": 22016,
+    "source_sha256": "8ca8cb97fe5fb4dcd14a9a7d9fe42f771dbaa8f61d1e9f7dab94deb88142c2c6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_overlapped.pyd",
+    "git_mode": "100644",
+    "git_object": "4a28f29d47e28f4f74c0160328bb5347cefc334d",
+    "kind": "blob",
+    "size_bytes": 37376,
+    "source_sha256": "498bcb65173c090d9becfee8d47317a55fe5a95f3a48e5a67f27c93134e5d9d6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_queue.pyd",
+    "git_mode": "100644",
+    "git_object": "8ffba85eedb8ca0b5d5ab0431eb17fd2fa0506ca",
+    "kind": "blob",
+    "size_bytes": 20480,
+    "source_sha256": "34214cd02fc12468bf0cd439a7573f63e0d0e9bedec91aeba7b9b120a1384eb6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_socket.pyd",
+    "git_mode": "100644",
+    "git_object": "4e6e73e9ddeaec365d4ff38e648367b0c64358a7",
+    "kind": "blob",
+    "size_bytes": 68608,
+    "source_sha256": "ecc3e6305b277c3e6f6ae0d787038f381d2fe3f9d03fdd4af2791c1f947fe9a7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_sqlite3.pyd",
+    "git_mode": "100644",
+    "git_object": "3d2233f44183bc00f1fc256f741d81630941ff85",
+    "kind": "blob",
+    "size_bytes": 78848,
+    "source_sha256": "33f129c98dba9196c957c70a2870c0d1d26d8b72bbe33b8bb3bce9097f47aa75",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/_ssl.pyd",
+    "git_mode": "100644",
+    "git_object": "295eaada46ee0c39d43ef0b3bdb6357caa39a17f",
+    "kind": "blob",
+    "size_bytes": 115712,
+    "source_sha256": "92856d036bbe1411d242b72a53a97cd9d0fde0f53d421d0e0856218d8b91c5db",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-console-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "7840baf9ecc811da5757cbb8ed42b44790dd5cdd",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "9f3608c15c5de2f577a2220ce124b530825717d778f1e3941e536a3ab691f733",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-datetime-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "5dfdc3011f8806fdda6761f92588d48a5eacf80c",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "3b68d7ab0641de6b3e81d209b7c0d3896e4ffa76617bbadd01eb54036cdd1b07",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-debug-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "5013561dc56f273da765c9defede90c94df905dd",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "55574f9e80d313048c245acefd21801d0d6c908a8a5049b4c46253efaf420f89",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-errorhandling-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "c3ea2fc5a876cf3af5835542d1fab8b8056090c6",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "b3715112a7ca4c6cc0efee044bd82444d3267a379e33a3ec118d87e75604204d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-file-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "4e31e0aec170470c8a0fc6c148c7e42eda3e7e0c",
+    "kind": "blob",
+    "size_bytes": 22280,
+    "source_sha256": "56de091efe467fe23cc989c1ee21f3249a1bdb2178b51511e3bd514df12c5ccb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-file-l1-2-0.dll",
+    "git_mode": "100644",
+    "git_object": "a68e54d2383dc607e90140c2a8a5353b824809b7",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "322d963d2a2aefd784e99697c59d494853d69bed8efd4b445f59292930a6b165",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-file-l2-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "a55333f37fa37ddc1ced0401a79527985a287e5f",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "1ea267a2e6284f17dd548c6f2285e19f7edb15d6e737a55391140ce5cb95225e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-handle-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "3d66e3de3bcd68fcbbbf572f7dd327113c10086a",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "8ee2de377a045c52bbb05087ae3c2f95576edfb0c2767f40b13454f2d9f779de",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-heap-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "2317f20ccf7c20b187f00421b3ee397e6f91344f",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "87a5c5475e9c26fabfead6802dac8a62e2807e50e0d18c4bfadcb15ebf5bcbc0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-interlocked-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "d097fe800a24992b81aaf86a25c25686aa4b04ec",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "5cd00ff4731691f81ff528c4b5a2e408548107efc22cc6576048b0fdce3dfbc9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-libraryloader-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "b23a0f59d14c8613b5c36371c0bac130930c58a1",
+    "kind": "blob",
+    "size_bytes": 19720,
+    "source_sha256": "8e01eb923fc453f927a7eca1c8aa5643e43b360c76b648088f51b31488970aa0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-localization-l1-2-0.dll",
+    "git_mode": "100644",
+    "git_object": "eb87605cedce2b3cac29718efc79ab44bc619071",
+    "kind": "blob",
+    "size_bytes": 21256,
+    "source_sha256": "a07cc878ab5595aacd4ab229a6794513f897bd7ad14bcec353793379146b2094",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-memory-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "5f14ce626b0fac5212518e22faf7b5815a24b285",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "c2e887a17875d39099d662a42f58c120b9cc8a799afd87a9e49adf3faddd2b68",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-namedpipe-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "fa97b0688b4e55434364ea0c20f29c63800d4d40",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "593fa2aa2474508ad942bbaa0fdc9a1badd81c85b0dff1c43b90a47c23ad5fb7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-processenvironment-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "dee52aa0ee44733784bf6f47b915a04918ae5442",
+    "kind": "blob",
+    "size_bytes": 19720,
+    "source_sha256": "ea2972fec12305825162ae3e1ae2b6c140e840be0e7ebb51a7a77b7feeda133a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-processthreads-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "2b90f9f8d4009f5d6e52223f47ba6fa1e9bc6b13",
+    "kind": "blob",
+    "size_bytes": 20744,
+    "source_sha256": "a1221836731c7e52c42d5809cc02b17c5ec964601631ec15a84201f423da4ac4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-processthreads-l1-1-1.dll",
+    "git_mode": "100644",
+    "git_object": "6eaae36c20410001c31cd462f80cb3359ac42225",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "fe760614903e6d46a1be508dccb65cf6929d792a1db2c365fc937f2a8a240504",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-profile-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "5f9a61fe4cf423fd234c4e693ba89219de6674ba",
+    "kind": "blob",
+    "size_bytes": 18184,
+    "source_sha256": "9e98b03a3ca1ebabdceb7ed9c0ceb4912bb68eb68f3e0df17f39c7a55fada31d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-rtlsupport-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "7f5a9ca30b39894c7b2590ffbdfb5e18c6fb1290",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "cdc4cfebf9cba85b0d3979befdb258c1f2cfcb79edd00da2dfbf389d080e4379",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-string-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "2ade913e9a1629a3b09d44805d5fd38065a60787",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "854db7d2085caacf83d6616761d8bdcbacb54a06c9a9b171b1c1a15e7dc10908",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-synch-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "2cfbe993e79b316544c948a2b530cdc3993b5fdc",
+    "kind": "blob",
+    "size_bytes": 20744,
+    "source_sha256": "50a1542d16b42ecb3edc1edd0881744171ea52f7155e5269ad39234f0ea691de",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-synch-l1-2-0.dll",
+    "git_mode": "100644",
+    "git_object": "5c368b20f213e0d6da7d34eebca4ff1b0eca6493",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "59c14541107f5f2b94bbf8686efee862d20114bcc9828d279de7bf664d721132",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-sysinfo-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "ef61b1bb4e10cd84ed96753486becd11fc1db620",
+    "kind": "blob",
+    "size_bytes": 19720,
+    "source_sha256": "8310d855398f83cb5b9ca3adeb358da1354557aec5c82c8ef91a29f79a47f620",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-timezone-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "3fb97367a9f4c831d350067b62afbddb8a29f13a",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "48eb5b52227b6fb5be70cb34009c8da68356b62f3e707db56af957338ba82720",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-core-util-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "d16b7b7ebab7a2ffb4c80371211b3bf13b024453",
+    "kind": "blob",
+    "size_bytes": 18696,
+    "source_sha256": "a41bede183fa1c70318332d6bc54ef13817aeee6d52b3ab408f95fa532b809f1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-conio-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "805d624787e0206929a6e954689d793de39257ca",
+    "kind": "blob",
+    "size_bytes": 19720,
+    "source_sha256": "d5960c7356e8ab97d0ad77738e18c80433da277671a6e89a943c7f7257ff3663",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-convert-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "6849a4a5a9a6ff7d99c24b16278105927d702e44",
+    "kind": "blob",
+    "size_bytes": 22792,
+    "source_sha256": "83678f181f46fe77f8afe08bfc48aebb0b4154ad45b2efe9bfadc907313f6087",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-environment-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "6b9c9cc868c515694356e1a45da370e921f46cdd",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "f7c6c7ea22edd2f8bd07aa5b33cbce862ef1dcdc2226eb130e0018e02ff91dc1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-filesystem-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "430331d75a3d76b26ffd8f3249830859e1b2cf90",
+    "kind": "blob",
+    "size_bytes": 20744,
+    "source_sha256": "610332203d29ab218359e291401bf091bb1db1a6d7ed98ab9a7a9942384b8e27",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-heap-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "7247858d7c23fda5408a3818b81935f48a7679cd",
+    "kind": "blob",
+    "size_bytes": 19720,
+    "source_sha256": "af47aebe065af2f045a19f20ec7e54a6e73c0c3e9a5108a63095a7232b75381a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-locale-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "d71c6c20a21bee4180cd6d0fc4df009b865cf565",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "b3b6ee98aca14cf5bc9f3bc7897bc23934bf85fc4bc25b7506fe4cd9a767047a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-math-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "ad2f7d28a2f2e4a529acd269fe27a78d4543db63",
+    "kind": "blob",
+    "size_bytes": 27912,
+    "source_sha256": "a25d0654deb0cea1aef189ba2174d0f13bdf52f098d3a9ec36d15e4bfb30c499",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-multibyte-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "0cac01d0a015d0e750dfcb6eef5a6e3aa1f39893",
+    "kind": "blob",
+    "size_bytes": 26888,
+    "source_sha256": "dff24441df89a02dde1cd984e4d3820845bafdff105458ed10d510126117115b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-process-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "c23ef80e755e1f454e72b2e27d0fff6f8051b06a",
+    "kind": "blob",
+    "size_bytes": 19720,
+    "source_sha256": "fc50a37acc35345c99344042d7212a4ae88aa52a894cda3dcb9f6db46d852558",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-runtime-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "3e5352378a10fb07b9d3531737ef6827973f5b83",
+    "kind": "blob",
+    "size_bytes": 23304,
+    "source_sha256": "371a44ab91614a8c26d159beb872a7b43f569cb5fac8ada99ace98f264a3b503",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-stdio-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "bd3852bd6313fe4c83e418744256e79992644106",
+    "kind": "blob",
+    "size_bytes": 24840,
+    "source_sha256": "0189cbd84dea035763a7e52225e0f1a7dcec402734885413add324bffe688577",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-string-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "1e16a4c143df8e29ce6e99110e1f0915af7ddf96",
+    "kind": "blob",
+    "size_bytes": 24840,
+    "source_sha256": "885309eb86dccd8e234ba05e13fe0bf59ab3db388ebfbf6b4fd6162d8e287e82",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-time-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "3107f09f60e086e4e4993f0fa13ed765b2d3eca9",
+    "kind": "blob",
+    "size_bytes": 21256,
+    "source_sha256": "00ac02d39b7b16406850e02ca4a6101f45d6f7b4397cc9e069f2ce800b8500b9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/api-ms-win-crt-utility-l1-1-0.dll",
+    "git_mode": "100644",
+    "git_object": "5b08a2f821882de6804349ee0fc6835829188758",
+    "kind": "blob",
+    "size_bytes": 19208,
+    "source_sha256": "984306a3547be2f48483d68d0466b21dda9db4be304bedc9ffdb953c26cac5a1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/base_library.zip",
+    "git_mode": "100644",
+    "git_object": "47b435e9953cf3b9fcada55d22758d6bf3c6d4f1",
+    "kind": "blob",
+    "size_bytes": 782489,
+    "source_sha256": "ea70dcd3707138583ae895392ec2bd9e0e59adad5d51453ebe2d01ac7cb37efa",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/lib2to3/Grammar.txt",
+    "git_mode": "100644",
+    "git_object": "68b73868b58282fce8ad32809c6350f587706090",
+    "kind": "blob",
+    "size_bytes": 6572,
+    "source_sha256": "1f020d1b1e395e9daaba8babe10520003ee1ca6fe2247411632d5294c690ad9e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/lib2to3/Grammar3.7.6.final.0.pickle",
+    "git_mode": "100644",
+    "git_object": "6b7fd39f34b83abc3c468ce6a1da946182a05610",
+    "kind": "blob",
+    "size_bytes": 32218,
+    "source_sha256": "603f84be0338f5210f36b2f38ce596e6b92c38a53a3db835f108a2b6e6d1e39e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/lib2to3/PatternGrammar.txt",
+    "git_mode": "100644",
+    "git_object": "36bf8148273bd7a27b4a76817a776fe2ab234562",
+    "kind": "blob",
+    "size_bytes": 793,
+    "source_sha256": "ee5ba5db3b6722a0e2fbe2560ebc1c883e72328ef9c3b4da1c7c5d1cc649bce3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/lib2to3/PatternGrammar3.7.6.final.0.pickle",
+    "git_mode": "100644",
+    "git_object": "e0275040acc9a6b65686525aec8035565b84651b",
+    "kind": "blob",
+    "size_bytes": 2093,
+    "source_sha256": "edb7f84f6a386161434bf3cdb64db03b29b80717cedd1c492789578454bc3d05",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/lib_arpack-.YJQ7MRO7KUPL7OQ2RGFLSIMTVSR26FNM.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "7c731376c20836d06baeb0de63b27691986fea49",
+    "kind": "blob",
+    "size_bytes": 1812493,
+    "source_sha256": "517c212abcbdc9e739d9d2ff179086b8285e4a79e84b8474311b486373ff99ac",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/lib_blas_su.ZKWNT44Z3BEESQL3ZN4UXXM6GL5NGBRH.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "20d44a5acbadc5aac4b693bf057005c153e01e0d",
+    "kind": "blob",
+    "size_bytes": 150393,
+    "source_sha256": "54423313ee74ea96c08874bf2aac10758767bfd570ca2dc6ffc5286a5f18b83d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/lib_dop-f2p.H5ICLGM4NKU5EDEIUJIKVMQ6YNOF7IZ6.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "7ef54ebc01bbecad0a83ef372120337e6c87d2e9",
+    "kind": "blob",
+    "size_bytes": 743473,
+    "source_sha256": "0278c270dc8f0c508e96bac97fd5e02a82f35d21b16bff7898c65048c5ae73e2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/lib_test_fo.JF5HTWMUPBXWGAYEBVEJU3OZAHTSVKCT.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "d70625cfc1de12a1bba7e445f4bedfe83c8f2e75",
+    "kind": "blob",
+    "size_bytes": 616262,
+    "source_sha256": "39fd1e3c7898bb8c03e303a74bd0707c721b27f12ed3a22cfb7db6b442ed44a1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libansari.R6EA3HQP5KZ6TAXU4Y4ZVTRPT7UVA53Z.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "8b3f04bf009c755bfd6ae9d82c1ddac7638638ec",
+    "kind": "blob",
+    "size_bytes": 138469,
+    "source_sha256": "b5252c66d721de2aff5da0f3ace7c4a9921c710bb1f209e16b04426766de87fd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libbanded5x.IV7K4MYYFMEQJS43MPJ3LNAM4BGHDKTC.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "92cac5cc03b546f2bc0afe635135a45d50a7912c",
+    "kind": "blob",
+    "size_bytes": 800133,
+    "source_sha256": "4005b6ec26d0b1923a09be16dd8aef1926021206450cd500a15404d06169f1ed",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libbispeu.7AH3PCQ2E2NGLC3AQD7FFAH73KGJTZCJ.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "1dedf7be45fbb19c97435151fde675ad814f9367",
+    "kind": "blob",
+    "size_bytes": 1982740,
+    "source_sha256": "e7b05eddd47251e4f48b77b579753bfea33aa715402ab1cbdf33a061f9b3ce5d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libblkdta00.JKSGYUNT2IIOFU5KLMNH74ERVH2W3O7U.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "c04e4b3bea2bead6db3b1bfc8f5a137e2fb1bc99",
+    "kind": "blob",
+    "size_bytes": 790114,
+    "source_sha256": "8ee79abf73d4103c234bf814bea6248aea8424a809a55ed782a0f97c5f661c63",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libchkder.G7WSOGIYYQO3UWFVEZ3PPXCXR53ADVPA.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "cce6820a4ba00852eff3fcd4c65441bb0ab3a028",
+    "kind": "blob",
+    "size_bytes": 294014,
+    "source_sha256": "692740fcd6d2ec85ec0aec699c79b99a853572ee4d44e675501b0d02ce86aac2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libcobyla2.25EVUSEBAW7VKISARB7LO3UGZPN2HXE3.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "3fe2867c6b25590a84b3ce3f5f30dc78b72a398f",
+    "kind": "blob",
+    "size_bytes": 768439,
+    "source_sha256": "9a4467bceb254ef47d8503845998ccb3abf491fc23df4e78678e1f8e17fe1f48",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libcrypto-1_1-x64.dll",
+    "git_mode": "100644",
+    "git_object": "4375ccc3812068e94ca7fcac02c3115312c399de",
+    "kind": "blob",
+    "size_bytes": 3392000,
+    "source_sha256": "c75d7f399b48ebe2b8aa56427f02a3001b70f6baee074205fa498e3ce67db788",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libd_odr.DBZ6AAQVB3Z3T2U6YYNXYCJ6N6BMHNHX.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "7663e71bbf6662ec11aa035ab127a6eb5545cffb",
+    "kind": "blob",
+    "size_bytes": 1289117,
+    "source_sha256": "ec89505fc1f3bbf788a07f4cf58c0449a771dcba6eb6f8bc2ea7fb6a5ffa57cd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libdcsrch.I2AOPDCXAPDRFNPWY55H5UE7XZSU5CVN.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "37891ba5b5cbf06ddf5ceb0a37b0c5b6dc49893d",
+    "kind": "blob",
+    "size_bytes": 70258,
+    "source_sha256": "a88267a13b2d4d2cd375341e1cd68a272f957f3d53b3b518dd1ae8baf913b4eb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libdet.YQAXIJIVQI5VIZWHGRTNXBN2CBVRZ7AN.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "d074218415d26e3afc9a0355f3c4e7a5e9167bc3",
+    "kind": "blob",
+    "size_bytes": 88590,
+    "source_sha256": "9c1e674618fd9c7d5497ee6dcc7e66c57f11b32e7d530f9eeedde2bb2e4766b4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libdfft.ILEC3FEBHUB6YMZIOYRV3OYTUNEMX7SC.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "4b05896b2b68cf4df45a2bb1be5d4fd1f30b71e1",
+    "kind": "blob",
+    "size_bytes": 1751241,
+    "source_sha256": "2fb0418e099ec9cc97ebbd20c98bf55c28f158d682bb55549732443880ae0390",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libdfitpack.TCSQXP62XZEF2TJFDUO4ZNU2JINJ5MPX.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "0633c8638c25b405b42bc63140d8cfeee57b4f42",
+    "kind": "blob",
+    "size_bytes": 1986953,
+    "source_sha256": "aebf4f9285f8bb201cf62a01b3d135e51ecb41aa5ef17fa4a761c32c67f89c9a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libdgamln.RXAP3Q72BH2V3ZAJ7QVYK3XTB5QLAJCR.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "f00feff7818499d15f9946b1656294c0a8035f43",
+    "kind": "blob",
+    "size_bytes": 2718599,
+    "source_sha256": "3c5947cdcde628ff3b17169f3653d36177d776383c44495e92528b09fbd27af7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libdqag.MIQ6PP5N4HJXMMFN2GLLJGO7762EVXB5.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "bbd4048a5bad95ecbf6a4040add8cc3d786a5017",
+    "kind": "blob",
+    "size_bytes": 927493,
+    "source_sha256": "ff044d97d9acc2feb437f3edd176ba3dd2f4a95304078e63c3cd688efd5254c6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libgetbreak.7MZEXTDAZL76JD35EGR4H25CU5SQ7OJR.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "1735e30ae86ddd368305638584535a07b9a54db2",
+    "kind": "blob",
+    "size_bytes": 373584,
+    "source_sha256": "3b93f71b026ca2af612bb380ed589d4fbd8ae588937e516bce548728326ec23a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libiomp5md.dll",
+    "git_mode": "100644",
+    "git_object": "a475cb82f5f9c5a876b31313ab5512b45b4c5933",
+    "kind": "blob",
+    "size_bytes": 1895280,
+    "source_sha256": "f26925bd80ebc6816ab0cc1b5b2547893f56329ff0bd4b6a5fa4632480963ae2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/liblbfgsb.33SLJFEF5K6FSRSGJUYMMBOV5Q2VBQQN.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "a78c7a9cc06b85bce10d439640a2e65792f20b35",
+    "kind": "blob",
+    "size_bytes": 816917,
+    "source_sha256": "1d02eb027bfaa4b75a3de1abec18381359536ff2844dda341f4712d8005cc16a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/liblsoda-f2.6U7J3XJUXXTJHVXFSVXETXPEPM3P6BBD.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "4ce329526fa8550463bb75fe9b2faa1f8112fdf2",
+    "kind": "blob",
+    "size_bytes": 791184,
+    "source_sha256": "ef8759f2c3bbe204a67bcf649bc6549dcfb2e7fe5096e1c297b9d2e1c3b28818",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libmvndst.5VXNIPAPINAF5NIHXAFNA4OTHOPNDEWG.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "f58d897a471cf78a55c0058585e32a1b67099db1",
+    "kind": "blob",
+    "size_bytes": 166812,
+    "source_sha256": "d20557696192a97a150961881616c7298834ffd035dbe507b094f8ed50e5c847",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libnnls.4HUTGAJQTI623WTX372VAIIWXRLC62YU.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "c96e7f5ea6d72c699202ae34d6f17bfef7f478ac",
+    "kind": "blob",
+    "size_bytes": 638335,
+    "source_sha256": "c24b3b603d7a0d8156d3104435c5067305416815cee5e170003363067df0f90a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libopenblas.3HBPCJB5BPQGKWVZAVEBXNNJ2Q2G3TUP.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "77b6652745ca24fb021204ee0a5a4be78ed82cfa",
+    "kind": "blob",
+    "size_bytes": 32862022,
+    "source_sha256": "7e6de22ea0d5d58442aca43c7a0fa9a91120e3c74834cc85a06b47558db017ed",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libopenblas.NOIJJG62EMASZI6NYURL6JBKM4EVBGM7.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "2e485fcc622d80db45348838e7e236bd814572a5",
+    "kind": "blob",
+    "size_bytes": 32939993,
+    "source_sha256": "d5829539a906c39eabb0e1459af04df94184f887996e8a7253c886edee3017e9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libslsqp_op.RGGN6ZOFD2K47X7YRNDYCM7JFP4AGLER.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "e457adc11ca43f54c06eab4ebbd1120a9f7403e6",
+    "kind": "blob",
+    "size_bytes": 256535,
+    "source_sha256": "9272654f3e168f6e4681f61375667dff1535a1e8a51618e57f0b6d99aa1492aa",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libspecfun.LQCTHMCYNULEOOGKIO6AGREE6D6V37RU.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "ae3d6a328b63135920c46c401d1ec96a700cf7a0",
+    "kind": "blob",
+    "size_bytes": 1402857,
+    "source_sha256": "434351e34a6c212a200dfaabdb0024a195960d81ed410d1105ea06618d38d78e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libssl-1_1-x64.dll",
+    "git_mode": "100644",
+    "git_object": "bcca49dec94e07cba2b06f170266f72a5407b586",
+    "kind": "blob",
+    "size_bytes": 679424,
+    "source_sha256": "04f101f0414ed02c2dcacba9cdcef0ec8c2164905dfb77b05d139408765c8c1f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libvode-f2p.44RKR6QPGELJ5HGR5ZGIY5WBXV7XFSWQ.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "b0cb4f72fc37b24c5cbe1bb56b01fbe24c0033fa",
+    "kind": "blob",
+    "size_bytes": 1018595,
+    "source_sha256": "b8db24af3f6c503b07ad4552f961ac04efb6837f26c248be3ab6ee9b3c4730d1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libwrap_dum.CQ4UJQTJ4SUNFQAIBWNFTZVDBX2OSKRS.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "f2c381f1d76fa43fc6fb0e31e31603118b27e00e",
+    "kind": "blob",
+    "size_bytes": 173254,
+    "source_sha256": "2b1b9415e56fdab8715ce7c027e33dfa4fedc216517fee5ce43b54e54083306f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/libwrap_dum.YD7ZS7FGJVQTBIWSXSFUDU772OKVHLR5.gfortran-win_amd64.dll",
+    "git_mode": "100644",
+    "git_object": "fc24f6ed2e9bb8a9045dc9c23ccde9d4b83f71cd",
+    "kind": "blob",
+    "size_bytes": 67361,
+    "source_sha256": "5518b776bb896aa2e75d82d1391cfa8615aaf01e0a4ea9a58ba0f3093ac92e6b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/lightgbm/lib_lightgbm.dll",
+    "git_mode": "100644",
+    "git_object": "caef22e98159ad408ed4722e5bd2ed89bb1832c7",
+    "kind": "blob",
+    "size_bytes": 1207808,
+    "source_sha256": "ca136d4eae4a91539168b2b4cffdf1de24914af23b36c62d132921261cf1151f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/msvcp140.dll",
+    "git_mode": "100644",
+    "git_object": "4a5ca4f47a741e3ed243ae1d34e0e1f7b046ec32",
+    "kind": "blob",
+    "size_bytes": 633152,
+    "source_sha256": "517cd3aac2177a357cca6032f07ad7360ee8ca212a02dd6e1301bf6cfade2094",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/core/_multiarray_tests.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "c38110f51c7d3071405131b12939866ce2295584",
+    "kind": "blob",
+    "size_bytes": 106496,
+    "source_sha256": "30d7842053f8eb5c82b75584fab5fdee14a0dd605786d63060a6c950d5961b3c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/core/_multiarray_umath.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "8ac64607ee0b8ab2d407a93814d4951cf29c8f36",
+    "kind": "blob",
+    "size_bytes": 2769408,
+    "source_sha256": "92686ce1874fc60d8fd3b6e50120cfda23ec79d5cdd0ff35e15477b0ab13fc2e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/fft/_pocketfft_internal.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "78cb86277155e498bbdf7ded031dce0ade9a00d3",
+    "kind": "blob",
+    "size_bytes": 112640,
+    "source_sha256": "09e7b86543396b1c28231f50a71dace7234d64d348849241eb364f7a0facc959",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/linalg/_umath_linalg.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "2585b724b9dbfdfaf35c95a922731245b40bc152",
+    "kind": "blob",
+    "size_bytes": 153600,
+    "source_sha256": "ead13c0153c1d71c655d589ec1cb84fc3c25cb55cf9a0a55083b74c51c599036",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/linalg/lapack_lite.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "69f7da13a227c200c5070b759133cfd0d8573653",
+    "kind": "blob",
+    "size_bytes": 21504,
+    "source_sha256": "aad4cda0d636038ea313016a1782a672fa0f87aab6316a8d4c3d8fef2e2375e5",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/random/_bounded_integers.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "fa463dd2336c8c2efc7d34d0798919846d2a6a22",
+    "kind": "blob",
+    "size_bytes": 238592,
+    "source_sha256": "91a62d331c69474e69dc394ce642e1914f2b2485e901a0674f282750eb4b718c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/random/_common.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "e687f29d1d82aebbff3b227b61fb98871b057cfe",
+    "kind": "blob",
+    "size_bytes": 178688,
+    "source_sha256": "42104c52504d153b42e72934e99f2d09e908542a5cb09868cb3fe2f89ccfd422",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/random/_generator.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "32e768af62df7500d8de37a4cb81519b1cbcdfdd",
+    "kind": "blob",
+    "size_bytes": 646144,
+    "source_sha256": "c108630a8341acae337ba7c12916e7ee469394f3380b49fb5cf10b8b6f1d6f97",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/random/_mt19937.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "5ba68f5e5f625b32ba18e6c40b2f42cc69c7bb0f",
+    "kind": "blob",
+    "size_bytes": 77824,
+    "source_sha256": "ae91ad267b384c67311bce0ba593caaa7fa46dd65688e0905fba2a60832e729b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/random/_pcg64.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "bde8c8998dcd7a7fd9b3f589baa5416db5d2382b",
+    "kind": "blob",
+    "size_bytes": 65024,
+    "source_sha256": "64f8e10941515a4210425f3f0801a59493f54af3311739c9d790652b34da303c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/random/_philox.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "f7e7168de4af423c9f789727ce62d02abc928567",
+    "kind": "blob",
+    "size_bytes": 72192,
+    "source_sha256": "c232b92c2b40c0361d3925a5e0086607cc15700f4e06dae38f01dfe60af2fe06",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/random/_sfc64.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "84fa1046979e5fe06a381eb8ccd5c5e6e21013df",
+    "kind": "blob",
+    "size_bytes": 53248,
+    "source_sha256": "a1f6a74cfdce6235d3a0de39b3b443bc4a66a6c5fb7323704143ba9af8162880",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/random/bit_generator.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "331db36940987c20afa5fafa9ceece6280b44528",
+    "kind": "blob",
+    "size_bytes": 151552,
+    "source_sha256": "e5ce92175656733a321273a47d1acc98c47acf27399d69d449b000c69daee17d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/numpy/random/mtrand.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "6e17ea8e8964f576c2f5333bf5efe839ea19cf43",
+    "kind": "blob",
+    "size_bytes": 561152,
+    "source_sha256": "3d430a7b6c21e779322eca9b8998490745b6426b9c7c43cae82859658c9cbae4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/algos.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "978083a4884155cf1792a6c2cbcc2df4ff170ec2",
+    "kind": "blob",
+    "size_bytes": 1297920,
+    "source_sha256": "9d9950873789fe869e6a7bd28e5fc8b60b162ae0c2eb6ddb84720c12389b20dd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/groupby.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "9308a96f76ce2a373eea6aeb7417c461736e3a5a",
+    "kind": "blob",
+    "size_bytes": 954880,
+    "source_sha256": "84e7f69b07298bc92449e3f4fe241fd427cfb7e9706b274b6410bc04b30fee6a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/hashing.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "0597594119f5d0673cd1bdb6f86c37d2da595b3f",
+    "kind": "blob",
+    "size_bytes": 161792,
+    "source_sha256": "7f229ab453d2a8ae33db10b414a55cd1f364e68ed04f140fba4b78a63e32e13c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/hashtable.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "af3f3a10fdd40ffbaa42f879ad754f1a7ab16293",
+    "kind": "blob",
+    "size_bytes": 534016,
+    "source_sha256": "d82ea3de5519dcd93e38a70e3a07b99d7649abb2fa05dc3a06f258115c5a5d10",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/index.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "f34f6b074165285d6ab7b9ef95882c756036198f",
+    "kind": "blob",
+    "size_bytes": 530432,
+    "source_sha256": "3bfcb3bc59b4966b3f2ac2f3ff3e300a33adc8328b7a839abd8de9f19623f9b2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/indexing.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "5611f593f7e97aa09b6ed99e8c05402bdc7715b1",
+    "kind": "blob",
+    "size_bytes": 45568,
+    "source_sha256": "0a6e88d4fbd15d5b4aaf017f7b8f35ee425e8e4daab52ac77e569a39fb3b408a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/internals.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "ac4e3df2119bfc26a961d78c859b3663a2bd26c4",
+    "kind": "blob",
+    "size_bytes": 223744,
+    "source_sha256": "fa36bec8ac2a0ff5dbcae63d199a8eef82b843ea63eb9506f93333e2419169ea",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/interval.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "94a3b2e464d27d7d400bbf55e99ea6f3ba74fded",
+    "kind": "blob",
+    "size_bytes": 1166848,
+    "source_sha256": "31ea67d017fc9c7803387c034d3491fec29fb44aa719a9d9beab6e699f6ba23f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/join.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "00de74b60e28d0fec2644d7224321a9df1f3e734",
+    "kind": "blob",
+    "size_bytes": 1989632,
+    "source_sha256": "8d3a0c85c2c875217c3e01694dfd8026c236313493a5778f9eb465e5d8cde4d6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/json.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "87fdbb3a46f9ecbfd140d4b069ad972215a226e7",
+    "kind": "blob",
+    "size_bytes": 66048,
+    "source_sha256": "4c2a85986a6e2ea3d466704a933f1cc85606076f965cbacd731a4e0dd75263fe",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/lib.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "5a3f898275a6ec85540a7f169bda4731221f099b",
+    "kind": "blob",
+    "size_bytes": 465408,
+    "source_sha256": "559931b517b2834cb60d4e792aa15c3f0453041a0d40f83525c01a2ec884736a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/missing.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "1484c84fbcafe4c5a87e9bff155665ae0ccc0c87",
+    "kind": "blob",
+    "size_bytes": 165888,
+    "source_sha256": "615fe5511019f4d9377f3903f87a6e0b5f40a3c520ef52ec49ceeaa834141943",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/ops.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "303cffa28cdf8a0ef4a35b86c0b60f6cbbc1d859",
+    "kind": "blob",
+    "size_bytes": 193024,
+    "source_sha256": "e601dac2ef9d4d653a771844d86c99d6d26f1008d2343692c1c0363d4656c294",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/ops_dispatch.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "931eb76e58e6af9ca9017de77732fcefa330f8b1",
+    "kind": "blob",
+    "size_bytes": 52224,
+    "source_sha256": "49a8da2acc0294769975396bd6d531e6ff481c11dbd8a446190d3e852e1fd632",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/parsers.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "30548e46b5ee678c3b8430ea2ff7de16854f5b6c",
+    "kind": "blob",
+    "size_bytes": 442368,
+    "source_sha256": "9e496ca3dfd91af249b27b55c2b645f1a83cfc00c9929d1158417aed7b336bce",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/properties.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "82dedda71508a5fc37ee69ec2970d79de8a7b623",
+    "kind": "blob",
+    "size_bytes": 61440,
+    "source_sha256": "bd25243305d20eef84f521eb6f1a2151b47e1bb3111d958588bc04811eb86f2a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/reduction.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "96dc4239a53a1148068e31d196c9973b162943fd",
+    "kind": "blob",
+    "size_bytes": 304128,
+    "source_sha256": "72db1da74fd262e9ea813a0aeed677d40a6161d798842528f9d68f5e7a668889",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/reshape.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "312ac0e5b260810961a5d8a632cfa03558754f8e",
+    "kind": "blob",
+    "size_bytes": 236544,
+    "source_sha256": "b137b6ea13ab62d3e28f41e4d9ebe2d2ea86f843e524655209a5e7f2ff727ccc",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/sparse.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "80585363f69f51fe54d565d68b9fea01cfd79319",
+    "kind": "blob",
+    "size_bytes": 845824,
+    "source_sha256": "42af16d2fccdac572322988d96ece1719c0d9bef581a4a9ae23ac092d2259110",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/testing.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "7980d1e38d01fa49175f667f652185f4d36fa34c",
+    "kind": "blob",
+    "size_bytes": 70144,
+    "source_sha256": "6c210c9000867892e814f66731fbe120d262e7b281584821d69faa0e154b6026",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslib.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "4e9a6ca17fbd6d31c60d6007d588755893d7e867",
+    "kind": "blob",
+    "size_bytes": 258048,
+    "source_sha256": "cb2ec42ec27741acafc8b11dced1aa30a2d096a134c82385a5e98968a52a3b40",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/c_timestamp.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "b5b80728b3c0cb4dae6881e8feebf995c9b07045",
+    "kind": "blob",
+    "size_bytes": 222208,
+    "source_sha256": "7dd0aae70a31a802eab16520843ca93bba5c1fc3b1b0c323092e3b23af9de48d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/ccalendar.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "7933edafddda422bc6b16101563051ffe5d7c902",
+    "kind": "blob",
+    "size_bytes": 57856,
+    "source_sha256": "dc8507fe5b7d7106beb9e41db3c154fcbfbfb30528cc293a5b82e0173b6c28dd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/conversion.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "90316552ebc411b7fc3bb11c3e01a4391aef459e",
+    "kind": "blob",
+    "size_bytes": 242176,
+    "source_sha256": "a60c965e4a09ebf6308d947ca128c317c13cc15f20c4d449096cf55951d02206",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/fields.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "aa5dda26a33861a7baf8f3fcf83e4841da32bdcf",
+    "kind": "blob",
+    "size_bytes": 225280,
+    "source_sha256": "9535611fe11bbe95abf8e4e83adc561d551e1f6311c83d300dbd6f2808dc4473",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/frequencies.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "0a0dedcd691d0c0204e2757e54a6dcfcce5f8407",
+    "kind": "blob",
+    "size_bytes": 116224,
+    "source_sha256": "22f207be724c32d9c88915d75ff19f02ba1902935f1e06ec9ce9358aae2b76d3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/nattype.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "6c677953da34dd2686ba399d2b031c495812d472",
+    "kind": "blob",
+    "size_bytes": 185344,
+    "source_sha256": "0628f6e27d75027a6a15bea28f6ebd9242cf03efefc7071faaff46211b67b61c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/np_datetime.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "db7c2f8a0b069b0d07db84e9d2d0e95e53e4524b",
+    "kind": "blob",
+    "size_bytes": 47616,
+    "source_sha256": "37aebe21edc2ebc13de64ab63723b2bdc8effa2fe01082b7fd99fd63bdcceed6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/offsets.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "b889d8456b662aab07774b7784be15401445701d",
+    "kind": "blob",
+    "size_bytes": 351232,
+    "source_sha256": "18aac2b238007b801b26309d79e96bc925281de0c412f23c01f027c54ad0657c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/parsing.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "dee59658263ada741ab07e2d709075d73eb48894",
+    "kind": "blob",
+    "size_bytes": 331264,
+    "source_sha256": "d6dbf8ea6e47c2d0652077756651196a97a8ea797fb518720fc80cae254e723b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/period.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "ac44217c26b84b1cd59b147c92413cd4bfb39d3b",
+    "kind": "blob",
+    "size_bytes": 372224,
+    "source_sha256": "533a98ae6326bfe867d380939e43f14e4d5ed2349726097ab4f4337e309a12c3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/resolution.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "a077762174adbe20e5ef4e0bec50395fad0bb849",
+    "kind": "blob",
+    "size_bytes": 218624,
+    "source_sha256": "6017812fd5c8e0e3de076c774167dabe5fe87124a87fb3701ebdd7ff58f8df5b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/strptime.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "583cd7f978946a6fc99ea12634c955313df19149",
+    "kind": "blob",
+    "size_bytes": 322560,
+    "source_sha256": "a54cd09098e3ee8ced51aee5d8cb8620b4f4508c4041d9728a1acf84b688130d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/timedeltas.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "6eddc6f01732f0c03ceb3c26c10e2ce207ec17bb",
+    "kind": "blob",
+    "size_bytes": 390656,
+    "source_sha256": "7d38f74154a35838bb3beb3f11446da088cf5e4eb8f7f2c287b0dd110b716d9d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/timestamps.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "bbb952e855947f5e97e6cb197a28bd0e853d11f6",
+    "kind": "blob",
+    "size_bytes": 250880,
+    "source_sha256": "d4aac98042e453aec4958dc0ff1397c917605f3764480596d31fe7d37c4b5cdb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/timezones.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "ff9e6eea9e519aacfc99df2ac0e5279e40944336",
+    "kind": "blob",
+    "size_bytes": 197632,
+    "source_sha256": "aa555ce70472f1878a7b55c2c83e9594804100d751c9125f071afae48d87e2c1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/tslibs/tzconversion.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "97f6c66afcd373e6367f4a9911c1172b62a82075",
+    "kind": "blob",
+    "size_bytes": 232960,
+    "source_sha256": "302e28d078cf1810dc777591b6d3c6e9f5c0c431870f0eabbd5f1ff39f697f9a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/window/aggregations.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "6f4eb303aa78373e74bd8430c7be8ac42e5369f6",
+    "kind": "blob",
+    "size_bytes": 346624,
+    "source_sha256": "f7441811fe1724ae3a17343e83fabf36a90eb5c2267b816861b4c0770186dad7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/window/indexers.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "acda768a214c37bd1a1c87acd8789da5b6233f1e",
+    "kind": "blob",
+    "size_bytes": 152576,
+    "source_sha256": "2284f036a54ba4201debaec93fdb173636a03d75c07141625ea4e2bb6b83d353",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/_libs/writers.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "c41bde0805c187172064081f747e8a1bf9cb398f",
+    "kind": "blob",
+    "size_bytes": 189952,
+    "source_sha256": "a9dfcacc86e08efd101ce3aafc8b6bd9ae593ab6afecef2f28e510c9e057e5ca",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP22 SAS NWAU Calculator/calculators/Scorer_v3/pandas/io/sas/_sas.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "9871f47ab166b7d10f249600b1bb466addcff27f",
+    "kind": "blob",
+    "size_bytes": 190976,
+    "source_sha256": "867f1bdc89b45efbece1da7ac8b9f4bed2180bacadcd6873cae37676fdd08f9e",
+    "disposition": "external_source_archive"
+  }
+]

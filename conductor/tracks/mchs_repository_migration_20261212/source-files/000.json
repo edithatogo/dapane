@@ -1,0 +1,1563 @@
+[
+  {
+    "source_path": ".DS_Store",
+    "git_mode": "100644",
+    "git_object": "50d1cf404c6e2729ee784b89e947edb94a3af17c",
+    "kind": "blob",
+    "size_bytes": 6148,
+    "source_sha256": "fe636d706e979ec76410e77fc75ec5648512b2b4a4dc3b15a5a35e165d77a873",
+    "disposition": "filesystem_metadata"
+  },
+  {
+    "source_path": ".agents/plugins/conductor",
+    "git_mode": "160000",
+    "git_object": "6e8f9a860bcdd6a2c423473c12e745200688c633",
+    "kind": "commit",
+    "size_bytes": 0,
+    "disposition": "donor_agent_submodule"
+  },
+  {
+    "source_path": ".cargo/config.toml",
+    "git_mode": "100644",
+    "git_object": "3de4b62c45e0e01b8820706c5fa2187a0d0fef46",
+    "kind": "blob",
+    "size_bytes": 259,
+    "source_sha256": "17fd5bafc997c26dbe61a5497eb6c2a0498498ed3af19ce233aa5c851433ac76",
+    "disposition": "imported",
+    "destination": "providers/mchs/.cargo/config.toml",
+    "destination_sha256": "17fd5bafc997c26dbe61a5497eb6c2a0498498ed3af19ce233aa5c851433ac76"
+  },
+  {
+    "source_path": ".dockerignore",
+    "git_mode": "100644",
+    "git_object": "7b46051b0a118bf8d2f79f5a542b30568bd4153a",
+    "kind": "blob",
+    "size_bytes": 138,
+    "source_sha256": "eff01c646ffb4b910dc1bd9bb9b1615df334b2ec871c8e5259a2887ef44bdb44",
+    "disposition": "imported",
+    "destination": "providers/mchs/.dockerignore",
+    "destination_sha256": "eff01c646ffb4b910dc1bd9bb9b1615df334b2ec871c8e5259a2887ef44bdb44"
+  },
+  {
+    "source_path": ".github/CODEOWNERS",
+    "git_mode": "100644",
+    "git_object": "8de0b9bfeb5475606ed0a6518083c3160db1b6d9",
+    "kind": "blob",
+    "size_bytes": 271,
+    "source_sha256": "2a7cf6441590f49c1ea18a157e2bfad763cf630f61b113f8c139035d4ad51cfc",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/CODEOWNERS",
+    "destination_sha256": "2a7cf6441590f49c1ea18a157e2bfad763cf630f61b113f8c139035d4ad51cfc"
+  },
+  {
+    "source_path": ".github/ISSUE_TEMPLATE/power-platform-blocker-power-app-operation-pages-are-source-ux-complete-but-not-live-runtime-proven.yml",
+    "git_mode": "100644",
+    "git_object": "ec4ebf9db5bfdf63dbb8cbd24802eb96489c1b03",
+    "kind": "blob",
+    "size_bytes": 1869,
+    "source_sha256": "37f15e856147f33f624c86d52a48eedaa0384f6eb6c2df1fad96ec4d3e6bbca2",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/ISSUE_TEMPLATE/power-platform-blocker-power-app-operation-pages-are-source-ux-complete-but-not-live-runtime-proven.yml",
+    "destination_sha256": "37f15e856147f33f624c86d52a48eedaa0384f6eb6c2df1fad96ec4d3e6bbca2"
+  },
+  {
+    "source_path": ".github/ISSUE_TEMPLATE/power-platform-blocker-production-service-boundary-execution-evidence.yml",
+    "git_mode": "100644",
+    "git_object": "45d6f01100b2a1893a5217ee338c889c31624e8e",
+    "kind": "blob",
+    "size_bytes": 1831,
+    "source_sha256": "50991ee4ec660dfaa18287967f80916fc66aee74f659ceb025ecf80404766fb1",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/ISSUE_TEMPLATE/power-platform-blocker-production-service-boundary-execution-evidence.yml",
+    "destination_sha256": "50991ee4ec660dfaa18287967f80916fc66aee74f659ceb025ecf80404766fb1"
+  },
+  {
+    "source_path": ".github/ISSUE_TEMPLATE/power-platform-blocker-real-power-automate-flow-component-smoke-evidence.yml",
+    "git_mode": "100644",
+    "git_object": "504b469cb8aa54e7c97d2bafcc97320f57f4ca96",
+    "kind": "blob",
+    "size_bytes": 1807,
+    "source_sha256": "31941764bcc22307887be858fe92c2c0ee38d1724ec15418309b32a8dbc13a72",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/ISSUE_TEMPLATE/power-platform-blocker-real-power-automate-flow-component-smoke-evidence.yml",
+    "destination_sha256": "31941764bcc22307887be858fe92c2c0ee38d1724ec15418309b32a8dbc13a72"
+  },
+  {
+    "source_path": ".github/ISSUE_TEMPLATE/power-platform-blocker-service-boundary-production-endpoint-and-connection-reference-values.yml",
+    "git_mode": "100644",
+    "git_object": "1b3921ce604ea3f5ce7b304395f0517a33fa36c3",
+    "kind": "blob",
+    "size_bytes": 1923,
+    "source_sha256": "824d04187e4c2000a883c5e0c1295535e047c345d13d34baf8fda30270ea7292",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/ISSUE_TEMPLATE/power-platform-blocker-service-boundary-production-endpoint-and-connection-reference-values.yml",
+    "destination_sha256": "824d04187e4c2000a883c5e0c1295535e047c345d13d34baf8fda30270ea7292"
+  },
+  {
+    "source_path": ".github/codecov.yml",
+    "git_mode": "100644",
+    "git_object": "fa10009bf1360ec6df3e1eb9a9e34d3e0902efb9",
+    "kind": "blob",
+    "size_bytes": 260,
+    "source_sha256": "d54e8b44b566106906c6e5505b61075aa9769dff96ac21d21330fc7703610662",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/codecov.yml",
+    "destination_sha256": "d54e8b44b566106906c6e5505b61075aa9769dff96ac21d21330fc7703610662"
+  },
+  {
+    "source_path": ".github/dependency-review-config.yml",
+    "git_mode": "100644",
+    "git_object": "42d1cad9369f3f0c73372430d90515975be19dcc",
+    "kind": "blob",
+    "size_bytes": 324,
+    "source_sha256": "5ab9f42b44ca7560690e95e283c2ef4b8aa1913d5660bf2299c10e3253ba6bcb",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/dependency-review-config.yml",
+    "destination_sha256": "5ab9f42b44ca7560690e95e283c2ef4b8aa1913d5660bf2299c10e3253ba6bcb"
+  },
+  {
+    "source_path": ".github/release-drafter.yml",
+    "git_mode": "100644",
+    "git_object": "cb449660e1751141491cea92b4995e54d67c05f0",
+    "kind": "blob",
+    "size_bytes": 910,
+    "source_sha256": "25158519ff6b56bdc32d7af59b829b2087604a9d8b6be90755fcbb2654d83722",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/release-drafter.yml",
+    "destination_sha256": "25158519ff6b56bdc32d7af59b829b2087604a9d8b6be90755fcbb2654d83722"
+  },
+  {
+    "source_path": ".github/scripts/generate_release_sbom.sh",
+    "git_mode": "100644",
+    "git_object": "c626821c77bbbf867c26431c7c2e54ff0af4ce05",
+    "kind": "blob",
+    "size_bytes": 1266,
+    "source_sha256": "8060dfb6a08daa51876fb0d628644ea8d48b9ae501b92abf006953f7e285816e",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/scripts/generate_release_sbom.sh",
+    "destination_sha256": "8060dfb6a08daa51876fb0d628644ea8d48b9ae501b92abf006953f7e285816e"
+  },
+  {
+    "source_path": ".github/scripts/validate_mcp_package_artifacts.py",
+    "git_mode": "100644",
+    "git_object": "b2f5bddb3afb71dfaab14b22bcbc42cc66f65f37",
+    "kind": "blob",
+    "size_bytes": 4179,
+    "source_sha256": "a015a6813c9018461876d2f935a8ab405b71095fbee5af80624ac73ed4c4e54d",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/scripts/validate_mcp_package_artifacts.py",
+    "destination_sha256": "a015a6813c9018461876d2f935a8ab405b71095fbee5af80624ac73ed4c4e54d"
+  },
+  {
+    "source_path": ".github/scripts/validate_release_metadata.py",
+    "git_mode": "100644",
+    "git_object": "a8d10c995d111bb0c811b0c9a94cf5455e9e50bf",
+    "kind": "blob",
+    "size_bytes": 4885,
+    "source_sha256": "f30b916fc754b63064af5b7294e6aa956669e2046fcccb142c20dd6a10d1a603",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/scripts/validate_release_metadata.py",
+    "destination_sha256": "f30b916fc754b63064af5b7294e6aa956669e2046fcccb142c20dd6a10d1a603"
+  },
+  {
+    "source_path": ".github/workflows/calculation-properties.yml",
+    "git_mode": "100644",
+    "git_object": "c87f69c1dc76b3756347de8cdcffe6c4aebb4d46",
+    "kind": "blob",
+    "size_bytes": 2029,
+    "source_sha256": "7b70fbcadd08ddf9a9076e413544c4054506ff7bacd9523756da49cea99ed0f9",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/calculation-properties.yml",
+    "destination_sha256": "7b70fbcadd08ddf9a9076e413544c4054506ff7bacd9523756da49cea99ed0f9"
+  },
+  {
+    "source_path": ".github/workflows/codeql.yml",
+    "git_mode": "100644",
+    "git_object": "840a7ba44a23be44cf89ab23607759fff79ad430",
+    "kind": "blob",
+    "size_bytes": 677,
+    "source_sha256": "9f8e8403cb07cdf3f2782f86885a0fa956c53a44a72cebf029f351035e723314",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/codeql.yml",
+    "destination_sha256": "9f8e8403cb07cdf3f2782f86885a0fa956c53a44a72cebf029f351035e723314"
+  },
+  {
+    "source_path": ".github/workflows/conda-recipe.yml",
+    "git_mode": "100644",
+    "git_object": "398167f23d47394842fcadb3aa5ba1a31fe7e3be",
+    "kind": "blob",
+    "size_bytes": 3284,
+    "source_sha256": "c6d0da0c8e82475eb18d0ed12388e91eb84c18ca2fbfd67eb9f9492fa8923207",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/conda-recipe.yml",
+    "destination_sha256": "c6d0da0c8e82475eb18d0ed12388e91eb84c18ca2fbfd67eb9f9492fa8923207"
+  },
+  {
+    "source_path": ".github/workflows/docs-site.yml",
+    "git_mode": "100644",
+    "git_object": "40e854c2ab52957099d015e533a79e833736dab8",
+    "kind": "blob",
+    "size_bytes": 2165,
+    "source_sha256": "54330af19afc79dc4ac3b60bc4e49316b17e12bd72aacf4e3028a97daf5ee1b9",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/docs-site.yml",
+    "destination_sha256": "54330af19afc79dc4ac3b60bc4e49316b17e12bd72aacf4e3028a97daf5ee1b9"
+  },
+  {
+    "source_path": ".github/workflows/fair-software.yml",
+    "git_mode": "100644",
+    "git_object": "9a6c8af9e63cfef2ac26e9d38c404563b5e149bf",
+    "kind": "blob",
+    "size_bytes": 544,
+    "source_sha256": "02175d61f6d51b755259ecff9553187f987361bfc3ff038ad101c0e90474b7e4",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/fair-software.yml",
+    "destination_sha256": "02175d61f6d51b755259ecff9553187f987361bfc3ff038ad101c0e90474b7e4"
+  },
+  {
+    "source_path": ".github/workflows/grype.yml",
+    "git_mode": "100644",
+    "git_object": "9073e8f062c26cdf45f3de8e6912f99365c1dfda",
+    "kind": "blob",
+    "size_bytes": 2104,
+    "source_sha256": "0f19ddbfbbcaec8a0fc27e9b7589d2ef82e98fa20f48912e3c9ca1801681cadb",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/grype.yml",
+    "destination_sha256": "0f19ddbfbbcaec8a0fc27e9b7589d2ef82e98fa20f48912e3c9ca1801681cadb"
+  },
+  {
+    "source_path": ".github/workflows/hardware-matrix.yml",
+    "git_mode": "100644",
+    "git_object": "defa8088949acde6f6417c9bb3dbd5f9dcb38abd",
+    "kind": "blob",
+    "size_bytes": 2021,
+    "source_sha256": "8e24143531b7a78815343d899b748b6d8566a741546a4dee64b566c748b30db1",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/hardware-matrix.yml",
+    "destination_sha256": "8e24143531b7a78815343d899b748b6d8566a741546a4dee64b566c748b30db1"
+  },
+  {
+    "source_path": ".github/workflows/julia-consumer-qualification.yml",
+    "git_mode": "100644",
+    "git_object": "0c5c932b318dd804255cab2098694c8bf80bbdf9",
+    "kind": "blob",
+    "size_bytes": 7112,
+    "source_sha256": "ef1dcc67972a553c745ea864ef3522e3dcf9961aa4da7448c4a821bf3b24b9d8",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/julia-consumer-qualification.yml",
+    "destination_sha256": "ef1dcc67972a553c745ea864ef3522e3dcf9961aa4da7448c4a821bf3b24b9d8"
+  },
+  {
+    "source_path": ".github/workflows/julia-registry-history-rehearsal.yml",
+    "git_mode": "100644",
+    "git_object": "3a58c13fdd60d700ae4768ddbea6c32ef5330924",
+    "kind": "blob",
+    "size_bytes": 1368,
+    "source_sha256": "411302306bb98cbcedd7e9cb1faa1e324d0b8e94923973011cb8188977e40c76",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/julia-registry-history-rehearsal.yml",
+    "destination_sha256": "411302306bb98cbcedd7e9cb1faa1e324d0b8e94923973011cb8188977e40c76"
+  },
+  {
+    "source_path": ".github/workflows/julia-synthetic-transfer.yml",
+    "git_mode": "100644",
+    "git_object": "533b0402bccd33f1d743c2e10d0bcc378e043c7f",
+    "kind": "blob",
+    "size_bytes": 3244,
+    "source_sha256": "e81fb6f01860ed70121791eabd9707a0e506da51d681e60b1735d03c7023eefd",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/julia-synthetic-transfer.yml",
+    "destination_sha256": "e81fb6f01860ed70121791eabd9707a0e506da51d681e60b1735d03c7023eefd"
+  },
+  {
+    "source_path": ".github/workflows/language-registry-live.yml",
+    "git_mode": "100644",
+    "git_object": "33811f10e5fa9a34a216928c20bf2fc823b466f7",
+    "kind": "blob",
+    "size_bytes": 1183,
+    "source_sha256": "69d5f79ec88616e98e37a1765fbec33c8d855e861d92484de628f6be3c437407",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/language-registry-live.yml",
+    "destination_sha256": "69d5f79ec88616e98e37a1765fbec33c8d855e861d92484de628f6be3c437407"
+  },
+  {
+    "source_path": ".github/workflows/power-bi-devops.yml",
+    "git_mode": "100644",
+    "git_object": "3f6141a4ede4b694a72a0d0ba9343fc25f2fd79f",
+    "kind": "blob",
+    "size_bytes": 962,
+    "source_sha256": "65d407352fe5bcc235ad385122168bb54352d2705acd1875f65c56cd67acff09",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/power-bi-devops.yml",
+    "destination_sha256": "65d407352fe5bcc235ad385122168bb54352d2705acd1875f65c56cd67acff09"
+  },
+  {
+    "source_path": ".github/workflows/power-platform-alm.yml",
+    "git_mode": "100644",
+    "git_object": "26cfce4d7992516fe123ecb4b1c8710da266ba9a",
+    "kind": "blob",
+    "size_bytes": 4597,
+    "source_sha256": "c16bca7e45fa958db03b3034370cb376af533374100f5b44f5e6891d30bca486",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/power-platform-alm.yml",
+    "destination_sha256": "c16bca7e45fa958db03b3034370cb376af533374100f5b44f5e6891d30bca486"
+  },
+  {
+    "source_path": ".github/workflows/power-platform-official-actions.yml",
+    "git_mode": "100644",
+    "git_object": "5669872a013ac355c844d34abcaef166f50e8937",
+    "kind": "blob",
+    "size_bytes": 3056,
+    "source_sha256": "27d77b0d4099efc76c3780df186fe480ee0f06a57fae7e946f9c606ebe9bf66b",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/power-platform-official-actions.yml",
+    "destination_sha256": "27d77b0d4099efc76c3780df186fe480ee0f06a57fae7e946f9c606ebe9bf66b"
+  },
+  {
+    "source_path": ".github/workflows/pr-ci.yml",
+    "git_mode": "100644",
+    "git_object": "1b9a30aff98bbebc1fa07a38eaad68486c879376",
+    "kind": "blob",
+    "size_bytes": 8235,
+    "source_sha256": "2ff96b9f3ed7cf2de7c6d71a14078247164ee8c488c690e882f03006b2eba7bc",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/pr-ci.yml",
+    "destination_sha256": "2ff96b9f3ed7cf2de7c6d71a14078247164ee8c488c690e882f03006b2eba7bc"
+  },
+  {
+    "source_path": ".github/workflows/privacy-secrets.yml",
+    "git_mode": "100644",
+    "git_object": "c9a6520b2d9e7481a7237f0cc4cef99514630c25",
+    "kind": "blob",
+    "size_bytes": 1468,
+    "source_sha256": "94584eebd06e19200d085e38809f5af2cb5f76b3830ba96e4487d77f2a87b7d8",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/privacy-secrets.yml",
+    "destination_sha256": "94584eebd06e19200d085e38809f5af2cb5f76b3830ba96e4487d77f2a87b7d8"
+  },
+  {
+    "source_path": ".github/workflows/privacy.yml",
+    "git_mode": "100644",
+    "git_object": "2c1ce6efee46000deaa3ce1cbf20bb3061b916af",
+    "kind": "blob",
+    "size_bytes": 951,
+    "source_sha256": "09c8e53a52c25dad538697377d49373d15bba1a86d5b3be40d624be2848ba911",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/privacy.yml",
+    "destination_sha256": "09c8e53a52c25dad538697377d49373d15bba1a86d5b3be40d624be2848ba911"
+  },
+  {
+    "source_path": ".github/workflows/publish-maven-central.yml",
+    "git_mode": "100644",
+    "git_object": "01cc1db7855e24aa29afd01a745f43e6578cb320",
+    "kind": "blob",
+    "size_bytes": 2761,
+    "source_sha256": "e7a5fd664105de905c227fabfb5d16728adc6f6a0f9af036187d2206b5d96a86",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/publish-maven-central.yml",
+    "destination_sha256": "e7a5fd664105de905c227fabfb5d16728adc6f6a0f9af036187d2206b5d96a86"
+  },
+  {
+    "source_path": ".github/workflows/publish-mcp-registry.yml",
+    "git_mode": "100644",
+    "git_object": "81341468db8f3e8b37891aa4118e6aadc4869f6f",
+    "kind": "blob",
+    "size_bytes": 2941,
+    "source_sha256": "0efb5fd427ea703e1f6305299a707f239e85dad459cabe40fed04f0531508219",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/publish-mcp-registry.yml",
+    "destination_sha256": "0efb5fd427ea703e1f6305299a707f239e85dad459cabe40fed04f0531508219"
+  },
+  {
+    "source_path": ".github/workflows/publish-registry-packages.yml",
+    "git_mode": "100644",
+    "git_object": "4a5e0e1961eefc64d5813ae4c928a63755838b65",
+    "kind": "blob",
+    "size_bytes": 5401,
+    "source_sha256": "d31de81749e67d4f9400a10fc44aee18e325a57c5ddb2e75cd021ea05e939f52",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/publish-registry-packages.yml",
+    "destination_sha256": "d31de81749e67d4f9400a10fc44aee18e325a57c5ddb2e75cd021ea05e939f52"
+  },
+  {
+    "source_path": ".github/workflows/publish-vscode-extension.yml",
+    "git_mode": "100644",
+    "git_object": "7669f1dffee7793801a659a023be42e809e77319",
+    "kind": "blob",
+    "size_bytes": 2441,
+    "source_sha256": "c18fb67afd73aa28e291b475851089722ff5871e2d66c8797028c894ebf6bc69",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/publish-vscode-extension.yml",
+    "destination_sha256": "c18fb67afd73aa28e291b475851089722ff5871e2d66c8797028c894ebf6bc69"
+  },
+  {
+    "source_path": ".github/workflows/publish.yml",
+    "git_mode": "100644",
+    "git_object": "a39403c67061e67482bebd0974943dc505dccab9",
+    "kind": "blob",
+    "size_bytes": 8517,
+    "source_sha256": "77d748cc7b6158f454bbce3ec7f9594c1574ef8ace6ac3e7197f5bc33b1eabc1",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/publish.yml",
+    "destination_sha256": "77d748cc7b6158f454bbce3ec7f9594c1574ef8ace6ac3e7197f5bc33b1eabc1"
+  },
+  {
+    "source_path": ".github/workflows/release-drafter.yml",
+    "git_mode": "100644",
+    "git_object": "0558df5f25974599dee113ab80aeaa07f5c8e769",
+    "kind": "blob",
+    "size_bytes": 556,
+    "source_sha256": "1c2c403d5bf9c1fa373e546c6882af231e6a87184b00ab41d172a1c7125897b6",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/release-drafter.yml",
+    "destination_sha256": "1c2c403d5bf9c1fa373e546c6882af231e6a87184b00ab41d172a1c7125897b6"
+  },
+  {
+    "source_path": ".github/workflows/release.yml",
+    "git_mode": "100644",
+    "git_object": "5ea91f75bf955f4ad9305308f9d76691236d3fbd",
+    "kind": "blob",
+    "size_bytes": 4158,
+    "source_sha256": "adbe904faccaf1f77c740392df727a39c4150c3be8c08cfd7e186d5718f42865",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/release.yml",
+    "destination_sha256": "adbe904faccaf1f77c740392df727a39c4150c3be8c08cfd7e186d5718f42865"
+  },
+  {
+    "source_path": ".github/workflows/rust-cli-mcp-promotion.yml",
+    "git_mode": "100644",
+    "git_object": "978be81e29c4ab4866a4fbaae159606102415653",
+    "kind": "blob",
+    "size_bytes": 1761,
+    "source_sha256": "37c3a4c9959c4bb77c4ec2cf056fd466b9784047833956c830cf9007f551c7ec",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/rust-cli-mcp-promotion.yml",
+    "destination_sha256": "37c3a4c9959c4bb77c4ec2cf056fd466b9784047833956c830cf9007f551c7ec"
+  },
+  {
+    "source_path": ".github/workflows/rust-dependency-policy.yml",
+    "git_mode": "100644",
+    "git_object": "dc47aaa1ac8c5e5a8777ac2d07634a543e788f36",
+    "kind": "blob",
+    "size_bytes": 652,
+    "source_sha256": "b95f67bdf44abf626dbed9e964203f11a1ac3cd6dde6bfbd1ae28d3fe9baae0f",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/rust-dependency-policy.yml",
+    "destination_sha256": "b95f67bdf44abf626dbed9e964203f11a1ac3cd6dde6bfbd1ae28d3fe9baae0f"
+  },
+  {
+    "source_path": ".github/workflows/slow-validation-reusable.yml",
+    "git_mode": "100644",
+    "git_object": "ee9dea22b2190fa51cc08da462b96b998ecbd928",
+    "kind": "blob",
+    "size_bytes": 2131,
+    "source_sha256": "3f9af50fa033a93f55e7446cd2edc0f21684c9cfd51794ba73ef35e7e2111012",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/slow-validation-reusable.yml",
+    "destination_sha256": "3f9af50fa033a93f55e7446cd2edc0f21684c9cfd51794ba73ef35e7e2111012"
+  },
+  {
+    "source_path": ".github/workflows/slow-validation.yml",
+    "git_mode": "100644",
+    "git_object": "dfa4d2e98019eee12c35c65334f8066334b9da3d",
+    "kind": "blob",
+    "size_bytes": 2175,
+    "source_sha256": "5a21eafcc4a0182f338002bf3164a7cb13250736d9ae41480e4cab4d8f102411",
+    "disposition": "imported",
+    "destination": "providers/mchs/.github/workflows/slow-validation.yml",
+    "destination_sha256": "5a21eafcc4a0182f338002bf3164a7cb13250736d9ae41480e4cab4d8f102411"
+  },
+  {
+    "source_path": ".gitignore",
+    "git_mode": "100644",
+    "git_object": "e4a12f39f4dd4be859d6b2ecbe10ed6d0bdcb295",
+    "kind": "blob",
+    "size_bytes": 548,
+    "source_sha256": "bdfb2d92ea80b5375f0ab8610b8e9c28bf2f579f5da65be90a07b7b448dbc5a1",
+    "disposition": "imported",
+    "destination": "providers/mchs/.gitignore",
+    "destination_sha256": "bdfb2d92ea80b5375f0ab8610b8e9c28bf2f579f5da65be90a07b7b448dbc5a1"
+  },
+  {
+    "source_path": ".gitmodules",
+    "git_mode": "100644",
+    "git_object": "089955415b40998c0a4159e26805e69e9f81b215",
+    "kind": "blob",
+    "size_bytes": 153,
+    "source_sha256": "eab3d0425fc4911cb082934d4ae01a2fc37d5ba11289c6bfad65d8348d062c92",
+    "disposition": "donor_agent_submodule"
+  },
+  {
+    "source_path": ".nojekyll",
+    "git_mode": "100644",
+    "git_object": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+    "kind": "blob",
+    "size_bytes": 1,
+    "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "disposition": "imported",
+    "destination": "providers/mchs/.nojekyll",
+    "destination_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "source_path": ".pre-commit-config.yaml",
+    "git_mode": "100644",
+    "git_object": "9c5711e6fd5b42ee1366efd710ed567170cae64b",
+    "kind": "blob",
+    "size_bytes": 1713,
+    "source_sha256": "117c6d1197a68c77d0f00cdd5dae61e7c4922c7ec0b9ef43d5d999eab5dcac7d",
+    "disposition": "imported",
+    "destination": "providers/mchs/.pre-commit-config.yaml",
+    "destination_sha256": "117c6d1197a68c77d0f00cdd5dae61e7c4922c7ec0b9ef43d5d999eab5dcac7d"
+  },
+  {
+    "source_path": ".python-version",
+    "git_mode": "100644",
+    "git_object": "c3df54c9b835b17994ccc5840d0eedee4ffd53bb",
+    "kind": "blob",
+    "size_bytes": 7,
+    "source_sha256": "fd81c059718aeb990462ccbf0282b57d9488a7213420e8cc637d3182b6fa7697",
+    "disposition": "imported",
+    "destination": "providers/mchs/.python-version",
+    "destination_sha256": "fd81c059718aeb990462ccbf0282b57d9488a7213420e8cc637d3182b6fa7697"
+  },
+  {
+    "source_path": ".vale.ini",
+    "git_mode": "100644",
+    "git_object": "b316e33d6707eb91c0bc15d3f800fa222abc76d0",
+    "kind": "blob",
+    "size_bytes": 82,
+    "source_sha256": "d0f5ca57cf90e6c66e55720ff3086663b5649488fdcd69253f74648fb99ad9d4",
+    "disposition": "imported",
+    "destination": "providers/mchs/.vale.ini",
+    "destination_sha256": "d0f5ca57cf90e6c66e55720ff3086663b5649488fdcd69253f74648fb99ad9d4"
+  },
+  {
+    "source_path": ".vale/styles/Project/ValidationClaims.yml",
+    "git_mode": "100644",
+    "git_object": "609ba44ec1ad75226531a464dc29c1592f8217a1",
+    "kind": "blob",
+    "size_bytes": 722,
+    "source_sha256": "6c4699e69038554c70996101f2e46d009ea8a0aaab4675a3ff508c2d4e087007",
+    "disposition": "imported",
+    "destination": "providers/mchs/.vale/styles/Project/ValidationClaims.yml",
+    "destination_sha256": "6c4699e69038554c70996101f2e46d009ea8a0aaab4675a3ff508c2d4e087007"
+  },
+  {
+    "source_path": ".zenodo.json",
+    "git_mode": "100644",
+    "git_object": "9d2a4413d159c7db9a590a798d284e8a0ef30a9c",
+    "kind": "blob",
+    "size_bytes": 594,
+    "source_sha256": "f8616ea5483012de8fa84995bb33715f82f5034668528bef5b109a8b7d9a8ece",
+    "disposition": "imported",
+    "destination": "providers/mchs/.zenodo.json",
+    "destination_sha256": "f8616ea5483012de8fa84995bb33715f82f5034668528bef5b109a8b7d9a8ece"
+  },
+  {
+    "source_path": "AGENTS.md",
+    "git_mode": "100644",
+    "git_object": "c7acb0eeb0f82935757d1787f2ccb1f157b463d8",
+    "kind": "blob",
+    "size_bytes": 372,
+    "source_sha256": "17df0b8c311dd83a83acb1ef5175a18008793ae2530a9fbd6a854535fbe6e354",
+    "disposition": "imported",
+    "destination": "providers/mchs/AGENTS.md",
+    "destination_sha256": "17df0b8c311dd83a83acb1ef5175a18008793ae2530a9fbd6a854535fbe6e354"
+  },
+  {
+    "source_path": "CITATION.cff",
+    "git_mode": "100644",
+    "git_object": "1d6bbf11e9d0f88ef47e0eb45e686da96166aa85",
+    "kind": "blob",
+    "size_bytes": 1067,
+    "source_sha256": "43e6633224cf84398c4165b53735e16ccb6dbffa31aba71ac59eb40bdfd7de9c",
+    "disposition": "imported",
+    "destination": "providers/mchs/CITATION.cff",
+    "destination_sha256": "43e6633224cf84398c4165b53735e16ccb6dbffa31aba71ac59eb40bdfd7de9c"
+  },
+  {
+    "source_path": "CODE_OF_CONDUCT.md",
+    "git_mode": "100644",
+    "git_object": "bcb0b447053138f33211ca0966db193bc67990ee",
+    "kind": "blob",
+    "size_bytes": 673,
+    "source_sha256": "c8a7699f7348477069731a52930475f1c893930eead7abe50c9ff5e9ede00d02",
+    "disposition": "imported",
+    "destination": "providers/mchs/CODE_OF_CONDUCT.md",
+    "destination_sha256": "c8a7699f7348477069731a52930475f1c893930eead7abe50c9ff5e9ede00d02"
+  },
+  {
+    "source_path": "CONTRIBUTING.md",
+    "git_mode": "100644",
+    "git_object": "4f3bf2404ef673eb397bdc5287fe28a9ef19d90a",
+    "kind": "blob",
+    "size_bytes": 1501,
+    "source_sha256": "dbc16fe6b25605ba88ade05c478f8a990eb64c5ed2d6cf97656265fedbc5972c",
+    "disposition": "imported",
+    "destination": "providers/mchs/CONTRIBUTING.md",
+    "destination_sha256": "dbc16fe6b25605ba88ade05c478f8a990eb64c5ed2d6cf97656265fedbc5972c"
+  },
+  {
+    "source_path": "DEVELOPMENT.md",
+    "git_mode": "100644",
+    "git_object": "1797b085489cbbe03106ffcc7a5efaefcd8aa044",
+    "kind": "blob",
+    "size_bytes": 3226,
+    "source_sha256": "4b2ebf191773e088cce7fe7e1dce5ab5b1970a699733b3971eee7ccb91c9ba4f",
+    "disposition": "imported",
+    "destination": "providers/mchs/DEVELOPMENT.md",
+    "destination_sha256": "4b2ebf191773e088cce7fe7e1dce5ab5b1970a699733b3971eee7ccb91c9ba4f"
+  },
+  {
+    "source_path": "Dockerfile",
+    "git_mode": "100644",
+    "git_object": "21db7839bc6aca180d4ae4787688400447ac5161",
+    "kind": "blob",
+    "size_bytes": 367,
+    "source_sha256": "438bd52c79c36848070281658207db78100418ddefbf2f0a8892009e70c08c7e",
+    "disposition": "imported",
+    "destination": "providers/mchs/Dockerfile",
+    "destination_sha256": "438bd52c79c36848070281658207db78100418ddefbf2f0a8892009e70c08c7e"
+  },
+  {
+    "source_path": "LICENSE",
+    "git_mode": "100644",
+    "git_object": "0513bb2327ec98f7f9ea9fb5b9a3146601af2699",
+    "kind": "blob",
+    "size_bytes": 1063,
+    "source_sha256": "318658ba8658ed8276f41bc17c63c13ce6a1dfdbe393ad1d7140539b81bca728",
+    "disposition": "imported",
+    "destination": "providers/mchs/LICENSE",
+    "destination_sha256": "318658ba8658ed8276f41bc17c63c13ce6a1dfdbe393ad1d7140539b81bca728"
+  },
+  {
+    "source_path": "MANIFEST.in",
+    "git_mode": "100644",
+    "git_object": "64f4c69904356c014813e700ef09dbbb8cd86363",
+    "kind": "blob",
+    "size_bytes": 366,
+    "source_sha256": "e7c7848dfa46f5f622916300cc716288ac5c3f4dd087c2a6a2a66028001c0cbf",
+    "disposition": "imported",
+    "destination": "providers/mchs/MANIFEST.in",
+    "destination_sha256": "dec1168c41d74f749db96afc485aa9a0af3cec51c4e61291439571859c4f4c2f",
+    "change_reason": "Package and resolve the existing CLI interoperability contract from installed resources."
+  },
+  {
+    "source_path": "README.md",
+    "git_mode": "100644",
+    "git_object": "48be9aee6e3c66d0c553a631f1f03777c9b40648",
+    "kind": "blob",
+    "size_bytes": 19505,
+    "source_sha256": "92538430033afde0ba89a100fe790a4f8dbfd5a14b70d93acec2ed03265ab015",
+    "disposition": "imported",
+    "destination": "providers/mchs/README.md",
+    "destination_sha256": "a5e6368b53e6858096983bbf2455c824369861eaed8e52d8c73c30d1ace29d73",
+    "change_reason": "Link the current Dapane migration ownership and preserve dated donor claims as history."
+  },
+  {
+    "source_path": "ROADMAP.md",
+    "git_mode": "100644",
+    "git_object": "8165c1b2d6fac147514756eb4d287eef9c60f0ba",
+    "kind": "blob",
+    "size_bytes": 4889,
+    "source_sha256": "f4306e77ea2643ff3bad862456eb14966060301ce13b848962f81ee04ae8d7ca",
+    "disposition": "imported",
+    "destination": "providers/mchs/ROADMAP.md",
+    "destination_sha256": "f4306e77ea2643ff3bad862456eb14966060301ce13b848962f81ee04ae8d7ca"
+  },
+  {
+    "source_path": "SECURITY.md",
+    "git_mode": "100644",
+    "git_object": "69a9869ec4335bc5babe7a7118b623ae4d26c056",
+    "kind": "blob",
+    "size_bytes": 2065,
+    "source_sha256": "f2c8780c57d4da9d8fe40f1e8cf4b91e3ac2a77e3319a1f7be64ff457a351f91",
+    "disposition": "imported",
+    "destination": "providers/mchs/SECURITY.md",
+    "destination_sha256": "f2c8780c57d4da9d8fe40f1e8cf4b91e3ac2a77e3319a1f7be64ff457a351f91"
+  },
+  {
+    "source_path": "TODO.md",
+    "git_mode": "100644",
+    "git_object": "792e321c9a1f562d2c279b9cc5bb5f1129f13879",
+    "kind": "blob",
+    "size_bytes": 152,
+    "source_sha256": "3b949365a9200399e577d7d0ccb88bac49468d2dd62264fd25789ca14794f407",
+    "disposition": "imported",
+    "destination": "providers/mchs/TODO.md",
+    "destination_sha256": "3b949365a9200399e577d7d0ccb88bac49468d2dd62264fd25789ca14794f407"
+  },
+  {
+    "source_path": "archive/.DS_Store",
+    "git_mode": "100644",
+    "git_object": "73c266f12e949df7649ed63924ed4300fc285519",
+    "kind": "blob",
+    "size_bytes": 8196,
+    "source_sha256": "008ef0609dcab1afb2d34c0c15c3299eb39bf9c300e89102768595791f18a08a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/ihacpa/raw/manifest.json",
+    "git_mode": "100644",
+    "git_object": "30ae758b7fb86f2096144760fd892a61b5fe2825",
+    "kind": "blob",
+    "size_bytes": 42951,
+    "source_sha256": "cd4a1d46b1e56d6baadaf00f94a4be652c8eb030ecb8fd738eeb3151931b35aa",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/.DS_Store",
+    "git_mode": "100644",
+    "git_object": "836397ea5edafe12258762052a02bf3fa84952ed",
+    "kind": "blob",
+    "size_bytes": 10244,
+    "source_sha256": "16cf13793c82f470ccd8dc4af5a0a93ff1676436b5a2e0452458d7217a3980be",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/.DS_Store",
+    "git_mode": "100644",
+    "git_object": "6840f0e09a5a89ea88cb767a7db278b8d9e09f1f",
+    "kind": "blob",
+    "size_bytes": 6148,
+    "source_sha256": "199640d39f4afc22a54f2c6d7f1c2ca214f9976af0234207ada6e89a34413bfd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/2013-14 NEP Price Weights.xlsx",
+    "git_mode": "100644",
+    "git_object": "9b6db45cf5dbf7789654c86685ed61bfc5b79cd8",
+    "kind": "blob",
+    "size_bytes": 114738,
+    "source_sha256": "6b6830af564972ceb2b1e591d54a43bfcffcbf0e0bd8f2a6d567739a2301e391",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/Input Data Preparation.egp",
+    "git_mode": "100644",
+    "git_object": "097953aa9326e50ae2686f21ffb8da35a7d93495",
+    "kind": "blob",
+    "size_bytes": 184859,
+    "source_sha256": "9085dd4e938a4e3fc23b691a1593605e401800557cbbc8684fa082a6f1d3779b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/NEP13 Acute NWAU Calculator.egp",
+    "git_mode": "100644",
+    "git_object": "e7d6e31c1e02910a754c07611b1022fb47ed16e3",
+    "kind": "blob",
+    "size_bytes": 41855,
+    "source_sha256": "e706477b8f736fc0d5c1d5d3ff881bf30a7f64f449ff1f2783323383dd156f18",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/NEP13 ED NWAU Calculator.egp",
+    "git_mode": "100644",
+    "git_object": "7ad7e80c3695a5e48e72652004711b52a205ce11",
+    "kind": "blob",
+    "size_bytes": 14322,
+    "source_sha256": "8536a57227ab473f0c1e0d9d5cdfaa66af15f495b9fb6ba12596637537eb5309",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/NEP13 Outpatients NWAU Calculator.egp",
+    "git_mode": "100644",
+    "git_object": "4179cf5709785a1304912835e64388a71d4e169a",
+    "kind": "blob",
+    "size_bytes": 16580,
+    "source_sha256": "c70b5ab999c2a63672766f3bbc0ea7246d75e73a23c3dbec38fe6323d61632a1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/NEP13 Subacute NWAU Calculator.egp",
+    "git_mode": "100644",
+    "git_object": "f065cdccb037e95e326edf88f7a2a5e9698239c4",
+    "kind": "blob",
+    "size_bytes": 19675,
+    "source_sha256": "16518ca3ecfc640c9eab75a3857c91707df15cc3f9b916fcb8d95e4ad1b5b062",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/README.txt",
+    "git_mode": "100644",
+    "git_object": "deaa6b98a893decb024a2e408963dbd4a84ccdeb",
+    "kind": "blob",
+    "size_bytes": 1930,
+    "source_sha256": "9924ce1b04161f832c3d51c2ca860ff8b017f5fb8703f489bbb42c86d7b0dc64",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/NWAU13 Acute Price Weights.xlsx",
+    "git_mode": "100644",
+    "git_object": "c3f8d49087323e6cff035a074a007e2b4540bf44",
+    "kind": "blob",
+    "size_bytes": 77141,
+    "source_sha256": "137bc37c33dc1ea4520bd5f27e5276e3fa99038f4b5165b75971e6c57851ded4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/NWAU13_CALCULATOR_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "8156f66eb2487ed3e996bea6cc027c71de1373ab",
+    "kind": "blob",
+    "size_bytes": 7721,
+    "source_sha256": "1d77c7ef384a4d926f6d550ece9983b8f97c8323b4dddcee1256d44a23b6d036",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/NWAU13_CALCULATOR_ED.sas",
+    "git_mode": "100644",
+    "git_object": "80855f5fb725863be08cfc2b46d8d0b51d7f3c46",
+    "kind": "blob",
+    "size_bytes": 2216,
+    "source_sha256": "5e86665273152222bf761574ab2809b9413c3ea39f8bd3ee7261ae99213571c1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/NWAU13_CALCULATOR_OUTPATIENTS.sas",
+    "git_mode": "100644",
+    "git_object": "a3d408b0b17eb8eedcc6b7d23c8f0f40d7022dd7",
+    "kind": "blob",
+    "size_bytes": 1947,
+    "source_sha256": "b2c7b5ae8a2f216557cfaddd96b29449c610a2eb469a9c1abfb402455a92bc11",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/NWAU13_CALCULATOR_SUBACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "8ed76888ec835b5049b38259e39b1079cbeec061",
+    "kind": "blob",
+    "size_bytes": 5819,
+    "source_sha256": "fc739ce2369980c923518dff4c783f1a0131c5d07fbcb9a3aee3b1c749e0bc7b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/ed_tov_tri_epi_to_udg.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "1cce6dece1a68b5caebb0845bf4df75908f44762",
+    "kind": "blob",
+    "size_bytes": 17408,
+    "source_sha256": "d75a4a889a79654440f2f4f5cc77b486ded43d7f283c6737e1a8db841fd2e94e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_ac_ed_op_adj_ind.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "da532a68c5d415230e5904f67c1c199737cbfa0c",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "4f2b2fd4474135f37401e703e03563d9a10f9655f4e35e9cfc5257b2ed33ff54",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_ac_sa_adj_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "486ac4ae3add3d2c4fb9bb2d16c2135ccb5e36da",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "e9edabf64bb670c2e0aa8e0e0b7e26b33e1f5119b55cabd251a4989d1c902613",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_acute_adj_icu.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4ecd7d5d79eb62084c21654dea446460cb68208e",
+    "kind": "blob",
+    "size_bytes": 5120,
+    "source_sha256": "fc562ed53b6925e3e849cca255458609c27c35b104eab2c3c23650385e94fb45",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_acute_adj_spa.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4b2445cd63ccace4c7b4b143297140b26d55a9c3",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "8a281afaff9d9a50ba02e4db2e69eb5347878bf0b2b828eb659b84977acdea16",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_acute_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "021c5002fb3cb6a7a0b08cf39186e5b9dffaef56",
+    "kind": "blob",
+    "size_bytes": 82944,
+    "source_sha256": "90f4c06d2d52909543095781c3fe36cbb7c4459a697f0be6aae08b685feebd52",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_adj_priv_acc.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "d06e4057f0445c6f3710785d17db9d3b3f7a5d2b",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "6acde45c43db227cfde7dd0c3cc42c55262d127b3ff83cb5624192f212f63333",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_edudg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "465fd3453219708ad22d256d0b4f2257fa9d5150",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "e429f4bb4bb748d23ad7aa4b4b49409cf562b98b1f7c35d62afd9d1e94e81a16",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_edurg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "abac6bb2a733e3b45bc48f3e06b7b2410922d523",
+    "kind": "blob",
+    "size_bytes": 17408,
+    "source_sha256": "d6bce786e0c74bf3cc2179894584c034abcb64ac94b04c95c4a6c68c6f3f3af7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_icu_paed_eligibility_list.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "0cb31981e8eaebf33319f55a0c474c9cb5b29aa4",
+    "kind": "blob",
+    "size_bytes": 25600,
+    "source_sha256": "120a3a883341fa464fa4859560fce0b4c9645bee818972c563b7edceb993ed2b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_op_price_weigths.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "5442fcd8d5328cb3789caac86f0322c02938010a",
+    "kind": "blob",
+    "size_bytes": 13312,
+    "source_sha256": "77d5fdd5d60051cf07f30afd7a17e7894507de71d8cbebd2676ac25057955bd6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_sa_adj_ind.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "04272f34b6383e6773aee609704a538aa25d4fef",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "f9d01b34d240fb65b7443e4e930f4fd31e4208e0db3a0a273c8c177fe13b26d9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_sa_adj_paed.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "841b098ad19bc1b5bfc2dc532b319be541635ad2",
+    "kind": "blob",
+    "size_bytes": 5120,
+    "source_sha256": "a0288eeb76bad4675137d8379601dd6c2f03e3335cde6bffd36b62940c0e21fd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_sa_adj_priv_serv.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "59a978ac15ea519f1307abea96cdabfed8535fdb",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "da865db37e07bcf11ca45ada747c26a0855a4d082a51f5a3bb3f8f6d757a2dc6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_sa_perdiem_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "9fe94e80fe8772e58c79d860655e929413ea145e",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "d9424b8ef1831847084fd8bb8783ce4510b2e7bb698962071b5c49bb2e9548a3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/nep13_sa_snap_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "85a26c93310bc92dd9fbe12fb47cdbde9af637a5",
+    "kind": "blob",
+    "size_bytes": 37888,
+    "source_sha256": "9aa70635be3929ae5fc930078732852436a464832263154eb315a0d4ecb5d7bd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/postcode_to_ra2006.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "de0e6395e9e331a85a4c5beead926e4545377a90",
+    "kind": "blob",
+    "size_bytes": 78848,
+    "source_sha256": "d9cb138026ad93dc76136758490091cc78061b221ab86803ef8c5712d61bcaf3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/calculator/sla_to_ra2006.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "cd78ac299b745d4c7ba10aaaf624993269ed6b58",
+    "kind": "blob",
+    "size_bytes": 37888,
+    "source_sha256": "d204152cf18a5d5c12eba89a423815879e4add2e4a8ef9b791024be49e039e56",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/templates/NWAU13_TEMPLATE_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "d1afd7730fd590ba223602aebecdbe29b7323ece",
+    "kind": "blob",
+    "size_bytes": 2934,
+    "source_sha256": "991e1c875968c56636ef7aee8597a2e7fb8d520c7ca60c3f1ae4a1f3ce29c291",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/templates/NWAU13_TEMPLATE_ED.sas",
+    "git_mode": "100644",
+    "git_object": "9a59316db88bfdc331a920303362100ec202ae80",
+    "kind": "blob",
+    "size_bytes": 881,
+    "source_sha256": "5f5a8e6b05ebe3070c323a201f9f9f247d546e1b3fadbb279f8d2fbcd1d17a43",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/templates/NWAU13_TEMPLATE_OUTPATIENTS.sas",
+    "git_mode": "100644",
+    "git_object": "5db4b9b3d60615e4ab7a77c8967ab2a7744cf588",
+    "kind": "blob",
+    "size_bytes": 911,
+    "source_sha256": "c70ad18ca7a68c47f1a36ab1ec82aa3835a0cc7344c33430173f46da9adc3c08",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP13 SAS NWAU Calculator/templates/NWAU13_TEMPLATE_SUBACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "921ceced596811946372cb0260fa8da998353221",
+    "kind": "blob",
+    "size_bytes": 1881,
+    "source_sha256": "ba46ffcfc2cae2f0c0cbb20c958bbfe5873896a2fa6dc3db360f1745268eb31a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/.DS_Store",
+    "git_mode": "100644",
+    "git_object": "6840f0e09a5a89ea88cb767a7db278b8d9e09f1f",
+    "kind": "blob",
+    "size_bytes": 6148,
+    "source_sha256": "199640d39f4afc22a54f2c6d7f1c2ca214f9976af0234207ada6e89a34413bfd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/README.txt",
+    "git_mode": "100644",
+    "git_object": "deaa6b98a893decb024a2e408963dbd4a84ccdeb",
+    "kind": "blob",
+    "size_bytes": 1930,
+    "source_sha256": "9924ce1b04161f832c3d51c2ca860ff8b017f5fb8703f489bbb42c86d7b0dc64",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/NWAU14 Acute Price Weights.xlsx",
+    "git_mode": "100644",
+    "git_object": "5f11903b128ca07567237f257e977c8da9d0a614",
+    "kind": "blob",
+    "size_bytes": 78157,
+    "source_sha256": "91468f6535963d0ce25bd875f514fab29f38b95b4d110d61ac5ba30259eafc35",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/NWAU14_CALCULATOR_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "43040106ba48ae63069c5f10e93faa958458b2ce",
+    "kind": "blob",
+    "size_bytes": 9205,
+    "source_sha256": "ef15e6d53d12dd3a523f56a174bf43569f37ec40458e78ce63b17021f2db3ae4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/NWAU14_CALCULATOR_ED.sas",
+    "git_mode": "100644",
+    "git_object": "0fd8883dc82f85fb306a92bb1e77223a62583877",
+    "kind": "blob",
+    "size_bytes": 2216,
+    "source_sha256": "2c27dd6ddd516710a11e8ef794bc8d23bcd59afaa3037bc03a32952c0080a30a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/NWAU14_CALCULATOR_ES.sas",
+    "git_mode": "100644",
+    "git_object": "9d99a71e269b1afe9fc30a8b02493fa5e78dabb2",
+    "kind": "blob",
+    "size_bytes": 2358,
+    "source_sha256": "a3a6148e88da8c1b6eb5209e0b2c3352098180678ab7ec2eecbc78dd7cf2717a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/NWAU14_CALCULATOR_OUTPATIENTS.sas",
+    "git_mode": "100644",
+    "git_object": "625efdeb71c88015e95932f2e537cb9e27118943",
+    "kind": "blob",
+    "size_bytes": 1947,
+    "source_sha256": "896efed8132b565bcbba128a96391069ce7d12d09c488114ab32ebafc4012a46",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/NWAU14_CALCULATOR_SUBACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "61ce56effa508b894bfdfb49127dbdb9c8da745a",
+    "kind": "blob",
+    "size_bytes": 5809,
+    "source_sha256": "045ea87431d373072b88fcc7aacebd6681e16aff18c12243416918d8b977f526",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/ed_tov_tri_epi_to_udg.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "1cce6dece1a68b5caebb0845bf4df75908f44762",
+    "kind": "blob",
+    "size_bytes": 17408,
+    "source_sha256": "d75a4a889a79654440f2f4f5cc77b486ded43d7f283c6737e1a8db841fd2e94e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_ac_ed_op_adj_ind.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "9ee9589ba21942b2aa7046f10f13a6cba59a4522",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "4aa8c6a8936932b77b8d3f1653b667c69e1f0457a0b01b6e4b7fd433da4bfcef",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_ac_sa_adj_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "1496b15173b1d59bc159e60c9254f7c3b45bb6ca",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "efcad10ac36cebc1ee9dab1f2fa5bf9ac494ad70a3a1b4c4ac97665e935f6c28",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_acute_adj_icu.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "435564321d492eb4c005165ca322e13aabe1f00f",
+    "kind": "blob",
+    "size_bytes": 5120,
+    "source_sha256": "25f6f2d532e442cedbbd5a1f967d5920bf0c073640fb279592fccb9d0c17f93a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_acute_adj_rt.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "f2ad97ea2dd89c1a784bf3d41557acbaf8988249",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "279a227f5f7126bf2f307dfbfbc64660826da45f8e48a0ed467548653192a470",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_acute_adj_spa.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "90901a1c61e5d5d381268b0ecd64cd92490805aa",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "dd03ca92f3b72a0df528ed52612fbb90bea4774f354d8ee5e9b917c714548349",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_acute_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "f5fb1d5e10ab67c9ebae28a8dbdc2d2867c32b66",
+    "kind": "blob",
+    "size_bytes": 91136,
+    "source_sha256": "378fb9bea5eb6249e8cbbe31b88e5564827a382f1110635830edd7972219748c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_adj_priv_acc.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "fb8839661a50e2e87071a30bba3bfea246742772",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "04fb2809ff7fec066b4781c1942a5c868cbdc95cec5ba0dc22ec5417fb176738",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_edudg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4b8a643daea9a89cdc539a01fd828bf209a9653e",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "13cac6e7498ac0015e79dfe9701d9f96283366ab4b036f4bcc3ade2f3d52f4a9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_edurg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "3d6bde2c3a5e122d46c5750cb21f0f9101ce952e",
+    "kind": "blob",
+    "size_bytes": 25600,
+    "source_sha256": "802d670014e56a119016e7dc23d839da71812ffe981d25b78ecd6fe2efb26988",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_icu_paed_eligibility_list.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "45912c26167026a03723882a541872395e632ef2",
+    "kind": "blob",
+    "size_bytes": 25600,
+    "source_sha256": "d34b5b5f1f04157f9dc676f1614787d215df564e38bdef35c2783450f0bba1b6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_op_price_weigths.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "466793a7b61a9a551a8ea105b7dab62b7418adcb",
+    "kind": "blob",
+    "size_bytes": 13312,
+    "source_sha256": "59bec20b91d2d8eb54ae9980c8c46f7b34f1b0c0b239ec93670b5223209b032c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_sa_adj_ind.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "c37382ba1384a7bd322f88c0fed0758e5f0d98cc",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "d83d92bd25adc3be24eadecad45c2e44d8f7af18d56f987167e38b0d856c3578",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_sa_adj_paed.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "a7a4244b8ba18fdb6ff01f0f16fb5b960c9269ad",
+    "kind": "blob",
+    "size_bytes": 5120,
+    "source_sha256": "aea6ea8fa13152a559f66afc2d8dd8ea6d0af0baaae8dde6fefe29275e13d367",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_sa_adj_priv_serv.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "9e9d35658418d594b166e55b5c8bbbbd91e7fd05",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "0d8588b39e6e06363b7e103fd9183a22f6f2d1b042459bac6d33ab6cd9d4cf28",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_sa_perdiem_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "e5c807c954e73c22c9e523e20753c5bb1abcc692",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "22c356483614d2fba0601a986990a1cc89c2db218a4eb97e2fee4a7c3df4406e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/nep14_sa_snap_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "89e30e31b22f1767a755e681ab2b81c4d01fb1ff",
+    "kind": "blob",
+    "size_bytes": 37888,
+    "source_sha256": "4104abbf805183cba513d1d6025bb460364d70e53efe7ca366a65d1775a67587",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/postcode_to_ra2011.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4bd85e1e03f5e2e2b592748e10e2638efbf61445",
+    "kind": "blob",
+    "size_bytes": 70656,
+    "source_sha256": "5924beb7ef120689384753b3a306d08eb6716c220185d6a828f7d41e564db5bb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/calculator/sla_to_ra2011.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "a44f5bf0e9152ef21403100c36acb1200398aa78",
+    "kind": "blob",
+    "size_bytes": 37888,
+    "source_sha256": "f9b725d964a44d42860cdb6d9bcdf363dbbef83a664d95c75545e07f989ce583",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/templates/NWAU14_TEMPLATE_ACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "bad50fcba03992c7d6d07b07cc2ca31066ddd246",
+    "kind": "blob",
+    "size_bytes": 3294,
+    "source_sha256": "73ad1818dbba373ade4ddca7f2f685807972693c33a0d8b9da4a96c1dd67c815",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/templates/NWAU14_TEMPLATE_ED.sas",
+    "git_mode": "100644",
+    "git_object": "b72ab0de59a182c69665754f422be4d836a52d6c",
+    "kind": "blob",
+    "size_bytes": 859,
+    "source_sha256": "7a659b8a40a48a6e26ed25862fe9f311fef6c70f96c668305d323cd42db3c39e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/templates/NWAU14_TEMPLATE_OUTPATIENTS.sas",
+    "git_mode": "100644",
+    "git_object": "62e8d68ba80d79a179cfbb7efb8271e47c9452c2",
+    "kind": "blob",
+    "size_bytes": 885,
+    "source_sha256": "ff43726bc079a443c8567ac60adf9b7b25a27b73f895d1ef1d03ed7854422344",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP14 SAS NWAU Calculator/templates/NWAU14_TEMPLATE_SUBACUTE.sas",
+    "git_mode": "100644",
+    "git_object": "0ed4c6aca6378b438754d3e33e1f8dffb9f806f8",
+    "kind": "blob",
+    "size_bytes": 1859,
+    "source_sha256": "d6c411c93abe56675af448b07fdea4c4a6dcc4160ec5e14290170f98851d96ab",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/.DS_Store",
+    "git_mode": "100644",
+    "git_object": "707b9cefff73d727f793005aacb166787043c777",
+    "kind": "blob",
+    "size_bytes": 6148,
+    "source_sha256": "9af08568c81f8a558928fea2d1dd0144ddac40b79e7dfa88d1239c2f00b2c339",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/asgs_to_ra2011.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "336df8621830e4ad8b161926013fedff2376c110",
+    "kind": "blob",
+    "size_bytes": 41984,
+    "source_sha256": "675774b32aa63163c0d6afb899e47b99026b0d005ab80bcb07361a284c8cda5c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/ed_tov_tri_epi_to_udg.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "c4980e2ce00e1b41dd43ace05a058f90e20607e0",
+    "kind": "blob",
+    "size_bytes": 17408,
+    "source_sha256": "4799d96b297b4864c94a96059a756b2dbf5beafca4a456730980e16b2d7bf42a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/ed_tov_tri_epi_to_udg.sas7bndx",
+    "git_mode": "100644",
+    "git_object": "53940ea8afe7b108ba6fe51c9f957649ad3d35e7",
+    "kind": "blob",
+    "size_bytes": 21504,
+    "source_sha256": "d9fedcb6284f219db0d4ebe75aa19012247935b2457bd6c90435a7ce95f24476",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_adj_ds.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "9d1631746ad00faff0da718bd9f064dd485f22ef",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "ca8a7da401df1b0f02e69d3e122801fc7f7455a01875673b926b84a8fce93c26",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_adj_ds.sas7bndx",
+    "git_mode": "100644",
+    "git_object": "f586cc145589301c0679f8f44aa1105da83627c8",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "f6cd2143c1b5d962bc60a264104bba096a2ab1cd182c7bb2a1c8f3ae1f575b1c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_adj_icu.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "4980bb62b3376f7c020dd1c2dd72308af0b63700",
+    "kind": "blob",
+    "size_bytes": 5120,
+    "source_sha256": "960cc56c5b823eda40a1da887e00bd2a8a8626f9322b909dc20f623c3dde9697",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_adj_rt.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "2585e8260903e52133aae804ea19bf2ab161b24e",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "363c8057c13f2ca48bbf9e273d3842efc39d62a6bbaddf503fba2344bb264c90",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_adj_rt.sas7bndx",
+    "git_mode": "100644",
+    "git_object": "59f03573adcca12c12d7aeff22a9118df6f53abc",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "69f8929e2d60715acb60e23858d945d3291f3d5549ad29737d2a4be726521c3a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_adj_spa.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "9a63b125961f6fd7152442aa9c5f9df610b89cff",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "5d1316604dfb38fc8fe2a4dc0ee760c71570623e52de6ec079dde473ef2c5220",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_adj_spa.sas7bndx",
+    "git_mode": "100644",
+    "git_object": "5f668fe3cb8c7ea4ba9385946ffac81757beecf5",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "86d7bf414f55597d1987955555ba012e826c29750bfe622e4a77412ffec35294",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "ff43863ba00d00dc428e4babe7e3000c65372a75",
+    "kind": "blob",
+    "size_bytes": 148480,
+    "source_sha256": "5f80a59c4a4cfd7eb2deb00627c10922c880f07833cf5bec1d2a3e74af306ff7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_sa_adj_rem.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "115434c71af3e16a8dfc352b938476955b7b47fa",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "7bf169b3befab3855e537ed2bea6321daf5aa1ee46713a4b83d0df0a6f9daf6d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_sa_adj_rem.sas7bndx",
+    "git_mode": "100644",
+    "git_object": "7c72ed867c15b84c623db44344a9f0ed485f15e2",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "735a0cd26d29ba047fcb6d827e61f4ceb5873c6200bbd6ac6b97a9a4072c2276",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_sa_ed_op_adj_ind.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "1d41a415da0563f951e475cad33d54780297fc17",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "4bc5747a1ca1fb0a48db618a678deee64e5cebbe2ef9a02911c33bdbfd084da3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_aa_sa_ed_op_adj_ind.sas7bndx",
+    "git_mode": "100644",
+    "git_object": "2b38126faae557d3a54e75baa28765591efbf229",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "f87b35d2f7f8654ef5b9ac8c093c5c8ea741feeaa32885eb3e81d9c6dc5ddf8d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_adj_priv_acc.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "5337401142c7c1215ae962744d02a2e6cb857a21",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "b79e8c7bc23986f4b75258d67fba05e5e9aaddef65a560b153089700d1ebcd0e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_adj_priv_acc.sas7bndx",
+    "git_mode": "100644",
+    "git_object": "33d68cf68fe0c28b88502d3730e7514758c30755",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "09fca1e33563a2de785bc784c18d0ee4225a70ca6315bf9459851d84e9b05aab",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_edudg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "15ecddcf6666c6dca5f310ebfa7cbd614bfcd73f",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "677d192313330147c3303e77c163f62c220d9eba39c037775ac5125376215f19",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_edurg_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "d64c92478daffc337eeb08d59f28c8de2470305f",
+    "kind": "blob",
+    "size_bytes": 25600,
+    "source_sha256": "83248a52c55837908bf495c59faae8e84620545d19dfa93e9ef4ad9a4b8bc0b1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_icu_paed_eligibility_list.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "53b51ac7f2582ead6bb901f3d632bc11cfdd4d81",
+    "kind": "blob",
+    "size_bytes": 25600,
+    "source_sha256": "5cc918838bf687aae64f01b3a6544f432c305d669b0cdf7aed2829fbbfdaab66",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_op_multi_prov_adj.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "6f75cdd51844d42fbdd0144fa2d5aaef72eae25f",
+    "kind": "blob",
+    "size_bytes": 5120,
+    "source_sha256": "9066d97504db5aed25bbaaeec5b24f45277ac2a829a44972a948e85501c08a61",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_op_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "7d50e0ce3cb6f1865e6173e5d2e9dd2765a9a098",
+    "kind": "blob",
+    "size_bytes": 17408,
+    "source_sha256": "c9bf8f38ca6ec7b05e40055a624fb857fcd42a056235ab675c5145154e7eaa36",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_sa_adj_priv_serv.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "9797532be42b49dc8fe2b91ee7a8b4c8f3854be8",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "c5297edee65967ddac11bac7db595420a205eb7003591e17be56904ac6397e01",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_sa_adj_priv_serv.sas7bndx",
+    "git_mode": "100644",
+    "git_object": "3a1048d581a546d7a0a76e0686925337469f6c72",
+    "kind": "blob",
+    "size_bytes": 9216,
+    "source_sha256": "b41d951b1de3ffd9f4f829e4853fe22d2f986d5f92bf859e0ece8749bb837e79",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_sa_paed_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "307da667f36045559ffe6e2f44449342f8c5538a",
+    "kind": "blob",
+    "size_bytes": 5120,
+    "source_sha256": "b6360d93732e8bbc9d20ee2292fbac7e8848ce2e12f3b9c62c4c5713873c4461",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/nep15_sa_snap_price_weights.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "802ac786645d41563f506929ea0836555a464280",
+    "kind": "blob",
+    "size_bytes": 17408,
+    "source_sha256": "fe6343e2f9b2b0b91eb0a565b5609d9a06216d06bab7d31c385c2a3c357f40b0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP15 SAS NWAU Calculator/Calculators/01 Price Weights/postcode_to_ra2011.sas7bdat",
+    "git_mode": "100644",
+    "git_object": "10f0b596f0a241f96147fe0d6f040947d8143831",
+    "kind": "blob",
+    "size_bytes": 50176,
+    "source_sha256": "509ea044afb02d9d4ad0994360287944c6a15652eed899dc56413eea70eb227c",
+    "disposition": "external_source_archive"
+  }
+]

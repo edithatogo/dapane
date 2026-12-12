@@ -1,0 +1,16 @@
+[workspace]
+members = [
+    "crates/nwau-core",
+    "crates/nwau-c-abi",
+    "crates/nwau-py",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/edithatogo/dapane"
+
+# Keep the native expression ABI, without the unused Python plan serialization stack.
+[patch.crates-io]
+pyo3-polars = { path = "vendor/pyo3-polars" }

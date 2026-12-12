@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "capability": "dataverse_mcp_server",
+  "status": "readiness_scaffolded_blocked_pending_admin_enablement",
+  "featureFlag": "MCHS_DATAVERSE_MCP_SERVER",
+  "featureEnabled": false,
+  "targetEnvironment": {
+    "name": "Historical environment (identifiers redacted)",
+    "id": "226c0c27-1370-5659-820f-d5f7b54ca1ce"
+  },
+  "requiredAdminControls": [
+    "Managed Environment confirmed",
+    "Dataverse MCP server enabled for environment",
+    "allowed MCP clients configured",
+    "connector policies reviewed",
+    "DLP policy reviewed",
+    "Copilot credit and billing impact accepted",
+    "least-privilege roles assigned",
+    "audit logging owner assigned"
+  ],
+  "allowedClientCandidates": [
+    "Copilot Studio",
+    "VS Code GitHub Copilot",
+    "GitHub Copilot CLI",
+    "Claude Desktop",
+    "Claude Code"
+  ],
+  "claimBoundary": {
+    "adminEnabled": false,
+    "externalClientsAllowed": false,
+    "productionReadinessClaimed": false
+  }
+}
