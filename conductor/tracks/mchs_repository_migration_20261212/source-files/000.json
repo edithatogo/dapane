@@ -518,7 +518,8 @@
     "source_sha256": "fd81c059718aeb990462ccbf0282b57d9488a7213420e8cc637d3182b6fa7697",
     "disposition": "imported",
     "destination": "providers/mchs/.python-version",
-    "destination_sha256": "fd81c059718aeb990462ccbf0282b57d9488a7213420e8cc637d3182b6fa7697"
+    "destination_sha256": "673e2ba07f95bfcfe0a543258b8e267954e403d1f466481c546f467f86b31d46",
+    "change_reason": "Align the receiving runtime with the CPython 3.15.2 provider lock and installed qualification."
   },
   {
     "source_path": ".vale.ini",
@@ -617,7 +618,8 @@
     "source_sha256": "438bd52c79c36848070281658207db78100418ddefbf2f0a8892009e70c08c7e",
     "disposition": "imported",
     "destination": "providers/mchs/Dockerfile",
-    "destination_sha256": "438bd52c79c36848070281658207db78100418ddefbf2f0a8892009e70c08c7e"
+    "destination_sha256": "1838aaca25916ac5a984fc5f66d242f36a96643af0f8405e237a89d4dec1bfcc",
+    "change_reason": "Align the receiving runtime with the CPython 3.15.2 provider lock and installed qualification."
   },
   {
     "source_path": "LICENSE",
