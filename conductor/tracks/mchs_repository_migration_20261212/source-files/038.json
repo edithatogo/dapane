@@ -468,7 +468,8 @@
     "source_sha256": "c17dac3a508a9be8d4f2af6816e1ef8da5a1bd248a588a752618a20453ac08bd",
     "disposition": "imported",
     "destination": "providers/mchs/bindings/scala-spark/build.sbt",
-    "destination_sha256": "c17dac3a508a9be8d4f2af6816e1ef8da5a1bd248a588a752618a20453ac08bd"
+    "destination_sha256": "dcc31cd5f519ab7468bbe2bbf204ef1fee758a9354d813bd79e6dd3bda44b83b",
+    "change_reason": "PR #183 updated the receiving Scala version from 2.13.12 to 2.13.18. This entry verifies source identity only."
   },
   {
     "source_path": "bindings/scala-spark/src/main/scala/mchs/spark/adapter/BoundaryModels.scala",
