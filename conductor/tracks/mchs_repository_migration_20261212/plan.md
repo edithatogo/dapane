@@ -1,10 +1,12 @@
 # MCHS repository migration execution plan
 
-Status: in_progress
+Status: completed
 
-P1–P4 retain their accepted source/public-continuity results. The track is
-reopened for the receiving Julia validation follow-up below; its candidate
-requires separate exact-head hosted qualification. The unchanged
+P1–P4 retain their accepted source/public-continuity results. The receiving
+Julia follow-up was accepted in PR #180 and qualified at main
+`b22505e66577e085da529d4fc83208413f160023` on 13 December 2026. Completion covers
+this bounded migration and follow-up, while broader provider validation and
+release/consumer requirements remain with their existing owners. The unchanged
 [retirement receipt](verification.md) records the prior source, public routes,
 exact qualification and owner decision.
 
@@ -49,8 +51,8 @@ the accepted P1–P4 source/public-continuity work. See the separate
 - [x] Audit related public repositories and delivery routes; record exact identities, existing owners and missing retirement receipts without changing repository settings.
 - [x] Prepare receiving installed-consumer, disposable registry/history and fixed synthetic-transfer workflows with exact source/tree binding and text-only native evidence uploads.
 - [x] Preserve original package identities, registered baseline, numerical code and rollback checks; verify local source/preflight guards and the updated ledger.
-- [ ] Execute the Julia helper tests and qualify all three installed platforms, four isolated registry routes and separate synthetic producer/consumer on the actual receiving candidate.
-- [ ] Receive the reviewed candidate with applicable checks passed, then record exact receiving-main acceptance.
+- [x] Execute the Julia helper tests and qualify all three installed platforms, four isolated registry routes and separate synthetic producer/consumer on the actual receiving candidate.
+- [x] Receive the owner-accepted candidate with applicable checks passed, then record exact receiving-main acceptance. PR #180 merged at `b22505e66577e085da529d4fc83208413f160023`; all 48 receiving checks passed. Owner acceptance used completed checks and automated review, without a formal GitHub approving review.
 
 Broader property/native-extension/hardware/CLI-MCP gaps remain under #149;
 operational evidence, capability truth and native rights retain their existing
