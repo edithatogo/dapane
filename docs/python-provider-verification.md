@@ -4,9 +4,17 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Workforce dependency-lock refresh on 17 December 2026
+
+The candidate pins Workforce `99a54a11ce7decee5a3215f8f449fc7fb27ef1eb`,
+which includes the security update to `filelock` 4.3.0 in its development
+dependency lock. The provider runtime source is unchanged from the earlier
+first-pay-period candidate; Workforce's automation and source-evidence records
+also changed. The existing quotation artifact digest is unchanged.
+
 ## Workforce first-pay-period source refresh on 4 December 2026
 
-The candidate pins Workforce `e11822be8b2f714b5ab8b3f35fd27d76d61966bc`.
+The earlier candidate pinned Workforce `e11822be8b2f714b5ab8b3f35fd27d76d61966bc`.
 The provider preserves a published first-pay-period trigger separately from a
 first-full-pay-period trigger. A caller-reviewed interpretation and payroll
 boundary, bound to the complete candidate fingerprint, is required before
