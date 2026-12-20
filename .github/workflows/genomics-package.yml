@@ -214,10 +214,3 @@ jobs:
         with:
           name: genomics-coverage
           path: ${{ runner.temp }}/coverage
-      - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
-        with:
-          use_oidc: true
-          disable_search: true
-          fail_ci_if_error: true
-          files: ${{ runner.temp }}/coverage/genomics-coverage.xml
-          flags: genomics-installed
