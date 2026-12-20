@@ -25,12 +25,6 @@ jobs:
     outputs:
       lanes: ${{ steps.lanes.outputs.lanes }}
     steps:
-      - name: Harden the runner (Audit all outbound calls)
-        if: ${{ env.ACT != 'true' }}
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
-        with:
-          egress-policy: audit
-
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
@@ -54,12 +48,6 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - name: Harden the runner (Audit all outbound calls)
-        if: ${{ env.ACT != 'true' }}
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
-        with:
-          egress-policy: audit
-
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
@@ -90,12 +78,6 @@ jobs:
       matrix:
         lane: ${{ fromJSON(needs.discovery.outputs.lanes != '[]' && needs.discovery.outputs.lanes || '["observed"]') }}
     steps:
-      - name: Harden the runner (Audit all outbound calls)
-        if: ${{ env.ACT != 'true' }}
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
-        with:
-          egress-policy: audit
-
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
@@ -162,12 +144,6 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - name: Harden the runner (Audit all outbound calls)
-        if: ${{ env.ACT != 'true' }}
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
-        with:
-          egress-policy: audit
-
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}

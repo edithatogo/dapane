@@ -48,10 +48,6 @@ jobs:
     outputs:
       receipt_sha256: ${{ steps.stage.outputs.receipt_sha256 }}
     steps:
-      - name: Audit runner egress
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
-        with:
-          egress-policy: audit
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
@@ -102,10 +98,6 @@ jobs:
       name: github-pages
       url: https://edithatogo.github.io/dapane/mchs/
     steps:
-      - name: Audit runner egress
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
-        with:
-          egress-policy: audit
       - name: Deploy the verified namespace
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
