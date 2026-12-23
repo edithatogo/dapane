@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "binding_bundle_id": "kotlin_native_binding_contract_20260513",
+  "tool": {
+    "name": "funding-calculator-kotlin-native-binding",
+    "package": "org.mchs.bindings.native",
+    "entry_point": "NativeBindingClient"
+  },
+  "privacy": {
+    "classification": "synthetic",
+    "contains_phi": false,
+    "notes": "Metadata-only Kotlin/Native binding contract. It describes native adapter models without embedding calculator kernels, proprietary tables, or patient-level data."
+  },
+  "calculator_contract_alignment": {
+    "source_contract": "microcosting_healthservices.nwau_py.contracts.CalculatorContract",
+    "aligned_fields": [
+      "schema_version",
+      "calculator_id",
+      "pricing_year",
+      "input_schema_version",
+      "output_schema_version",
+      "required_input_columns",
+      "required_output_columns"
+    ],
+    "compatibility_policy": "Keep request and response model names stable across Kotlin/Native consumers, and fail closed when the public calculator contract version or required column set changes."
+  },
+  "request_response_models": [
+    {
+      "id": "calculator_request_model",
+      "kind": "request",
+      "fields": [
+        "schema_version",
+        "calculator_id",
+        "pricing_year",
+        "request_id",
+        "input_rows",
+        "transport_preference",
+        "provenance"
+      ]
+    },
+    {
+      "id": "calculator_response_model",
+      "kind": "response",
+      "fields": [
+        "schema_version",
+        "calculator_id",
+        "pricing_year",
+        "status",
+        "output_rows",
+        "diagnostics",
+        "transport_used",
+        "provenance"
+      ]
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "c_abi_surface",
+      "transport": "c-abi",
+      "role": "primary",
+      "notes": "Native call boundary to the shared Rust core after ABI ownership rules are versioned."
+    },
+    {
+      "id": "arrow_parquet_surface",
+      "transport": "arrow-parquet-file",
+      "role": "primary-validation",
+      "notes": "Batch and fixture-validation path for reproducible tabular interchange."
+    },
+    {
+      "id": "service_surface",
+      "transport": "http-json",
+      "role": "fallback",
+      "notes": "Fallback request/response path when native linking is not appropriate."
+    }
+  ],
+  "diagnostics": {
+    "format": "json",
+    "includes": [
+      "contract_id",
+      "fixture_id",
+      "validation_status",
+      "strategy",
+      "fallback"
+    ]
+  },
+  "errors": [
+    {
+      "code": "KOTLIN_NATIVE_BINDING_001",
+      "message": "calculator request is missing required public-contract fields",
+      "retryable": false
+    },
+    {
+      "code": "KOTLIN_NATIVE_BINDING_002",
+      "message": "unsupported calculator or pricing year for the Kotlin/Native binding",
+      "retryable": false
+    },
+    {
+      "code": "KOTLIN_NATIVE_BINDING_003",
+      "message": "native boundary unavailable and no declared fallback could be used",
+      "retryable": true
+    }
+  ],
+  "fixture_gates": [
+    {
+      "id": "metadata_only",
+      "status": "pass",
+      "description": "Committed fixtures remain synthetic and metadata only."
+    },
+    {
+      "id": "public_contract_alignment",
+      "status": "pass",
+      "description": "Kotlin/Native models remain aligned to public calculator contract fields."
+    },
+    {
+      "id": "no_runtime_jvm_requirement",
+      "status": "pass",
+      "description": "The binding contract requires no JVM runtime, Maven publication, or Gradle build."
+    }
+  ],
+  "build_readiness": {
+    "kotlin_native": {
+      "status": "private",
+      "release_gate": "adapter thin, native target matrix pinned, and parity stable",
+      "runtime": "native",
+      "notes": "Future-only Kotlin/Native artifact; no generated binaries are committed."
+    },
+    "c_abi": {
+      "status": "private",
+      "release_gate": "ownership, symbol, and memory-safety rules versioned",
+      "notes": "Primary native boundary after ABI contract review."
+    },
+    "service": {
+      "status": "private",
+      "release_gate": "service contract and diagnostics stable",
+      "notes": "Fallback path for hosted request/response use."
+    }
+  },
+  "provenance": {
+    "fields": [
+      "command",
+      "binding_bundle_id",
+      "source_contract_path",
+      "retrieved_on",
+      "sha256",
+      "calculator_id",
+      "pricing_year",
+      "transport_used"
+    ],
+    "checksum_algorithm": "sha256"
+  },
+  "examples": [
+    {
+      "name": "validation-pass",
+      "path": "contracts/kotlin-native-binding/examples/validation.pass.json"
+    },
+    {
+      "name": "validation-fail",
+      "path": "contracts/kotlin-native-binding/examples/validation.fail.json"
+    },
+    {
+      "name": "diagnostics",
+      "path": "contracts/kotlin-native-binding/examples/diagnostics.json"
+    },
+    {
+      "name": "errors",
+      "path": "contracts/kotlin-native-binding/examples/errors.json"
+    }
+  ]
+}

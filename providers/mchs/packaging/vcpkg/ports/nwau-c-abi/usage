@@ -1,0 +1,14 @@
+nwau-c-abi provides the C ABI header and native library for MCHS/NWAU interop.
+
+Consume it from CMake with:
+
+  find_package(nwau-c-abi CONFIG REQUIRED)
+
+  add_executable(app main.c)
+  target_link_libraries(app PRIVATE nwau-c-abi::nwau-c-abi)
+
+C consumers include the stable ABI header:
+
+  #include <nwau_abi.h>
+
+  int major = nwau_abi_version_major();

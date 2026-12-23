@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "kind": "mchs-release-repair-main-required-gate-readback",
+  "observed_at_utc": "2026-12-12T09:59:11.635Z",
+  "repository": "edithatogo/dapane",
+  "commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+  "tree": "e10114a491fbf641650b10112bfb3cf058ed89a6",
+  "parents": [
+    "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+    "4852ebccf376ba4a438184c937fc3054ff86d89c"
+  ],
+  "qualified_source": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+  "same_tree_as_qualified_source": true,
+  "required_gates_passed": true,
+  "ruleset": {
+    "id": 28132375,
+    "name": "Protect main",
+    "target": "branch",
+    "source_type": "Repository",
+    "source": "edithatogo/dapane",
+    "enforcement": "active",
+    "conditions": {
+      "ref_name": {
+        "exclude": [],
+        "include": [
+          "refs/heads/main"
+        ]
+      }
+    },
+    "rules": [
+      {
+        "type": "deletion"
+      },
+      {
+        "type": "non_fast_forward"
+      },
+      {
+        "type": "pull_request",
+        "parameters": {
+          "required_approving_review_count": 0,
+          "dismiss_stale_reviews_on_push": false,
+          "required_reviewers": [],
+          "require_code_owner_review": false,
+          "require_last_push_approval": false,
+          "required_review_thread_resolution": false,
+          "require_extra_approval_for_unattributed_changes": true,
+          "allowed_merge_methods": [
+            "merge",
+            "squash",
+            "rebase"
+          ]
+        }
+      },
+      {
+        "type": "required_status_checks",
+        "parameters": {
+          "strict_required_status_checks_policy": false,
+          "do_not_enforce_on_create": false,
+          "required_status_checks": [
+            {
+              "context": "offline-ai-security / offline-security",
+              "integration_id": 15368
+            },
+            {
+              "context": "validate",
+              "integration_id": 15368
+            },
+            {
+              "context": "privacy-and-secrets",
+              "integration_id": 15368
+            }
+          ]
+        }
+      }
+    ],
+    "node_id": "RRS_lACqUmVwb3NpdG9yec5WbH1PzgGtRBc",
+    "created_at": "2026-11-26T14:09:27.955+11:00",
+    "updated_at": "2026-11-26T14:09:28.084+11:00",
+    "bypass_actors": [],
+    "current_user_can_bypass": "never",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/edithatogo/dapane/rulesets/28132375"
+      },
+      "html": {
+        "href": "https://github.com/edithatogo/dapane/rules/28132375"
+      }
+    }
+  },
+  "required_checks": [
+    {
+      "id": 150585706088,
+      "name": "offline-ai-security / offline-security",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48959668830/job/150585706088",
+      "started_at": "2026-12-12T09:48:17Z",
+      "completed_at": "2026-12-12T09:57:37Z"
+    },
+    {
+      "id": 150585704827,
+      "name": "validate",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48959668457/job/150585704827",
+      "started_at": "2026-12-12T09:48:16Z",
+      "completed_at": "2026-12-12T09:48:38Z"
+    },
+    {
+      "id": 150585704798,
+      "name": "privacy-and-secrets",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48959668454/job/150585704798",
+      "started_at": "2026-12-12T09:48:17Z",
+      "completed_at": "2026-12-12T09:48:46Z"
+    }
+  ],
+  "privacy": {
+    "run_id": 48959668454,
+    "job_id": 150585704798,
+    "url": "https://github.com/edithatogo/dapane/actions/runs/48959668454/job/150585704798",
+    "scope": "The four changed files selected for the repair commit range, not a repeated whole-import privacy assessment.",
+    "gitleaks": {
+      "scanner": "gitleaks",
+      "mode": "commit_range",
+      "status": "clean",
+      "detected_finding_count": 0,
+      "finding_count": 0,
+      "reviewed_nonsecret_count": 0,
+      "summary_truncated": false
+    },
+    "presidio": {
+      "engine": "presidio",
+      "status": "no_supported_identifiers_detected",
+      "blocking_findings": 0,
+      "reviewed_nonidentifier_count": 0,
+      "advisory_findings": 0,
+      "files_scanned": 4,
+      "files_selected": 4,
+      "skipped_count": 0,
+      "coverage_complete": true,
+      "findings_omitted": 0,
+      "skipped_omitted": 0
+    }
+  },
+  "offline": {
+    "run_id": 48959668830,
+    "job_id": 150585706088,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/edithatogo/dapane/actions/runs/48959668830/job/150585706088",
+    "steps": [
+      {
+        "number": 1,
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 2,
+        "name": "Check the Dapane hosted review scope",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 3,
+        "name": "Checkout consumer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 4,
+        "name": "Checkout the Dapane consumer policy without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 5,
+        "name": "Checkout the reviewed image producer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 6,
+        "name": "Run actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 7,
+        "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 8,
+        "name": "Run dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 9,
+        "name": "Run astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 10,
+        "name": "Verify the hosted source and runtime",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 11,
+        "name": "Rebuild the reviewed image and exercise all eight controls",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 12,
+        "name": "Inventory the tested image",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 13,
+        "name": "Collect image vulnerability evidence for review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 14,
+        "name": "Enforce the Wolfi vulnerability review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 15,
+        "name": "Require the rebuilt image review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 16,
+        "name": "Export the immutable consumer policy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 17,
+        "name": "Prepare the locked hosted SAST assets",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 18,
+        "name": "Scan the exact source without container networking",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 19,
+        "name": "Bind the reviewed image and exact Dapane source",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 20,
+        "name": "Retain hosted offline evidence",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 35,
+        "name": "Post Run astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 36,
+        "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 37,
+        "name": "Post Run actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 38,
+        "name": "Post Checkout the reviewed image producer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 39,
+        "name": "Post Checkout the Dapane consumer policy without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 40,
+        "name": "Post Checkout consumer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 41,
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "scope": "Focused exact-main privacy and active required-gate readback. This does not qualify publication actions or supersede the whole-import privacy limits retained in the G and d28 receipts.",
+  "separate_publication_readback_failure": {
+    "run_id": 48960005283,
+    "job_id": 150586783320,
+    "url": "https://github.com/edithatogo/dapane/actions/runs/48960005283/job/150586783320",
+    "check_name": "continuity",
+    "conclusion": "failure",
+    "context": "Separate Go publication dispatch; its immediate anonymous tag readback failed. Publication/consumer readback needs its own final receipt."
+  }
+}

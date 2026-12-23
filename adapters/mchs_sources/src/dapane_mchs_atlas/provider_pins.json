@@ -13,7 +13,15 @@
       "official classification or rate releases",
       "float-based Python/Polars outputs",
       "implicit NEP rates"
-    ]
+    ],
+    "receiving_source": {
+      "repository": "https://github.com/edithatogo/dapane",
+      "revision": "11457701a8d422659deadae8881d74ff819b147b",
+      "path_prefix": "providers/mchs",
+      "contracts_identical_to_inspected_blobs": true,
+      "migration": "docs/mchs-migration.md",
+      "boundary": "Public source continuity only. The accepted provider_revision and serialized Decimal contract remain unchanged; live provider execution is separately qualified."
+    }
   },
   "atlas": {
     "repository": "https://github.com/edithatogo/reimbursement-atlas",

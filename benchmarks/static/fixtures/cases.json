@@ -1,5 +1,5 @@
 {
-  "protocol_id": "dapane-static-synthetic-v1.2",
+  "protocol_id": "dapane-static-synthetic-v1.4",
   "cases": [
     {
       "id": "baseline",

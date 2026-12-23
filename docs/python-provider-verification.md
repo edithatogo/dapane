@@ -4,9 +4,47 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Workforce conditions and costing on 17 December 2026
+
+The candidate pins Workforce [`cbd28689eb4b2bb74c124879b9d5e9e1901e4977`](https://github.com/edithatogo/microcosting_healthworkforce/commit/cbd28689eb4b2bb74c124879b9d5e9e1901e4977).
+The provider distinguishes an on-call return to finish a remote matter from
+a new workplace recall. A reviewed fixed annual allowance can use the active
+salary divisor. The workbook records how shared exploratory draws replace
+inputs. The WA source records remain candidates. The provider retains
+responsibility for eligibility and for the assumptions in the uncertainty model.
+
+The merged tree matched the tested wheel's source tree. All 109 packaged
+Python files matched the tracked sources, source archive and fresh installation.
+With both wheels installed outside the repositories, the Workforce stage of
+`scripts/verify_provider_consumers.py` passed all 16 checks on Python 3.15.2,
+including exact comparisons with the native CLI. The existing quotation
+digest and Genomics revision are unchanged.
+
+## Workforce dependency-lock refresh on 17 December 2026
+
+The previous candidate pinned Workforce `99a54a11ce7decee5a3215f8f449fc7fb27ef1eb`,
+which includes the security update to `filelock` 4.3.0 in its development
+dependency lock. The provider runtime source is unchanged from the earlier
+first-pay-period candidate; Workforce's automation and source-evidence records
+also changed. The existing quotation artifact digest is unchanged.
+
+## Workforce first-pay-period source refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `e11822be8b2f714b5ab8b3f35fd27d76d61966bc`.
+The provider preserves a published first-pay-period trigger separately from a
+first-full-pay-period trigger. A caller-reviewed interpretation and payroll
+boundary, bound to the complete candidate fingerprint, is required before
+the former becomes an unaccepted quote. The provider's private South Australian
+award-minimum candidate contains 125 rows checked against two PDF extractors;
+its source rights, worker applicability and actual payroll boundary remain unresolved.
+The installed Workforce and Dapane wheels and previously qualified native CLI
+passed the existing Workforce consumer verifier on Python 3.15.2. Dapane does
+not select an entitlement or reproduce the provider's review logic. Hosted
+qualification, including offline security, remains separate.
+
 ## Workforce on-call major-day refresh on 4 December 2026
 
-The candidate pins Workforce `0b40b09581fed0a7eefa477c28c447b5cdfce0f5`.
+The earlier candidate pinned Workforce `0b40b09581fed0a7eefa477c28c447b5cdfce0f5`.
 Its installed Python 3.15.2 wheel checks the strict-majority local day of a
 continuous reviewed on-call period before reusing its existing started-unit
 pricer. A fictional source-bound Saturday example produced exactly AUD 43.17;

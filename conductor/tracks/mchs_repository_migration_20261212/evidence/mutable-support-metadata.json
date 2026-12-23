@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "reviewed_baseline": "b0334e35c1ef40f7ac46ec6c8dde5f4aae15a6ab",
+  "modified_files": [
+    {
+      "path": "providers/mchs/integrations/vscode/package.json",
+      "reason": "Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts.",
+      "changed_lines": 3,
+      "before_sha256": "0f4e9494704489f7db1c8705b4e9e8e86c99db23ac99584047bff8de7d6378f3",
+      "after_sha256": "b16abe2ee3447648ebca7797daeefe8433e895a8f14a3bd100130a300eb67343"
+    },
+    {
+      "path": "providers/mchs/conda/recipe/meta.yaml",
+      "reason": "Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts.",
+      "changed_lines": 3,
+      "before_sha256": "99d44d1afba47904f79f892144d8a1303ab64f7c2c976700c15dd97ed846ec7a",
+      "after_sha256": "46c9a591cd64182a882551ace3164bf243058e8bfd3f74e5db2a8cea58dcbfe3"
+    },
+    {
+      "path": "providers/mchs/conda/recipe/recipe.yaml",
+      "reason": "Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts.",
+      "changed_lines": 1,
+      "before_sha256": "9ef7eb1904408008e0309ba130c2f6e349d8c4c098568933e08828eeb96b393e",
+      "after_sha256": "945b2386735192c5d0897511682afe8e77ef2848691c6081e9e26581959d7dde"
+    },
+    {
+      "path": "providers/mchs/contracts/mcp/registry/server.json",
+      "reason": "Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts.",
+      "changed_lines": 1,
+      "before_sha256": "1750f7b4cbce33435237dae47ab0f2599b855dd8c0b352f761a880c3fa403a66",
+      "after_sha256": "06166d0ca9656b5460cb994d36b9762bc979247150ad081d556e19c359327ba8"
+    },
+    {
+      "path": "providers/mchs/contracts/mcp/registry/smithery/mcpb/manifest.json",
+      "reason": "Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts.",
+      "changed_lines": 4,
+      "before_sha256": "f27d7e34abdc5c1468e7deaf5d243efb238a5ce336b119ad5fea561184f23032",
+      "after_sha256": "3150d5e02aead6e0949e672703e3006c7eeb600ed4d6ef980e408e40c85d7abd"
+    },
+    {
+      "path": "providers/mchs/README.md",
+      "reason": "Move mutable current source, documentation, support or workflow links to the receiving Dapane provider; preserve historical package identities and artifacts.",
+      "changed_lines": 2,
+      "before_sha256": "46003115c9d00924c26add5b1e326f4a9257f5309f23e0b0263e11dc8205a5ac",
+      "after_sha256": "0ec093707a0a34e646c412a2abcb8fe074da46494c8145aa3b56144fe4f857cc"
+    },
+    {
+      "path": "providers/mchs/bindings/matlab/file-exchange-submission.json",
+      "reason": "Update the prepared MATLAB submission source repository without changing publication status, version, package identity or license.",
+      "changed_lines": 1,
+      "before_sha256": "25be6300f5230e03cf1c7a4c23682cdd0d0647f08f436ec2ef8b1639d2f85bc6",
+      "after_sha256": "d48f96099bde42d6d33639fbf2097c45756c1686e9d2dcd9ddab838c8c548714"
+    }
+  ],
+  "only_exact_reviewed_support_link_replacements": true,
+  "changed_line_count": 15,
+  "download_urls_checksums_package_names_versions_ids_runtime_choices_unchanged": true,
+  "registry_publications_performed": false,
+  "checks": [
+    {
+      "command": "CPython 3.15.2 pytest -q tests/test_mcp_server.py -k registry_metadata/pypi_readme/http_server_card/registry_readiness/docker_registry",
+      "result": "5 passed, 19 deselected; zero failures or skips"
+    },
+    {
+      "command": "ruff check . (provider)",
+      "result": "passed"
+    },
+    {
+      "command": "git diff --check (seven claimed paths)",
+      "result": "passed"
+    },
+    {
+      "command": "Exact before/after replacement comparison against b0334e3 and JSON parsing",
+      "result": "passed"
+    },
+    {
+      "command": "Parse prepared MATLAB JSON and compare all fields before/after except the authorized repository URL",
+      "result": "passed"
+    }
+  ],
+  "integrator_followthrough": {
+    "path": "providers/mchs/README.md",
+    "reason": "Connect the prepared receiving Pages workflow and runbook while retaining the deployment/readback gate.",
+    "final_sha256": "78be6b6e338bf105e6d6a0e398bf0a9d4783896b3f78ab8367394e11810927be"
+  }
+}

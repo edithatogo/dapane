@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-12",
+  "scope": "Exact candidate and generated PR merge history comparison; only hashes and scanner locations are retained. No new secret or review exception.",
+  "hosted_run_url": "https://github.com/edithatogo/dapane/actions/runs/48954269061",
+  "policy_sha": "dd5573873243149c3b97721d693ee4098a13e304",
+  "gitleaks_version": "8.30.1",
+  "gitleaks_sha256": "88f91962aa2f93ac6ab281d553b9e125f5197bbbce38f9f2437f7299c32e5509",
+  "base_sha": "c5d1f24ffdb55c65e74dec35cc87314157c56fe0",
+  "scans": [
+    {
+      "kind": "actual_hosted_synthetic_merge",
+      "head_sha": "38f22f2fc4d0bcaa164b690b1ae20735b6637525",
+      "exit_code": 1,
+      "summary": {
+        "scanner": "gitleaks",
+        "status": "findings",
+        "finding_count": 1,
+        "counts_by_rule": {
+          "generic-api-key": 1
+        },
+        "findings": [
+          {
+            "rule_id": "generic-api-key",
+            "file": "providers/mchs/power-platform/evidence/powerapp-runtime-launch-20260525.json",
+            "line": 24
+          }
+        ],
+        "summary_truncated": false,
+        "detected_finding_count": 2,
+        "reviewed_nonsecret_count": 1,
+        "mode": "commit_range"
+      },
+      "identities": [
+        {
+          "commit": "38f22f2fc4d0bcaa164b690b1ae20735b6637525",
+          "path": "providers/mchs/power-platform/evidence/powerapp-runtime-launch-20260525.json",
+          "line": 24,
+          "rule_id": "generic-api-key",
+          "value_sha256": "a4ad8c43400a84d2503e3f7dab2b5a0ee6c4a22f5e5625ba892bc16122be47ab",
+          "reviewed": false,
+          "blob_sha": "d503a0d835ef3b6fe7121deef8e5262f1a0b735f",
+          "same_blob_as_reviewed_import": true,
+          "parents": [
+            "c5d1f24ffdb55c65e74dec35cc87314157c56fe0",
+            "21f74d91203d81bdf7bee73a543b721a5f5211a4"
+          ]
+        },
+        {
+          "commit": "2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c",
+          "path": "providers/mchs/power-platform/evidence/powerapp-runtime-launch-20260525.json",
+          "line": 24,
+          "rule_id": "generic-api-key",
+          "value_sha256": "a4ad8c43400a84d2503e3f7dab2b5a0ee6c4a22f5e5625ba892bc16122be47ab",
+          "reviewed": true,
+          "blob_sha": "d503a0d835ef3b6fe7121deef8e5262f1a0b735f",
+          "same_blob_as_reviewed_import": true,
+          "parents": [
+            "93f7e1919c6539af2e1e011edd48ff73345b57d2"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "exact_candidate_head",
+      "head_sha": "21f74d91203d81bdf7bee73a543b721a5f5211a4",
+      "exit_code": 0,
+      "summary": {
+        "scanner": "gitleaks",
+        "status": "reviewed_nonsecret",
+        "finding_count": 0,
+        "counts_by_rule": {},
+        "findings": [],
+        "summary_truncated": false,
+        "detected_finding_count": 1,
+        "reviewed_nonsecret_count": 1,
+        "mode": "commit_range"
+      },
+      "identities": [
+        {
+          "commit": "2e0f12baff6dbac73ac4bb53b84fb68fdaadb47c",
+          "path": "providers/mchs/power-platform/evidence/powerapp-runtime-launch-20260525.json",
+          "line": 24,
+          "rule_id": "generic-api-key",
+          "value_sha256": "a4ad8c43400a84d2503e3f7dab2b5a0ee6c4a22f5e5625ba892bc16122be47ab",
+          "reviewed": true,
+          "blob_sha": "d503a0d835ef3b6fe7121deef8e5262f1a0b735f",
+          "same_blob_as_reviewed_import": true,
+          "parents": [
+            "93f7e1919c6539af2e1e011edd48ff73345b57d2"
+          ]
+        }
+      ]
+    }
+  ],
+  "repair": {
+    "path": ".github/workflows/privacy-secrets.yml",
+    "action": "Check out the submitted PR head explicitly; non-PR events retain github.sha.",
+    "preserved": [
+      "declared PR base",
+      "fetch-depth 0",
+      "read-only permissions",
+      "scanner pin",
+      "exact central review registry",
+      "all detector rules",
+      "push, merge-group, schedule and manual coverage"
+    ],
+    "final_hosted_qualification": "pending on the next candidate"
+  }
+}

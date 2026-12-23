@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "base_pr_head": "b086060a95c803202a630ee996ccec838d9540ba",
+  "scope": "Serde security maintenance of current root and standalone lockfiles; no arithmetic or canonical format replacement",
+  "versions": {
+    "serde": "1.0.230",
+    "serde_core": "1.0.230",
+    "serde_derive": "1.0.230",
+    "serde_json": "1.0.157"
+  },
+  "tests": {
+    "native": {
+      "passed": 87,
+      "failed": 0,
+      "ignored": 0,
+      "log_sha256": "1344b58d93d960ea2d2c8b21552e737f62d3af5b1e9b5c0ee81a22ef012ef528"
+    },
+    "canonicalization": {
+      "passed": 5,
+      "failed": 0,
+      "ignored": 0,
+      "log_sha256": "6b0889769edc4d681ae18c56b1e8f984e61ed351063347081bffa2090dd2ca73"
+    },
+    "decisions": {
+      "passed": 52,
+      "failed": 0,
+      "ignored": 0,
+      "log_sha256": "4aa4c58897c7b162a4c794d05099a16f0820d90793dd163f7bd860974293de43"
+    },
+    "abi": {
+      "passed": 5,
+      "failed": 0,
+      "ignored": 0,
+      "log_sha256": "61a7d4002ac624ad154e1e40fb4c95fd3cc80bc7490b92f64e17200d4c8dc9b7"
+    }
+  },
+  "release_assurance_tests": {
+    "passed": 67,
+    "failed": 0
+  },
+  "cargo_fmt": "passed",
+  "cargo_clippy_all_targets": "passed",
+  "fetched_kernel_metadata": "passed",
+  "distribution_notices": "generated from authenticated Cargo archives and verified",
+  "lock_sha256": {
+    "Cargo.lock": "d5410200b00dd8d220fd33e2a0c828c0ff6daa1e21f4c614ca606306c69b72e0",
+    "adapters/canonicalization_v2/Cargo.lock": "d01cb94bf95dd793835424d5872af752c90427ba3298d926caefb58a5c21428e",
+    "adapters/decision_draws/Cargo.lock": "cc7f3cd4ae8972c15b774b1abc8060e5faa170601df83e6b6b64754762d0140b",
+    "adapters/kairos_usage/Cargo.lock": "6650de3eb1eb9b4215f9ff2b5bb4cf07c01e7ac82b0f1734f573428290bcf969",
+    "adapters/observed_events/Cargo.lock": "7b22e2f390f4470e6f0e22b2f13a939ac61efaa373f8e154254d6f37927bdb66",
+    "adapters/process_models/Cargo.lock": "37630afe1c5b6e5423a82ab90b1fe16494c6dbed112c7ece1fde90f159bef61c",
+    "bindings/polyglot/abi/Cargo.lock": "fa05663668e09012f6ecec704cef3b3666a5828c398766923786d5f081a351f6",
+    "bindings/polyglot/r/src/rust/Cargo.lock": "b8e98602193ce204c68a5a8949e68625dc6f27ccbb811a6885019a0c84c761c7"
+  },
+  "hosted_pr_qualification": "pending",
+  "release_authorised_by_this_receipt": false
+}

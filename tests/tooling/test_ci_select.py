@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import re
 import sys
 import tempfile
+import tomllib
 import unittest
 from pathlib import Path
 
@@ -18,6 +20,26 @@ SPEC.loader.exec_module(ci_select)
 
 
 class CiSelectTests(unittest.TestCase):
+    def test_project_patch_matches_installed_consumers_and_images(self):
+        version = (ROOT / ".python-version").read_text().strip()
+        pins = json.loads((ROOT / "docs/provider-consumers.lock.json").read_text())
+        for provider in ("workforce", "genomics"):
+            with self.subTest(provider=provider):
+                self.assertEqual(pins[provider]["python"], version)
+        genomics = ROOT / "adapters/genomics"
+        mchs = ROOT / "providers/mchs"
+        self.assertEqual((mchs / ".python-version").read_text().strip(), version)
+        project = tomllib.loads((genomics / "pyproject.toml").read_text())
+        lock = tomllib.loads((genomics / "uv.lock").read_text())
+        self.assertEqual(project["project"]["requires-python"], f"=={version}")
+        self.assertEqual(lock["requires-python"], f"=={version}")
+        for package in (genomics, mchs):
+            with self.subTest(package=package.name):
+                dockerfile = (package / "Dockerfile").read_text()
+                tags = re.findall(r"^FROM python:([^\s@-]+)", dockerfile, re.MULTILINE)
+                self.assertTrue(tags)
+                self.assertEqual(set(tags), {version})
+
     def test_project_interpreter_changes_select_all_consumers(self) -> None:
         for path in (".python-version", ".github/actions/project-python/action.yml"):
             with self.subTest(path=path):

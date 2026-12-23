@@ -16,9 +16,17 @@ This is synthetic transport work, not a qualified live-provider integration.
 ## Provider boundary
 
 [Provider pins](src/dapane_mchs_atlas/provider_pins.json) identify the inspected
-MCHS and Atlas source revisions and file blobs. Both upstream repositories remain
-read-only; neither provider was built or run. No source collector, parser,
-classification equation, rate table, private record or programme data is copied.
+MCHS and Atlas source revisions and file blobs. These remain the accepted input
+contract identities; the adapter does not fetch or execute either provider.
+
+The MCHS migration now preserves maintained source separately under
+[`providers/mchs`](../../providers/mchs/README.md). The pins include a public
+receiving commit whose two inspected contract blobs are byte-identical to the
+historical donor. This location provides source continuity when the donor becomes
+private; it does not admit a different `provider_revision`, run a calculator,
+change the Decimal projection or qualify provider execution. Atlas retains its
+separate repository and source boundary. See the
+[migration receipt](../../conductor/tracks/mchs_repository_migration_20261212/verification.md).
 
 MCHS's acute Decimal result contains exact `nwau` and separate `total_funding`.
 Its inspected funding calculation can use a default NEP. The adapter admits exact

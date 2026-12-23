@@ -1,6 +1,45 @@
-# Static synthetic protocol v1.2
+# Static synthetic protocol v1.4
 
-Dated 2026-11-15. This is the publication revision of the F1/F2.1–2 protocol.
+Dated 2026-12-12. This revision receives the MCHS migration attribution notices
+at merged runtime `64088dcbfaf91a16a48becf811181be9010bdfbc`. Relative to v1.3's
+runtime pin `b960432dac16427c8c96ecdd9c5b5f80171f47a6`, exactly
+`crates/dapane-cli/NOTICE`, `crates/dapane-core/NOTICE` and
+`crates/dapane-python/NOTICE` changed. They retain the imported provider's separate
+licence and attribution boundary. `Cargo.lock`, crate manifests, the toolchain,
+Rust source, numerical methods, all 24 literal mutation cases, workload sizes,
+repetitions and acceptance conditions are unchanged.
+
+The [v1.3 registration](evidence/protocol-v1.3-before-mchs-migration.json) is
+preserved byte-for-byte, together with its
+[qualification receipt](evidence/protocol-v1.3-66792b6-qualification.json) and
+[complete raw bundle](evidence/protocol-v1.3-66792b6-results.tar.gz). Those receipts
+remain evidence for their recorded source. Fresh native build, tests, paired
+protocol execution and independent bundle verification must qualify the committed
+v1.4 source. The exact runtime identity, clean-source, independent-oracle and
+complete-report-byte gates remain required. The frozen registration's pending
+status records that boundary; later exact-source receipts record execution
+without rewriting the registration.
+
+## Serde security runtime registration — v1.3
+
+The 2026-12-12 v1.3 revision received the security dependency update at runtime
+`b960432dac16427c8c96ecdd9c5b5f80171f47a6`. Relative to v1.2's runtime pin
+`b4bee6b482ead4fe936a89e5152c561af0d4396f`, only `Cargo.lock` and the three
+crate third-party notices changed: Serde/serde_core/serde_derive 1.0.229 to
+1.0.230 and serde_json 1.0.154 to 1.0.157. The Rust source, numerical methods,
+24 literal mutation cases, workload sizes, repetitions and acceptance conditions
+are unchanged. The exact runtime identity, clean-source, independent-oracle and
+complete-report-byte gates remain required.
+
+The [v1.2 registration](evidence/protocol-v1.2-before-serde-security-update.json)
+is preserved byte-for-byte. The v1.3 source
+`66792b686c2e9970d80779d0356da70c3ffacde5` subsequently passed its fresh
+qualification; [history](HISTORY.md#serde-security-runtime-reception--v13)
+records that source-specific execution and its limits.
+
+## Historical registration
+
+The 2026-11-15 v1.2 publication revision retained the original F1/F2.1–2 protocol.
 The original protocol and literal expectations were locally committed before
 native comparison at `b9485ef60799ed0a809d9c416c8b984065c7590e`. After two diagnostic
 corrections, the local counterpart passed its acceptance suite at
@@ -8,11 +47,10 @@ corrections, the local counterpart passed its acceptance suite at
 before the execution environment became unavailable. [History](HISTORY.md)
 separates that observation from this reconstructed, unexecuted publication.
 
-The active runtime pin is `9a03eea4656115da38dec4d8a802406c482511b5`. Among
-the tracked runtime files, this revision updates only the core package's
-registry and file inclusion metadata relative to the historical pin
-`2311d6028f30ff7af01f064a76234cb0db7d1236`. The frozen mutation inventory,
-workloads and acceptance conditions apply to this revision.
+Earlier runtime receptions included registry and file-inclusion metadata changes.
+The preserved v1.2 JSON identifies its final active runtime; older documentation
+pins remain historical. The frozen mutation inventory, workloads and acceptance
+conditions continue to apply to v1.4.
 
 ## Questions and comparators
 
@@ -113,8 +151,8 @@ and standard-library identities, OS/CPU information, raw inputs, native reports
 and errors, all timing pairs and explicit null fields. Companion files have
 checksums. The build receipt is locally executed evidence, not an attestation.
 
-At this initial handoff the full bundle path and paired timings are **unexecuted**.
-Earlier local observations are preserved separately and are not relabelled.
+At this v1.4 registration the new full bundle and paired timings are **unexecuted**.
+Earlier source-specific observations are preserved separately and are not relabelled.
 Future protocol/input changes require a new version, retaining adverse results.
 
 Production evaluation, schemas, wrappers, root manifests, shared fixtures and CI

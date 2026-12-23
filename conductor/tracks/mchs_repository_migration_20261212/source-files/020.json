@@ -1,0 +1,1442 @@
+[
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/LHI",
+    "git_mode": "100644",
+    "git_object": "069a95ad686c1139e2ff2b9ce94dc5ef5bc98c67",
+    "kind": "blob",
+    "size_bytes": 1846,
+    "source_sha256": "a323c5433991a963eb497b7da4d1d09848bf3ef5f5d64d9c9649f388e4bab9df",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/Lindeman",
+    "git_mode": "100644",
+    "git_object": "4ee1825abfe65887069dcbd10bcf786d50ba0702",
+    "kind": "blob",
+    "size_bytes": 475,
+    "source_sha256": "c4ce94771db6a0b3682d1d58ec64211ce628bfc9f0df140daa073f35543624ae",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/Lord_Howe",
+    "git_mode": "100644",
+    "git_object": "069a95ad686c1139e2ff2b9ce94dc5ef5bc98c67",
+    "kind": "blob",
+    "size_bytes": 1846,
+    "source_sha256": "a323c5433991a963eb497b7da4d1d09848bf3ef5f5d64d9c9649f388e4bab9df",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/Melbourne",
+    "git_mode": "100644",
+    "git_object": "ee903f4b1fc292bc9cbec7b501a266030ef3510e",
+    "kind": "blob",
+    "size_bytes": 2190,
+    "source_sha256": "96fc7f31072e9cc73abb6b2622b97c5f8dbb6cbb17be3920a4249d8d80933413",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/NSW",
+    "git_mode": "100644",
+    "git_object": "0aea4c3d43e504dafabc031d7ca9cbe8db46163c",
+    "kind": "blob",
+    "size_bytes": 2190,
+    "source_sha256": "42c3857585b16db2f8ffd47ba19faa60f473340de8d4fe9320ea7be861605906",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/North",
+    "git_mode": "100644",
+    "git_object": "74a30879bc6180d588a706451226cb4c95faf79d",
+    "kind": "blob",
+    "size_bytes": 325,
+    "source_sha256": "7e7d08661216f7c1409f32e283efc606d5b92c0e788da8dd79e533838b421afa",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/Perth",
+    "git_mode": "100644",
+    "git_object": "f8ddbdf215d34b022af11c3d1930dd6ea4dca87e",
+    "kind": "blob",
+    "size_bytes": 446,
+    "source_sha256": "025d4339487853fa1f3144127959734b20f7c7b4948cff5d72149a0541a67968",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/Queensland",
+    "git_mode": "100644",
+    "git_object": "7ff9949ffa93e44835ab133998b89e440094f909",
+    "kind": "blob",
+    "size_bytes": 419,
+    "source_sha256": "796e90cf37b6b74faca5e2669afb7524ccdb91269d20a744f385c773b254b467",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/South",
+    "git_mode": "100644",
+    "git_object": "f5dedca59e2b220f7395c73f60ff26e610373e8b",
+    "kind": "blob",
+    "size_bytes": 2208,
+    "source_sha256": "95dd846f153be6856098f7bbd37cfe23a6aa2e0d0a9afeb665c086ce44f9476d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/Sydney",
+    "git_mode": "100644",
+    "git_object": "0aea4c3d43e504dafabc031d7ca9cbe8db46163c",
+    "kind": "blob",
+    "size_bytes": 2190,
+    "source_sha256": "42c3857585b16db2f8ffd47ba19faa60f473340de8d4fe9320ea7be861605906",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/Tasmania",
+    "git_mode": "100644",
+    "git_object": "3adb8e1bf7c6ec51f1c100538799271d7d7a6e6f",
+    "kind": "blob",
+    "size_bytes": 2358,
+    "source_sha256": "18b412ce021fb16c4ebe628eae1a5fa1f5aa20d41fea1dfa358cb799caba81c8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/Victoria",
+    "git_mode": "100644",
+    "git_object": "ee903f4b1fc292bc9cbec7b501a266030ef3510e",
+    "kind": "blob",
+    "size_bytes": 2190,
+    "source_sha256": "96fc7f31072e9cc73abb6b2622b97c5f8dbb6cbb17be3920a4249d8d80933413",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/West",
+    "git_mode": "100644",
+    "git_object": "f8ddbdf215d34b022af11c3d1930dd6ea4dca87e",
+    "kind": "blob",
+    "size_bytes": 446,
+    "source_sha256": "025d4339487853fa1f3144127959734b20f7c7b4948cff5d72149a0541a67968",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Australia/Yancowinna",
+    "git_mode": "100644",
+    "git_object": "698c76e30e91f568a29daca12993cfacbfdbf83e",
+    "kind": "blob",
+    "size_bytes": 2229,
+    "source_sha256": "de4ff79634ef4b91927e8ed787ac3bd54811dda03060f06c9c227e9a51180aa4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Brazil/Acre",
+    "git_mode": "100644",
+    "git_object": "cdda168cb97b1d45a4f1b7791a74523b74c88e6d",
+    "kind": "blob",
+    "size_bytes": 614,
+    "source_sha256": "d20a49525e3a8506e9d0fe978f54b4340ac859e02bcaeb835e3b2576f0791871",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Brazil/DeNoronha",
+    "git_mode": "100644",
+    "git_object": "73b4b336ab55544e6061409261c16cacc39aff61",
+    "kind": "blob",
+    "size_bytes": 702,
+    "source_sha256": "7de7910228d0a8aca5660a9ef389ca86c14bc9c4f9cc8066ee62c8bddc86c38c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Brazil/East",
+    "git_mode": "100644",
+    "git_object": "67935ff4da8f527e03cd05ed2aa20e601e10f921",
+    "kind": "blob",
+    "size_bytes": 1430,
+    "source_sha256": "04c06744ee3fe078ef3b8b779e38eb30666bf993e67a092fcaf2fc28f63a64ce",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Brazil/West",
+    "git_mode": "100644",
+    "git_object": "2708baea5af1d5169a1cebd00c4762d6bb937fda",
+    "kind": "blob",
+    "size_bytes": 590,
+    "source_sha256": "17a44b38e78e8bd972999890990f6947cb45a4f67a120b8d74f7ce73a0615c31",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/CET",
+    "git_mode": "100644",
+    "git_object": "122e934210cabf0b29a2dd7d11eb8220ed1cad43",
+    "kind": "blob",
+    "size_bytes": 2094,
+    "source_sha256": "a38a2692b33f22c213c68a14a3c92b33ddb55df05dbd1b3d261c065c677e6298",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/CST6CDT",
+    "git_mode": "100644",
+    "git_object": "ca67929fbeb05083c63e8319dd9ebf65b3d75e4d",
+    "kind": "blob",
+    "size_bytes": 2310,
+    "source_sha256": "5866ed6751708d15fa25ea3f4c25cab1f783b3857dba15c625f7272c9864decd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Canada/Atlantic",
+    "git_mode": "100644",
+    "git_object": "756099abe6cee44295a5566ad6cd0c352fb82e64",
+    "kind": "blob",
+    "size_bytes": 3424,
+    "source_sha256": "4d9a667393f05a82df4df42843f6f7535ec113689529278d911d07a3c99b4e7f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Canada/Central",
+    "git_mode": "100644",
+    "git_object": "ac40299f6b27043e8f2454ac594b0ec184c1a237",
+    "kind": "blob",
+    "size_bytes": 2868,
+    "source_sha256": "ecffbf610ae77857289fb40a4933a79221a3129a450e7dd9e3c309d6aabc541c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Canada/Eastern",
+    "git_mode": "100644",
+    "git_object": "6752c5b05285678b86aea170f0921fc5f5e57738",
+    "kind": "blob",
+    "size_bytes": 3494,
+    "source_sha256": "820392cdb1e499f82ef704d0ccfd0c50ab2b28c6e0bdeb80793861d5e165d5ad",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Canada/Mountain",
+    "git_mode": "100644",
+    "git_object": "cd78a6f8be1dd55ac5afd25bbae39bd5706e42d1",
+    "kind": "blob",
+    "size_bytes": 2332,
+    "source_sha256": "f939087dcdd096f6827f4a7c08e678dd8d47441025fa7011522f8975778ad6f1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Canada/Newfoundland",
+    "git_mode": "100644",
+    "git_object": "65a5b0c720dad151ffdcba3dbe91c8bd638845c6",
+    "kind": "blob",
+    "size_bytes": 3655,
+    "source_sha256": "af5fb5eee2afdbb799dc9b15930fc32d941ba3ac2f8eeb95bbb0b6a43b263a02",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Canada/Pacific",
+    "git_mode": "100644",
+    "git_object": "bb60cbced30763c08b6cf73554c8d6651ff387d0",
+    "kind": "blob",
+    "size_bytes": 2892,
+    "source_sha256": "b249ca1f48d23d66a6f831df337e6a5ecf0d6a6edde5316591423d4a0c6bcb28",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Canada/Saskatchewan",
+    "git_mode": "100644",
+    "git_object": "20c9c84df491e4072ec4c5d2c931a7433d9fd394",
+    "kind": "blob",
+    "size_bytes": 980,
+    "source_sha256": "ca3a93d3ca476c80987bcdc7f099ad68306f085a91bfb4dfcdedd8f31b97ba4c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Canada/Yukon",
+    "git_mode": "100644",
+    "git_object": "318c4a8e4003bcff00f9a21e294e7815f170235b",
+    "kind": "blob",
+    "size_bytes": 1614,
+    "source_sha256": "4eb47a3c29d81be9920a504ca21aa53fcaa76215cc52cc9d23e2feaae5c5c723",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Chile/Continental",
+    "git_mode": "100644",
+    "git_object": "010c6bd04cae79078540da560ce38400bfe0ade6",
+    "kind": "blob",
+    "size_bytes": 2515,
+    "source_sha256": "d020f0d77742314b28aae32ea68260ba99330143610cae84d2557151103ba2c0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Chile/EasterIsland",
+    "git_mode": "100644",
+    "git_object": "184cb6a83b3392d0492c42297531c85e7e38c4f5",
+    "kind": "blob",
+    "size_bytes": 2219,
+    "source_sha256": "41bb9b06cff1425bcac1e027bab8721e320ae238bbec68781bebac5ee97a5d53",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Cuba",
+    "git_mode": "100644",
+    "git_object": "b69ac4510784f23ee794cd6d11e62315a7318e5e",
+    "kind": "blob",
+    "size_bytes": 2416,
+    "source_sha256": "1d441e02e281b04908e522d98eaca75c808e51539a8e42b3287e6bf8ebf939d7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/EET",
+    "git_mode": "100644",
+    "git_object": "cbdb71ddd38be8f4a23e57bdb4b86e52195e9f89",
+    "kind": "blob",
+    "size_bytes": 1908,
+    "source_sha256": "80656c5b9faa9c8eedcbcbea54ad400d686e9ebbc04fc9140bbf4651ffbfec6f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/EST",
+    "git_mode": "100644",
+    "git_object": "21ebc00b3fc096035b9810519d778d04a3562a44",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "b8a13f54f29fc46c9812ccaa57f0dd136316e79becfea522a0e7489f91a8a1b7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/EST5EDT",
+    "git_mode": "100644",
+    "git_object": "9bce5007d4dbb871974a69cb0f68151c1ee22556",
+    "kind": "blob",
+    "size_bytes": 2310,
+    "source_sha256": "7f0cc4313d638276367438ddd04a83976ebfecb0bea05e3c05de27839df5d47d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Egypt",
+    "git_mode": "100644",
+    "git_object": "d3f819623fc9ef90d327380fad15341ec1a0e202",
+    "kind": "blob",
+    "size_bytes": 1955,
+    "source_sha256": "2faccb40b9d0b4b90410b3867e6e9449a1d8df7a8010f80657cdb6fa2535bf17",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Eire",
+    "git_mode": "100644",
+    "git_object": "c729def42fc0822e6b24f7bf503c67cc7e6965f0",
+    "kind": "blob",
+    "size_bytes": 3492,
+    "source_sha256": "40e8d2a1c3b572284da39f6f4245b1bc814f452c44f5aa73d0a011571d5ccc43",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+0",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+1",
+    "git_mode": "100644",
+    "git_object": "4dab6f9005bea50a065c685ec8260b0da2bff921",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "d50ce5d97f6b43f45711fd75c87d3dc10642affa61e947453fb134caef6cf884",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+10",
+    "git_mode": "100644",
+    "git_object": "c749290af2f6b5fe22770c34eb1e8fc87cd85aff",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "244432432425902d28e994dd7958d984220e87a70ae5317b1f4d0f925b3eb142",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+11",
+    "git_mode": "100644",
+    "git_object": "d969982309e5ca7d32979a7dad814ca307d2cd8d",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "b56bdcbd830509a13ad27255bc3aeba2feecb49becd4a4183b2ae1977773714b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+12",
+    "git_mode": "100644",
+    "git_object": "cdeec90973be28ee4075eadd22b8b574db2d7a5f",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "6fbd0712112babc2099aaf31edc399cb8791fffddfab9b871e98ef3c1107a8c0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+2",
+    "git_mode": "100644",
+    "git_object": "fbd2a941fda996f4abc1f0e09cdf99c271f5a1e2",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "4fa129e7386c94129b61a10215407a8142a1de24d93f23285b59238689f1ad4a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+3",
+    "git_mode": "100644",
+    "git_object": "ee246ef56f18de61105af0c14d201fd090f74905",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "406a18ac4d386d427e3b32f7eddb763194f917158d2e92433d55e025bb2d6190",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+4",
+    "git_mode": "100644",
+    "git_object": "5a25ff2a6afda2cb09b9e147ad20610bc1923444",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "456ae43648bec15ed7f9ca1ed15bee7c17ba2eb595a643c98226b94106049c1a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+5",
+    "git_mode": "100644",
+    "git_object": "c0b745f1cc44d03a00f8bdf127c154392e3baf27",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "a1199e0b8d5d8185d3fb3cf264844a5cdf48bdd2f60dae674eec261b6fe9ac80",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+6",
+    "git_mode": "100644",
+    "git_object": "06e777d57e0267a0635b6b284729fddcfe6221dd",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "77a7409f089e8f2148da7ec0cc59455b4685013eb360d123048106d2ebb4b1b4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+7",
+    "git_mode": "100644",
+    "git_object": "4e0b53a082f11f9b9debf5e110b97b1b0473c9a6",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "4ea8d86f3774607a71d708ac160d3c275f704e983aced24b2e89e0658fe5a33b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+8",
+    "git_mode": "100644",
+    "git_object": "714b0c562889a8a774d9aa27810d8400164d00e6",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "b61ffc6c832662044f09eb01adb981851af48d03bbc2177bd0b898f477f02729",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT+9",
+    "git_mode": "100644",
+    "git_object": "78b9daa373d2aa2856eafcc92ebc6d899cafde5c",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "42ae44ea2512ec9309232993ed8a2a948f0cb6ab55cb49abf6deb3585b5673d6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-0",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-1",
+    "git_mode": "100644",
+    "git_object": "a838bebf5e7bac3e1257eeb0a61c1b83feb1324c",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "ef7175794f2e01018fde6728076abdf428df31a9c61479377de7e58e9f69602e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-10",
+    "git_mode": "100644",
+    "git_object": "68ff77db0d95c7d054ef33c05e05ba71bcbbbdd8",
+    "kind": "blob",
+    "size_bytes": 118,
+    "source_sha256": "7ca5963702c13a9d4e90a8ed735c3d2c85c94759934c3f8976f61f951cb522b5",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-11",
+    "git_mode": "100644",
+    "git_object": "66af5a42be440f1fb8fec3b915afb49b356f63a5",
+    "kind": "blob",
+    "size_bytes": 118,
+    "source_sha256": "0f64bbf67ea9b1af6df7fdaf8f9c08ac5a471f63892dc08a3fabedc3315920d6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-12",
+    "git_mode": "100644",
+    "git_object": "17ba5057727dd73bd5f6234cc5b239b71a861945",
+    "kind": "blob",
+    "size_bytes": 118,
+    "source_sha256": "99ee15ea599623c812afc1fb378d56003d04c30d5a9e1fc4177e10afd5284a72",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-13",
+    "git_mode": "100644",
+    "git_object": "5f3706ce64cadf081a6c56abd7ba423575a4abb2",
+    "kind": "blob",
+    "size_bytes": 118,
+    "source_sha256": "c5b99b1b505003a0e5a5afe2530106c89c56e1adedea599ac1d3ca004f2f6d1f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-14",
+    "git_mode": "100644",
+    "git_object": "7e9f9c465ce6211c65d617f60472c9b55b5052c5",
+    "kind": "blob",
+    "size_bytes": 118,
+    "source_sha256": "3e95e8444061d36a85a6fc55323da957d200cd242f044ed73ef9cdf6a499f8a7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-2",
+    "git_mode": "100644",
+    "git_object": "fcef6d9acb247deb539fcc4b30149802572ea642",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "bdeea158b75eba22e1a9a81a58ba8c0fa1cdc9b4b57214708ee75f4d9d9b6011",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-3",
+    "git_mode": "100644",
+    "git_object": "27973bc857b4e618218ca2790acacb81f7c7bb82",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "37bee320b6a7b8b0d590bb1dba35d94aef9db078b0379308a7087b7cc5227eca",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-4",
+    "git_mode": "100644",
+    "git_object": "1efd841261a977ae218d408f9cc308c3e312a5e8",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "2d2928e5f547a8f979cdfc231aa91b31afce167beda53ea8ff8c58c4dcfd9f9a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-5",
+    "git_mode": "100644",
+    "git_object": "1f761844fc44f8228bb748235bfd30be6c389cd1",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "b8b69247931bd7c1d14ec000e52bde63d3c027dedd3bc433216a8d5dedf065be",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-6",
+    "git_mode": "100644",
+    "git_object": "952681ed46cb60e59baf76a2c43b49d5f67255d1",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "25237e454029849e747e922fedc602eae9ebb6bcfd4b55a66bea620c79467bb7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-7",
+    "git_mode": "100644",
+    "git_object": "cefc9126c691060225ff2eee1241b1e5e9825fcd",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "bd500e17cc54f53f444a7c3af1cd12157a5cbe4a28a5a8b04d1d336de7c71d25",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-8",
+    "git_mode": "100644",
+    "git_object": "afb093da00685297cb11347c4840acf3a8e2e2bf",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "4bbc4541b14ca620d9cb8bf92f80fd7c2ae3448cf3a0b0b9a7c49edb7c62eeeb",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT-9",
+    "git_mode": "100644",
+    "git_object": "9265fb7c2071ec0e66c657ad2ae42d5dd525fe97",
+    "kind": "blob",
+    "size_bytes": 117,
+    "source_sha256": "239bc736650af98ca0fd2d6c905378e15195cc1824b6316055088320a3b868c2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/GMT0",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/Greenwich",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/UCT",
+    "git_mode": "100644",
+    "git_object": "91558be0c2bf903b2364215ba26d5227d6126508",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "8b85846791ab2c8a5463c83a5be3c043e2570d7448434d41398969ed47e3e6f2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/UTC",
+    "git_mode": "100644",
+    "git_object": "91558be0c2bf903b2364215ba26d5227d6126508",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "8b85846791ab2c8a5463c83a5be3c043e2570d7448434d41398969ed47e3e6f2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/Universal",
+    "git_mode": "100644",
+    "git_object": "91558be0c2bf903b2364215ba26d5227d6126508",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "8b85846791ab2c8a5463c83a5be3c043e2570d7448434d41398969ed47e3e6f2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Etc/Zulu",
+    "git_mode": "100644",
+    "git_object": "91558be0c2bf903b2364215ba26d5227d6126508",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "8b85846791ab2c8a5463c83a5be3c043e2570d7448434d41398969ed47e3e6f2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Amsterdam",
+    "git_mode": "100644",
+    "git_object": "40d7124e5346af056c75e2f7012a51d94e8154b7",
+    "kind": "blob",
+    "size_bytes": 2933,
+    "source_sha256": "812f55aeb6e8cde9ddf4786e15eb4256b21e82cf5f5d28da1bad17d94570cac0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Andorra",
+    "git_mode": "100644",
+    "git_object": "5962550392fa78514061582e9371c32b9f1d929b",
+    "kind": "blob",
+    "size_bytes": 1742,
+    "source_sha256": "8130798c2426bc8c372498b5fef01c398ba1b733c147a457531f60555ea9eae8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Astrakhan",
+    "git_mode": "100644",
+    "git_object": "a41624f5df9698d78049008a2bd8a77395c0480a",
+    "kind": "blob",
+    "size_bytes": 1151,
+    "source_sha256": "65e183663c15551a1e47e27ae36cc49cddba04f2f9f1589324b6f09e4ee92d79",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Athens",
+    "git_mode": "100644",
+    "git_object": "9f3a0678d766881389e129c93def7fffd74f14f1",
+    "kind": "blob",
+    "size_bytes": 2262,
+    "source_sha256": "5c363e14151d751c901cdf06c502d9e1ac23b8e956973954763bfb39d5c53730",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Belfast",
+    "git_mode": "100644",
+    "git_object": "5ad74220e83e6c30a0aeefda4a00271b8ebdfcad",
+    "kind": "blob",
+    "size_bytes": 3664,
+    "source_sha256": "c85495070dca42687df6a1c3ee780a27cbcb82f1844750ea6f642833a44d29b4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Belgrade",
+    "git_mode": "100644",
+    "git_object": "27de456f16ab549627b284a39e2265cbdb4ad8e9",
+    "kind": "blob",
+    "size_bytes": 1920,
+    "source_sha256": "3a95adb06156044fd2fa662841c0268c2b5af47c1b19000d9d299563d387093a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Berlin",
+    "git_mode": "100644",
+    "git_object": "7f6d958f8630cba512d8e58ca8edfbd516291522",
+    "kind": "blob",
+    "size_bytes": 2298,
+    "source_sha256": "5ee475f71a0fc1a32faeb849f8c39c6e7aa66d6d41ec742b97b3a7436b3b0701",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Bratislava",
+    "git_mode": "100644",
+    "git_object": "ce8f433ece44f0b96b18d3b5780730e7f9cad9f5",
+    "kind": "blob",
+    "size_bytes": 2301,
+    "source_sha256": "1bd7dd8545e6cf1eb9d419f267a57b00e60857d115e5a309326e3878968b2d9c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Brussels",
+    "git_mode": "100644",
+    "git_object": "40d7124e5346af056c75e2f7012a51d94e8154b7",
+    "kind": "blob",
+    "size_bytes": 2933,
+    "source_sha256": "812f55aeb6e8cde9ddf4786e15eb4256b21e82cf5f5d28da1bad17d94570cac0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Bucharest",
+    "git_mode": "100644",
+    "git_object": "4303b903e5e007484c0d8e1eea43a35e9b53f38b",
+    "kind": "blob",
+    "size_bytes": 2184,
+    "source_sha256": "9df83af9b5360fa0cc1166fd10c2014799319cdb1b0d2c7450a7c71ff673a857",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Budapest",
+    "git_mode": "100644",
+    "git_object": "b76c873d9256e1d73c2ea672140b813f15657bc7",
+    "kind": "blob",
+    "size_bytes": 2368,
+    "source_sha256": "94dc2ac5672206fc3d7a2f35550c082876c2fd90c98e980753a1c5838c025246",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Busingen",
+    "git_mode": "100644",
+    "git_object": "ad6cf59281a1046d9dcd045fda521585e3e33e06",
+    "kind": "blob",
+    "size_bytes": 1909,
+    "source_sha256": "2b9418ed48e3d9551c84a4786e185bd2181d009866c040fbd729170d038629ef",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Chisinau",
+    "git_mode": "100644",
+    "git_object": "5ee23fe0e59f044598675db44d53c20590b88934",
+    "kind": "blob",
+    "size_bytes": 2390,
+    "source_sha256": "a7527faea144d77a4bf1ca4146b1057beb5e088f1fd1f28ae2e4d4cbfe1d885e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Copenhagen",
+    "git_mode": "100644",
+    "git_object": "7f6d958f8630cba512d8e58ca8edfbd516291522",
+    "kind": "blob",
+    "size_bytes": 2298,
+    "source_sha256": "5ee475f71a0fc1a32faeb849f8c39c6e7aa66d6d41ec742b97b3a7436b3b0701",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Dublin",
+    "git_mode": "100644",
+    "git_object": "c729def42fc0822e6b24f7bf503c67cc7e6965f0",
+    "kind": "blob",
+    "size_bytes": 3492,
+    "source_sha256": "40e8d2a1c3b572284da39f6f4245b1bc814f452c44f5aa73d0a011571d5ccc43",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Gibraltar",
+    "git_mode": "100644",
+    "git_object": "a38f11ffdf2a9e538695ea8cae20b1d2c04164af",
+    "kind": "blob",
+    "size_bytes": 3068,
+    "source_sha256": "6bced6a5a065bf123880053d3a940e90df155096e2ad55987fe55f14b4c8a12e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Guernsey",
+    "git_mode": "100644",
+    "git_object": "5ad74220e83e6c30a0aeefda4a00271b8ebdfcad",
+    "kind": "blob",
+    "size_bytes": 3664,
+    "source_sha256": "c85495070dca42687df6a1c3ee780a27cbcb82f1844750ea6f642833a44d29b4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Helsinki",
+    "git_mode": "100644",
+    "git_object": "b4f8f9cbb57450549933f83ac90dd56a2ca75344",
+    "kind": "blob",
+    "size_bytes": 1900,
+    "source_sha256": "184901ecbb158667a0b7b62eb9685e083bc3182edbecdc3d6d3743192f6a9097",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Isle_of_Man",
+    "git_mode": "100644",
+    "git_object": "5ad74220e83e6c30a0aeefda4a00271b8ebdfcad",
+    "kind": "blob",
+    "size_bytes": 3664,
+    "source_sha256": "c85495070dca42687df6a1c3ee780a27cbcb82f1844750ea6f642833a44d29b4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Istanbul",
+    "git_mode": "100644",
+    "git_object": "7c2336dd80c3c9cbf71cb53d2b2c1f89a65a8ba5",
+    "kind": "blob",
+    "size_bytes": 1933,
+    "source_sha256": "264e308e7743b5afee2d673c5b57567636dabc925bb0be513939996e856718a5",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Jersey",
+    "git_mode": "100644",
+    "git_object": "5ad74220e83e6c30a0aeefda4a00271b8ebdfcad",
+    "kind": "blob",
+    "size_bytes": 3664,
+    "source_sha256": "c85495070dca42687df6a1c3ee780a27cbcb82f1844750ea6f642833a44d29b4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Kaliningrad",
+    "git_mode": "100644",
+    "git_object": "cc99beabe4ffc5107c4719d1201d6583b9ead03a",
+    "kind": "blob",
+    "size_bytes": 1493,
+    "source_sha256": "b3b19749ed58bcc72cec089484735303a2389c03909ff2a6cff66a2583be2cc3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Kiev",
+    "git_mode": "100644",
+    "git_object": "52efea88065b220e44fd876de3bf3090fe62cc79",
+    "kind": "blob",
+    "size_bytes": 2120,
+    "source_sha256": "fb0ae91bd8cfb882853f5360055be7c6c3117fd2ff879cf727a4378e3d40c0d3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Kirov",
+    "git_mode": "100644",
+    "git_object": "61e17f2b5697fd42477f1acb30411c5ab1ba83c3",
+    "kind": "blob",
+    "size_bytes": 1139,
+    "source_sha256": "6be6b65b3ca08b0e652deca3dea82a08c06c9893dc8bcc9dc74ac783191b8ef7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Kyiv",
+    "git_mode": "100644",
+    "git_object": "52efea88065b220e44fd876de3bf3090fe62cc79",
+    "kind": "blob",
+    "size_bytes": 2120,
+    "source_sha256": "fb0ae91bd8cfb882853f5360055be7c6c3117fd2ff879cf727a4378e3d40c0d3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Lisbon",
+    "git_mode": "100644",
+    "git_object": "55f01930ba92ff6852ae4745e78adb5f96c5b057",
+    "kind": "blob",
+    "size_bytes": 3497,
+    "source_sha256": "9a9529c467b13216ce0489832d242ce7e18093ba66eed838a985b4e382a495ed",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Ljubljana",
+    "git_mode": "100644",
+    "git_object": "27de456f16ab549627b284a39e2265cbdb4ad8e9",
+    "kind": "blob",
+    "size_bytes": 1920,
+    "source_sha256": "3a95adb06156044fd2fa662841c0268c2b5af47c1b19000d9d299563d387093a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/London",
+    "git_mode": "100644",
+    "git_object": "5ad74220e83e6c30a0aeefda4a00271b8ebdfcad",
+    "kind": "blob",
+    "size_bytes": 3664,
+    "source_sha256": "c85495070dca42687df6a1c3ee780a27cbcb82f1844750ea6f642833a44d29b4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Luxembourg",
+    "git_mode": "100644",
+    "git_object": "40d7124e5346af056c75e2f7012a51d94e8154b7",
+    "kind": "blob",
+    "size_bytes": 2933,
+    "source_sha256": "812f55aeb6e8cde9ddf4786e15eb4256b21e82cf5f5d28da1bad17d94570cac0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Madrid",
+    "git_mode": "100644",
+    "git_object": "53f4cd101c18058a1ee4d4b9d1184ada11d74232",
+    "kind": "blob",
+    "size_bytes": 2614,
+    "source_sha256": "9a42d7d37ad6dedd2d9b328120f7bf9e852f6850c4af00baff964f659b161cea",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Malta",
+    "git_mode": "100644",
+    "git_object": "1d1a7bcfcbbf37ff1ad7025f9843d0d2d8cb06d4",
+    "kind": "blob",
+    "size_bytes": 2620,
+    "source_sha256": "12129c6cf2f8efbeb9b56022439edcbac68ad9368842a64282d268119b3751dd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Mariehamn",
+    "git_mode": "100644",
+    "git_object": "b4f8f9cbb57450549933f83ac90dd56a2ca75344",
+    "kind": "blob",
+    "size_bytes": 1900,
+    "source_sha256": "184901ecbb158667a0b7b62eb9685e083bc3182edbecdc3d6d3743192f6a9097",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Minsk",
+    "git_mode": "100644",
+    "git_object": "3731e40d8634c4d58ddb3378d828c92948f06d67",
+    "kind": "blob",
+    "size_bytes": 1307,
+    "source_sha256": "2a03e6d1f1f2727b60777c5b4e69839783b5dd787ff5edb352777c5c5494dbda",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Monaco",
+    "git_mode": "100644",
+    "git_object": "7d366c6098c49ecd546e1cc1538919e1414a3aee",
+    "kind": "blob",
+    "size_bytes": 2962,
+    "source_sha256": "ab77a1488a2dd4667a4f23072236e0d2845fe208405eec1b4834985629ba7af8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Moscow",
+    "git_mode": "100644",
+    "git_object": "ddb3f4e99a1030f33b56fad986c8d9c16e59eb32",
+    "kind": "blob",
+    "size_bytes": 1535,
+    "source_sha256": "2a69287d1723e93f0f876f0f242866f09569d77b91bde7fa4d9d06b8fcd4883c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Nicosia",
+    "git_mode": "100644",
+    "git_object": "f7f10ab7665e94ca44fd8cd98a362cd4b304eff1",
+    "kind": "blob",
+    "size_bytes": 2002,
+    "source_sha256": "d149e6d08153ec7c86790ec5def4daffe9257f2b0282bba5a853ba043d699595",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Oslo",
+    "git_mode": "100644",
+    "git_object": "7f6d958f8630cba512d8e58ca8edfbd516291522",
+    "kind": "blob",
+    "size_bytes": 2298,
+    "source_sha256": "5ee475f71a0fc1a32faeb849f8c39c6e7aa66d6d41ec742b97b3a7436b3b0701",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Paris",
+    "git_mode": "100644",
+    "git_object": "7d366c6098c49ecd546e1cc1538919e1414a3aee",
+    "kind": "blob",
+    "size_bytes": 2962,
+    "source_sha256": "ab77a1488a2dd4667a4f23072236e0d2845fe208405eec1b4834985629ba7af8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Podgorica",
+    "git_mode": "100644",
+    "git_object": "27de456f16ab549627b284a39e2265cbdb4ad8e9",
+    "kind": "blob",
+    "size_bytes": 1920,
+    "source_sha256": "3a95adb06156044fd2fa662841c0268c2b5af47c1b19000d9d299563d387093a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Prague",
+    "git_mode": "100644",
+    "git_object": "ce8f433ece44f0b96b18d3b5780730e7f9cad9f5",
+    "kind": "blob",
+    "size_bytes": 2301,
+    "source_sha256": "1bd7dd8545e6cf1eb9d419f267a57b00e60857d115e5a309326e3878968b2d9c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Riga",
+    "git_mode": "100644",
+    "git_object": "8db477d01736445cafce8af7a7085d226d81f546",
+    "kind": "blob",
+    "size_bytes": 2198,
+    "source_sha256": "849dbfd26d6d696f48b80fa13323f99fe597ed83ab47485e2accc98609634569",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Rome",
+    "git_mode": "100644",
+    "git_object": "32b2899a306dde401fa2e3952d06f5f4d9952bed",
+    "kind": "blob",
+    "size_bytes": 2641,
+    "source_sha256": "d5ade82cc4a232949b87d43157c84b2c355b66a6ac87cf6250ed6ead80b5018f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Samara",
+    "git_mode": "100644",
+    "git_object": "d0ea2f25e9b4acaf3167a09a1c647943425e51b1",
+    "kind": "blob",
+    "size_bytes": 1201,
+    "source_sha256": "9d72f42316d3eaabb5d0236e6831f1c785b539a02769a293b4827d37d5113285",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/San_Marino",
+    "git_mode": "100644",
+    "git_object": "32b2899a306dde401fa2e3952d06f5f4d9952bed",
+    "kind": "blob",
+    "size_bytes": 2641,
+    "source_sha256": "d5ade82cc4a232949b87d43157c84b2c355b66a6ac87cf6250ed6ead80b5018f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Sarajevo",
+    "git_mode": "100644",
+    "git_object": "27de456f16ab549627b284a39e2265cbdb4ad8e9",
+    "kind": "blob",
+    "size_bytes": 1920,
+    "source_sha256": "3a95adb06156044fd2fa662841c0268c2b5af47c1b19000d9d299563d387093a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Saratov",
+    "git_mode": "100644",
+    "git_object": "a863913358adb7a9118fcc48a6a5dcfba5f9914b",
+    "kind": "blob",
+    "size_bytes": 1169,
+    "source_sha256": "ca0c23bd7375dd381a5b18e0eb2b161271d6371c2b56d9046eb93cb7d6f3555c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Simferopol",
+    "git_mode": "100644",
+    "git_object": "4bf24de1d9f8ebc410f120aa83d98b7e41d1e6c4",
+    "kind": "blob",
+    "size_bytes": 1469,
+    "source_sha256": "b7397bc5d355499a6b342ba5e181392d2a6847d268ba398eabc55b6c1f301e27",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Skopje",
+    "git_mode": "100644",
+    "git_object": "27de456f16ab549627b284a39e2265cbdb4ad8e9",
+    "kind": "blob",
+    "size_bytes": 1920,
+    "source_sha256": "3a95adb06156044fd2fa662841c0268c2b5af47c1b19000d9d299563d387093a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Sofia",
+    "git_mode": "100644",
+    "git_object": "0e4d879332d21c93c229fc25587205020eeb3127",
+    "kind": "blob",
+    "size_bytes": 2077,
+    "source_sha256": "84240a5df30dae7039c47370feecd38cacd5c38f81becab9a063b8c940afe6d6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Stockholm",
+    "git_mode": "100644",
+    "git_object": "7f6d958f8630cba512d8e58ca8edfbd516291522",
+    "kind": "blob",
+    "size_bytes": 2298,
+    "source_sha256": "5ee475f71a0fc1a32faeb849f8c39c6e7aa66d6d41ec742b97b3a7436b3b0701",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Tallinn",
+    "git_mode": "100644",
+    "git_object": "b5acca3cf51e7f7b3176965748688ff41720246f",
+    "kind": "blob",
+    "size_bytes": 2148,
+    "source_sha256": "e1ae890b4688a4ccea215ecedf9ce81b42cb270910ab90285d9da2be489cebec",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Tirane",
+    "git_mode": "100644",
+    "git_object": "0b86017d243f1b7bbb41d6b4feefcb2b7edfc7d8",
+    "kind": "blob",
+    "size_bytes": 2084,
+    "source_sha256": "ced959c824bd5825de556f2706e9f74f28b91d463412d15b8816c473582e72ec",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Tiraspol",
+    "git_mode": "100644",
+    "git_object": "5ee23fe0e59f044598675db44d53c20590b88934",
+    "kind": "blob",
+    "size_bytes": 2390,
+    "source_sha256": "a7527faea144d77a4bf1ca4146b1057beb5e088f1fd1f28ae2e4d4cbfe1d885e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Ulyanovsk",
+    "git_mode": "100644",
+    "git_object": "d668233b37f268a745e995177195b06ffab1e69b",
+    "kind": "blob",
+    "size_bytes": 1253,
+    "source_sha256": "73c01de69ec22a3ff570203b95546970fa9b417198697f3772ebbab88171f818",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Uzhgorod",
+    "git_mode": "100644",
+    "git_object": "52efea88065b220e44fd876de3bf3090fe62cc79",
+    "kind": "blob",
+    "size_bytes": 2120,
+    "source_sha256": "fb0ae91bd8cfb882853f5360055be7c6c3117fd2ff879cf727a4378e3d40c0d3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Vaduz",
+    "git_mode": "100644",
+    "git_object": "ad6cf59281a1046d9dcd045fda521585e3e33e06",
+    "kind": "blob",
+    "size_bytes": 1909,
+    "source_sha256": "2b9418ed48e3d9551c84a4786e185bd2181d009866c040fbd729170d038629ef",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Vatican",
+    "git_mode": "100644",
+    "git_object": "32b2899a306dde401fa2e3952d06f5f4d9952bed",
+    "kind": "blob",
+    "size_bytes": 2641,
+    "source_sha256": "d5ade82cc4a232949b87d43157c84b2c355b66a6ac87cf6250ed6ead80b5018f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Vienna",
+    "git_mode": "100644",
+    "git_object": "3582bb15cd7322088839b0134987ad10e717b6b5",
+    "kind": "blob",
+    "size_bytes": 2200,
+    "source_sha256": "6662379000c4e9b9eb24471caa1ef75d7058dfa2f51b80e4a624d0226b4dad49",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Vilnius",
+    "git_mode": "100644",
+    "git_object": "7abd63fa608e0186b9f154d9fcc32472c28f6759",
+    "kind": "blob",
+    "size_bytes": 2162,
+    "source_sha256": "505cd15f7a2b09307c77d23397124fcb9794036a013ee0aed54265fb60fb0b75",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Volgograd",
+    "git_mode": "100644",
+    "git_object": "5539bac6ced7d584136fc705e8dcb80b300ad6b4",
+    "kind": "blob",
+    "size_bytes": 1151,
+    "source_sha256": "34f719ad9566adc28cae37735074bcf3517ecb42969d592181095f1c7266fb54",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Warsaw",
+    "git_mode": "100644",
+    "git_object": "e33cf67171da78aa9e6eb02e50f9b9603da4c3f4",
+    "kind": "blob",
+    "size_bytes": 2654,
+    "source_sha256": "4e22c33db79517472480b54491a49e0da299f3072d7490ce97f1c4fd6779acab",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Zagreb",
+    "git_mode": "100644",
+    "git_object": "27de456f16ab549627b284a39e2265cbdb4ad8e9",
+    "kind": "blob",
+    "size_bytes": 1920,
+    "source_sha256": "3a95adb06156044fd2fa662841c0268c2b5af47c1b19000d9d299563d387093a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Zaporozhye",
+    "git_mode": "100644",
+    "git_object": "52efea88065b220e44fd876de3bf3090fe62cc79",
+    "kind": "blob",
+    "size_bytes": 2120,
+    "source_sha256": "fb0ae91bd8cfb882853f5360055be7c6c3117fd2ff879cf727a4378e3d40c0d3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Europe/Zurich",
+    "git_mode": "100644",
+    "git_object": "ad6cf59281a1046d9dcd045fda521585e3e33e06",
+    "kind": "blob",
+    "size_bytes": 1909,
+    "source_sha256": "2b9418ed48e3d9551c84a4786e185bd2181d009866c040fbd729170d038629ef",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Factory",
+    "git_mode": "100644",
+    "git_object": "60aa2a0d695ba577ff87624d479f1eb25c8f1caf",
+    "kind": "blob",
+    "size_bytes": 116,
+    "source_sha256": "6851652b1f771d7a09a05e124ae4e50fc719b4903e9dee682b301ae9e5f65789",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/GB",
+    "git_mode": "100644",
+    "git_object": "5ad74220e83e6c30a0aeefda4a00271b8ebdfcad",
+    "kind": "blob",
+    "size_bytes": 3664,
+    "source_sha256": "c85495070dca42687df6a1c3ee780a27cbcb82f1844750ea6f642833a44d29b4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/GB-Eire",
+    "git_mode": "100644",
+    "git_object": "5ad74220e83e6c30a0aeefda4a00271b8ebdfcad",
+    "kind": "blob",
+    "size_bytes": 3664,
+    "source_sha256": "c85495070dca42687df6a1c3ee780a27cbcb82f1844750ea6f642833a44d29b4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/GMT",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/GMT+0",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/GMT-0",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/GMT0",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Greenwich",
+    "git_mode": "100644",
+    "git_object": "c63474664a289aa3c3c0d8b2ce06d484679754c0",
+    "kind": "blob",
+    "size_bytes": 114,
+    "source_sha256": "6d9f378883c079f86c0387a5547a92c449869d806e07de10084ab04f0249018d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/HST",
+    "git_mode": "100644",
+    "git_object": "cccd45eb8cb2f56b6a1b75e2d7b9530cb5abf2e1",
+    "kind": "blob",
+    "size_bytes": 115,
+    "source_sha256": "d589029dcbe02fd6790a6528e1593c55b426800ed9010d0fb44dfb8f5c8e962f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Hongkong",
+    "git_mode": "100644",
+    "git_object": "f9f7b134dd5c35e4718c6fa3697024cb95442c53",
+    "kind": "blob",
+    "size_bytes": 1233,
+    "source_sha256": "6a5fcee243e5ab92698242d88c4699ceb7208a22ee97d342d11e41ebd2555a17",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Iceland",
+    "git_mode": "100644",
+    "git_object": "28b32ab2e0b9053f39a91d9f28b6072e41423954",
+    "kind": "blob",
+    "size_bytes": 148,
+    "source_sha256": "d2efac4e5f23d88c95d72c1db42807170f52f43dd98a205af5a92a91b9f2d997",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Antananarivo",
+    "git_mode": "100644",
+    "git_object": "9dcfc19c56e62b12b730f4335b34479695f273f5",
+    "kind": "blob",
+    "size_bytes": 265,
+    "source_sha256": "c89b2e253a8926a6cecf7eff34e4bfcdb7fe24daff22d84718c30deec0ea4968",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Chagos",
+    "git_mode": "100644",
+    "git_object": "a5554816e2928c2bd5d02e032bbeb1e1cb101009",
+    "kind": "blob",
+    "size_bytes": 185,
+    "source_sha256": "d9eaeb5f329d1487295342fe5d18521f184d69b2336c8e655d5dcfaba96de346",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Christmas",
+    "git_mode": "100644",
+    "git_object": "fa799db39e7625dd74bd9caa5c29b4819a7cbd3f",
+    "kind": "blob",
+    "size_bytes": 185,
+    "source_sha256": "85fff93d57a041c1524bad028d2f340bb87e4c63ab7d0e27726f3737c5666649",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Cocos",
+    "git_mode": "100644",
+    "git_object": "eef37b42e8a0e7179f8113bea01f4a71d668e8ef",
+    "kind": "blob",
+    "size_bytes": 254,
+    "source_sha256": "fd81c04aae19e5871420b21d844ce0dbb0862f36ab5073c31ecd438f44203463",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Comoro",
+    "git_mode": "100644",
+    "git_object": "9dcfc19c56e62b12b730f4335b34479695f273f5",
+    "kind": "blob",
+    "size_bytes": 265,
+    "source_sha256": "c89b2e253a8926a6cecf7eff34e4bfcdb7fe24daff22d84718c30deec0ea4968",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Kerguelen",
+    "git_mode": "100644",
+    "git_object": "555728b1a0187cc0ac63b8fe45c44bd1e0957918",
+    "kind": "blob",
+    "size_bytes": 185,
+    "source_sha256": "17bddf7d57c1a14a07aded3e0f0b2242b60970ba4f396f892469379fcf253395",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Mahe",
+    "git_mode": "100644",
+    "git_object": "b3ac791aef4e73d6d644c40c614f37f15d462cdd",
+    "kind": "blob",
+    "size_bytes": 151,
+    "source_sha256": "a667613e16894702b038dbf18993467854880a3956cf263d265147bfe1fdba96",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Maldives",
+    "git_mode": "100644",
+    "git_object": "555728b1a0187cc0ac63b8fe45c44bd1e0957918",
+    "kind": "blob",
+    "size_bytes": 185,
+    "source_sha256": "17bddf7d57c1a14a07aded3e0f0b2242b60970ba4f396f892469379fcf253395",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Mauritius",
+    "git_mode": "100644",
+    "git_object": "212d4b2e2afaed06110a1acff4fdb6bd6103b4ff",
+    "kind": "blob",
+    "size_bytes": 227,
+    "source_sha256": "667aab7357218a695c889b1804e97436f2079eb35d0b19dc1b159ccead4f05e2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Mayotte",
+    "git_mode": "100644",
+    "git_object": "9dcfc19c56e62b12b730f4335b34479695f273f5",
+    "kind": "blob",
+    "size_bytes": 265,
+    "source_sha256": "c89b2e253a8926a6cecf7eff34e4bfcdb7fe24daff22d84718c30deec0ea4968",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Indian/Reunion",
+    "git_mode": "100644",
+    "git_object": "b3ac791aef4e73d6d644c40c614f37f15d462cdd",
+    "kind": "blob",
+    "size_bytes": 151,
+    "source_sha256": "a667613e16894702b038dbf18993467854880a3956cf263d265147bfe1fdba96",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Iran",
+    "git_mode": "100644",
+    "git_object": "cc2a2c219b0c893cfa8187e962028eb19ea3425d",
+    "kind": "blob",
+    "size_bytes": 1248,
+    "source_sha256": "2d031c8764cc038c08db7490ce822b959874fca71e5d07a0babc31099e580e56",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Israel",
+    "git_mode": "100644",
+    "git_object": "1ebd0664aa29c0abd722661f761031ec0304631c",
+    "kind": "blob",
+    "size_bytes": 2388,
+    "source_sha256": "254b964265b94e16b4a498f0eb543968dec25f4cf80fba29b3d38e4a775ae837",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/pytz/zoneinfo/Jamaica",
+    "git_mode": "100644",
+    "git_object": "2a9b7fd52d37a1ffe9fc589daa04d88c6c71a6e0",
+    "kind": "blob",
+    "size_bytes": 482,
+    "source_sha256": "c256a089e50f45fe7e6de89efa1ed0b0e35b3738c6b26f2f32cf2e7f6f29c36f",
+    "disposition": "external_source_archive"
+  }
+]

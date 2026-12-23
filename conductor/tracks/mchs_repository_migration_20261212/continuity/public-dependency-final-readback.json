@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-12T10:11:29.404620+00:00",
+  "status": "public_continuity_unchanged_final_acceptance_pending",
+  "receiving_main_sha": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+  "donor_canonical_fingerprint_matches_previous": true,
+  "donor_canonical_sha256": "ae670cb0e3c2ac9a618fcb7440e4e87851912244f3a7e5da9f7aed513e901f7b",
+  "historical_mirrors": [
+    {
+      "tag": "mchs-legacy-nwau-c-abi-v0.1.0",
+      "release_id": 479340790,
+      "target_commit": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+      "assets": 4,
+      "published_at": "2026-12-12T09:51:37Z",
+      "notes_sha256": "e7d1c58e7e15cd968f48ae3e868ad1de440328fe710c604825e7122d4a82cccf"
+    },
+    {
+      "tag": "mchs-legacy-language-interop-v0.1.0",
+      "release_id": 479350775,
+      "target_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+      "assets": 2,
+      "published_at": "2026-12-12T09:51:38Z",
+      "notes_sha256": "3901bca3dac720b0e12740eb133ac70fc1972cb007a243e277efe7e855f705ee"
+    },
+    {
+      "tag": "mchs-legacy-v0.2.2",
+      "release_id": 479350873,
+      "target_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+      "assets": 4,
+      "published_at": "2026-12-12T09:51:40Z",
+      "notes_sha256": "05f59c4133f47c14156fc2349f0e06965070306c4789461280def734fd818e6b"
+    },
+    {
+      "tag": "mchs-legacy-v0.2.1",
+      "release_id": 479350990,
+      "target_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+      "assets": 3,
+      "published_at": "2026-12-12T09:51:41Z",
+      "notes_sha256": "5fe5f83e901360f790886e33eeb0a67c9b149f840db141c4aff92ee05b6bb0db"
+    },
+    {
+      "tag": "mchs-legacy-v0.2.0",
+      "release_id": 479351073,
+      "target_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+      "assets": 3,
+      "published_at": "2026-12-12T09:51:42Z",
+      "notes_sha256": "5d68f5f58a8856d16baeb7e05931ee62b8f64843290305ba100e3742586a4952"
+    }
+  ],
+  "historical_assets_metadata_matches_plan_and_prior_anonymous_bytes": 16,
+  "go_release": {
+    "id": 479351768,
+    "tag": "providers/mchs/bindings/go/v0.1.0",
+    "target_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+    "published_at": "2026-12-12T09:52:46Z",
+    "prior_fresh_public_qualification_still_matches": true
+  },
+  "anonymous_readbacks": {
+    "pages_build_receipt": {
+      "url": "https://edithatogo.github.io/dapane/mchs/migration-build.json",
+      "status": 200,
+      "redirected": false,
+      "bytes": 36037,
+      "sha256": "678596b7d223f8b8a55bcb4c44631d15dd8bcf86cbffb04d4fbea06b1a982235",
+      "file": "mchs-final-readiness-pages-build-receipt.json"
+    },
+    "go_tag": {
+      "url": "https://api.github.com/repos/edithatogo/dapane/git/matching-refs/tags/providers%2Fmchs%2Fbindings%2Fgo%2Fv0.1.0",
+      "status": 200,
+      "redirected": false,
+      "bytes": 430,
+      "sha256": "42203ed06d0e926ac2977f601579228c1659831fbc370bf50c51208d89f8626f",
+      "file": "mchs-final-readiness-go-tag.json"
+    }
+  },
+  "consumer_handoffs": [
+    {
+      "repository": "edithatogo/homebrew-mchs",
+      "number": 11,
+      "url": "https://github.com/edithatogo/homebrew-mchs/pull/11",
+      "merged": true,
+      "merge_commit_sha": "54b5ff3bdd4a28c815ec0950ddce3a154491f56d",
+      "head_sha": "5014c7ca8b255eef1bbeb523a4da54cea7e87af5",
+      "merged_at": "2026-12-12T09:32:38Z"
+    },
+    {
+      "repository": "edithatogo/NwauCore.jl",
+      "number": 14,
+      "url": "https://github.com/edithatogo/NwauCore.jl/pull/14",
+      "merged": true,
+      "merge_commit_sha": "acc17c25b51daa1af60711de227913c07f55d164",
+      "head_sha": "a62e5eb2f73d32c1d09664890a420f7d35d0ac86",
+      "merged_at": "2026-12-12T09:33:06Z"
+    }
+  ],
+  "pending_recipe_acceptance": [
+    {
+      "path": "providers/mchs/packaging/conan/conandata.yml",
+      "accepted_main_sha256": "596df1362b65134f0dbd8deac4b7bb6f8189c250178e6f8156d3bc1776a301aa",
+      "prepared_sha256": "ba32a00a5cfefd310e228ad12e56f877f23319be0d0b821c7e0154a082e3eff5",
+      "current_main_depends_on_donor_release": true,
+      "prepared_change_only_replaces_url": true,
+      "checksums_unchanged": true
+    },
+    {
+      "path": "providers/mchs/packaging/vcpkg/ports/nwau-c-abi/portfile.cmake",
+      "accepted_main_sha256": "834b6c93af9142b76a538822a1f01c68085c59d545d4338d7bdbda83be414ea1",
+      "prepared_sha256": "10bc2ebcb3373c357a2240440e424030f0a0813e31134b07b9807b9da90aa0a9",
+      "current_main_depends_on_donor_release": true,
+      "prepared_change_only_replaces_url": true,
+      "checksums_unchanged": true
+    }
+  ],
+  "prior_publication_receipt_sha256": {
+    "mchs-public-cutover/historical-publication.json": "e8971dedb64d1f8f3f1b178c8c9a2533eefbfd33ff8ddf5462d25acf9b93e660",
+    "mchs-public-cutover/go-public-verification.json": "37ce6a9ebc2123540048b9008141efe9438eb3f280322ba14117270863c1cdaa",
+    "mchs-pages-publication-verification.json": "23e7afef09e34406dca7ccb5a52589939df48806d7fa8b2a6a2bed60a406b845",
+    "mchs-external-consumer-cutover.json": "ec15d4cf8735e1f687fa793e8b4e1f73be390c5d198d6e2f5010bb715a67b071"
+  },
+  "recommendation": "Donor content has no new preservation blocker. Make it private and archive it after the final receiving PR activates the two verified replacement download URLs and accepts final evidence, and the separately reviewed central retirement registry change is accepted through its normal gate. Keep the donor intact for owner history/source recovery.",
+  "ready_to_make_private_at_this_observation": false,
+  "ready_to_archive_at_this_observation": false,
+  "limitations": "Read-only metadata, fingerprint and two bounded anonymous GET refreshes. No repeated native/module tests or asset downloads. Central PR430 acceptance is handled separately and is not asserted by this receipt.",
+  "repository_edits_or_remote_mutations": false
+}

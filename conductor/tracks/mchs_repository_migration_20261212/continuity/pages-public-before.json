@@ -1,0 +1,25 @@
+{
+  "observed_at_utc": "2026-12-12T08:35:36.012136+00:00",
+  "authentication": "none",
+  "requests": [
+    {
+      "url": "https://edithatogo.github.io/mchs/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://edithatogo.github.io/mchs/"
+    },
+    {
+      "url": "https://edithatogo.github.io/dapane/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://edithatogo.github.io/dapane/"
+    },
+    {
+      "url": "https://edithatogo.github.io/dapane/mchs/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://edithatogo.github.io/dapane/mchs/"
+    }
+  ],
+  "public_deployment_verified": false
+}
