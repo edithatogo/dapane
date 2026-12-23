@@ -6,7 +6,7 @@ lazy val root = (project in file("."))
   .settings(
     name := "mchs-scala-spark-binding",
     libraryDependencies ++= Seq(
-      "org.apache.spark" %% "spark-sql" % "3.5.1" % Provided
+      "org.apache.spark" %% "spark-sql" % "3.5.10" % Provided
     ),
     description := "Synthetic Scala/Spark transport adapter for lakehouse costing-study workflows"
   )
