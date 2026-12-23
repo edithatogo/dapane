@@ -48,11 +48,21 @@ The canonical LICENSE, NOTICE and THIRD_PARTY_NOTICES.txt are checked in source,
 installed wheels and candidate CLI bundles. The dependency and standard-library
 texts retain their source identities; the optional Python aggregate licence
 expression is omitted as explained in [release controls](release-controls.md).
-External provider assets remain excluded. Registry/channel choices and final
-source qualification remain open. Workspace Cargo
-publication stays disabled; this workflow has no registry publisher, release-tag
-action or repository archive operation.
-The publication check intentionally returns exit code 2 with those blockers:
+External provider assets remain excluded. Publication requires a successful
+central offline-security scan on the selected source. The workflow verifies and
+attests release candidates. [Original release decision](../conductor/tracks/release_consolidation_20261108/evidence.md#github-prerelease-selection-21-november-2026)
+
+## Published artifacts
+
+| Channel | Published distribution | Qualified source | Verification |
+| --- | --- | --- | --- |
+| GitHub Releases | [`v0.1.0` prerelease](https://github.com/edithatogo/dapane/releases/tag/v0.1.0), including the Linux x86_64 CLI | [`5a24196`](https://github.com/edithatogo/dapane/commit/5a24196c6e3b8905613dcf5100c239018c919b7a) | [Verified tag, ten assets, signed provenance and exact-source scan](../conductor/tracks/release_consolidation_20261108/evidence.md#verified-github-prerelease-and-in-place-archive) |
+| PyPI | [`dapane` 0.1.0](https://pypi.org/project/dapane/0.1.0/), a Linux x86_64 wheel qualified on CPython 3.15.1 | `5a24196` | The downloaded wheel matched the signed release wheel. SHA-256 `ec4b2465a732036c15f97fb1f26e5f18d20b8bd7e793610eadca6d92f8e2de36`. |
+| crates.io | [`dapane-core` 0.1.1](https://crates.io/crates/dapane-core/0.1.1), the Rust source crate with README | [`8259d19`](https://github.com/edithatogo/dapane/commit/8259d1983c96b12e50b2937587f6175ac4a73663) | The downloaded crate matched the Cargo archive, crates.io API and registry index. SHA-256 `64689689ce302e76b89b40e593bcbc12000cedab2150cdc344689d234777addc`. The [rendered README](https://crates.io/api/v1/crates/dapane-core/0.1.1/readme) and [exact-source offline scan](https://github.com/edithatogo/dapane/actions/runs/46390952698) passed. The valuation engine retains version 0.1.0. |
+| crates.io | [`dapane-core` 0.1.0](https://crates.io/crates/dapane-core/0.1.0), the Rust source crate | [`7098782`](https://github.com/edithatogo/dapane/commit/7098782f9249d03dea064e3a0fe778441f8d59c8) | The downloaded crate matched the qualified archive and the registry index. SHA-256 `5788d7a9fe0d4915398f923410166964ce00424a4ee8e65eb81ccd82aef17052`. [Exact-source scan](https://github.com/edithatogo/dapane/actions/runs/44858887138) |
+
+The local publication command evaluates the stored candidate and reports its
+static candidate and registry blockers with exit code 2.
 
 ~~~sh
 python scripts/release_assurance.py validate
@@ -67,10 +77,7 @@ source revision.
 
 | Runner | OS and architecture | Interpreter | ABI |
 | --- | --- | --- | --- |
-| ubuntu-24.04 | Linux x86_64 | CPython 3.12 | Interpreter-specific |
-| ubuntu-24.04 | Linux x86_64 | CPython 3.13 | Interpreter-specific |
-| ubuntu-24.04 | Linux x86_64 | CPython 3.14 | Interpreter-specific |
-| ubuntu-24.04 | Linux x86_64 | CPython 3.15 | Interpreter-specific |
+| ubuntu-24.04 | Linux x86_64 | CPython 3.15.2 | Interpreter-specific |
 
 Receipts record the actual Python patch version, libc, operating-system identity,
 Rust/Cargo versions, source commit/tree and input hashes. Wheel tags alone do not
@@ -103,7 +110,7 @@ the workspace, which legitimately also contains the PyO3 wrapper.
 After all candidate builds pass, the release workflow calls the existing provider
 workflow with the same run's CPython 3.15 CLI and wheel. It verifies the candidate
 receipt before checking out the immutable providers, then uses their existing
-verifier in separate locked Python 3.15.2 and 3.15.1 environments. The aggregate
+verifier in separate locked CPython 3.15.2 environments. The aggregate
 matrix depends on this job as well as the build and supply-chain jobs. Standalone
 provider checks remain available on pull requests and pushes to main.
 

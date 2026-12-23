@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "capability": "native_power_platform_pipelines",
+  "status": "scaffolded_blocked_pending_nsw_pipeline_host",
+  "featureFlag": "MCHS_POWER_PLATFORM_NATIVE_PIPELINES",
+  "featureEnabled": false,
+  "stableFallback": "scripts/power-platform-alm.sh",
+  "target": {
+    "tenant": "NSW Health Department",
+    "environmentName": "Historical environment (identifiers redacted)",
+    "environmentId": "226c0c27-1370-5659-820f-d5f7b54ca1ce"
+  },
+  "requiredInputs": [
+    "pipeline host environment id",
+    "pipeline id or name",
+    "development environment id",
+    "target environment id",
+    "delegated deployment approvers",
+    "connection reference owner mappings",
+    "environment variable deployment values"
+  ],
+  "prevalidation": [
+    "github actions source validation",
+    "managed solution pack",
+    "solution checker",
+    "pipeline dependency prevalidation",
+    "connection reference validation",
+    "environment variable validation"
+  ],
+  "claimBoundary": {
+    "pipelineHostConfigured": false,
+    "pipelineRunCompleted": false,
+    "productionReadinessClaimed": false
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "track_id": "swift_package_index_submission_20260524",
+  "type": "chore",
+  "status": "completed",
+  "created_at": "2026-05-24T08:28:21Z",
+  "updated_at": "2026-11-01T12:45:00Z",
+  "description": "Swift Package Index Submission: discover, prepare, submit, and evidence Swift Package Index publication for MCHSBind.",
+  "registry_id": "swift_package_index",
+  "current_status": "completed_decommissioned_removed_from_roadmap",
+  "publication_status": "decommissioned_retained_evidence",
+  "local_readiness_resolved": true,
+  "blocker": null,
+  "publication_claimed": false,
+  "package_evidence": {
+    "package": "MCHSBind",
+    "version": "0.1.0",
+    "ecosystem": "Swift",
+    "registry": "Swift Package Index",
+    "local_surface": "bindings/swift/Package.swift",
+    "preparation_evidence": {
+      "discovery": "https://swiftpackageindex.com/edithatogo/mchs-swift returned Cloudflare challenge/HTTP 403 from this environment after the PackageList issue was closed as completed, so public listing could not be verified.",
+      "buildCommand": "swift build",
+      "buildResult": "Build complete.",
+      "testAttempt": "swift test exits with no tests found because the package has no Tests target; package readiness is gated by swift build.",
+      "fixedPublicationMetadata": "Added MIT LICENSE to the public package repo, set Swift package topics, and created GitHub release v0.1.0.",
+      "remainingExternalBlocker": "Swift Package Index raw PackageList now contains https://github.com/edithatogo/mchs-swift.git, but public SPI page/API/version evidence remains unavailable from this environment.",
+      "repository": "https://github.com/edithatogo/mchs-swift.git",
+      "tag": "v0.1.0",
+      "release": "https://github.com/edithatogo/mchs-swift/releases/tag/v0.1.0",
+      "metadataCommit": "02b12bd6667fae762cdf26833514dbbce5c05476",
+      "dumpPackage": "swift package dump-package returned package name MCHSBind and tools version 5.9.0.",
+      "latestProbe20260612": {
+        "asOf": "2026-06-12T12:22:49Z",
+        "packageListIssue": {
+          "url": "https://github.com/SwiftPackageIndex/PackageList/issues/13717",
+          "httpStatus": 200,
+          "state": "closed",
+          "stateReason": "completed",
+          "closedAt": "2026-05-24T11:07:11Z"
+        },
+        "githubRelease": {
+          "url": "https://github.com/edithatogo/mchs-swift/releases/tag/v0.1.0",
+          "httpStatus": 200,
+          "publishedAt": "2026-05-25T13:03:45Z"
+        },
+        "spiPublicProbes": [
+          {
+            "url": "https://raw.githubusercontent.com/SwiftPackageIndex/PackageList/main/packages.json",
+            "httpStatus": 200,
+            "matchCount": 1,
+            "matches": [
+              "https://github.com/edithatogo/mchs-swift.git"
+            ],
+            "result": "PackageList contains the mchs-swift repository URL."
+          },
+          {
+            "url": "https://swiftpackageindex.com/edithatogo/mchs-swift",
+            "httpStatus": 403,
+            "result": "Cloudflare challenge"
+          },
+          {
+            "url": "https://swiftpackageindex.com/edithatogo/MCHSBind",
+            "httpStatus": 403,
+            "result": "Cloudflare challenge"
+          },
+          {
+            "url": "https://api.swiftpackageindex.com/packages/edithatogo/mchs-swift",
+            "httpStatus": 0,
+            "result": "curl request failed; HTTP status 000"
+          },
+          {
+            "url": "https://packages.swift.org/api/packages/edithatogo/mchs-swift",
+            "result": "curl could not resolve host packages.swift.org; HTTP status 000"
+          },
+          {
+            "url": "https://swiftpackageindex.com/api/packages/edithatogo/mchs-swift",
+            "httpStatus": 401,
+            "result": "Unauthorized HTML response; user not authenticated"
+          },
+          {
+            "url": "https://swiftpackageindex.com/edithatogo/mchs-swift/badge?type=swift-versions",
+            "httpStatus": 403,
+            "result": "Cloudflare challenge"
+          },
+          {
+            "url": "https://swiftpackageindex.com/edithatogo/mchs-swift/badge?type=platforms",
+            "httpStatus": 403,
+            "result": "Cloudflare challenge"
+          }
+        ]
+      },
+      "latestPublicProbe20260613FollowUp": {
+        "asOf": "2026-06-13T06:00:00Z",
+        "packageListUrl": "https://raw.githubusercontent.com/SwiftPackageIndex/PackageList/main/packages.json",
+        "packageListHttpStatus": 200,
+        "packageListMatchCount": 1,
+        "publicPageUrls": [
+          {
+            "url": "https://swiftpackageindex.com/edithatogo/mchs-swift",
+            "httpStatus": 403,
+            "result": "Cloudflare challenge"
+          },
+          {
+            "url": "https://swiftpackageindex.com/edithatogo/MCHSBind",
+            "httpStatus": 403,
+            "result": "Cloudflare challenge"
+          }
+        ],
+        "apiUrls": [
+          {
+            "url": "https://swiftpackageindex.com/api/packages/edithatogo/mchs-swift",
+            "httpStatus": 401,
+            "result": "Unauthorized HTML/API response"
+          },
+          {
+            "url": "https://api.swiftpackageindex.com/packages/edithatogo/mchs-swift",
+            "httpStatus": 0,
+            "result": "Host could not resolve from this environment"
+          }
+        ],
+        "result": "PackageList still contains the repository, but public SPI listing/version remains unverified from this environment."
+      }
+    },
+    "submission_evidence": {
+      "type": "github_issue",
+      "url": "https://github.com/SwiftPackageIndex/PackageList/issues/13717",
+      "repository": "https://github.com/edithatogo/mchs-swift.git",
+      "tag": "v0.1.0",
+      "state": "closed_completed_public_probe_blocked",
+      "closedAt": "2026-05-24T11:07:11Z",
+      "stateReason": "completed",
+      "followUpComment": "https://github.com/SwiftPackageIndex/PackageList/issues/13717#issuecomment-4690679058",
+      "followUpCommentedAt": "2026-06-12"
+    },
+    "publication_evidence": null
+  }
+}

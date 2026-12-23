@@ -7,7 +7,7 @@ The executable Dapane contract is owned by this repository.
 
 The later [installed-provider qualification](python-provider-verification.md)
 records the delivered workforce namespace/exporter and manual genomic extraction
-slice, with immutable provider revisions and separate Python 3.15.2/3.15.1
+slice, with immutable provider revisions and separate CPython 3.15.2
 environments. The snapshots below remain the historical discovery record.
 
 ## Dapane does not require Kairos
@@ -132,10 +132,18 @@ independent reference values for the new kernel. The
 [manifest](https://github.com/edithatogo/microcosting_genomics/blob/f2926486f54bc2b0c79a7fa3b84a0d4bacde4f41/pyproject.toml)
 in that historical snapshot advertised Python `>=3.8` and a broad
 pandas/NumPy/SciPy/Flask/workbook dependency set. The selected installed provider
-revision now requires exactly 3.15.1; its existing lock remains unchanged by
-the adapter. Neither dependency set dictates Dapane's core dependencies.
+historical revision required exactly 3.15.1. The maintained Dapane adapter
+targets CPython 3.15.2 with its own lockfile. Neither dependency set dictates
+Dapane's core dependencies.
 
 ## MCHS: activity and funding are separate from resource use
+
+**Maintenance update, 12 December 2026:** the provider source is received under
+[`providers/mchs`](../providers/mchs/README.md), with the original component
+notices and calculator boundaries. [ADR-015](../conductor/decisions.md#adr-015--maintain-the-mchs-provider-inside-dapane)
+and the [migration receipt](../conductor/tracks/mchs_repository_migration_20261212/verification.md)
+supersede the separate-repository ownership assumption. The snapshot below
+remains historical provenance; it is not an active runtime download dependency.
 
 Snapshot: [`f6e2e4646e60dd369924a46559e1fbd0f44d6ed6`](https://github.com/edithatogo/mchs/tree/f6e2e4646e60dd369924a46559e1fbd0f44d6ed6),
 default branch `master`.

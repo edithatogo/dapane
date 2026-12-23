@@ -1,5 +1,44 @@
 # Parallel roadmap ownership and integration
 
+## Release runtime repair — 15 December 2026
+
+The release integration branch `codex/dapane-icu-release-20261215` repairs
+the partial runtime update in #185 on `6426c3d`. The release manifest
+and the pinned Workforce package require CPython 3.15.2. The project,
+Genomics build and lock, and MCHS runtime use that patch together.
+Renovate can propose Python and MCHS changes for review. Each MCHS file
+change needs a receiving digest and a reason in the source inventory.
+The inventory also records the Scala version change already merged in
+#183. The donor hashes and Workforce revision are unchanged.
+
+Local checks on macOS arm64 passed the installed Workforce and Genomics
+handoff, 217 installed Dapane tests, 278 installed Genomics tests, 87 Rust
+tests, 67 release checks and 127 tooling tests. The migration verifier
+matched all 7,765 entries to the original donor tree and checked 1,741
+receiving files. The next step is hosted Linux qualification of the PR.
+The archived release record and published artifacts retain their original scope.
+
+## MCHS repository migration — 12 December 2026
+
+The owner's current migration instruction is implemented in
+[the MCHS repository migration track](tracks/mchs_repository_migration_20261212/index.md)
+and accepted [PR #141](https://github.com/edithatogo/dapane/pull/141), merged at
+`d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98`. The release-readback repair was
+accepted in [PR #178](https://github.com/edithatogo/dapane/pull/178), producing
+`424d059faa6efeb39692d8ad84e0441921d6a9fb`. The
+[retirement receipt](tracks/mchs_repository_migration_20261212/verification.md)
+records the public handover and final acceptance conditions. The migration integrator owns the new
+`providers/mchs/` tree, source/issue/release inventories, installation verifier,
+dedicated provider CI and bounded receiving documentation changes. The existing
+MCHS/Atlas adapter implementation remains unchanged. Other open workstreams and
+the historical assignments below retain their scopes.
+
+This new instruction supersedes the historical prohibition on commencing MCHS
+repository consolidation. It does not authorise changing the donor's visibility
+or archive flag before the owner receives the completed retirement evidence.
+
+## Historical roadmap assignment
+
 Owner instruction recorded **15 November 2026**. This is the coordinating record
 for Dylan's seven existing Pro ChatGPT workstreams. The existing Dapane integration
 and release owner remains the **sole integrator**. This record creates no worker,
@@ -191,7 +230,7 @@ completing a whole track. Root docs and capability promotion follow actual evide
 - **Publication stays disabled.** Dylan's channel/account choices remain open.
   Apache-2.0 is the selected project licence; the release owner retains project
   and dependency notice work. No lane may publish packages, tags or public releases.
-- **Power Platform is deferred.** No tenant, worker, premium connector, app or
+- **Power Platform was deferred from these seven lanes.** No tenant, worker, premium connector, app or
   deployment activation is part of these seven lanes.
 - Preserve existing offline security, privacy, numerical, installed-artifact and
   release gates. Queued/unexecuted results are not passes; the integrator does not
@@ -210,6 +249,139 @@ The [registry](tracks.md) retains each track's actual lifecycle state. This map
 records responsibility and review boundaries; it does not silently advance those
 states or make optional lanes prerequisites for the bounded first release.
 
+## Genomics quality-control follow-on
+
+Integration chat `01a1f635-4bc2-7b60-87f9-e6d3111f4cb3` owns
+[the quality-control follow-on](tracks/genomics_legacy_qc_20261124/index.md).
+Its CLI worktree is `/Volumes/PortableSSD/dapane-genomics-replay-20261124.ZZ910Z/dapane`.
+The companion isolated clone is `/Volumes/PortableSSD/dapane-genomics-replay-20261124.ZZ910Z/genomics-provider`.
+The Dapane scope is the track, provider verification and exact provider pin.
+The provider scope is the historical workbook adapter, focused tests and usage
+notes. The source workbook is read-only. The follow-on extends that replay to booked
+equipment and overhead, the loaded hourly rates and library preparation.
+The companion scanner fix uses the isolated CLI checkout
+`/Volumes/PortableSSD/dapane-genomics-replay-20261124.ZZ910Z/standards-full` and only the Dapane-hosted Wolfi
+dependency pin. That lane closed after exact-head hosted verification.
+
+## Full genomics incorporation
+
+Integration chat `01a1f635-4bc2-7b60-87f9-e6d3111f4cb3` owns the
+[next genomics tranche](tracks/genomics_full_incorporation_20261124/index.md).
+Its CLI checkout is `/Volumes/PortableSSD/dapane-genomics-replay-20261124.ZZ910Z/dapane`
+on `codex/plan-full-genomics-incorporation-20261124` during planning (merged as
+PR #80). The same chat now owns `codex/genomics-incorporation-baselines` in that
+checkout for the source freeze and coverage inventory in PR #81. The same
+checkout continues on `codex/genomics-workbook-replay` for the workbook
+comparison and formula replay. The provider checkout and workbook remain
+read-only inputs. The ownership continues on `codex/genomics-legacy-features`
+for compatibility tests and the optional package. The same integration chat
+uses the separate CLI checkout
+`/Volumes/PortableSSD/dapane-genomics-replay-20261124.ZZ910Z/genomics-standalone-ci`
+for the tested standalone package checkpoint in PR #84. The same chat used
+`/Volumes/PortableSSD/dapane-genomics-replay-20261124.ZZ910Z/genomics-lab-ci`
+for the lab and costing command checkpoint in PR #85. The implementation
+checkout owns the remaining native commands, qualification and deployment
+templates. The provider and the preserved workbook remain read-only inputs.
+
+After PR #86 merged, the same chat owns
+`codex/genomics-qualify-main-20261125` in the implementation checkout.
+Its companion scanner updates are PRs #188 and #189 in the `standards-full`
+checkout above. The work covers the four verified CPython download hashes,
+the locked Expat update, the immutable scanner pin and hosted qualification.
+The next operation is to verify the official offline job for the resulting `main`
+revision before pruning the merged branches.
+
+The official job passed on Dapane `8125597`. The same integration chat owns
+`codex/genomics-feature-audit-20261125` in the implementation checkout for
+G3.5. Its scope is the frozen feature crosswalk, installed receipts and
+Conductor disposition. The legacy source and workbook are read-only inputs.
+
+The same chat continues G3.4 on
+`codex/genomics-input-and-costing-gaps-20261125` in the implementation
+checkout. The first changes cover the input pipeline, typed YAML, source
+pricing and detailed stage costs. The legacy and authorised workbook
+inputs are used for read-only comparisons.
+
+The same chat owns the narrow scanner compatibility correction for PR #89
+in the adjacent CLI worktree `genomics-input-ci`, and the dashboard and
+operational API changes in `codex/genomics-dashboard-controls-20261125`
+in the implementation checkout. The next operation is to qualify the PR
+heads and integrate the input changes before the dashboard changes.
+
+After PRs #89, #90 and #91 merged, the same chat owns
+`codex/genomics-clean-qualification-20261126` in the implementation
+checkout for G4.2. The scope is the clean installed ledger and its
+Conductor evidence. The legacy checkout is outside the consumer's read
+scope, and native controls are read-only. The next operation is to
+qualify the evidence commit on GitHub.
+
+The scanner follow-up is
+`codex/dapane-freeze-cpython-patches-20261126` in the same chat's
+`standards-full` checkout. Its scope is the four pinned CPython diffs and
+the Dapane-hosted workflow. The official image check passed on
+[scanner PR #190](https://github.com/edithatogo/repository-standards/pull/190),
+which merged at `cf9019e`. The same chat owns the pin update and exact-head
+verification in [Dapane PR #92](https://github.com/edithatogo/dapane/pull/92).
+
+The same integration chat continues G4.3 in the implementation checkout on
+`codex/genomics-final-acceptance-20261126`. It owns the dataset and launcher
+fixes, installed qualification, Conductor acceptance record and Dapane's
+`Protect main` ruleset and OIDC coverage dispatch. GitHub and Codecov readback
+is scoped to Dapane and the tested commits. The other roadmap branches and
+legacy source remain in their assigned scopes.
+
+Chat `01a1f635-4bc2-7b60-87f9-e6d3111f4cb3` continues the 15-outcome
+checkpoint in the implementation checkout on
+`codex/genomics-outcomes-closeout-20261126` at
+`/Volumes/PortableSSD/dapane-genomics-replay-20261124.ZZ910Z/dapane`. Its scope includes
+`adapters/genomics` and the active genomics track records. It owns the
+installed qualification and the Dapane PR and exact-main Actions readback.
+The three external outcomes have evidence requirements recorded in the
+[closeout](tracks/genomics_full_incorporation_20261124/g4-closeout.md).
+The same chat owns the full-model quality and expanded coverage readback
+on `codex/genomics-quality-evidence-20261126` in this checkout.
+
+The same chat continues the three local qualification items on
+`codex/genomics-qualification-20261126` at
+`/private/tmp/dapane-genomics-runtime.GIfcSc/delivery`, a Git worktree
+created on 26 November 2026 after external drive reads stalled. It owns
+the changed genomics adapter, track records and its Dapane PR readback.
+The external drive checkout retains the earlier commit and its local edits.
+
+Chat `01a1f635-4bc2-7b60-87f9-e6d3111f4cb3` owns the public table rights and
+genomics promotion evidence on `codex/genomics-external-acceptance-20261126`
+in `/private/tmp/dapane-wolfi-qualification.jjPdWq/dapane`. Its write scope
+covers the active track records, the genomics deployment guide and the
+genomics package and promotion workflows. GitHub operations cover the
+candidate and its exact check runs. PR #100 merged the public-table and
+image evidence changes. The same chat owns the Conductor closeout in this
+checkout on `codex/genomics-roadmap-closeout-20261126` and its exact-head
+qualification. The owner moved live promotion to the roadmap.
+
+Chat `01a1f635-4bc2-7b60-87f9-e6d3111f4cb3` continues the workbook
+formula reuse work in `/private/tmp/dapane-wolfi-qualification.jjPdWq/dapane`
+on `codex/genomics-shared-formulas-20261126`. It owns the genomics adapter
+and its Phase 6 records, private workbook comparisons, and verification of
+the candidate and merged revision on GitHub.
+
+On 27 November 2026 the same chat owns G6.4 on
+`codex/genomics-shared-subexpressions-20261127` in that checkout. The write
+scope covers the historical evaluator, the legacy scaled quotient, their tests
+and the Phase 6 records. The workbook is a read-only input. The next native
+operation is GitHub qualification of the reviewed source.
+
+The same chat owns G6.5 in this checkout on
+`codex/genomics-repeatable-v15-replay`. Its scope covers the source-distribution
+verification runner, its tests, and the Phase 6 evidence. The two installed
+comparators and authorised workbook are read-only inputs.
+
+The same chat owns G6.6 on `codex/genomics-native-adjustment-scenarios`.
+Its scope covers the shared adjustment-rate recipe, the native pathway
+adapter and the resulting private workbook and report comparisons.
+
+The same chat owns G6.7 on `codex/genomics-share-legacy-averages`. Its scope
+covers the legacy average strategies and their installed regression test.
+
 ## Main integration reconciliation — 19 November 2026
 
 Following sequential `--no-ff` integration onto `main`, this ownership record incorporates:
@@ -218,3 +390,35 @@ Following sequential `--no-ff` integration onto `main`, this ownership record in
 - PR #23 (`adapters/decision_draws/` for D1.1–D1.3 and T1.1–T1.3), PR #24 (`benchmarks/static/` for F1/F2.1–F2.2), PR #25 (`adapters/mchs_sources/` for M1–M2), PR #27 (`adapters/reporting_profiles/` for E1–E2), and PR #26 (`bindings/polyglot/` for B1–B2, with raw CI receipt removed from Git to preserve Gitleaks history cleanliness and the polyglot track retained as `blocked` pending ABI/Julia B3 and installed-host gates).
 - PR #29 (retargeted to `main` after mechanical Ruff lint/formatting alignment), admitting `adapters/decision_provider_d2/` as the bounded optional D2/D3 preparation namespace under [decision_integrations_20261108](tracks/decision_integrations_20261108/index.md) with standalone CI in `.github/workflows/decision-provider-d2.yml`, while leaving `D2.1`–`D3.3` and installed provider acceptance open.
 - PR #30 registering [serde_canonicalization_qualification_20261118](tracks/serde_canonicalization_qualification_20261118/index.md) (`new`), PR #28 (StepSecurity `harden-runner`), and PR #31 (pinned `actions/setup-python@v7.1.0`).
+
+## Implementation and integration handoff, 20 November 2026
+
+The integration chat `01a1f635-4bc2-7b60-87f9-e6d3111f4cb3` works in the managed checkout `~/.codex/worktrees/dapane-track-integration/dapane`. It owns the integration branches, shared CI, the release manifest and this registry reconciliation. The existing source-lane assignments above remain with their recorded worktrees.
+
+The integrated source covers the fiscal executable and policy comparisons, installed decision providers, manual CareOps file exchange, native benchmark reruns and binding-host review. The linked [track plans](tracks.md) identify the exact delivered scope and the external acceptance that remains. This checkout operates on synthetic fixtures and local packages. Native CareOps operations, external provider contracts and registry accounts remain with their respective owners. The next release operation is to verify the integrated source and its hosted checks.
+
+The same integration checkout owns the Power Platform source closeout in `power_platform/` and `conductor/tracks/power_platform_20261108/`, including the registry and archive entry. The owner deferred all live Power Platform work. The source handoff uses synthetic files and the existing SharePoint design.
+
+On 21 November 2026 the same integration chat recorded the release channel
+decision from the isolated CLI clone at
+`/Volumes/PortableSSD/dapane-prerelease-20261121.x5LbfG/dapane` after the managed
+checkout's Git volume filled. This work owned the release track records and the
+`edithatogo/dapane` prerelease, initially selecting `d02095d`.
+
+The same checkout merged the exchange fix in PR #67 and qualified `5a24196`.
+The one-job runner completed the central scan and deregistered. GitHub served
+the verified `v0.1.0` prerelease and all ten assets. The release track is archived
+in place. [Terminal evidence](tracks/release_consolidation_20261108/evidence.md#verified-github-prerelease-and-in-place-archive)
+
+On 24 November 2026 the same integration chat owns the Dapane hosted
+offline-security migration from the isolated CLI checkout listed above.
+The scope is the pinned scanner, Dapane workflow and release instructions.
+The next operation is GitHub Actions qualification of the migration before
+landing PR #73 and scanning the resulting `main` commit.
+
+On 24 November 2026, integration chat `01a1f635-4bc2-7b60-87f9-e6d3111f4cb3`
+uses the same isolated CLI checkout on `codex/dapane-optional-followups`.
+It owns the L3.3/L3.4 release evidence, F3.2 CMS benchmark and opt-in
+canonicalization experiment. The repository reads cover predecessor metadata,
+release assets and pinned consumer receipts. GitHub-hosted Actions qualifies
+the integration branch after its local recovery, benchmark and adapter checks.

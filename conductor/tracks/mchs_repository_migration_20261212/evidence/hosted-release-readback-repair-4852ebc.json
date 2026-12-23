@@ -1,0 +1,704 @@
+{
+  "schema_version": 1,
+  "kind": "mchs-release-readback-repair-hosted-qualification",
+  "observed_at_utc": "2026-12-12T09:49:07.390Z",
+  "repository": "edithatogo/dapane",
+  "pull_request": {
+    "number": 178,
+    "url": "https://github.com/edithatogo/dapane/pull/178",
+    "head": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+    "base": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-12-12T09:48:11Z",
+    "merge_commit_sha": "424d059faa6efeb39692d8ad84e0441921d6a9fb"
+  },
+  "normal_merge": {
+    "commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+    "tree": "e10114a491fbf641650b10112bfb3cf058ed89a6",
+    "parents": [
+      "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+      "4852ebccf376ba4a438184c937fc3054ff86d89c"
+    ],
+    "has_two_expected_parents": true,
+    "tree_matches_qualified_source": true
+  },
+  "qualified_source": {
+    "commit": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+    "tree": "e10114a491fbf641650b10112bfb3cf058ed89a6"
+  },
+  "checks_summary": {
+    "total": 33,
+    "success": 23,
+    "skipped": 10
+  },
+  "checks": [
+    {
+      "id": 150582873110,
+      "name": "CodeQL",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/runs/150582873110",
+      "started_at": "2026-12-12T09:38:27Z",
+      "completed_at": "2026-12-12T09:38:29Z",
+      "title": "No new alerts in code changed by this pull request"
+    },
+    {
+      "id": 150582868913,
+      "name": "python",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737696/job/150582868913",
+      "started_at": "2026-12-12T09:38:26Z",
+      "completed_at": "2026-12-12T09:38:26Z"
+    },
+    {
+      "id": 150582867592,
+      "name": "native",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737696/job/150582867592",
+      "started_at": "2026-12-12T09:38:29Z",
+      "completed_at": "2026-12-12T09:39:36Z"
+    },
+    {
+      "id": 150582865572,
+      "name": "attest",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737749/job/150582865572",
+      "started_at": "2026-12-12T09:38:26Z",
+      "completed_at": "2026-12-12T09:38:25Z"
+    },
+    {
+      "id": 150582865393,
+      "name": "matrix",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737749/job/150582865393",
+      "started_at": "2026-12-12T09:38:26Z",
+      "completed_at": "2026-12-12T09:38:25Z"
+    },
+    {
+      "id": 150582865285,
+      "name": "provider-candidate",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737749/job/150582865285",
+      "started_at": "2026-12-12T09:38:26Z",
+      "completed_at": "2026-12-12T09:38:25Z"
+    },
+    {
+      "id": 150582864769,
+      "name": "candidate",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737749/job/150582864769",
+      "started_at": "2026-12-12T09:38:26Z",
+      "completed_at": "2026-12-12T09:38:25Z"
+    },
+    {
+      "id": 150582864625,
+      "name": "supply-chain",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737749/job/150582864625",
+      "started_at": "2026-12-12T09:38:25Z",
+      "completed_at": "2026-12-12T09:38:25Z"
+    },
+    {
+      "id": 150582852228,
+      "name": "aggregate",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737762/job/150582852228",
+      "started_at": "2026-12-12T09:38:27Z",
+      "completed_at": "2026-12-12T09:38:50Z"
+    },
+    {
+      "id": 150582851734,
+      "name": "process-models",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737725/job/150582851734",
+      "started_at": "2026-12-12T09:38:23Z",
+      "completed_at": "2026-12-12T09:38:22Z"
+    },
+    {
+      "id": 150582844542,
+      "name": "installed-providers",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737741/job/150582844542",
+      "started_at": "2026-12-12T09:38:21Z",
+      "completed_at": "2026-12-12T09:38:21Z"
+    },
+    {
+      "id": 150582836563,
+      "name": "qualify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737762/job/150582836563",
+      "started_at": "2026-12-12T09:38:20Z",
+      "completed_at": "2026-12-12T09:38:19Z"
+    },
+    {
+      "id": 150582836209,
+      "name": "decision-provider-d2",
+      "status": "completed",
+      "conclusion": "skipped",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737715/job/150582836209",
+      "started_at": "2026-12-12T09:38:20Z",
+      "completed_at": "2026-12-12T09:38:19Z"
+    },
+    {
+      "id": 150582748626,
+      "name": "offline-ai-security / offline-security",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958738024/job/150582748626",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:47:45Z"
+    },
+    {
+      "id": 150582748059,
+      "name": "controls",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737762/job/150582748059",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:23Z"
+    },
+    {
+      "id": 150582747819,
+      "name": "discovery",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737762/job/150582747819",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:19Z"
+    },
+    {
+      "id": 150582747774,
+      "name": "MCHS Go module compatibility",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737679/job/150582747774",
+      "started_at": "2026-12-12T09:38:04Z",
+      "completed_at": "2026-12-12T09:38:38Z"
+    },
+    {
+      "id": 150582747687,
+      "name": "MCHS Rust contract tests",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737679/job/150582747687",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:38Z"
+    },
+    {
+      "id": 150582747642,
+      "name": "changes",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737741/job/150582747642",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:21Z"
+    },
+    {
+      "id": 150582747622,
+      "name": "changes",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737725/job/150582747622",
+      "started_at": "2026-12-12T09:38:04Z",
+      "completed_at": "2026-12-12T09:38:22Z"
+    },
+    {
+      "id": 150582747590,
+      "name": "privacy-and-secrets",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737737/job/150582747590",
+      "started_at": "2026-12-12T09:38:04Z",
+      "completed_at": "2026-12-12T09:38:30Z"
+    },
+    {
+      "id": 150582747585,
+      "name": "manifest",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737749/job/150582747585",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:25Z"
+    },
+    {
+      "id": 150582747583,
+      "name": "changes",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737696/job/150582747583",
+      "started_at": "2026-12-12T09:38:04Z",
+      "completed_at": "2026-12-12T09:38:26Z"
+    },
+    {
+      "id": 150582747576,
+      "name": "MCHS installed Python compatibility",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737679/job/150582747576",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:44Z"
+    },
+    {
+      "id": 150582747460,
+      "name": "changes",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737715/job/150582747460",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:19Z"
+    },
+    {
+      "id": 150582747282,
+      "name": "community-standards",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737711/job/150582747282",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:18Z"
+    },
+    {
+      "id": 150582747181,
+      "name": "validate",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737662/job/150582747181",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:24Z"
+    },
+    {
+      "id": 150582747050,
+      "name": "fair-software",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737649/job/150582747050",
+      "started_at": "2026-12-12T09:38:03Z",
+      "completed_at": "2026-12-12T09:38:38Z"
+    },
+    {
+      "id": 150582742917,
+      "name": "Analyze (python)",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958735178/job/150582742917",
+      "started_at": "2026-12-12T09:38:02Z",
+      "completed_at": "2026-12-12T09:39:37Z"
+    },
+    {
+      "id": 150582742892,
+      "name": "Analyze (actions)",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958735178/job/150582742892",
+      "started_at": "2026-12-12T09:38:02Z",
+      "completed_at": "2026-12-12T09:38:37Z"
+    },
+    {
+      "id": 150582742844,
+      "name": "Analyze (rust)",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958735178/job/150582742844",
+      "started_at": "2026-12-12T09:38:02Z",
+      "completed_at": "2026-12-12T09:43:57Z"
+    },
+    {
+      "id": 150582742841,
+      "name": "Analyze (c-cpp)",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958735178/job/150582742841",
+      "started_at": "2026-12-12T09:38:02Z",
+      "completed_at": "2026-12-12T09:38:49Z"
+    },
+    {
+      "id": 150582742627,
+      "name": "Analyze (javascript-typescript)",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958735178/job/150582742627",
+      "started_at": "2026-12-12T09:38:02Z",
+      "completed_at": "2026-12-12T09:38:51Z"
+    }
+  ],
+  "workflow_runs": [
+    {
+      "id": 48958738024,
+      "name": "Offline AI security",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958738024",
+      "path": ".github/workflows/offline-ai-security.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737715,
+      "name": "Decision provider D2/D3 preparation",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737715",
+      "path": ".github/workflows/decision-provider-d2.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737662,
+      "name": "Conductor validation",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737662",
+      "path": ".github/workflows/conductor.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737741,
+      "name": "Installed provider consumers",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737741",
+      "path": ".github/workflows/provider-consumers.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737711,
+      "name": "Community standards",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737711",
+      "path": ".github/workflows/community-standards.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737649,
+      "name": "FAIR research software assessment",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737649",
+      "path": ".github/workflows/fair-software.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737725,
+      "name": "Process models X2",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737725",
+      "path": ".github/workflows/process-models.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737749,
+      "name": "Release assurance",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737749",
+      "path": ".github/workflows/release-assurance.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737737,
+      "name": "Privacy and secrets",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737737",
+      "path": ".github/workflows/privacy-secrets.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737679,
+      "name": "MCHS provider migration",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737679",
+      "path": ".github/workflows/mchs-provider.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737762,
+      "name": "Standalone roadmap lanes",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737762",
+      "path": ".github/workflows/roadmap-lanes.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958737696,
+      "name": "Runtime",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958737696",
+      "path": ".github/workflows/runtime.yml",
+      "run_attempt": 1
+    },
+    {
+      "id": 48958735178,
+      "name": "PR #178",
+      "event": "dynamic",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+      "url": "https://github.com/edithatogo/dapane/actions/runs/48958735178",
+      "path": "dynamic/github-code-scanning/codeql",
+      "run_attempt": 1
+    }
+  ],
+  "offline": {
+    "run_id": 48958738024,
+    "job_id": 150582748626,
+    "url": "https://github.com/edithatogo/dapane/actions/runs/48958738024/job/150582748626",
+    "status": "completed",
+    "conclusion": "success",
+    "steps": [
+      {
+        "number": 1,
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 2,
+        "name": "Check the Dapane hosted review scope",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 3,
+        "name": "Checkout consumer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 4,
+        "name": "Checkout the Dapane consumer policy without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 5,
+        "name": "Checkout the reviewed image producer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 6,
+        "name": "Run actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 7,
+        "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 8,
+        "name": "Run dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 9,
+        "name": "Run astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 10,
+        "name": "Verify the hosted source and runtime",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 11,
+        "name": "Rebuild the reviewed image and exercise all eight controls",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 12,
+        "name": "Inventory the tested image",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 13,
+        "name": "Collect image vulnerability evidence for review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 14,
+        "name": "Enforce the Wolfi vulnerability review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 15,
+        "name": "Require the rebuilt image review",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 16,
+        "name": "Export the immutable consumer policy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 17,
+        "name": "Prepare the locked hosted SAST assets",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 18,
+        "name": "Scan the exact source without container networking",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 19,
+        "name": "Bind the reviewed image and exact Dapane source",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 20,
+        "name": "Retain hosted offline evidence",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 35,
+        "name": "Post Run astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 36,
+        "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 37,
+        "name": "Post Run actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 38,
+        "name": "Post Checkout the reviewed image producer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 39,
+        "name": "Post Checkout the Dapane consumer policy without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 40,
+        "name": "Post Checkout consumer without credentials",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 41,
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 16610119538,
+        "name": "dapane-hosted-offline-security-48958738024-1",
+        "url": "https://api.github.com/repos/edithatogo/dapane/actions/artifacts/16610119538",
+        "reported_size_in_bytes": 2863843,
+        "github_reported_digest": "sha256:497c95f365ff9a20caada3a432e27b6a37877bb5ca7612172b763924a5194308",
+        "created_at": "2026-12-12T09:47:41Z",
+        "expires_at": "2026-12-26T09:47:40Z",
+        "head_sha": "4852ebccf376ba4a438184c937fc3054ff86d89c",
+        "downloaded": false,
+        "local_bytes_or_embedded_receipts_verified": false
+      }
+    ]
+  },
+  "scope": [
+    "This records actual hosted check results for the exact repair head and the observed normal merge identity.",
+    "The offline artifact identity, size, and digest are GitHub metadata only. This artifact was not downloaded, and its bytes or embedded receipts were not independently checked.",
+    "The successful offline step conclusions cover rebuilt-image controls, inventory, image review, and the exact-source scan. No granular source findings or new image identity are inferred from the previous migration artifact.",
+    "Publication actions themselves and later main-branch runs require their own results; this receipt does not assert that historical releases have been published."
+  ]
+}

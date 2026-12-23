@@ -27,31 +27,7 @@
       "system": "Linux",
       "machine": "x86_64",
       "implementation": "CPython",
-      "python": "3.12",
-      "abi": "interpreter-specific"
-    },
-    {
-      "runner": "ubuntu-24.04",
-      "system": "Linux",
-      "machine": "x86_64",
-      "implementation": "CPython",
-      "python": "3.13",
-      "abi": "interpreter-specific"
-    },
-    {
-      "runner": "ubuntu-24.04",
-      "system": "Linux",
-      "machine": "x86_64",
-      "implementation": "CPython",
-      "python": "3.14",
-      "abi": "interpreter-specific"
-    },
-    {
-      "runner": "ubuntu-24.04",
-      "system": "Linux",
-      "machine": "x86_64",
-      "implementation": "CPython",
-      "python": "3.15",
+      "python": "3.15.2",
       "abi": "interpreter-specific"
     }
   ],
@@ -73,6 +49,7 @@
   ],
   "publication": {
     "enabled": false,
+    "central_offline_security": "exact-source-scan-evidence-required",
     "project_license": "Apache-2.0",
     "registry_identity": "unverified",
     "source_redistribution": "project-source-Apache-2.0-external-assets-excluded",

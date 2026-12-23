@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "evidenceType": "power_platform_runtime_smoke",
+  "status": "blocked_pending_live_runtime_execution",
+  "asOf": "2026-05-20",
+  "environment": {
+    "tenantName": "NSW Health Department",
+    "environmentName": "Historical environment (identifiers redacted)",
+    "environmentId": "226c0c27-1370-5659-820f-d5f7b54ca1ce",
+    "environmentUrl": "https://historical-tenant-17.invalid/"
+  },
+  "serviceBoundary": {
+    "productionEndpoint": null,
+    "healthCheckStatus": "not-run",
+    "healthCheckCorrelationId": null
+  },
+  "connectionReferences": {
+    "status": "blocked_missing_values",
+    "required": [
+      "mchs_service_boundary"
+    ],
+    "registeredConnectorIds": [
+      "90afe69e-aa62-5e82-b73c-410ea2acb5ce"
+    ],
+    "configured": []
+  },
+  "appSmoke": {
+    "status": "partial_launch_passed_connector_execution_blocked",
+    "appId": "2c88404b-40c0-55dc-b122-465c0490acc8",
+    "appUrl": "https://apps.powerapps.com/play/e/226c0c27-1370-5659-820f-d5f7b54ca1ce/a/2c88404b-40c0-55dc-b122-465c0490acc8?tenantId=a627c869-322d-5e3d-b1cc-b8c588d30969",
+    "syntheticLaunchTrace": "power-platform/evidence/canvas-app-publication-20260520.json",
+    "syntheticSubmissionTrace": null,
+    "optimizedAppId": "4a1adf88-4818-5074-a730-fbbb512f8d65",
+    "optimizedAppUrl": "https://apps.powerapps.com/play/e/226c0c27-1370-5659-820f-d5f7b54ca1ce/a/4a1adf88-4818-5074-a730-fbbb512f8d65?tenantId=a627c869-322d-5e3d-b1cc-b8c588d30969",
+    "optimizedLaunchTrace": "power-platform/evidence/canvas-app-publication-20260520.json"
+  },
+  "flowSmoke": {
+    "status": "blocked_missing_real_flow_component",
+    "flowIds": [],
+    "syntheticRunIds": [],
+    "failedRunIds": []
+  },
+  "syntheticDataPolicy": {
+    "patientLevelDataUsed": false,
+    "privateNswOperationalDataUsed": false,
+    "fixtureOnly": true
+  },
+  "claimBoundary": {
+    "runtimeSmokePassed": false,
+    "productionReadinessClaimed": false
+  },
+  "liveServiceBoundarySmokeEvidence": "power-platform/evidence/live-service-boundary-smoke-20260521.json",
+  "powerAutomateFlowSmokeEvidence": "power-platform/evidence/power-automate-flow-smoke-20260521.json"
+}

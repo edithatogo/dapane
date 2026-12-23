@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "scenario": "explicitly synthetic DRG801A, LOS5/10/80, default flags",
+  "source_pack": "freshly restored from verified private bundle",
+  "source_ref_dir_relative": "archive/sas/NEP25_SAS_NWAU_calculator/calculators",
+  "year": "2025",
+  "expected_nwau": [
+    6.8772,
+    9.2472,
+    11.3272
+  ],
+  "observed_nwau": [
+    6.8772,
+    9.2472,
+    11.3272
+  ],
+  "absolute_tolerance": 1e-10,
+  "passed": true,
+  "scope": "three retained reference-weight cases; not all-calculator or clinical validation",
+  "donor_checkout_used": false,
+  "network_used": false,
+  "isolated_python": true
+}

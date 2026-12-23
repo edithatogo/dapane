@@ -2,5 +2,18 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "local>edithatogo/renovate-config"
+  ],
+  "platformAutomerge": false,
+  "packageRules": [
+    {
+      "description": "Qualify the release and both installed providers together before changing Python",
+      "matchPackageNames": ["python", "library/python", "docker.io/library/python"],
+      "automerge": false
+    },
+    {
+      "description": "Reconcile receiving digests with the MCHS source inventory before merge",
+      "matchFileNames": ["providers/mchs/**"],
+      "automerge": false
+    }
   ]
 }

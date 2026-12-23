@@ -76,7 +76,7 @@ CAPABILITIES = {
     "installed-workforce-quotation-consumer",
     "installed-manual-extraction-consumer",
 }
-PYTHONS = {"3.12", "3.13", "3.14", "3.15"}
+PYTHONS = {"3.15.2"}
 
 
 class AssuranceError(ValueError):
@@ -147,6 +147,8 @@ def input_hashes(root=ROOT):
         "requirements-dev.txt",
         "requirements-release.txt",
         "deny.toml",
+        ".python-version",
+        ".github/actions/project-python/action.yml",
         ".github/workflows/release-assurance.yml",
         "release/capabilities.json",
         "scripts/release_assurance.py",
@@ -177,7 +179,7 @@ def validate_provider_lock(pins):
     require(pins.get("qualification") == "passed", "provider qualification is incomplete")
     expected = {
         "workforce": ("edithatogo/microcosting_healthworkforce", "3.15.2"),
-        "genomics": ("edithatogo/microcosting_genomics", "3.15.1"),
+        "genomics": ("edithatogo/microcosting_genomics", "3.15.2"),
     }
     for name, (repository, python) in expected.items():
         provider = pins.get(name, {})
@@ -215,8 +217,12 @@ def validate_manifest(manifest, root=ROOT):
         len(capabilities) == len(CAPABILITIES) and set(capabilities) == CAPABILITIES,
         "candidate capabilities need explicit implementation and reference coverage",
     )
+    require(
+        (root / ".python-version").read_text().strip() in PYTHONS,
+        "project interpreter differs from the release target",
+    )
     targets = manifest["targets"]
-    require(len(targets) == 4, "all four interpreter targets are required")
+    require(len(targets) == len(PYTHONS), "unexpected number of interpreter targets")
     require(
         {target_key(t) for t in targets} == {("Linux", "x86_64", "CPython", p) for p in PYTHONS},
         "missing, duplicate or unsupported platform/interpreter target",
@@ -232,6 +238,11 @@ def validate_manifest(manifest, root=ROOT):
     )
     require(not (set(manifest["optional_tracks"]) & TRACKS), "required track marked optional")
     require(manifest["publication"]["enabled"] is False, "this workflow cannot enable publication")
+    require(
+        manifest["publication"].get("central_offline_security")
+        == "exact-source-scan-evidence-required",
+        "publication requires central offline-security evidence for the exact source",
+    )
     require(
         manifest["source_rights"]["external_provider_assets"] == "excluded",
         "provider data needs a separate rights and inclusion review",
@@ -485,13 +496,23 @@ def verify_dependency_versions(dependencies, manifest, root=ROOT):
         all((p["name"], p["version"]) in allowed for p in dependencies),
         "dependency evidence does not match Cargo.lock",
     )
+    core = tomllib.loads((root / "crates/dapane-core/Cargo.toml").read_text())["package"]
+    core_version = core.get("version")
+    if isinstance(core_version, dict) and core_version.get("workspace") is True:
+        core_version = tomllib.loads((root / "Cargo.toml").read_text())["workspace"]["package"][
+            "version"
+        ]
+    expected_versions = {
+        "dapane-core": core_version,
+        "dapane-cli": manifest["package"]["version"],
+    }
     require(
         all(
-            p["version"] == manifest["package"]["version"]
+            p["version"] == expected_versions[p["name"]]
             for p in dependencies
-            if p["name"] in {"dapane-core", "dapane-cli"}
+            if p["name"] in expected_versions
         ),
-        "native workspace version differs from candidate",
+        "native package version differs from candidate",
     )
 
 
@@ -723,7 +744,7 @@ def runtime_target(runtime):
         runtime["system"],
         runtime["machine"],
         runtime["implementation"],
-        ".".join(runtime["python"].split(".")[:2]),
+        runtime["python"],
     )
 
 
@@ -815,6 +836,10 @@ def verify_evidence(evidence, artifact_dir, root=ROOT):
     )
     require(
         evidence["inputs"] == input_hashes(root), "evidence input/lock/reference hashes changed"
+    )
+    require(
+        evidence.get("publication_blockers") == publication_blockers(manifest, root),
+        "publication blockers differ from the candidate source requirements",
     )
     require(
         runtime_target(evidence["runtime"]) in {target_key(t) for t in manifest["targets"]},

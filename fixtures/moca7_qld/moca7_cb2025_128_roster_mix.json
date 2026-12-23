@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1",
+  "run_id": "moca7-cb2025-128-synthetic-roster-mix",
+  "knowledge_cutoff": "2026-12-22",
+  "policy": {
+    "id": "moca7-roster-financial-cost",
+    "version": "1.0.0",
+    "currency": "AUD",
+    "price_year": 2026,
+    "perspective": "provider",
+    "basis": "financial_cost",
+    "rounding": {
+      "scale": 2,
+      "mode": "half_even"
+    }
+  },
+  "quotes": [
+    {"id": "q_smo_fte", "kind": "resource_use", "target": "smo_l23_fte", "unit": "fte", "amount": "491820.00", "per_quantity": "1", "currency": "AUD", "price_year": 2026, "basis": "financial_cost", "components": ["salary"], "valid_from": "2026-01-01", "valid_to": "2028-06-30", "known_from": "2026-01-01", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "q_smo_ot", "kind": "resource_use", "target": "smo_ot_270", "unit": "hour", "amount": "325.54", "per_quantity": "1", "currency": "AUD", "price_year": 2026, "basis": "financial_cost", "components": ["overtime"], "valid_from": "2026-01-01", "valid_to": "2028-06-30", "known_from": "2026-01-01", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "q_smo_oncall", "kind": "resource_use", "target": "smo_oncall_availability", "unit": "hour", "amount": "26.50", "per_quantity": "1", "currency": "AUD", "price_year": 2026, "basis": "financial_cost", "components": ["allowance"], "valid_from": "2026-01-01", "valid_to": "2028-06-30", "known_from": "2026-01-01", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "q_smo_recall", "kind": "resource_use", "target": "smo_recall_270", "unit": "hour", "amount": "334.83", "per_quantity": "1", "currency": "AUD", "price_year": 2026, "basis": "financial_cost", "components": ["recall"], "valid_from": "2026-01-01", "valid_to": "2028-06-30", "known_from": "2026-01-01", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "q_pho_fte", "kind": "resource_use", "target": "pho_fte", "unit": "fte", "amount": "190000.00", "per_quantity": "1", "currency": "AUD", "price_year": 2026, "basis": "financial_cost", "components": ["salary"], "valid_from": "2026-01-01", "valid_to": "2028-06-30", "known_from": "2026-01-01", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "q_pho_ot", "kind": "resource_use", "target": "pho_ot_200", "unit": "hour", "amount": "141.44", "per_quantity": "1", "currency": "AUD", "price_year": 2026, "basis": "financial_cost", "components": ["overtime"], "valid_from": "2026-01-01", "valid_to": "2028-06-30", "known_from": "2026-01-01", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "q_intern_ot", "kind": "resource_use", "target": "intern_ot_200", "unit": "hour", "amount": "97.85", "per_quantity": "1", "currency": "AUD", "price_year": 2026, "basis": "financial_cost", "components": ["overtime"], "valid_from": "2026-01-01", "valid_to": "2028-06-30", "known_from": "2026-01-01", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}}
+  ],
+  "usage": [
+    {"id": "u_smo_fte", "use_id": "use_smo_fte", "kind": "resource_use", "target": "smo_l23_fte", "unit": "fte", "quantity": {"numerator": "1", "denominator": "1"}, "service_date": "2026-07-01", "quote_id": "q_smo_fte", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "u_smo_ot", "use_id": "use_smo_ot", "kind": "resource_use", "target": "smo_ot_270", "unit": "hour", "quantity": {"numerator": "10", "denominator": "1"}, "service_date": "2026-07-01", "quote_id": "q_smo_ot", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "u_smo_oncall", "use_id": "use_smo_oncall", "kind": "resource_use", "target": "smo_oncall_availability", "unit": "hour", "quantity": {"numerator": "100", "denominator": "1"}, "service_date": "2026-07-01", "quote_id": "q_smo_oncall", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "u_smo_recall", "use_id": "use_smo_recall", "kind": "resource_use", "target": "smo_recall_270", "unit": "hour", "quantity": {"numerator": "5", "denominator": "1"}, "service_date": "2026-07-01", "quote_id": "q_smo_recall", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "u_pho_fte", "use_id": "use_pho_fte", "kind": "resource_use", "target": "pho_fte", "unit": "fte", "quantity": {"numerator": "1", "denominator": "1"}, "service_date": "2026-07-01", "quote_id": "q_pho_fte", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "u_pho_ot", "use_id": "use_pho_ot", "kind": "resource_use", "target": "pho_ot_200", "unit": "hour", "quantity": {"numerator": "10", "denominator": "1"}, "service_date": "2026-07-01", "quote_id": "q_pho_ot", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}},
+    {"id": "u_intern_ot", "use_id": "use_intern_ot", "kind": "resource_use", "target": "intern_ot_200", "unit": "hour", "quantity": {"numerator": "10", "denominator": "1"}, "service_date": "2026-07-01", "quote_id": "q_intern_ot", "source": {"id": "au-qld-moca7-cb2025-128", "version": "1.0.0", "evidence": "synthetic", "access": "public", "validation": "unvalidated", "locator": "fixtures/moca7_qld/moca7_cb2025_128_roster_mix.json"}}
+  ]
+}

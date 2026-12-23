@@ -1,0 +1,181 @@
+{
+  "base_commit": "21f74d91203d81bdf7bee73a543b721a5f5211a4",
+  "commands": [
+    {
+      "command": [
+        "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--no-index",
+        "--no-deps",
+        "--force-reinstall",
+        "/tmp/mchs-parser-compat-wheels/nwau_py-0.2.2-py3-none-any.whl"
+      ],
+      "exit_code": 0,
+      "log": "/tmp/mchs-parser-compat-verification/install.log",
+      "name": "install"
+    },
+    {
+      "command": [
+        "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "log": "/tmp/mchs-parser-compat-verification/pip-check.log",
+      "name": "pip-check"
+    },
+    {
+      "command": [
+        "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/bin/python",
+        "-I",
+        "/tmp/mchs-parser-compat-verification/verify_mchs_provider.py",
+        "--wheel",
+        "/tmp/mchs-parser-compat-wheels/nwau_py-0.2.2-py3-none-any.whl",
+        "--runtime-lock",
+        "/tmp/mchs-parser-compat-source/requirements-runtime-cp315-linux.txt",
+        "--source-root",
+        "/workspace/scratch/d9d0d982c536/dapane",
+        "--output",
+        "/tmp/mchs-parser-compat-verification/installed-provider.json"
+      ],
+      "exit_code": 0,
+      "log": "/tmp/mchs-parser-compat-verification/installed-verifier.log",
+      "name": "installed-verifier"
+    }
+  ],
+  "installed_verification": {
+    "distribution": {
+      "module_origins": {
+        "excel_calculator": [
+          "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/lib/python3.15/site-packages/excel_calculator"
+        ],
+        "nwau_py": [
+          "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/lib/python3.15/site-packages/nwau_py",
+          "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/lib/python3.15/site-packages/nwau_py/__init__.py"
+        ],
+        "nwau_py.scoring.scorer": [
+          "/workspace/scratch/d9d0d982c536/mchs-locked-consumer/lib/python3.15/site-packages/nwau_py/scoring/scorer.py"
+        ]
+      },
+      "name": "nwau_py",
+      "verified_package_files": 85,
+      "version": "0.2.2",
+      "wheel": "nwau_py-0.2.2-py3-none-any.whl",
+      "wheel_sha256": "02a63076c3ccddd39d74d6566c05889cd0162c40488cc7f821a3f82dd5b6d8ff"
+    },
+    "errors": 0,
+    "expected_tests": 10,
+    "failures": 0,
+    "official_calculator_parity_qualified": false,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.15.2",
+    "repository_retirement_qualified": false,
+    "runtime": {
+      "lock": "requirements-runtime-cp315-linux.txt",
+      "lock_sha256": "ecccca932d5e110dce0366165d22b639db6c1d4b54de36a385dbcfa046cec4c0",
+      "packages": {
+        "annotated-types": "0.8.0",
+        "click": "8.5.0",
+        "lightgbm": "4.7.0",
+        "msgpack": "1.2.4",
+        "narwhals": "2.28.0",
+        "numpy": "2.5.5",
+        "polars": "2.1.0",
+        "polars-runtime-32": "2.1.0",
+        "pyarrow": "26.0.0",
+        "pydantic": "2.14.2",
+        "pydantic-core": "2.50.2",
+        "pyreadstat": "1.3.7",
+        "pyxlsb": "1.0.10",
+        "pyyaml": "6.0.4",
+        "scipy": "1.18.1",
+        "typing-extensions": "4.16.0",
+        "typing-inspection": "0.4.4"
+      }
+    },
+    "rust_default_promotion_qualified": false,
+    "schema_version": 1,
+    "scope": "installed-mchs-python-synthetic-compatibility",
+    "skipped": 0,
+    "source_archives_supplied": false,
+    "source_commit": null,
+    "status": "passed",
+    "tests_run": 10
+  },
+  "kind": "mchs-pinned-sast-syntax-compatibility-installed-wheel-verification",
+  "log_sha256": {
+    "build.log": "ebec4a6240dcb1f314e7247f0b936a37e9bb47e0ba8d6875eef429851b80a12e",
+    "install.log": "37c717e04476dfe61aba923a9acbcef8c0c23db7682fec520f51bc658c604b79",
+    "installed-verifier.log": "1ef53d19a68ef45bf3956406626d0a5e27ca0370fa423b866925a428c904c62b",
+    "pip-check.log": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09"
+  },
+  "pip_check": "passed",
+  "provider_snapshot_digest_encoding": "sha256 of UTF-8 compact sorted JSON mapping provider-relative tracked file paths to file SHA256",
+  "provider_snapshot_sha256": "f231742896e7e1510b75826a7c472871dad108f8b1fe1a3fdf49538b2a33b098",
+  "provider_source_stable_before_after": true,
+  "provider_tracked_files": 1740,
+  "published": false,
+  "recorded_at_utc": "2026-12-12T09:10:16.050477+00:00",
+  "repository_source_edits_by_reviewer": false,
+  "runtime_dependency_changes": false,
+  "runtime_lock_path": "providers/mchs/requirements-runtime-cp315-linux.txt",
+  "runtime_lock_sha256": "ecccca932d5e110dce0366165d22b639db6c1d4b54de36a385dbcfa046cec4c0",
+  "schema_version": 1,
+  "scope": "Local isolated installed Python compatibility and typing-source review; not hosted security, native promotion or repository retirement qualification",
+  "source_commit": null,
+  "source_inventory_path": "/tmp/mchs-parser-compat-verification/source-inventory.json",
+  "source_inventory_sha256": "d419d1de4d9edda51e23d72aa62b920419107d7717d29d98990279ef502d0465",
+  "source_is_uncommitted_provider_snapshot": true,
+  "status": "passed",
+  "typing_review": {
+    "files": [
+      {
+        "all_other_ast_nodes_unchanged_after_explicit_typevar_rewrite": true,
+        "declarations": [
+          {
+            "function": "_common_options",
+            "type_parameters": [
+              "F"
+            ]
+          },
+          {
+            "function": "_scan_output_options",
+            "type_parameters": [
+              "F"
+            ]
+          }
+        ],
+        "function_bodies_arguments_annotations_decorators_unchanged": true,
+        "new_sha256": "5ce3553e81fa802362a1083456a29633bc2e68d0524f18b8ab3d02f5bd3eaf88",
+        "old_sha256": "12dc6013a172f83fe69e19e3d14e96d395a12af2ea6b3ac6d61d9ab410425265",
+        "path": "providers/mchs/nwau_py/cli/main.py"
+      },
+      {
+        "all_other_ast_nodes_unchanged_after_explicit_typevar_rewrite": true,
+        "declarations": [
+          {
+            "function": "run_csv_calculation",
+            "type_parameters": [
+              "InputTableT",
+              "ParamsT",
+              "OutputTableT"
+            ]
+          }
+        ],
+        "function_bodies_arguments_annotations_decorators_unchanged": true,
+        "new_sha256": "76b9e0f20d5820a0eee53c6c654dad03efcb06a309263902953c553be6a625c8",
+        "old_sha256": "5a3fdfcf0a5f488b1a919eaf268c0abbb6c2d235a2a6313bbc407d362366236b",
+        "path": "providers/mchs/nwau_py/runtime.py"
+      }
+    ],
+    "status": "passed",
+    "type_introspection_boundary": "PEP695 function-local type parameter metadata is intentionally replaced by module TypeVars; no related runtime consumers found in provider source/tests. Numerical and CSV execution logic is unchanged."
+  },
+  "wheel_bytes": 210420,
+  "wheel_path": "/tmp/mchs-parser-compat-wheels/nwau_py-0.2.2-py3-none-any.whl",
+  "wheel_sha256": "02a63076c3ccddd39d74d6566c05889cd0162c40488cc7f821a3f82dd5b6d8ff",
+  "wheel_source_matched_package_files": 85
+}

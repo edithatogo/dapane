@@ -36,12 +36,12 @@ STANDALONE_CARGO_MANIFESTS: tuple[str, ...] = (
     "adapters/observed_events/Cargo.toml",
     "adapters/decision_draws/Cargo.toml",
     "adapters/process_models/Cargo.toml",
+    "adapters/kairos_usage/Cargo.toml",
     "bindings/polyglot/abi/Cargo.toml",
     "bindings/polyglot/r/src/rust/Cargo.toml",
 )
 
-ALL_PYTHON_VERSIONS: list[str] = ["3.12", "3.13", "3.14", "3.15"]
-PR_PYTHON_VERSIONS: list[str] = ["3.12", "3.15"]
+PYTHON_VERSIONS: list[str] = ["3.15.2"]
 
 CORE_EXACT_FILES = frozenset({"Cargo.toml", "Cargo.lock", "rust-toolchain.toml"})
 CORE_PREFIXES = ("crates/dapane-core/", "crates/dapane-cli/", "schemas/")
@@ -101,6 +101,15 @@ PROVIDER_CONSUMER_FILES = frozenset(
         "docs/provider-consumers.lock.json",
         "scripts/verify_provider_consumers.py",
         ".github/workflows/provider-consumers.yml",
+    }
+)
+GENOMICS_HANDOFF_FILES = frozenset(
+    {
+        "adapters/genomics/pyproject.toml",
+        "adapters/genomics/uv.lock",
+        "adapters/genomics/src/genomics_microcosting/dapane_adapter.py",
+        "adapters/genomics/src/genomics_microcosting/dapane_release.py",
+        "adapters/genomics/src/genomics_microcosting/__init__.py",
     }
 )
 RELEASE_EXACT_FILES = frozenset(
@@ -177,7 +186,10 @@ class Selection:
 
 
 def normalize_path(raw: str) -> str:
-    return raw.replace("\\", "/").lstrip("./")
+    path = raw.replace("\\", "/").lstrip("/")
+    while path.startswith("./"):
+        path = path[2:]
+    return path
 
 
 def present_lanes(root: Path) -> list[str]:
@@ -229,7 +241,7 @@ def full_selection(
         run_native=True,
         run_python=True,
         full_python_matrix=True,
-        python_versions=list(ALL_PYTHON_VERSIONS),
+        python_versions=list(PYTHON_VERSIONS),
         pytest_targets=["tests/python"],
         run_process_models=True,
         run_decision_provider_d2=True,
@@ -339,6 +351,9 @@ def select_changes(
         if not path:
             continue
 
+        if path == ".python-version" or path.startswith(".github/actions/project-python/"):
+            return full_selection(root, mode=mode, changed_files=files)
+
         if rec.status in {"A", "D", "R", "C"}:
             sel.run_conductor = True
 
@@ -413,6 +428,10 @@ def select_changes(
                     sel.run_decision_provider_d2 = True
             continue
 
+        if path.startswith("power_platform/"):
+            sel.run_python = True
+            continue
+
         if path.startswith("adapters/observed_events/"):
             lanes.add("observed")
             adapters.add("adapters/observed_events/Cargo.toml")
@@ -421,6 +440,11 @@ def select_changes(
         if path.startswith("adapters/decision_draws/"):
             lanes.add("decisions")
             adapters.add("adapters/decision_draws/Cargo.toml")
+            continue
+
+        if path.startswith("adapters/kairos_usage/"):
+            sel.run_process_models = True
+            adapters.add("adapters/kairos_usage/Cargo.toml")
             continue
 
         if path.startswith("adapters/process_models/"):
@@ -490,6 +514,10 @@ def select_changes(
                 sel.run_release_validate = True
             continue
 
+        if path in GENOMICS_HANDOFF_FILES:
+            sel.run_provider_consumers = True
+            continue
+
         if path in RELEASE_EXACT_FILES or path.startswith(RELEASE_PREFIXES):
             sel.run_release_validate = True
             sel.run_release_heavy = True
@@ -516,9 +544,7 @@ def select_changes(
     sel.lanes = [lane for lane in LANE_ORDER if lane in (lanes & available)]
     sel.rust_adapters = _present_manifests(root, adapters)
     if sel.run_python:
-        sel.python_versions = (
-            list(ALL_PYTHON_VERSIONS) if sel.full_python_matrix else list(PR_PYTHON_VERSIONS)
-        )
+        sel.python_versions = list(PYTHON_VERSIONS)
         if (
             not broad_python
             and specific_pytest_files

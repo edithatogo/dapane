@@ -1,0 +1,177 @@
+{
+  "profile": "dapane-mchs-atlas/0.1",
+  "run_id": "ihacpa-nep-2025-26-reference",
+  "knowledge_cutoff": "2025-07-01",
+  "activities": [
+    {
+      "profile": "mchs-acute-decimal-projection/0.1",
+      "provider_revision": "125933c7770e9a6bed9b62e354a6380d3dac3d47",
+      "method": "calculate_acute_decimal",
+      "id": "synthetic-tonsillectomy-example",
+      "classification_code": "SYNTHETIC-EXAMPLE",
+      "context": {
+        "stream": "acute",
+        "classification_system": "SYNTHETIC-DRG",
+        "classification_edition": "fixture-v1",
+        "pricing_edition": "NEP-2025-26"
+      },
+      "unit": "NWAU",
+      "service_date": "2025-07-01",
+      "source": {
+        "id": "synthetic-nep-2025-26-projection",
+        "version": "fixture-v1",
+        "evidence": "synthetic",
+        "access": "public",
+        "validation": "unvalidated",
+        "content_digest": "sha256:02daf04d7729301629486073a74c3669cb378a0a6ab1f63405f38066ca9588c3",
+        "locator": "https://www.ihacpa.gov.au/news/ihacpa-releases-national-efficient-price-and-national-efficient-cost-determinations-2025-26",
+        "official_status": "synthetic",
+        "rights": {
+          "status": "permitted",
+          "licence": "SYNTHETIC-RIGHTS-FIXTURE",
+          "evidence_ref": "synthetic-fixture-rights-declaration"
+        },
+        "known_from": "2025-03-19"
+      },
+      "result": {
+        "eligible_icu_hours": "0",
+        "los_icu_removed": "1",
+        "w01": "0.7421",
+        "w02": "0.7421",
+        "w03": "0.7421",
+        "w04": "0.7421",
+        "gwau": "0.7421",
+        "private_service_deduction": "0",
+        "private_accommodation_deduction": "0",
+        "nwau": "0.7421",
+        "total_funding": "0",
+        "error_code": 0,
+        "separation_category": 3
+      }
+    }
+  ],
+  "quote_packs": [
+    {
+      "profile": "atlas-exact-supplement/0.1",
+      "provider_revision": "a93516ed416118bc51c1db2b71ab540fa4d0fe52",
+      "source_version": {
+        "id": "ihacpa-nep-2025-26-march-2025",
+        "source_id": "ihacpa-nep-2025-26",
+        "version_label": "March 2025",
+        "source_url": "https://www.ihacpa.gov.au/sites/default/files/2025-03/national_efficient_price_determination_2025-26.pdf",
+        "format": "pdf",
+        "parser_status": "validated",
+        "effective_from": "2025-07-01",
+        "effective_to": "2026-07-01",
+        "retrieved_at": "2026-11-29T08:07:23+00:00",
+        "checksum_sha256": "615a8a163fc8d90f90981d40f562dddd08cf74d0d7770e5bf34f309facd44f97",
+        "notes": "Selected scalar was extracted from section 2.1 and checked against the IHACPA release announcement."
+      },
+      "snapshot": {
+        "id": "ihacpa-nep-2025-26-pdf",
+        "source_id": "ihacpa-nep-2025-26",
+        "source_version_id": "ihacpa-nep-2025-26-march-2025",
+        "source_url": "https://www.ihacpa.gov.au/sites/default/files/2025-03/national_efficient_price_determination_2025-26.pdf",
+        "local_path": null,
+        "retrieved_at": "2026-11-29T08:07:23+00:00",
+        "content_type": "application/pdf",
+        "byte_size": 1737309,
+        "checksum_sha256": "615a8a163fc8d90f90981d40f562dddd08cf74d0d7770e5bf34f309facd44f97",
+        "licence_gate": "permissive",
+        "cache_scope": "public_derived_only",
+        "notes": "Source: Independent Health and Aged Care Pricing Authority. Only the scalar and source metadata are stored."
+      },
+      "metadata": {
+        "evidence": "observed",
+        "access": "public",
+        "validation": "source_verified",
+        "official_status": "official",
+        "known_from": "2025-03-19",
+        "rights": {
+          "status": "permitted",
+          "licence": "CC-BY-4.0",
+          "evidence_ref": "https://www.ihacpa.gov.au/sites/default/files/2025-03/national_efficient_price_determination_2025-26.pdf#page=2"
+        },
+        "effective_to_convention": "exclusive"
+      },
+      "quotes": [
+        {
+          "id": "nep-2025-26-per-nwau",
+          "item": {
+            "source_id": "ihacpa-nep-2025-26",
+            "jurisdiction": "AU",
+            "domain": "hospital_activity",
+            "code_system": "IHACPA-NEP",
+            "item_code": "NEP-2025-26",
+            "item_label": "National Efficient Price 2025–26",
+            "item_description": null,
+            "payment_amount": null,
+            "currency": "AUD",
+            "payment_unit": "NWAU",
+            "patient_amount": null,
+            "effective_from": "2025-07-01",
+            "effective_to": "2026-07-01",
+            "restriction_text": null,
+            "setting": null,
+            "professional_component": null,
+            "facility_component": null,
+            "provenance": {
+              "source_id": "ihacpa-nep-2025-26",
+              "source_url": "https://www.ihacpa.gov.au/sites/default/files/2025-03/national_efficient_price_determination_2025-26.pdf",
+              "retrieved_at": "2026-11-29T08:07:23+00:00",
+              "effective_date": "2025-07-01",
+              "source_version": "March 2025",
+              "licence_class": "permissive",
+              "transformation_notes": "Verbatim scalar as exact decimal digits with grouping punctuation removed."
+            }
+          },
+          "exact": {
+            "amount": "7258",
+            "per_quantity": "1",
+            "source_field": "National Efficient Price",
+            "source_locator": "Section 2.1, National Efficient Price Determination 2025–26",
+            "snapshot_sha256": "615a8a163fc8d90f90981d40f562dddd08cf74d0d7770e5bf34f309facd44f97"
+          },
+          "application": {
+            "view": "funding",
+            "context": {
+              "stream": "acute",
+              "classification_system": "SYNTHETIC-DRG",
+              "classification_edition": "fixture-v1",
+              "pricing_edition": "NEP-2025-26"
+            },
+            "unit": "NWAU",
+            "price_year": 2025,
+            "components": [
+              "funding"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "views": [
+    {
+      "name": "funding",
+      "policy": {
+        "id": "ihacpa-nep-2025-26",
+        "version": "1",
+        "currency": "AUD",
+        "price_year": 2025,
+        "perspective": "provider",
+        "basis": "funding",
+        "rounding": {
+          "scale": 2,
+          "mode": "half_even"
+        }
+      },
+      "selections": [
+        {
+          "line_id": "funding-line",
+          "activity_id": "synthetic-tonsillectomy-example",
+          "quote_id": "nep-2025-26-per-nwau"
+        }
+      ]
+    }
+  ]
+}

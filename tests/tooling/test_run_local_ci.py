@@ -21,6 +21,13 @@ SPEC.loader.exec_module(local_ci)
 
 
 class RunLocalCiTests(unittest.TestCase):
+    def test_explicit_native_runner_does_not_inspect_docker(self) -> None:
+        with mock.patch.object(local_ci, "find_docker_socket") as probe:
+            runner, host, _ = local_ci.resolve_runner("native")
+        self.assertEqual(runner, "native")
+        self.assertIsNone(host)
+        probe.assert_not_called()
+
     def test_runner_resolution_without_docker_daemon(self) -> None:
         with (
             mock.patch.object(local_ci.shutil, "which", return_value="/usr/local/bin/act"),

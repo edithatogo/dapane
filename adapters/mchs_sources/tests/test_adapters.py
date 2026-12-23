@@ -59,6 +59,23 @@ class ContractTests(DiagnosticAssertions):
             self.assertEqual(quote["exact"]["snapshot_sha256"], digest)
             self.assertEqual(quote["exact"]["amount"], source[quote["exact"]["source_field"]])
 
+    def test_historical_nep_admits_only_the_selected_edition_and_funding_basis(self):
+        source = (FIXTURES / "ihacpa-nep-2025-26.json").read_text(encoding="utf-8")
+        data = loads(source)
+        request = prepare(data)["requests"]["funding"]
+        self.assertEqual(request["quotes"][0]["amount"], "7258")
+        self.assertEqual(request["usage"][0]["quantity"], "0.7421")
+        self.assertEqual(request["policy"]["basis"], "funding")
+
+        data["activities"][0]["service_date"] = "2026-07-01"
+        self.assert_rejected(data, "stale_quote")
+        data = loads(source)
+        data["activities"][0]["context"]["pricing_edition"] = "NEP-2026-27"
+        self.assert_rejected(data, "incompatible_quote")
+        data = loads(source)
+        data["views"][0]["policy"]["basis"] = "charge"
+        self.assert_rejected(data, "view_basis")
+
     def test_missing_rate_never_uses_upstream_default_or_total_funding(self):
         data = fixture()
         data["views"][0]["selections"][0]["quote_id"] = "absent"

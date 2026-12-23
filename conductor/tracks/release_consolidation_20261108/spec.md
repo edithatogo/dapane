@@ -50,12 +50,16 @@ A broad all-tracks gate would unnecessarily block a useful first release. Conver
 
 Retain old artifacts, source packs and consumer adapters; use a new corrective release for defects. Preserve repository history and reproducible scholarly versions during any later consolidation.
 
-## Open implementation decisions
+## Release channel
 
 Project licensing is resolved as Apache-2.0 by the owner's explicit instruction.
-Choose release channels and the corresponding registry accounts before publishing.
-Retain a small capability manifest rather than requiring an additional approval
-board or duplicated evidence store.
+On 21 November 2026, the owner selected GitHub Releases under
+`edithatogo/dapane` for the first prerelease, `v0.1.0`, and initially deferred
+PyPI and crates.io. The GitHub prerelease uses the verified files from
+`5a24196`, which passed the central offline-security scan.
+[Verified prerelease](evidence.md#verified-github-prerelease-and-in-place-archive)
+See [published artifacts](../../../docs/release-assurance.md#published-artifacts)
+for current distribution and verification.
 
 ## Execution and verification
 

@@ -263,7 +263,33 @@ Consequence: project-licence selection is resolved. The
 [provider subset](../docs/python-provider-verification.md) is qualified with its
 own bounded evidence. Registry/channel choices, exact-source release qualification,
 broader migration and external asset inclusion retain their existing requirements.
-Package publication stays disabled pending the applicable evidence.
+Automated registry publication stays disabled. The authorised GitHub prerelease
+has its own verified publication record. [Release evidence](tracks/release_consolidation_20261108/evidence.md#verified-github-prerelease-and-in-place-archive)
+
+## ADR-015 — Maintain the MCHS provider inside Dapane
+
+Status: accepted for migration, **12 December 2026**. Requirements: RQ-04,
+RQ-05 and RQ-12. The owner directed migration of `edithatogo/mchs` into Dapane
+and requested a safe point to make the donor private and archive it.
+
+The optional provider moves to `providers/mchs/` with its public names,
+specialist equations, contracts and component licences retained. This supersedes
+the separate-repository ownership decision recorded in Dapane issue #123;
+it does not merge provider arithmetic into the generic valuation kernel or
+complete that issue's installed provider-to-valuation acceptance case.
+
+The [migration track](tracks/mchs_repository_migration_20261212/index.md)
+owns source import, installed compatibility, public distribution continuity,
+open-work preservation and retirement evidence. Original raw source archives
+remain external under MCHS ADR 0001. Operational screenshots stay in the donor;
+copied tenant-specific context uses explicit synthetic placeholders. Original
+source identities remain recorded in the complete import manifest.
+
+Repository privacy and archival remain separate final decisions. Neither is
+ready until the receiving source, required checks, source/release recovery,
+public consumers and final donor readback pass their recorded gates. This
+decision authorises implementation and reviewable PRs; it does not waive
+security, source-rights or native redistribution requirements.
 
 ## Decisions intentionally left to their implementation tracks
 
@@ -271,7 +297,7 @@ Package publication stays disabled pending the applicable evidence.
 | --- | --- |
 | Wider schemas and compatibility windows | Request profiles 0.1/0.2, bundle 0.1 and interval 0.1 define the current boundary. Further profiles need explicit versioning, reference cases and migration in a new scoped contract increment coordinated with the owning kernel/provider track. |
 | Wider numeric methods and platform matrix | First Rust/CPython versions and precision bounds are recorded in the technology stack and runtime evidence; other methods/platforms remain unqualified. |
-| Package registry identities | Release/consolidation track; Apache-2.0 is selected in ADR-014, while registry ownership and publication remain unqualified. |
+| First release channel and repository | GitHub Releases under `edithatogo/dapane` for the verified `v0.1.0` prerelease on `5a24196`. PyPI and crates.io are deferred. [Release decision and evidence](tracks/release_consolidation_20261108/evidence.md#github-prerelease-selection-21-november-2026) |
 | First real newborn programme and data access | Newborn-screening track; separate synthetic arithmetic from sourced programme validity. |
 | Power Platform tenant and optional worker/API/WASM route | Power Platform track; retain the standard file baseline and record actual entitlements and host evidence. |
 | Exact process subset, adapter revisions and advanced backends | Process/frontier tracks; use bounded semantic and comparative tests. |

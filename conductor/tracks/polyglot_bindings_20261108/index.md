@@ -2,18 +2,17 @@
 
 Track: `polyglot_bindings_20261108`
 
-Status: blocked
+Status: archived
 
-Direct R calls and a versioned C ABI candidate wrap the existing Rust kernel.
-The integrator has executed installed R and native C acceptance and accepted this
-namespace, registry state and standalone CI. The bounded owner quality correction
-preserves strict lint gates and Python behavior. Its exact source, actual checks
-and remaining requirements are recorded below; total ABI or release qualification
-is not claimed. Julia remains outside this repair.
+The direct R wrapper and the Julia package call the same Rust kernel. The
+selected macOS arm64 local packages independently passed fresh installs and
+24 shared cases each. Instrumented C and standalone Linux checks retain their
+recorded platform scope.
 
 - [Specification](spec.md)
 - [Implementation plan](plan.md)
 - [Metadata](metadata.json)
+- [Distribution review and archive evidence](distribution-review.md)
 - [Current owner quality and acceptance record](owner-quality-20261115.md)
 - [Machine-readable commands and review](owner-quality-20261115.json)
 - [Executed and pending evidence](verification.md)
@@ -24,6 +23,6 @@ is not claimed. Julia remains outside this repair.
 
 Requirements: RQ-09, RQ-02.
 
-Capability status: bounded Linux R/C execution evidence; unsafe-boundary acceptance,
-optional dependency/legal/release gates, other hosts and Julia remain open.
-Publication is disabled. Shared changes remain with the sole integrator.
+The [macOS qualification](verification.md#macos-host-and-abi-review) covers
+R 4.6.2, instrumented C and ABI v1 source review. Registry publication and any
+future JLL selection belong to [release assurance](../release_consolidation_20261108/index.md).

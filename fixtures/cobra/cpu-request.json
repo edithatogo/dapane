@@ -1,0 +1,64 @@
+{
+  "schema_version": "0.1",
+  "run_id": "synthetic-cobra-cpu",
+  "knowledge_cutoff": "2026-11-08",
+  "policy": {
+    "id": "synthetic-cpu-cost",
+    "version": "1.0.0",
+    "currency": "USD",
+    "price_year": 2026,
+    "perspective": "provider",
+    "basis": "economic_cost",
+    "rounding": {
+      "scale": 2,
+      "mode": "half_even"
+    }
+  },
+  "quotes": [
+    {
+      "id": "cpu-hour",
+      "kind": "resource_use",
+      "target": "cpu-time",
+      "unit": "second",
+      "amount": "12.50",
+      "per_quantity": "3600",
+      "currency": "USD",
+      "price_year": 2026,
+      "basis": "economic_cost",
+      "components": [
+        "cpu"
+      ],
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-01-01",
+      "known_from": "2026-01-01",
+      "source": {
+        "id": "synthetic-cpu-rate",
+        "version": "1.0.0",
+        "evidence": "synthetic",
+        "access": "public",
+        "validation": "unvalidated",
+        "locator": "fixtures/cobra/cpu-request.json"
+      }
+    }
+  ],
+  "usage": [
+    {
+      "id": "cpu-exposure",
+      "use_id": "synthetic-cpu-exposure",
+      "kind": "resource_use",
+      "target": "cpu-time",
+      "unit": "second",
+      "quantity": "4",
+      "service_date": "2026-06-15",
+      "quote_id": "cpu-hour",
+      "source": {
+        "id": "synthetic-cpu-seconds",
+        "version": "1.0.0",
+        "evidence": "synthetic",
+        "access": "public",
+        "validation": "unvalidated",
+        "locator": "fixtures/cobra/cpu-request.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "final_packet_local_source_and_guard_checks",
+  "date": "2026-12-12",
+  "candidate_base": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests/tooling -p 'test_mchs*.py' -v",
+      "python": "CPython 3.15.2",
+      "exit_code": 0,
+      "tests": 51,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0
+    },
+    {
+      "command": "python scripts/verify_mchs_migration.py --source-checkout <frozen original MCHS checkout>",
+      "exit_code": 0,
+      "result": {
+        "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+        "source_entries": 7765,
+        "imported_source_files": 1733,
+        "changed_source_files": 95,
+        "added_files": 7,
+        "receiving_files_verified": 1740,
+        "donor_tree_verified": true,
+        "scope": "source identity and coverage only; runtime, source rights and retirement require separate evidence"
+      }
+    },
+    {
+      "command": "python scripts/validate_conductor.py",
+      "exit_code": 0,
+      "result": {
+        "tracks": 18,
+        "requirements": 12,
+        "tasks": 220,
+        "local_links": 1172
+      },
+      "scope": "Project records only; runtime and scientific qualification remain separate."
+    },
+    {
+      "command": "ruff check scripts/mchs_go_continuity.py tests/tooling/test_mchs_continuity.py",
+      "exit_code": 0
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "subject_sha256": {
+    "scripts/mchs_go_continuity.py": "d860840bfb91466a33c04d160341908f8a92cbb69296dc611501427d1b2df5b9",
+    "tests/tooling/test_mchs_continuity.py": "2128a1b66ff5f04a44602d2d5d6521290b30b03b523c413da16a03c03e54cf1d",
+    "providers/mchs/packaging/conan/conandata.yml": "ba32a00a5cfefd310e228ad12e56f877f23319be0d0b821c7e0154a082e3eff5",
+    "providers/mchs/packaging/vcpkg/ports/nwau-c-abi/portfile.cmake": "10bc2ebcb3373c357a2240440e424030f0a0813e31134b07b9807b9da90aa0a9"
+  },
+  "pinned_sast_receipt": "go-tag-readback-pinned-sast.json",
+  "pinned_sast_receipt_sha256": "433c80d162ea67df8c179dd5ef309e580ff1afb3d66d3803c85046b464451a11",
+  "scope": "Local checks bind these four functional/recipe files and complete donor/receiving source accounting. They do not replace final protected PR checks, source-rights review, whole-calculator qualification or a new native release.",
+  "final_protected_pr_checks_required": true,
+  "original_pinned_sast_receipt_sha256": "58a32ef41a99b89d60abb9868dccd97fd3c92bfde91f2e20341acbdd866c933c"
+}

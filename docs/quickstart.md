@@ -35,12 +35,16 @@ cargo install --locked --path crates/dapane-cli --root /absolute/install/locatio
 
 ## Python extension
 
-Build a native wheel for a selected CPython interpreter and install it into a
-separate virtual environment. This is a local source build; no PyPI release is
-assumed.
+The published `dapane` 0.1.0 wheel was qualified on Linux x86_64 with
+CPython 3.15.1. That is historical release evidence; the current checkout
+uses CPython 3.15.2 as shown below. [PyPI release](https://pypi.org/project/dapane/0.1.0/)
+
+To build a native wheel locally, select the interpreter and install the wheel
+into its virtual environment.
 
 ```sh
-python -m venv .venv
+uv venv --seed --python 3.15.2 .venv
+.venv/bin/python -c 'import platform; assert platform.python_version() == "3.15.2"'
 .venv/bin/python -m pip install -r requirements-dev.txt
 .venv/bin/maturin build --locked --release --interpreter .venv/bin/python --out dist
 .venv/bin/python -m pip install --no-deps --no-index --find-links dist dapane==0.1.0
@@ -120,7 +124,7 @@ The [selected provider composition](python-provider-verification.md) qualifies
 a source-selected QLD base-pay quotation and one manual DNA extraction labour
 stage. The [installed-consumer workflow](../.github/workflows/provider-consumers.yml)
 builds the pinned provider revisions and exercises them in their separate
-Python 3.15.2 and 3.15.1 environments. The provider-owned migration guides
+CPython 3.15.2 environments. The provider-owned migration guides
 describe their APIs and preserved historical paths.
 
 ## Local CI/CD hooks, selective routing, and profiling

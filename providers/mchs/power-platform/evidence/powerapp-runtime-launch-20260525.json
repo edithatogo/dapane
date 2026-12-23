@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "evidenceType": "power_platform_powerapp_runtime_launch_attempt",
+  "asOf": "2026-05-25T22:16:00+10:00",
+  "status": "blocked_app_player_auth_required",
+  "targetEnvironment": {
+    "environmentId": "226c0c27-1370-5659-820f-d5f7b54ca1ce",
+    "tenantId": "a627c869-322d-5e3d-b1cc-b8c588d30969"
+  },
+  "targetApp": {
+    "appId": "4a1adf88-4818-5074-a730-fbbb512f8d65",
+    "source": "power-platform/evidence/canvas-app-publication-20260520.json optimizedPublication.appId",
+    "playUrl": "https://apps.powerapps.com/play/e/226c0c27-1370-5659-820f-d5f7b54ca1ce/a/4a1adf88-4818-5074-a730-fbbb512f8d65?tenantId=a627c869-322d-5e3d-b1cc-b8c588d30969"
+  },
+  "captureMethod": {
+    "tool": "Playwright persistent Chrome profile launched from terminal",
+    "profile": "/tmp/mchs-playwright-chrome",
+    "tokenHandling": "no tokens were exported or written to disk; response URLs were host-redacted"
+  },
+  "observedRuntimeState": {
+    "initialPlayUrlStatus": 200,
+    "finalTitle": "Sign in to your account",
+    "finalUrlHost": "login.microsoftonline.com",
+    "authenticationTenant": "[redacted nonsecret synthetic identifier]",
+    "bodyTextCaptured": "",
+    "screenshot": "power-platform/evidence/screenshots/mchs-powerapp-runtime-auth-required-20260525.png"
+  },
+  "claimBoundary": {
+    "appRuntimeReached": false,
+    "connectorBackedScreenExecuted": false,
+    "serviceBoundaryExecutionObserved": false,
+    "runtimeSmokePassed": false,
+    "productionReadinessClaimed": false
+  },
+  "blockerImpact": "The Power Apps player route accepts the optimized MCHS app URL but redirects to Microsoft sign-in before the app runtime is reached. No connector-backed screen execution or service-boundary request/response evidence can be claimed from this launch attempt.",
+  "remainingActions": [
+    "Authenticate the Power Apps player session for tenant a627c869-322d-5e3d-b1cc-b8c588d30969.",
+    "Relaunch the optimized MCHS app URL after player authentication completes.",
+    "Capture app runtime screen state and execute connector-backed operations once the app runtime is visible.",
+    "Bind or create the mchs-service-boundary connection before claiming service-boundary runtime smoke."
+  ]
+}

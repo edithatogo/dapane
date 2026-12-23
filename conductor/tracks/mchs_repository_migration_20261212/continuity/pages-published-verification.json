@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-12T09:39:01.395326+00:00",
+  "status": "verified_public_pages_publication",
+  "repository": "edithatogo/dapane",
+  "source_commit": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+  "site": "https://edithatogo.github.io/dapane/mchs/",
+  "workflow_run": {
+    "id": 48958287657,
+    "url": "https://github.com/edithatogo/dapane/actions/runs/48958287657",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "build_job": 150581317433,
+    "deploy_job": 150581507389
+  },
+  "artifacts": [
+    {
+      "id": 16610266744,
+      "name": "github-pages",
+      "size_in_bytes": 1895908,
+      "digest": "sha256:dbe04d741fdca7a2f939950284a48c2a7045b40444a4f21ae7982e2fa514eb76",
+      "created_at": "2026-12-12T09:33:43Z",
+      "expires_at": "2026-12-13T09:33:42Z"
+    },
+    {
+      "id": 16609414590,
+      "name": "mchs-docs-public-48958287657",
+      "size_in_bytes": 1120,
+      "digest": "sha256:58d7c0cdb8456f83f711e2ce7b7a1583e10c8154066b4bc27a5be44a5f4e0645",
+      "created_at": "2026-12-12T09:34:18Z",
+      "expires_at": "2027-01-11T09:34:17Z"
+    }
+  ],
+  "trusted_build_receipt_sha256": "678596b7d223f8b8a55bcb4c44631d15dd8bcf86cbffb04d4fbea06b1a982235",
+  "workflow_public_readback_sha256": "9fd177e879a6d7b7218daec2cb648bef687df087694258a044f216ea5d0005c4",
+  "public_build_receipt_sha256": "678596b7d223f8b8a55bcb4c44631d15dd8bcf86cbffb04d4fbea06b1a982235",
+  "independent_public_readback_sha256": "9fd177e879a6d7b7218daec2cb648bef687df087694258a044f216ea5d0005c4",
+  "qualified_verifier_sha256": "6008d4cc9f1e0206889b22570b08240ba3ee4b41990c49e55bf3251d45920847",
+  "qualified_workflow_sha256": "8be3c78ad999e3d7925a9a0927a110ba743ae95320ab87d8065373696bbc0a9f",
+  "rendered_files_hashed": 307,
+  "staged_regular_files_including_receipt": 308,
+  "html_pages": 138,
+  "verified_local_targets": 9994,
+  "anonymous_public_samples_hashed": 11,
+  "archive_paths_and_types_validated": true,
+  "same_run_receipt_binding_verified": true,
+  "all_rendered_file_hashes_match": true,
+  "public_receipt_equals_trusted_artifact_receipt": true,
+  "public_readback_equals_workflow_readback": true,
+  "public_deployment_verified": true,
+  "scope": "Documentation publication only; no native calculator promotion, release mirroring, or clinical validation.",
+  "files": {
+    "trusted_build_receipt": "trusted-build-receipt.json",
+    "workflow_readback": "workflow-public-readback.json",
+    "public_build_receipt": "public-migration-build.json",
+    "independent_readback": "independent-public-readback.json",
+    "workflow_evidence": "workflow-evidence.json"
+  }
+}

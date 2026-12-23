@@ -33,10 +33,10 @@ Each Linux x86_64 job:
 6. Retains the source archive, source commit/tree, Cargo lockfile, toolchain,
    build package versions, artifact digests, replay results and comparison report.
 
-The CPython matrix is **3.12, 3.13, 3.14 and 3.15 on ubuntu-24.04 x86_64**.
+The CPython matrix is **3.15.2 on ubuntu-24.04 x86_64**.
 Actual patch versions and host details are captured by each receipt. A successful
 receipt for one interpreter does not qualify another. The aggregation job requires
-all four receipts for the same checked source and rejects missing or duplicate
+a receipt for every declared target on the same checked source and rejects missing or duplicate
 targets. Wheel tags alone do not establish manylinux, other Linux distributions,
 Windows, macOS, ARM, ABI3, PyPy or free-threaded support.
 
@@ -154,10 +154,12 @@ and pushes to main; their reusable call cannot restore a manual branch-trigger
 path into provider execution or its default-branch caches.
 
 The separate, centrally managed [offline security caller](../.github/workflows/offline-ai-security.yml)
-retains its existing pinned reusable workflow and policy. It requires the
-`self-hosted`, `linux`, `x64`, `ai-security-offline` runner labels. Its queued,
-unexecuted result is a remaining qualification blocker recorded in the handoff;
-the hosted release workflow neither provisions that infrastructure nor bypasses it.
+uses a pinned reusable workflow on GitHub-hosted Ubuntu. It qualifies the
+scanner image, then runs the consumer scan with networking disabled, read-only
+mounts and the scanner model checks enabled. The capability manifest and
+candidate receipts identify the requirement
+for executed scan evidence on the exact release source. The hosted release
+workflow verifies that the requirement appears in each receipt.
 
 A signed build statement binds bytes to a build. It is not a statement that the
 provider has migrated, an economic method has been validated or

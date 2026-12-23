@@ -1,0 +1,44 @@
+name: Language Registry Live Monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  live-registry-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.15.3"
+
+      - name: Generate live registry report
+        run: |
+          set -euo pipefail
+          python scripts/language_registry_external_gate_report.py \
+            --promotion \
+            --live \
+            --output language-registry-live.json \
+            | tee language-registry-live.txt
+
+      - name: Upload live registry report
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: language-registry-live
+          path: |
+            language-registry-live.json
+            language-registry-live.txt
+          if-no-files-found: error

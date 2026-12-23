@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-12T09:15:19.551059+00:00",
+  "state": "local_changes_frozen",
+  "files_sha256": {
+    "providers/mchs/scripts/archive_ihacpa_sources.py": "b42e46c8d4cbaf7789b5f8515caf49fa1c5ad23305487376df69f36a550b1348",
+    "providers/mchs/scripts/language_registry_external_gate_report.py": "072c69f1480a6912099a31e0acf819480832ea727c8c8e8e3d819b464236b688",
+    "providers/mchs/tests/test_archive_ihacpa_sources.py": "30b98daf335119cf6ed33991a6c60ae8922f1e0455b84e54e2aaf912872580bd",
+    "providers/mchs/tests/test_language_registry_external_gate_report.py": "4f549f22904a097463143cd59ec8d2ca3181f5816258e3a716ff0a4a390a93ec"
+  },
+  "scope": "Two provider scripts and their two existing focused test modules. No numerical code, complete report schema, network probe or acquisition manifest behavior changed.",
+  "compatibility": "Console text and --json now provide a bounded status summary; explicit --output preserves complete JSON including raw public response detail. Help/docstring state this boundary.",
+  "tests": {
+    "command": "PYTHONPATH=providers/mchs /workspace/scratch/d9d0d982c536/mchs-verify-env/bin/python -m pytest providers/mchs/tests/test_archive_ihacpa_sources.py providers/mchs/tests/test_archive_ihacpa_page_parser.py providers/mchs/tests/test_language_registry_external_gate_report.py -q",
+    "passed": 20,
+    "failed": 0,
+    "negative_controls": [
+      "unrecognized archive status/error/label sentinel",
+      "real synthetic HTTP200 and HTTP403 bodies in text/JSON/output modes",
+      "arbitrary report keys/labels/URLs/error messages",
+      "noninteger and bool HTTP status rejection",
+      "explicit complete report retains rich fields and response body"
+    ]
+  },
+  "ruff_check": "passed",
+  "ruff_format_check": "passed",
+  "opengrep": {
+    "binary": "/tmp/mchs-opengrep-2.0.0/opengrep",
+    "reported_version": "2.0.0",
+    "rule_sha256": "8300114df84237fc9d5beef84be1b1c58eed0db741ce7a763a97d0d854c95712",
+    "flags": [
+      "--taint-intrafile",
+      "--strict",
+      "--error",
+      "--json"
+    ],
+    "targets": [
+      "providers/mchs/scripts/archive_ihacpa_sources.py",
+      "providers/mchs/scripts/language_registry_external_gate_report.py"
+    ],
+    "results": 0,
+    "errors": 0,
+    "scanned": [
+      "providers/mchs/scripts/archive_ihacpa_sources.py",
+      "providers/mchs/scripts/language_registry_external_gate_report.py"
+    ],
+    "receipt_path": "/tmp/mchs-opengrep-2.0.0/report-boundaries-final.json",
+    "receipt_sha256": "f12cf3668ad9c5a5073c43399756e7ba5af599d945083f8dc6fc21bb38af9e6f"
+  },
+  "new_suppressions": false,
+  "policy_modified": false,
+  "alternate_output_sink_used": false,
+  "remote_mutation": false
+}

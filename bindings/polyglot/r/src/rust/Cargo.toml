@@ -15,7 +15,7 @@ crate-type = ["staticlib", "rlib"]
 resolver = "3"
 
 [dependencies]
-dapane-core = { path = "../../../../../crates/dapane-core", version = "0.1.0" }
+dapane-core = { path = "../../../../../crates/dapane-core", version = "0.1.1" }
 extendr-api = { version = "=0.9.0", default-features = false }
 
 [profile.release]

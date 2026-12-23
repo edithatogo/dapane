@@ -9,3 +9,9 @@ licences and attribution requirements. This notice does not relicense them.
 
 THIRD_PARTY_NOTICES.txt retains the locked dependency and Rust standard-library
 copyright, licence and attribution texts, with their source identities.
+
+The imported MCHS provider under providers/mchs retains its own original
+licences, attribution and source-data terms. Its root LICENSE states MIT and
+its Rust manifests state Apache-2.0. These are preserved pending the native
+release qualification recorded in the MCHS migration track; this notice does
+not resolve that pre-existing discrepancy or relicense imported material.

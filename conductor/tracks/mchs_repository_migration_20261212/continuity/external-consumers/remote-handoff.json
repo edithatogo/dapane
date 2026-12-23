@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-12",
+  "scope": "Authorised metadata/documentation draft PRs; no merges or default-branch writes",
+  "pull_requests": [
+    {
+      "repository": "edithatogo/homebrew-mchs",
+      "url": "https://github.com/edithatogo/homebrew-mchs/pull/11",
+      "number": 11,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head_sha": "5014c7ca8b255eef1bbeb523a4da54cea7e87af5",
+      "head_branch": "codex/mchs-dapane-homepage-20261212",
+      "base_sha": "52ef9fab01bafc0bc8b26b8640b0257538f13d78",
+      "base_branch": "main",
+      "source_baseline_commit": "52ef9fab01bafc0bc8b26b8640b0257538f13d78",
+      "path": "Formula/nwau-py.rb",
+      "content_sha": "477f9eb10d52278add534baeb4144db0e06209ea",
+      "changed_files": 1,
+      "additions": 1,
+      "deletions": 1,
+      "exact_branch_content_verified": true,
+      "current_tree_has_AGENTS_md": false,
+      "contribution_guidance_and_template_read": true,
+      "receiving_main_urls_live": false,
+      "required_hosted_checks_verified": false,
+      "package_runtime_changed": false,
+      "merge_condition": "Receiving Dapane main URLs must be public and this PR's exact-head required checks must pass."
+    },
+    {
+      "repository": "edithatogo/NwauCore.jl",
+      "url": "https://github.com/edithatogo/NwauCore.jl/pull/14",
+      "number": 14,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head_sha": "a62e5eb2f73d32c1d09664890a420f7d35d0ac86",
+      "head_branch": "codex/mchs-dapane-maintenance-links-20261212",
+      "base_sha": "011f7d390877f0bb85b79d9b06a02846d9ae3f2e",
+      "base_branch": "main",
+      "source_baseline_commit": "011f7d390877f0bb85b79d9b06a02846d9ae3f2e",
+      "path": "README.md",
+      "content_sha": "4c12fb94390b1684a80bbfedf2477ef511b95bb9",
+      "changed_files": 1,
+      "additions": 3,
+      "deletions": 3,
+      "exact_branch_content_verified": true,
+      "current_tree_has_AGENTS_md": false,
+      "contribution_guidance_and_template_read": true,
+      "receiving_main_urls_live": false,
+      "required_hosted_checks_verified": false,
+      "package_runtime_changed": false,
+      "merge_condition": "Receiving Dapane main URLs must be public and this PR's exact-head required checks must pass."
+    }
+  ],
+  "remaining_actions": [
+    "Keep both PRs in draft until the receiving migration is merged and destination URLs are publicly readable.",
+    "Do not merge or change the repository-standards retirement registry entry before final migration acceptance.",
+    "No Homebrew install, Julia execution or new native release qualification is claimed."
+  ]
+}
+

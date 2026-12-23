@@ -16,9 +16,17 @@ This is synthetic transport work, not a qualified live-provider integration.
 ## Provider boundary
 
 [Provider pins](src/dapane_mchs_atlas/provider_pins.json) identify the inspected
-MCHS and Atlas source revisions and file blobs. Both upstream repositories remain
-read-only; neither provider was built or run. No source collector, parser,
-classification equation, rate table, private record or programme data is copied.
+MCHS and Atlas source revisions and file blobs. These remain the accepted input
+contract identities; the adapter does not fetch or execute either provider.
+
+The MCHS migration now preserves maintained source separately under
+[`providers/mchs`](../../providers/mchs/README.md). The pins include a public
+receiving commit whose two inspected contract blobs are byte-identical to the
+historical donor. This location provides source continuity when the donor becomes
+private; it does not admit a different `provider_revision`, run a calculator,
+change the Decimal projection or qualify provider execution. Atlas retains its
+separate repository and source boundary. See the
+[migration receipt](../../conductor/tracks/mchs_repository_migration_20261212/verification.md).
 
 MCHS's acute Decimal result contains exact `nwau` and separate `total_funding`.
 Its inspected funding calculation can use a default NEP. The adapter admits exact
@@ -149,3 +157,17 @@ Root CI does not yet discover or install this optional package. The
 [integration handoff](../../conductor/tracks/mchs_source_adapters_20261108/handoff.md)
 requests explicit coverage and registry reconciliation from the sole integrator.
 Publication remains disabled. M3 live-provider migration remains open.
+
+## Historical NEP reference replay
+
+The [2025–26 IHACPA bundle](fixtures/ihacpa-nep-2025-26.json) uses the published
+AUD `7258` per NWAU, transcribed from section 2.1 of the March 2025
+determination. The bundle records the PDF's exact SHA-256 and the
+CC BY 4.0 licence. The illustrative activity weight `0.7421` comes from
+IHACPA's release example. Its synthetic projection is shaped as the pinned
+MCHS output. The source qualification covers the published funding quote for
+the financial year ending 30 June 2026.
+[Determination and licence](https://www.ihacpa.gov.au/sites/default/files/2025-03/national_efficient_price_determination_2025-26.pdf) · [Published example](https://www.ihacpa.gov.au/news/ihacpa-releases-national-efficient-price-and-national-efficient-cost-determinations-2025-26)
+
+The installed smoke test checks the exact `5386.1618` and line-rounded
+`5386.16` AUD. The published whole-dollar example is `5386` AUD.

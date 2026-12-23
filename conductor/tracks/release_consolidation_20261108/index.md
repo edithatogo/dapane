@@ -2,19 +2,12 @@
 
 Track: `release_consolidation_20261108`
 
-Status: blocked
+Status: archived
 
-Setup, core contracts, the Rust kernel and Python/two-consumer archives are
-incorporated on main. Their existing owners' records supply the bounded provider
-qualification. Hosted release assurance passed on `main` at source `0658d94`
-(after PR #17 `f9e8fd7` and PR #22 `0658d94` merged), including the complete
-dependency/Rust standard-library notices, exact-artifact provider verification
-and trusted-main signed provenance (`attest` job `132994080532`, verified
-offline across 20 files / 14 distinct digests). Publication stays disabled
-pending channel/account choices. The central offline security run on `main`
-(`43769725442`) timed out after 24 hours in queue with no runner assigned and 0
-steps executed. Optional language, domain and deployment tracks do not gate this
-bounded first release.
+This track records the original GitHub prerelease and its archival decision.
+See [published artifacts](../../../docs/release-assurance.md#published-artifacts)
+for current distribution and verification.
+[Archived evidence](evidence.md#verified-github-prerelease-and-in-place-archive)
 
 - [Specification](spec.md)
 - [Implementation plan](plan.md)
@@ -35,9 +28,5 @@ bounded first release.
 
 Requirements: RQ-12, RQ-04.
 
-Capability status: selected-provider candidate with distribution notices, passed
-ordinary hosted checks and signed trusted-main provenance at `0658d94`; central
-offline security timed out unexecuted and public release remains disabled. The
-user requested archival after review and fixes. Retain this track until its
-required acceptance evidence is complete; no external repository archive has been
-selected.
+The [publication control review](evidence.md#publication-control-review--20-november-2026)
+records the exact-source security requirement in candidate receipts.

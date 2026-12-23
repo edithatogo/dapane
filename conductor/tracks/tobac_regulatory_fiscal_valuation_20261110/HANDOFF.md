@@ -1,6 +1,21 @@
-# T1 exact-SHA handoff
+# Tobac fiscal handoff
 
-## Current owner follow-up — 15 November 2026
+## Installed policy handoff
+
+The standalone Rust producer at `47a870a43e7bd98f30d70b3b4ce0a085b64d41ee` generated the perspective tables consumed by both installed providers. The synthetic track is complete. [Verification](VERIFICATION.md#installed-policy-parity)
+
+## Checkpoint follow-up — 20 November 2026
+
+The fiscal source follow-up starts at merged Dapane main `5c035f6` and carries
+the Tobac checkpoint through `21dce9a`. The verified implementation is
+`4d567f366c93103870f15c16a1a4918f77e46898`. Its changes are in
+`adapters/decision_draws/` and this track. The existing standalone CI covers
+the adapter crate. T2.3 still needs the Tobac interface mapping and an executed
+parity comparison. T3.2 documents the perspective and fallback policy. Table
+handoff and installed consumer verification remain in T3.1 and T3.3.
+[Verification](VERIFICATION.md) · [Fallback](FALLBACK.md)
+
+## T1 owner follow-up — 15 November 2026
 
 The [bounded quality repair](../decision_integrations_20261108/owner-quality-20261115.md) records clean-source execution at
 `9c177166899e588dc3dacadb13e4a0a3750bbce2` (tree `db6e32d39ae8960da9d30a24ed37eb965caea36d`). Rustfmt, Clippy with `-D warnings`,

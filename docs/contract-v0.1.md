@@ -165,6 +165,9 @@ over objects `a`, `b`, `c` produces 0.02, 0.02, 0.01 at scale two.
 
 ## Report
 
+The report's `engine_version` identifies the valuation implementation. It can
+differ from the Rust crate version for packaging or documentation releases.
+
 ```text
 Report {
   schema_version, run_id, status: "complete",

@@ -1,0 +1,166 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "genomics-microcosting"
+version = "0.2.1.dev0"
+description = "Source-backed rare disease genomics microcosting with native Polars"
+
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = "==3.15.3"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "pydantic>=2.14.3,<3",
+    "pandera[polars]",
+    "openpyxl",
+    "pyarrow",
+    "polars",
+    "numpy",
+    "numpy-financial",
+    "scipy",
+    "PyYAML",
+    "flask",
+    "defusedxml>=0.7.1",
+    "psutil>=7.2.2",
+]
+
+[project.optional-dependencies]
+native = ["dapane==0.1.0"]
+visualization = ["matplotlib", "plotly"]
+reporting = [
+    "weasyprint",
+    "jinja2",
+    "reportlab>=5.1.0",
+]
+security = [
+    "cryptography>=50.0.2",
+]
+deployment = ["gunicorn==27.0.1"]
+
+[project.scripts]
+validate-engine = "genomics_microcosting.validate_engine:validate_engine"
+prepare-data = "genomics_microcosting.prepare_data:main"
+dapane-genomics-inventory = "dapane_genomics.workbook_ledger:main"
+dapane-genomics-replay = "dapane_genomics.v15_replay:main"
+dapane-genomics-pathways = "dapane_genomics.v15_pathways:main"
+genomics-report = "dapane_genomics.reporting:main"
+genomics-model = "dapane_genomics.model_tables:main"
+genomics-web = "genomics_microcosting.web:main"
+genomics-benchmark = "dapane_genomics.benchmark:main"
+
+[tool.hatch.build]
+exclude = ["**/*.xlsx", "**/*.xlsm", "**/*.parquet", "**/*.pkl", "**/*.docx", "**/*.ipynb", "/conductor", "/.private-runs"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/genomics_microcosting", "src/dapane_genomics"]
+exclude = ["/src/genomics_microcosting/ruff.toml"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"config.yaml" = "genomics_microcosting/config.yaml"
+"config" = "genomics_microcosting/configuration"
+"configs" = "genomics_microcosting/analysis_defaults"
+"CITATION.cff" = "genomics_microcosting/CITATION.cff"
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src", "/tests", "/config", "/configs", "/config.yaml",
+    "/pyproject.toml", "/README.md", "/LICENSE", "/CITATION.cff", "/SECURITY.md", "/uv.lock",
+    "/scripts/__init__.py", "/scripts/convert_to_csv.py", "/scripts/parse_cost_tables.py",
+    "/scripts/parse_additional_tables.py", "/scripts/generate_report.py",
+    "/scripts/generate_comprehensive_report.py", "/scripts/run_web.py",
+    "/scripts/prepare_all_sheets.py", "/scripts/validate_all_sheets.py",
+    "/scripts/demonstrate_excel_version_control.py",
+    "/scripts/prepare_publication_tables.py",
+    "/scripts/replicate_bi_comp_stor_costs.py",
+    "/scripts/replicate_consumable_costs.py",
+    "/scripts/replicate_equipment_costs.py",
+    "/scripts/replicate_labour_costs.py",
+    "/scripts/validate_labour_usage.py",
+    "/scripts/advanced_validation.py",
+    "/scripts/analyze_model_consistency.py",
+    "/scripts/analyze_scenarios.py",
+    "/scripts/automated_standardization.py",
+    "/scripts/compare_performance.py",
+    "/scripts/create_ground_truth.py",
+    "/scripts/demonstrate_plugins.py",
+    "/scripts/enhanced_reporting.py",
+    "/scripts/manage_data.py",
+    "/scripts/run_scenario_analysis.py",
+    "/scripts/run_advanced_scenario_analysis.py",
+    "/scripts/validate_process_sheet.py",
+    "/scripts/validate_data_consistency.py",
+    "/scripts/visualize_costs.py",
+    "/scripts/establish_performance_baselines.py",
+    "/scripts/excel_data_extractor.py",
+    "/scripts/extract_excel_comprehensive.py",
+    "/scripts/extract_excel_data_properly.py",
+    "/scripts/generate_templates.py",
+    "/scripts/model_transformation.py",
+    "/scripts/phase3_data_enhancement.py",
+    "/scripts/prepare_reference_tables.py",
+    "/scripts/profile_and_optimize.py",
+    "/scripts/replicate_calculations.py",
+    "/scripts/replicate_detailed_table.py",
+    "/scripts/transfer_validate_tables.py",
+    "/scripts/validate_bi_comp_stor_costs.py",
+    "/scripts/validate_calculation_engine.py",
+    "/scripts/validate_calculations.py",
+    "/scripts/validate_data_integrity.py",
+    "/scripts/validate_excel_comparison.py",
+    "/scripts/validate_simple_tables.py",
+    "/scripts/validate_standardization.py",
+    "/scripts/validation_pipeline.py",
+    "/.dockerignore", "/Dockerfile", "/deploy",
+    "/tools/__init__.py", "/tools/select_tests.py", "/tools/check_package.py",
+    "/tools/build_t1_scenario.py", "/tools/verify_v15_scenarios.py",
+]
+
+[tool.pytest.ini_options]
+addopts = "--strict-markers --strict-config"
+xfail_strict = true
+filterwarnings = ["error"]
+testpaths = ["tests"]
+env = [
+    "MPLBACKEND=Agg",
+]
+
+
+[tool.ruff]
+extend = "../../pyproject.toml"
+line-length = 88
+
+[dependency-groups]
+profiling = ["scalene"]
+dev = [
+    "cryptography",
+    "plotly",
+    "basedpyright",
+    "ruff>=0.17.4",
+    "bandit",
+    "pytest",
+    "pytest-cov",
+    "hypothesis",
+    "pytest-env>=1.8.5",
+    "pre-commit",
+    "pytest-gremlins",
+    "matplotlib",
+    "types-psutil>=7.2.2.20260906",
+    "types-openpyxl>=3.1.5.20261017",
+    "types-pyyaml>=6.0.12.20261103",
+    "vulture>=2.16",
+    "pytest-timeout>=2.4.0",
+    "pytest-socket>=0.8.1",
+    "reportlab>=5.1.0",
+    "types-reportlab>=5.1.0.20261104",
+]
+
+[tool.basedpyright]
+typeCheckingMode = "strict"
+pythonVersion = "3.15"
+include = ["src", "tests"]

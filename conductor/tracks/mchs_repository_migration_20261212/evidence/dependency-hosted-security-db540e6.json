@@ -1,0 +1,37 @@
+{
+  "application_adapters_qualified": false,
+  "asset_manifest_sha256": "579488a3e06e29ea729e676638e34c65112868b01124845c94ac84f4f8d58579",
+  "consumer_commit": "db540e6e3bb02355b55c2bf73f9a11a8f96d96a2",
+  "consumer_policy_commit": "d71c7e8614a6e570b4970600a8a65307958d4d9b",
+  "consumer_scan_passed": true,
+  "github_run_attempt": "1",
+  "github_run_id": "48952229079",
+  "image": "localhost/offline-ai-security@sha256:7f5b46cb618d45799c1e96b40ef2d13ac81fc826bb21d759adebbf0d888ce814",
+  "image_controls": [
+    "runtime",
+    "network-preflight",
+    "manifest-binding",
+    "asset-preflight",
+    "gitleaks-fixtures",
+    "sast-fixtures",
+    "dlp-model",
+    "promptfoo-mock"
+  ],
+  "image_producer_commit": "bd1f5ef0168cb303d0ebaa2f1aeedad05a94bf0d",
+  "image_redistribution_qualified": false,
+  "kind": "dapane-hosted-offline-security",
+  "release_qualified": false,
+  "repository": "edithatogo/dapane",
+  "runner_registration_qualified": false,
+  "scanner_model_verified": true,
+  "scanner_network_access": false,
+  "schema_version": 1,
+  "status": "passed",
+  "vulnerability_review_sha256": "315fcf071d1cbc9680e4ebc00d4d87ad2555dab6c11ce5755eb6cc1b9683aca0",
+  "provider_artifact": {
+    "id": 16608070388,
+    "zip_sha256": "bdff0ba2a4a33c0c546dd34a0c1f32dc2f3185835738d5b208ffcbce3bced4ed",
+    "independently_verified": true
+  },
+  "receiving_merge": "c5d1f24ffdb55c65e74dec35cc87314157c56fe0"
+}

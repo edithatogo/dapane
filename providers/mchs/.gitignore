@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ty/
+.coverage
+htmlcov/
+
+# Environments and local tooling
+.venv/
+.env
+.env.*
+uv.lock
+
+# Generated/cache data
+.cache/
+dist/
+build/
+node_modules/
+.gradle/
+.build/
+bin/
+obj/
+*.Rcheck/
+*.tar.gz
+*.so
+*.o
+*.dylib
+*.dll
+scalene-profile.json
+
+# Raw external source archives are large provenance artifacts.
+# Store them via Git LFS, release assets, or external object storage once policy is finalized.
+archive/ihacpa/raw/
+!archive/ihacpa/raw/manifest.json

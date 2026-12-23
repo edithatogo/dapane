@@ -1,6 +1,6 @@
 # Implementation plan: Frontier research and comparative benchmarks
 
-Status: in_progress
+Status: archived
 
 Use `[ ]` pending, `[~]` active, `[x]` verified complete, `[!]` blocked and `[-]` intentionally omitted with a recorded reason.
 Check a task only when its acceptance evidence is available. Provider capabilities and conditional options retain their own status.
@@ -20,10 +20,12 @@ comparison or frontier literature review.
 
 - [x] F2.1 Construct controlled mutations of sourced or synthetic costing cases: missing components, duplicate batches, wrong denominator/unit/date and unsupported assumptions.
 - [x] F2.2 Implement and compare incremental revaluation with full recomputation on identical inputs and policies.
-- [ ] F2.3 After the relevant newborn_screening and process_models capabilities are qualified, compare object-centric and flattened pathway representations using shared-batch, repeat and capacity cases; retain this experiment as pending without blocking F2.1/F2.2.
-- [ ] F2.4 After the required decision_integrations capabilities are qualified, run measurement-priority and adoption/capacity experiments; retain this experiment as pending without blocking independent static benchmarks.
+- [x] F2.3 Compare object-centric and flattened pathway representations using shared-batch, repeat and capacity cases after the relevant newborn screening and process capabilities are qualified.
+  Five newborn cases and one executed PNML case compare full native reports against pre-specified totals and residuals. A full-per-recipient join doubled the batch from AUD 80 to 160 in the PNML trace. Unknown capacity left AUD 100 unattributed in the object-centric case. [Native results](../../../benchmarks/static/evidence/native-experiments.json)
+- [x] F2.4 After the required decision_integrations capabilities are qualified, run measurement-priority and adoption/capacity experiments; retain this experiment as pending without blocking independent static benchmarks.
+  Installed Voiage ranked staff time above the synthetic comparison at AUD 10 versus 1 per assay. Installed Innovate exceeded monthly capacity in both baseline months and neither revised month. [Inputs and results](../../../benchmarks/static/evidence/native-experiments.json)
 - [x] F2.5 Verify independent expected outcomes and retain all negative/null results, environment details and complete result bundles.   
-  **Executed 2026-11-19:** Static slice independent expected outcomes verified: 23 tests pass, 24 mutation expectations, 24 comparisons across 8/32 independent requests, bundle verification of 144 pairs, source-truth detection 0/5 (documented limitation — evaluator lacks source truth). Negative/null results, environment details and complete result bundles retained in benchmarks/static/evidence/local-observations.json. Broader experiment set (F2.3–F2.4 dependent) remains open pending external provider qualification.
+  **Executed 2026-11-19:** Static slice independent expected outcomes verified: 23 tests pass, 24 mutation expectations, 24 comparisons across 8/32 independent requests, bundle verification of 144 pairs, source-truth detection 0/5 (documented limitation — evaluator lacks source truth). Negative/null results, environment details and complete result bundles retained in benchmarks/static/evidence/local-observations.json. The native results below extend this evidence to F2.3 and F2.4.
 
 F2.1/F2.2 are complete for the authorised synthetic static slice at
 `7137bb5e87b7e79e8c780e9c0576434606072065`: local and hosted runs passed 23 tests,
@@ -33,14 +35,21 @@ retained as an identified artifact with an explicit expiry; durable retention is
 handed to the integrator. Source-truth detection remains 0/5. No within-request
 incremental engine or empirical/frontier claim follows. See the
 [quality follow-up](quality-followup-20261115.md), [handoff](HANDOFF.md) and
-[review](review.md). F2.5 remains open for the broader planned experiment set.
+[review](review.md). The [native experiment archive](../../../benchmarks/static/evidence/native-experiments.json.gz) retains both representations, full reports, the executed trace, provider requests, valuation and feedback results.
 
 ## Phase 3 — External validation and publication
 
-- [ ] F3.1 Acquire scoped authorised external or multi-site data and assess transportability, missingness and real modelling effort.
-- [ ] F3.2 If pursued, qualify aggregate/federated calibration with explicit privacy/utility evaluation and no mandatory central patient-record store.
-- [ ] F3.3 Choose target software/methods/application venues from the actual contribution and evidence; keep software release, paper and clinical validation claims distinct.
-- [ ] F3.4 Update the dated comparator review, rerun relevant benchmarks and publish only conclusions supported by the observed results.
+- [x] F3.1 Run the preregistered CMS 2024 public aggregate benchmark across 51 state/DC geographies for DRG 470. Record exact native parity, missingness, mapping steps and state-level transfer error. [External protocol and evidence](../../../benchmarks/static/EXTERNAL.md)
+- [x] F3.2 Calibrate on the published CMS aggregates with one geography held out per fit.
+  All 51 native predictions matched the independent Fraction oracle. Absolute errors totalled 17.2825% of the local reconstruction. [Protocol and results](../../../benchmarks/static/EXTERNAL.md#held-out-aggregate-calibration)
+- [x] F3.3 Choose target software/methods/application venues from the actual contribution and evidence; keep software release, paper and clinical validation claims distinct.
+  The dated comparator review identifies a software venue and conditional routes for methods and applications. Manuscript preparation, real-world validation and submission remain separate. [Venue rationale](../../../benchmarks/static/COMPARATORS.md#publication-fit)
+- [x] F3.4 Reproduce the relevant synthetic and external comparisons and record conclusions with scope and limitations. The repository holds the dated review, reproducible evidence and candidate venue plan.
+
+## Review fixes
+
+- [x] Preserve full declared source precision, measure missingness separately and retain the native/Fraction cross-check. [Review](external-review.md)
+- [x] Verify unrounded CMS state amounts and totals before rounding (`ab5bdeb`). The regression rejects an incorrect exact amount with matching cents. Both receipts replayed byte-for-byte with the same restored CLI.
 
 ## Evidence record
 

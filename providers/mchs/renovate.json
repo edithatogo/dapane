@@ -1,0 +1,98 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "dependencyDashboard": true,
+  "dependencyDashboardTitle": "Dependency update dashboard",
+  "enabledManagers": [
+    "pep621",
+    "pip_requirements",
+    "github-actions",
+    "cargo",
+    "npm",
+    "gomod",
+    "gradle",
+    "nuget",
+    "dockerfile"
+  ],
+  "labels": ["dependencies"],
+  "rangeStrategy": "pin",
+  "schedule": ["after 6am and before 9am on monday"],
+  "timezone": "Australia/Sydney",
+  "packageRules": [
+    {
+      "matchManagers": ["pep621", "pip_requirements"],
+      "matchPackageNames": [
+        "click",
+        "lightgbm",
+        "numpy",
+        "pandas",
+        "pyarrow",
+        "pydantic",
+        "polars",
+        "pyreadstat",
+        "pyxlsb"
+      ],
+      "groupName": "Runtime calculator dependencies",
+      "dependencyDashboardApproval": true,
+      "separateMinorPatch": true
+    },
+    {
+      "matchManagers": ["pep621", "pip_requirements"],
+      "matchPackageNames": [
+        "hypothesis",
+        "mutmut",
+        "pytest",
+        "pytest-cov",
+        "ruff",
+        "scalene",
+        "ty",
+        "vale"
+      ],
+      "groupName": "Toolchain and validation dependencies",
+      "dependencyDashboardApproval": true,
+      "separateMinorPatch": true
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions",
+      "dependencyDashboardApproval": true,
+      "separateMinorPatch": true
+    },
+    {
+      "matchManagers": ["cargo"],
+      "groupName": "Rust dependencies",
+      "dependencyDashboardApproval": true,
+      "separateMinorPatch": true
+    },
+    {
+      "matchManagers": ["npm"],
+      "groupName": "Node package dependencies",
+      "dependencyDashboardApproval": true,
+      "separateMinorPatch": true
+    },
+    {
+      "matchManagers": ["gomod"],
+      "groupName": "Go module dependencies",
+      "dependencyDashboardApproval": true,
+      "separateMinorPatch": true
+    },
+    {
+      "matchManagers": ["gradle"],
+      "groupName": "Gradle package dependencies",
+      "dependencyDashboardApproval": true,
+      "separateMinorPatch": true
+    },
+    {
+      "matchManagers": ["nuget"],
+      "groupName": "NuGet package dependencies",
+      "dependencyDashboardApproval": true,
+      "separateMinorPatch": true
+    },
+    {
+      "matchManagers": ["dockerfile"],
+      "groupName": "Dockerfile dependencies",
+      "dependencyDashboardApproval": true,
+      "separateMinorPatch": true
+    }
+  ]
+}

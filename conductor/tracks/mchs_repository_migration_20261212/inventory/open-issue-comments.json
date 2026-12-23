@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-12",
+  "source_repository": "edithatogo/mchs",
+  "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "comment_count": 24,
+  "issues": [
+    {
+      "issue_number": 432,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/432",
+      "comments": [
+        {
+          "id": 7256572811,
+          "url": "https://github.com/edithatogo/mchs/issues/432#issuecomment-7256572811",
+          "author_login": "edithatogo",
+          "created_at": "2026-11-29T13:29:10Z",
+          "updated_at": "2026-11-29T13:29:10Z",
+          "source_body_sha256": "94535fa40c1be732e18b4e1fc59edeaaa5f833c3acaae27d64d02b9035ffbf27",
+          "body": "### Licence provenance and native build exposure\nThe current Rust declarations are not a recent metadata change: [`nwau-core` scaffold d0ddb5d](https://github.com/edithatogo/mchs/blob/d0ddb5deabee2e9a96663d8e07866ad6e8efe978/rust/crates/nwau-core/Cargo.toml) on 2026-05-10 and [`nwau-c-abi` scaffold 1bf0550](https://github.com/edithatogo/mchs/blob/1bf055015bf8e038e02548fcf99b920a0e5b27b1/rust/crates/nwau-c-abi/Cargo.toml) on 2026-05-12 already declared Apache-2.0. Root MIT licence was added earlier, in `131d47a6cf8ab7504873db700dc924026975e487` (2025-07-28), and remains unchanged. The declarations therefore coexist from introduction of the Rust implementation. This does not determine whether the Apache declarations were intentional or authorize a change. Preserve both statements and existing notices until the rights holder/authorized maintainer resolves scope. For the pinned #431 Linux installed qualification, actual [job logs](https://github.com/edithatogo/mchs/actions/runs/46262618381/job/141345481377) show compilation of `chrono v0.4.45` and `parquet v60.1.0` in the locked native build. #424 source preflight confirms the current writer's explicit Snappy-only configuration; runtime feature/encryption qualification and advisory clearance remain separate. No native release or third-party notice completeness claim. The original registered Julia-only release ancestry has a separate bounded [preflight on #429](https://github.com/edithatogo/mchs/pull/429#issuecomment-7256565127), with consistent MIT licence throughout and no data attachments found; do not conflate that with rights in Rust dependencies.",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 7256585341,
+          "url": "https://github.com/edithatogo/mchs/issues/432#issuecomment-7256585341",
+          "author_login": "edithatogo",
+          "created_at": "2026-11-29T13:30:10Z",
+          "updated_at": "2026-11-29T13:30:10Z",
+          "source_body_sha256": "08a3d18fee66b8c41adb70ce58da2d9df3cd3f1d7c1eb080a9219eb902e6905e",
+          "body": "### Observed cross-platform compiler package inventory\nParsed distinct `Compiling name vversion` records in actual locked C-ABI build logs at #431 head `cf497a60bc8ea7a5c87723679456edb2cb6c22d7`: [Linux](https://github.com/edithatogo/mchs/actions/runs/46262618381/job/141345481377) 145 name/version pairs; [macOS](https://github.com/edithatogo/mchs/actions/runs/46262618381/job/141345481076) 142; [Windows](https://github.com/edithatogo/mchs/actions/runs/46262618381/job/141345481409) 160. Union 175, intersection 130, non-common counts 15/12/30 respectively. No `Fresh` package lines observed. All three explicitly compiled `parquet@60.1.0`, `chrono@0.4.45`, `nwau-core@0.1.0`, `nwau-c-abi@0.1.0`. This demonstrates why a single Linux-only notice inventory is insufficient. Compiler log inventory includes build-time/proc-macro dependencies and is not a proven linked-binary closure or complete SPDX notice list. Preserve exact locked target-scoped Cargo graph and compiler-artifact receipts with reviewed licence/notice classification; use the existing #423/#424 owner and release machinery. Do not clear security or rights based solely on compile success.",
+          "body_redaction_count": 0
+        }
+      ]
+    },
+    {
+      "issue_number": 424,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/424",
+      "comments": [
+        {
+          "id": 7256532741,
+          "url": "https://github.com/edithatogo/mchs/issues/424#issuecomment-7256532741",
+          "author_login": "edithatogo",
+          "created_at": "2026-11-29T13:25:54Z",
+          "updated_at": "2026-11-29T13:25:54Z",
+          "source_body_sha256": "9bee67c3a389863f29112b871892901c4031b9bffbe192b50d8d1bb6ebab7297",
+          "body": "### Julia native-artifact exposure preflight (29 November 2026)\nAt exact current master `48e94ccd77bfc847332df0bfbb89d2c59197c6b1`, the C ABI depends on `nwau-core` with defaults enabled. The core default set enables `arrow-parquet` and `hardware-accel`; Parquet explicitly has `default-features=false, features=[\"arrow\", \"snap\"]`. `rust/Cargo.lock` pins Parquet 60.1.0 and Chrono 0.4.45. The actual [`write_output_parquet`](https://github.com/edithatogo/mchs/blob/48e94ccd77bfc847332df0bfbb89d2c59197c6b1/rust/crates/nwau-core/src/file_io.rs#L193-L212) uses `WriterProperties::builder().set_compression(Compression::SNAPPY).build()`; no encryption or explicit Bloom-filter setting is present at this inspected call site. [`provenance.rs`](https://github.com/edithatogo/mchs/blob/48e94ccd77bfc847332df0bfbb89d2c59197c6b1/rust/crates/nwau-core/src/provenance.rs) uses Chrono `DateTime<Utc>` for provenance. This is bounded manifest/lock/source evidence, not a complete feature-resolution result, an advisory clearance, or a conclusion of no exposure. Use actual target-scoped locked cargo feature tree / compiler-artifact receipts and independent encrypted-output negative controls in the owning lane; preserve timestamp semantics. #432 holds native redistribution. No dependency changes, security exceptions, real-data tests or claims of release acceptance.",
+          "body_redaction_count": 0
+        }
+      ]
+    },
+    {
+      "issue_number": 396,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/396",
+      "comments": [
+        {
+          "id": 6526758961,
+          "url": "https://github.com/edithatogo/mchs/issues/396#issuecomment-6526758961",
+          "author_login": "edithatogo",
+          "created_at": "2026-10-30T15:38:20Z",
+          "updated_at": "2026-10-30T15:38:20Z",
+          "source_body_sha256": "959e7570796479963d471c0fdb902ccfdd3e01497b631ce7e5cdee14dab10679",
+          "body": "Integration status: #401 (NEP26 equation), #403 (user-approved rattler-build), #404 (AECC input readiness), #405 (NEP25 correction), and reviewed existing PRs #369/#360 are integrated into #400. Rattler installed-package checks pass locally and natively on Python3.15.1. Python/JavaScript lock refreshes supersede the 19 remaining older dependency PRs; closure awaits the qualified master merge. Full tests, coverage, security and platform wheels remain required; no bypass.\n\nOutstanding issues were assessed against their own acceptance criteria, not closed merely because repository tests pass. #201 remains partial; Australian licensed mappings/full grouper inputs, external registry/native-operation evidence and broader polyglot work remain separate. The earlier dirty local checkout is fingerprinted and preserved, not copied or reset. No patient data, VIC recovery, package release or native production activation is included.",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 6526932787,
+          "url": "https://github.com/edithatogo/mchs/issues/396#issuecomment-6526932787",
+          "author_login": "edithatogo",
+          "created_at": "2026-10-30T15:46:24Z",
+          "updated_at": "2026-10-30T15:46:24Z",
+          "source_body_sha256": "efefbf402b0e848f29fb5bf3faed5a7db2ecba5c836646b9c3f794885581b47a",
+          "body": "Qualified integration #400 is now merged to master at f7f9013dd85ea411140be7f3d463806a15922d56. Native final result: 813 passed, 6 capability skips, 21 visible legacy warnings; total coverage90.12%, patch coverage91.57%, unchanged90% thresholds. All required quality/security/CodeQL/three-platform wheel checks passed. Issues397/398/399/402 closed through the merge. All19 older dependency PRs were closed with exact superseding-version evidence; open PR readback is empty.\n\nParent remains open for the separately recorded residual scope: source/validation consolidation in201, licensed Australian mapping and missing grouper inputs, preserved earlier local work, broader dependency/native feature acceptance. No package publication or external registry/native deployment occurred.",
+          "body_redaction_count": 0
+        }
+      ]
+    },
+    {
+      "issue_number": 367,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/367",
+      "comments": [
+        {
+          "id": 7256278697,
+          "url": "https://github.com/edithatogo/mchs/issues/367#issuecomment-7256278697",
+          "author_login": "edithatogo",
+          "created_at": "2026-11-29T13:05:14Z",
+          "updated_at": "2026-11-29T13:05:14Z",
+          "source_body_sha256": "39c1bc814f9b4fb2db0326ceab5bd9e4c9953c5b24b6dea0b2013adc56add939",
+          "body": "### Consolidation integration: required Codecov status delivery\nProtected master branch metadata at `48e94ccd77bfc847332df0bfbb89d2c59197c6b1` lists `codecov/patch` with app ID 254 among 11 enforced required contexts. Master has a successful Codecov status. All seven consolidation PR heads #425–#431 return `state=pending, statuses=[]` via the commit status API; none of their check runs supplies `codecov/patch`. #425 [coverage upload job](https://github.com/edithatogo/mchs/actions/runs/46255514711/job/141331744221) uploaded against the correct head `c7f012ff4dc7203674d245aec6c35ce83c585fd8` and Codecov [PR comment](https://github.com/edithatogo/mchs/pull/425#issuecomment-7255411288) reports all coverable modified lines covered. Upload/comment is not the required app-issued status. `.github/codecov.yml` already enables 90% patch/project targets with zero thresholds. Owner/Codecov admin: check app status delivery, installation access and webhook/processing records for the exact head; restore the required genuine status and recheck, without lowering targets, forging a status or removing a check. No new code change or rerun of a successful upload is justified without diagnosing delivery. Direct branch-protection detail still returns 403; branch metadata does expose required check contexts. Solo-maintainer policy is recorded here, but the current consolidation acceptance contract also calls for independent exact-head review, not self-approval.",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 7256279653,
+          "url": "https://github.com/edithatogo/mchs/issues/367#issuecomment-7256279653",
+          "author_login": "edithatogo",
+          "created_at": "2026-11-29T13:05:19Z",
+          "updated_at": "2026-11-29T13:05:19Z",
+          "source_body_sha256": "3185e2f4495d2c12ac2b86c02116829c4cb62df8eb22b6e4418442a88cf5bafc",
+          "body": "### Receiving-master security follow-up\n[Privacy/secrets run 46013998486](https://github.com/edithatogo/mchs/actions/runs/46013998486/job/140556355156) on master reports 9 generic-key findings and Presidio coverage incomplete (2,265 of 7,740 selected files, 5,482 blocking findings). Treat as scanner findings, not confirmed secret disclosure; triage restricted output, never paste matching values, use source-specific reviewed disposition, and complete scanning coverage. Coordinate with #413/#416 and central repository-standards owners. [Released SBOM rescan](https://github.com/edithatogo/mchs/actions/runs/45216171988/job/137837794804) also fails at download-release-sbom prior to scanning; inspect exact release asset and input receipt rather than declaring vulnerability-free. Keep no-release hold until resolved. Do not rerun unchanged deterministic failures merely to turn checks green.",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 7257085026,
+          "url": "https://github.com/edithatogo/mchs/issues/367#issuecomment-7257085026",
+          "author_login": "edithatogo",
+          "created_at": "2026-11-29T14:09:30Z",
+          "updated_at": "2026-11-29T14:09:30Z",
+          "source_body_sha256": "fcdbb208ae4f419c4bcc8ea0db748a18f13462ad79abe9f1b9b924054b681c65",
+          "body": "### Correction / newly verified Codecov Checks API receipts — 2026-11-30 AEST\nSupersedes the missing Codecov delivery observation in #issuecomment-7256278697. Exact commit Checks API reads now return a completed successful `codecov/patch` check run from the genuine Codecov app ID 254 for every unchanged consolidation head. The legacy combined status API still returns an empty statuses array, which does **not** negate these Checks API receipts. No rerun or status mutation was performed.\n\n| PR | Exact head | Successful app-issued check |\n|---|---|---|\n| #425 | `c7f012ff4dc7203674d245aec6c35ce83c585fd8` | [141339672752](https://github.com/edithatogo/mchs/runs/141339672752) |\n| #426 | `1b085a93528a1d8e4e0d6708ee95664e3d9436b8` | [141338560282](https://github.com/edithatogo/mchs/runs/141338560282) |\n| #427 | `445738ab428b74b9d70a7ae3ed2b537dbba83363` | [141340593235](https://github.com/edithatogo/mchs/runs/141340593235) |\n| #428 | `27348edf65d8827c3f6865a644bf8c164bc3475c` | [141347276852](https://github.com/edithatogo/mchs/runs/141347276852) |\n| #429 | `4e70dd48587495268cce7bc60e6f66faa6393883` | [141346858144](https://github.com/edithatogo/mchs/runs/141346858144) |\n| #430 | `e85979a7b4b11997fc76dc883ebe29678dcce1d2` | [141355069838](https://github.com/edithatogo/mchs/runs/141355069838) |\n| #431 | `cf497a60bc8ea7a5c87723679456edb2cb6c22d7` | [141352907644](https://github.com/edithatogo/mchs/runs/141352907644) |\n\nAll 11 contexts with matching app IDs exposed by master branch metadata are observed successful on each of these seven PR heads. Slow validation is conditionally skipped, not a pass. No formal review submission exists on #425–#431 or NwauCore.jl #13; all remain ready for independent review. Dedicated protection detail remains HTTP 403; do not infer full protection policy from the partial branch metadata. The receiving master is still `48e94ccd77bfc847332df0bfbb89d2c59197c6b1`, with the same slow-validation, privacy and released-SBOM failures documented in #366 and this issue. The PR heads' checks do not clear receiving-master failures. No merge, branch retarget or new lane. Next action: authorized maintainer verify full protection settings and arrange independent exact-head review; existing workflow owners resolve the receiving failures. No Codecov delivery intervention for these seven heads is currently justified.",
+          "body_redaction_count": 0
+        }
+      ]
+    },
+    {
+      "issue_number": 366,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/366",
+      "comments": [
+        {
+          "id": 7256279152,
+          "url": "https://github.com/edithatogo/mchs/issues/366#issuecomment-7256279152",
+          "author_login": "edithatogo",
+          "created_at": "2026-11-29T13:05:17Z",
+          "updated_at": "2026-11-29T13:05:17Z",
+          "source_body_sha256": "fd6a1c5cade1c54aed0fcf1d0eb95e66fdbba1162ff6e1c1926dd5c675628c24",
+          "body": "### Receiving-master slow-validation repair handoff\nExact master `48e94ccd77bfc847332df0bfbb89d2c59197c6b1`, [run 46255454416](https://github.com/edithatogo/mchs/actions/runs/46255454416): [property](https://github.com/edithatogo/mchs/actions/runs/46255454416/job/141322918725) exits 2 in collection because `nwau_py._rust` is not built; [mutation](https://github.com/edithatogo/mchs/actions/runs/46255454416/job/141322918567) exits 1 collecting `test_acute.py` because `mutants/nwau_py/calculators/acute.py` is missing; [profiling](https://github.com/edithatogo/mchs/actions/runs/46255454416/job/141322918866) exits 1 at `uv run scalene run --cli ... --html python -m pytest`. Both scheduled/reusable slow workflows currently duplicate job definitions. Coordinate with #416 (owns both files) and #418 (owns property suite/pyproject), rather than concurrent changes. Reuse the working native-build setup from PR CI for property and profiling; run explicit intended property tests and retain numerical scope. Reproduce mutation sandbox contents and configure mutmut's actual supported source selection/copy strategy before correcting, without dropping tests or weakening mutation criteria. Verify the installed Scalene CLI and report output using a bounded reproducible target. Reconcile both workflows via existing reusable caller after qualification. Run each repaired job on exact current base and preserve results. Do not mistake the conditional PR slow-validation skip for a scheduled pass. No fixes or independent receiving acknowledgement claimed by this handoff.",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 7256584869,
+          "url": "https://github.com/edithatogo/mchs/issues/366#issuecomment-7256584869",
+          "author_login": "edithatogo",
+          "created_at": "2026-11-29T13:30:07Z",
+          "updated_at": "2026-11-29T13:30:07Z",
+          "source_body_sha256": "9536e838da56677b06f8b2a0f8814d41b9a39e8795a865ce450ba5ce46a5e2e0",
+          "body": "### Profiling command — exact failure and bounded repair suggestion\nDecoded [profiling job 141322918866](https://github.com/edithatogo/mchs/actions/runs/46255454416/job/141322918866) reports `Scalene: could not find input file .../--cli`; installed version is 2.4.0. Its [version-specific upstream documentation](https://pypi.org/project/scalene/2.4.0/) documents separate `run` (profile) and `view` (render) verbs, and `scalene run -m pytest` for pytest. In the existing #416 workflow owner's lane, replace the invalid `scalene run --cli ... --html python -m pytest` form with the documented profiling invocation `uv run scalene run -o .cache/validation/scalene/profile.json -m pytest`, after installing the native extension using the same working PR-CI setup. Then require a nonempty, parseable profile JSON; render separately using `scalene view --html` if needed and preserve the artifact. This is an upstream-documented proposed command, not a locally executed repair. Keep existing scope, exit-code enforcement, resource limits and checks; test at the exact candidate revision. The native extension and mutation sandbox problems in the preceding handoff remain independent.",
+          "body_redaction_count": 0
+        }
+      ]
+    },
+    {
+      "issue_number": 359,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/359",
+      "comments": [
+        {
+          "id": 5041461681,
+          "url": "https://github.com/edithatogo/mchs/issues/359#issuecomment-5041461681",
+          "author_login": "edithatogo",
+          "created_at": "2026-07-22T03:22:56Z",
+          "updated_at": "2026-07-22T03:22:56Z",
+          "source_body_sha256": "663f8fe668afbf3b2ab9692c2312f7491752e07cb3885dbca8a1eefb407e099a",
+          "body": "Repository-side registry readiness is implemented in PR #360: https://github.com/edithatogo/mchs/pull/360. External publication, persistence, or acceptance gates remain open.",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 5041652839,
+          "url": "https://github.com/edithatogo/mchs/issues/359#issuecomment-5041652839",
+          "author_login": "edithatogo",
+          "created_at": "2026-07-22T03:51:09Z",
+          "updated_at": "2026-07-22T03:51:09Z",
+          "source_body_sha256": "2848a4c963b210b817d9bdd566b53b65609f0b36f5827cff8357bc8863e706fd",
+          "body": "Hosted reconciliation: registry implementation PR #360 (https://github.com/edithatogo/mchs/pull/360) is open. Repository-side work and validation are recorded; external publication, provider response, DOI resolution, and acceptance remain open gates.",
+          "body_redaction_count": 0
+        }
+      ]
+    },
+    {
+      "issue_number": 358,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/358",
+      "comments": [
+        {
+          "id": 5041461030,
+          "url": "https://github.com/edithatogo/mchs/issues/358#issuecomment-5041461030",
+          "author_login": "edithatogo",
+          "created_at": "2026-07-22T03:22:51Z",
+          "updated_at": "2026-07-22T03:22:51Z",
+          "source_body_sha256": "663f8fe668afbf3b2ab9692c2312f7491752e07cb3885dbca8a1eefb407e099a",
+          "body": "Repository-side registry readiness is implemented in PR #360: https://github.com/edithatogo/mchs/pull/360. External publication, persistence, or acceptance gates remain open.",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 5041652637,
+          "url": "https://github.com/edithatogo/mchs/issues/358#issuecomment-5041652637",
+          "author_login": "edithatogo",
+          "created_at": "2026-07-22T03:51:07Z",
+          "updated_at": "2026-07-22T03:51:07Z",
+          "source_body_sha256": "2848a4c963b210b817d9bdd566b53b65609f0b36f5827cff8357bc8863e706fd",
+          "body": "Hosted reconciliation: registry implementation PR #360 (https://github.com/edithatogo/mchs/pull/360) is open. Repository-side work and validation are recorded; external publication, provider response, DOI resolution, and acceptance remain open gates.",
+          "body_redaction_count": 0
+        }
+      ]
+    },
+    {
+      "issue_number": 357,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/357",
+      "comments": [
+        {
+          "id": 5041460305,
+          "url": "https://github.com/edithatogo/mchs/issues/357#issuecomment-5041460305",
+          "author_login": "edithatogo",
+          "created_at": "2026-07-22T03:22:47Z",
+          "updated_at": "2026-07-22T03:22:47Z",
+          "source_body_sha256": "663f8fe668afbf3b2ab9692c2312f7491752e07cb3885dbca8a1eefb407e099a",
+          "body": "Repository-side registry readiness is implemented in PR #360: https://github.com/edithatogo/mchs/pull/360. External publication, persistence, or acceptance gates remain open.",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 5041652513,
+          "url": "https://github.com/edithatogo/mchs/issues/357#issuecomment-5041652513",
+          "author_login": "edithatogo",
+          "created_at": "2026-07-22T03:51:06Z",
+          "updated_at": "2026-07-22T03:51:06Z",
+          "source_body_sha256": "2848a4c963b210b817d9bdd566b53b65609f0b36f5827cff8357bc8863e706fd",
+          "body": "Hosted reconciliation: registry implementation PR #360 (https://github.com/edithatogo/mchs/pull/360) is open. Repository-side work and validation are recorded; external publication, provider response, DOI resolution, and acceptance remain open gates.",
+          "body_redaction_count": 0
+        }
+      ]
+    },
+    {
+      "issue_number": 201,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/201",
+      "comments": [
+        {
+          "id": 6526758522,
+          "url": "https://github.com/edithatogo/mchs/issues/201#issuecomment-6526758522",
+          "author_login": "edithatogo",
+          "created_at": "2026-10-30T15:38:19Z",
+          "updated_at": "2026-10-30T15:38:19Z",
+          "source_body_sha256": "85d4a3c118ff03be37905f613e55b9e18805dff284167a3750b8cad078bf448f",
+          "body": "PR #405 is integrated into qualification PR #400. It corrects NEP25 to AUD7,258 (NEP26 remains AUD7,418), generates the packaged NEP JSON from reference manifests and tests manifest/package agreement and malformed-price rejection. The official price announcement is linked in the source manifest. This is partial acceptance: NEC metadata and validate-year/diff-year validation-state consolidation remain outstanding, so this issue stays open. No cohort outputs were repriced.",
+          "body_redaction_count": 0
+        }
+      ]
+    },
+    {
+      "issue_number": 150,
+      "source_issue_url": "https://github.com/edithatogo/mchs/issues/150",
+      "comments": [
+        {
+          "id": 4535033736,
+          "url": "https://github.com/edithatogo/mchs/issues/150#issuecomment-4535033736",
+          "author_login": "edithatogo",
+          "created_at": "2026-05-25T14:31:15Z",
+          "updated_at": "2026-05-25T14:31:15Z",
+          "source_body_sha256": "5d4da319539deefdeeb40d22f4828aab5d85754b258b805b84b017549df05a45",
+          "body": "Correction/additional Power Platform check on 2026-05-26:\n\n- `pac connection list` still shows only generic Microsoft/Dataverse/Office connectors and no `MCHS Service Boundary` / `new_mchs-20service-20boundary` custom connector connection.\n- Repo search found no real service-boundary host; connector source and downloaded deployed connector definition continue to use `example.invalid`.\n- `pac connection create` requires tenant ID, connection name, application ID, and client secret, so it cannot be safely completed without external tenant/application credentials and an approved endpoint.\n- `pac connector update` is available, but updating the deployed connector would require a real endpoint/configuration value that is not present in current repo or environment evidence.\n\nThe previous comment was mangled by shell interpolation. This is the corrected evidence.\n",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 4535181750,
+          "url": "https://github.com/edithatogo/mchs/issues/150#issuecomment-4535181750",
+          "author_login": "edithatogo",
+          "created_at": "2026-05-25T14:55:08Z",
+          "updated_at": "2026-05-25T14:55:08Z",
+          "source_body_sha256": "b08ee9f44bd23e186ff13686d1098eb03696ae18ca66f516096d1b7e410a43bb",
+          "body": "Live recheck after PR #154 merge on 2026-05-25T14:54Z: PAC auth is active and the environment still lists custom connector 90afe69e-aa62-5e82-b73c-410ea2acb5ce (MCHS Service Boundary), but pac connection list still shows no custom connector connection for the MCHS Service Boundary API. This remains blocked on a real service endpoint plus connection/reference values or the credentials required to create the connection.",
+          "body_redaction_count": 1
+        },
+        {
+          "id": 4535191925,
+          "url": "https://github.com/edithatogo/mchs/issues/150#issuecomment-4535191925",
+          "author_login": "edithatogo",
+          "created_at": "2026-05-25T14:56:49Z",
+          "updated_at": "2026-05-25T14:56:49Z",
+          "source_body_sha256": "78541ac2b09c7d0cd2d92b98ccc8676ade743fabd1f90052ec7b3fb084a57860",
+          "body": "Rechecked with authenticated `pac` on 2026-05-26. PAC auth is active and the `MCHS Service Boundary` custom connector exists, but `pac connection list` still shows no connection for `/providers/Microsoft.PowerApps/apis/new_mchs-20service-20boundary`; the deployed connector definition still points at placeholder `example.invalid`; and the candidate Smithery/runtime URL still returns `server_not_found`. This remains blocked on a real reachable service host plus a custom connector connection/connection reference, not on local PAC authentication.",
+          "body_redaction_count": 0
+        },
+        {
+          "id": 4535251176,
+          "url": "https://github.com/edithatogo/mchs/issues/150#issuecomment-4535251176",
+          "author_login": "edithatogo",
+          "created_at": "2026-05-25T15:06:22Z",
+          "updated_at": "2026-05-25T15:06:22Z",
+          "source_body_sha256": "823e8a627635b19069edc87522ed71913f0f42e9284a769caed779309be7acae",
+          "body": "Additional deployed connector inspection on 2026-05-25T15:06Z:\n\n- `pac connector download` succeeds for connector `90afe69e-aa62-5e82-b73c-410ea2acb5ce` (`MCHS Service Boundary`).\n- Downloaded `apiDefinition.json` still has `host: example.invalid`, `basePath: /`, and `schemes: [https]`.\n- Downloaded `apiProperties.json` already defines the expected connection parameters: `baseUrl` (`Service base URL`) and `api_key` (`Service API key`).\n\nConclusion: the connector shape is not the blocker. The blocker is still operational configuration: a real reachable service boundary URL plus the API key/connection values needed to create or bind the custom connector connection.\n",
+          "body_redaction_count": 1
+        },
+        {
+          "id": 4535362343,
+          "url": "https://github.com/edithatogo/mchs/issues/150#issuecomment-4535362343",
+          "author_login": "edithatogo",
+          "created_at": "2026-05-25T15:25:19Z",
+          "updated_at": "2026-05-25T15:25:19Z",
+          "source_body_sha256": "e3107264eed42a434fc0d5134caa0f2ba42df13d28eb24d37555bede1fdaf6ea",
+          "body": "Live recheck on 2026-05-26 after Smithery closure:\n\n- PAC authentication is active in the target Power Platform environment.\n- Custom connector `MCHS Service Boundary` still exists as `new_mchs-20service-20boundary` / connector ID `90afe69e-aa62-5e82-b73c-410ea2acb5ce`.\n- `pac connection list` still shows no connection whose API ID is `/providers/Microsoft.PowerApps/apis/new_mchs-20service-20boundary`; only standard Microsoft/Dataverse/Office connectors are connected.\n- Repository/source connector configuration still uses placeholder `example.invalid` for the service-boundary host; no real `mchs_api_base_url` or API-key value is present in committed evidence.\n- Current PAC CLI does not expose an `envvar` command in this install, so I did not mutate environment variable values through PAC.\n\nConclusion remains unchanged: local auth and connector shape are present, but the blocker is external operational configuration. Closure still needs a real reachable HTTPS service boundary URL plus API key/connection-reference values before creating the custom connector connection or claiming app/flow runtime smoke.\n",
+          "body_redaction_count": 1
+        },
+        {
+          "id": 4535821804,
+          "url": "https://github.com/edithatogo/mchs/issues/150#issuecomment-4535821804",
+          "author_login": "edithatogo",
+          "created_at": "2026-05-25T16:50:44Z",
+          "updated_at": "2026-05-25T16:50:44Z",
+          "source_body_sha256": "71c8a70bad82c190370c6f20e6c6ecb74e8cdbfb4b93293dfb127c352c8c3fe5",
+          "body": "Live recheck on 2026-05-26 after the latest registry evidence updates:\n\n- `pac auth list` is authenticated as `redacted-operator@example.invalid` against `Historical environment (identifiers redacted)`.\n- `pac connector list` still shows the custom connector `MCHS Service Boundary` as `new_mchs-20service-20boundary` with connector ID `90afe69e-aa62-5e82-b73c-410ea2acb5ce`.\n- `pac connection list` still does not show any connection whose API ID is `/providers/Microsoft.PowerApps/apis/new_mchs-20service-20boundary`; only standard Microsoft/Dataverse/Office connectors are connected.\n\nConclusion remains unchanged: the connector exists, but closure still requires the real service-boundary URL/API key and a live custom connector connection/connection reference before app/flow runtime smoke can be claimed.\n",
+          "body_redaction_count": 3
+        },
+        {
+          "id": 4541189468,
+          "url": "https://github.com/edithatogo/mchs/issues/150#issuecomment-4541189468",
+          "author_login": "edithatogo",
+          "created_at": "2026-05-26T06:33:58Z",
+          "updated_at": "2026-05-26T06:33:58Z",
+          "source_body_sha256": "fd9a27db844ba0869fd64c2600db03b11829a34b58e0258a4fe3f03cacc228d0",
+          "body": "Live PAC recheck on 2026-05-26:\n\n- Target environment `226c0c27-1370-5659-820f-d5f7b54ca1ce` is active in PAC.\n- `pac connector list` still shows `MCHS Service Boundary` / `new_mchs-20service-20boundary` / connector ID `90afe69e-aa62-5e82-b73c-410ea2acb5ce`.\n- `pac connector download` succeeded, but downloaded `apiDefinition.json` still has `host: example.invalid`, `basePath: /`, and `schemes: [https]`; downloaded `apiProperties.json` exposed no populated connection parameters.\n- `pac connection list` still shows no connection for `/providers/Microsoft.PowerApps/apis/new_mchs-20service-20boundary`.\n\nEvidence is recorded in `power-platform/evidence/tenant-cli-observation-20260526.json`. The blocker remains a real reachable HTTPS service-boundary URL plus API key/custom connector connection and connection-reference binding.",
+          "body_redaction_count": 2
+        }
+      ]
+    }
+  ],
+  "redaction_policy": "Same policy as source-audit.json. Source body hashes refer to original UTF-8 comment bodies, not the redacted copies. Duplicate HTML bodies and profile metadata are omitted."
+}

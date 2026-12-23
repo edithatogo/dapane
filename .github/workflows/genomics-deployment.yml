@@ -1,0 +1,130 @@
+name: Genomics dashboard promotion
+
+on:
+  workflow_dispatch:
+    inputs:
+      provider:
+        description: Existing cloud runtime
+        type: choice
+        options: [aws, azure]
+        required: true
+      image:
+        description: Qualified image reference including its SHA-256 digest
+        type: string
+        required: true
+      package_run:
+        description: Installed genomics workflow run that retained this dashboard image
+        type: string
+        required: true
+      ecs_task:
+        description: Existing ECS task definition revision ARN for AWS
+        type: string
+      deploy:
+        description: Promote to the configured runtime
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: genomics-deployment-${{ inputs.provider }}
+  cancel-in-progress: false
+
+jobs:
+  qualify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      IMAGE: ${{ inputs.image }}
+      PACKAGE_RUN: ${{ inputs.package_run }}
+      DEPLOY: ${{ inputs.deploy }}
+      DEPLOY_ENABLED: ${{ vars.GENOMICS_DEPLOY_ENABLED }}
+    steps:
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
+        with:
+          egress-policy: audit
+      - name: Verify exact main evidence and image reference
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$IMAGE" =~ ^[a-z0-9][a-z0-9./:_-]+@sha256:[0-9a-f]{64}$ ]] || exit 2
+          [[ "$PACKAGE_RUN" =~ ^[1-9][0-9]*$ ]] || exit 2
+          if [[ "$DEPLOY" == true && "$DEPLOY_ENABLED" != true ]]; then
+            printf 'Enable the configured live promotion before selecting deploy.\n' >&2
+            exit 2
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PACKAGE_RUN" \
+            | jq -e --arg source "$GITHUB_SHA" --arg repo "$GITHUB_REPOSITORY" '
+              .head_sha == $source and .head_branch == "main"
+              and .head_repository.full_name == $repo and .event == "workflow_dispatch"
+              and (.path | split("@")[0]) == ".github/workflows/genomics-package.yml"
+              and .status == "completed" and .conclusion == "success"
+            ' >/dev/null
+          receipt_dir="$RUNNER_TEMP/genomics-dashboard-receipt"
+          gh run download "$PACKAGE_RUN" --repo "$GITHUB_REPOSITORY" \
+            --name genomics-dashboard-receipt --dir "$receipt_dir"
+          jq -e --arg source "$GITHUB_SHA" --arg digest "${IMAGE##*@}" '
+            .source == $source and .digest == $digest and .platform == "linux/amd64"
+          ' "$receipt_dir/genomics-dashboard-receipt.json" >/dev/null \
+            || { printf 'The image digest does not match the tested main candidate.\n' >&2; exit 2; }
+          offline="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow offline-ai-security.yml \
+            --branch main --commit "$GITHUB_SHA" --status success --limit 1 \
+            --json databaseId --jq '.[0].databaseId // empty')"
+          [[ -n "$offline" ]] || exit 2
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PACKAGE_RUN/jobs" | jq -e '
+            any(.jobs[]; .name == "installed-genomics" and .conclusion == "success"
+              and (.runner_name | startswith("GitHub Actions"))
+              and any(.steps[]; .name == "Exercise the dashboard image without network access" and .conclusion == "success")
+              and any(.steps[]; .name == "Export the smoke-tested image and verify its OCI digest" and .conclusion == "success"))
+          ' >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$offline/jobs" | jq -e '
+            any(.jobs[]; .conclusion == "success" and (.runner_name | startswith("GitHub Actions"))
+              and any(.steps[]; .name == "Scan the exact source without container networking" and .conclusion == "success")
+              and any(.steps[]; .name == "Enforce the Wolfi vulnerability review" and .conclusion == "success"))
+          ' >/dev/null
+
+  promote:
+    needs: qualify
+    if: inputs.deploy && vars.GENOMICS_DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment: genomics-${{ inputs.provider }}
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        if: inputs.provider == 'aws'
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
+        if: inputs.provider == 'azure'
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Promote the vetted image and verify readiness
+        env:
+          PROVIDER: ${{ inputs.provider }}
+          IMAGE: ${{ inputs.image }}
+          IMAGE_REPOSITORY: ${{ vars.IMAGE_REPOSITORY }}
+          ECS_TASK: ${{ inputs.ecs_task }}
+          ECS_CLUSTER: ${{ vars.ECS_CLUSTER }}
+          ECS_SERVICE: ${{ vars.ECS_SERVICE }}
+          AWS_PAGER: ''
+          AZURE_APP: ${{ vars.AZURE_APP }}
+          AZURE_GROUP: ${{ vars.AZURE_GROUP }}
+        run: bash adapters/genomics/deploy/promote.sh "$PROVIDER"

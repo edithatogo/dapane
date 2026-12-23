@@ -103,18 +103,26 @@ def test_qld_nbs_cases_match_schemas_exact_arithmetic_and_locked_provenance(
 
 
 def test_programme_pack_locks_perspective_source_gaps_and_pending_reporting() -> None:
+    programme_file = FIXTURES / "programme.json"
     programme = load("programme.json")
-    locks = json.loads((ROOT / "docs/provider-consumers.lock.json").read_text(encoding="utf-8"))
+    receipt_path = (
+        ROOT / "conductor" / "tracks" / "newborn_screening_20261108" / "qld-nbs-verification.json"
+    )
+    receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+    # The historical scenario's provenance is bound to its own qualification.
+    relative_path = programme_file.relative_to(ROOT).as_posix()
+    assert (
+        hashlib.sha256(programme_file.read_bytes()).hexdigest()
+        == receipt["file_sha256"][relative_path]
+    )
+    pins = receipt["provider_pins"]
     wf = programme["qualified_provider_inputs"]["workforce"]
     gen = programme["qualified_provider_inputs"]["genomics_extraction_recipe"]
 
-    assert wf["repository"] == locks["workforce"]["repository"]
-    assert wf["commit"] == locks["workforce"]["commit"]
-    assert wf["python"] == locks["workforce"]["python"]
-    assert wf["exported_artifact_sha256"] == locks["workforce"]["artifact_sha256"]
-    assert gen["repository"] == locks["genomics"]["repository"]
-    assert gen["commit"] == locks["genomics"]["commit"]
-    assert gen["python"] == locks["genomics"]["python"]
+    assert wf["commit"] == pins["workforce_commit"]
+    assert wf["exported_artifact_sha256"] == pins["workforce_artifact_sha256"]
+    assert gen["commit"] == pins["genomics_commit"]
+    assert gen["workbook_sha256"] == pins["workbook_sha256"]
 
     assert programme["perspective"] == "provider"
     assert programme["reporting_profile"]["status"] == "pending"
@@ -361,3 +369,23 @@ def test_qld_nbs_catalogue_exact_and_synthetic_baseline_preserved() -> None:
         hashlib.sha256((ROOT / "fixtures/newborn-screening.json").read_bytes()).hexdigest()
         == "48eb8649483a8ccb8a5fd2b44641c5f171ab892c152d475ac768553069e9601f"
     )
+
+
+def test_accession_labour_keeps_repeat_attempts_on_the_same_infant(
+    schemas: dict[str, Draft202012Validator],
+) -> None:
+    request = load("accession/labour.json")
+    assert request["quotes"] == load("qld-nbs-full-batch-6.json")["quotes"]
+    schemas["0.1/request.schema.json"].validate(request)
+    report = dapane.evaluate(request)
+    schemas["0.1/report.schema.json"].validate(report)
+
+    # Three assumed exposures of two minutes at the admitted hourly reference.
+    expected_line = Fraction("46.0658") / 30
+    assert [exact(line["exact"]) for line in report["lines"]] == [expected_line] * 3
+    assert exact(report["totals"]["exact"]) == Fraction("4.60658")
+    assert report["totals"]["rounded"] == "4.62"
+    assert {row["object_id"]: row["total"] for row in report["object_totals"]} == {
+        "infant-a": "3.08",
+        "infant-b": "1.54",
+    }

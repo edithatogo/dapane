@@ -6,16 +6,26 @@ Dapane turns explicit resource use and classified activity into reproducible
 valuations. Its first working candidate contains an exact Rust kernel, a JSON
 CLI, thin Python bindings, versioned schemas and independent synthetic fixtures.
 Workforce, genomics, hospital funding and newborn-screening packages retain their
-specialist rules and source data. R and Julia remain planned bindings.
+specialist rules and source data. Installed R and Julia candidates exercise the same Rust boundary. Their host coverage is recorded in the [binding verification](conductor/tracks/polyglot_bindings_20261108/verification.md).
 
 ## Current status
 
-This is an **unpublished 0.1.0 candidate**, implementing a bounded subset of the
-Conductor requirements and roadmap. It supports nonnegative point-date quantities,
+The [MCHS repository migration](docs/mchs-migration.md) has moved the standalone
+NWAU provider into `providers/mchs/` while preserving its existing interfaces.
+The [retirement receipt](conductor/tracks/mchs_repository_migration_20261212/verification.md)
+records the completed public handover and the owner's private/archive decision.
+The [MCHS guides](https://edithatogo.github.io/dapane/mchs/) and historical
+downloads are served from Dapane.
+
+See [published artifacts](docs/release-assurance.md#published-artifacts)
+for current downloads, qualified source revisions and verification.
+
+Dapane implements a bounded subset of the Conductor requirements and roadmap.
+It supports nonnegative point-date quantities,
 exact quotation application, conserving allocation and event/process/object context.
 Wire profile 0.1 retains full-pool allocation; [profile 0.2](docs/contract-v0.2.md)
 adds explicit incomplete instrument-capacity allocation, preserving unknown
-observations and unallocated value. The package remains an unpublished candidate.
+observations and unallocated value.
 Documentation validation alone does not establish numerical or empirical validity.
 
 The separate [run-bundle profile 0.1](docs/run-bundle-v0.1.md) adds immutable
@@ -35,18 +45,15 @@ records independent review, installed artifacts and the supported bounds.
 The selected [installed provider composition](docs/python-provider-verification.md)
 connects a dated workforce base-pay quotation to manual DNA-extraction labour,
 with canonical/legacy compatibility and an explicit historical calculator path.
-The two provider environments keep their exact Python 3.15.2 and 3.15.1 pins.
+Both provider environments target CPython 3.15.2 with separate dependency locks.
 The [release handoff record](docs/release-handoff-2026-11-15.md) confirms that the
 setup, contracts, kernel and Python/provider archives are incorporated, and
 [post-merge `main` qualification](docs/release-qualification-2026-11-19.md)
 records verified `0658d94` candidate artifacts and signed trusted-main provenance.
-Release qualification consumes their existing records and checks the exact candidate
-artifacts; publication remains disabled.
+The prerelease archive records the exact source, signed assets and successful
+offline-security scan. [Release qualification and publication evidence](conductor/tracks/release_consolidation_20261108/evidence.md#verified-github-prerelease-and-in-place-archive)
 
-Broader provider coverage, richer exposure and economic methods, R/Julia,
-reporting exports, Power Apps and process execution remain separate work. See the [implemented contract](docs/contract-v0.1.md),
-[compatibility policy](docs/compatibility.md) and
-[runtime verification](docs/runtime-verification.md) for exact limits and evidence.
+Optional adapters cover bounded process models, reporting exports, fiscal decision tables and adoption forecasts. The archived CareOps baseline verifies manual file exchange through the installed CLI and wheel and defines the SharePoint list and library contract. The live tenant pilot is deferred. The [track registry](conductor/tracks.md) lists each track's scope and evidence.
 
 ## Kairos and the three contexts
 
@@ -138,7 +145,7 @@ Read [AGENTS.md](AGENTS.md) and the [workflow](conductor/workflow.md), then sele
 ready task from its track. The current dependency-free documentation check is:
 
 ```sh
-python3 scripts/validate_conductor.py
+.venv/bin/python scripts/validate_conductor.py
 ```
 
 This command checks Conductor structure, local links, requirement coverage, track
@@ -166,9 +173,11 @@ bundles. Python's optional aggregate distribution licence expression is omitted;
 the [controls guide](docs/release-controls.md) explains that metadata boundary.
 Separately obtained provider assets retain their own terms and are excluded.
 
-No registry release, package-name reservation or app deployment is asserted.
-Workspace publication remains disabled pending registry ownership and release
-qualification. The [release handoff record](docs/release-handoff-2026-11-15.md)
-and [post-merge `main` qualification](docs/release-qualification-2026-11-19.md)
-identify the incorporated archives, attested `0658d94` artifacts and remaining
-publication/security gates.
+The GitHub prerelease includes signed artifact provenance, the source archive,
+licence and notices.
+[Asset and source verification](conductor/tracks/release_consolidation_20261108/evidence.md#verified-github-prerelease-and-in-place-archive)
+
+## Security
+
+Follow the [security policy](https://github.com/edithatogo/.github/blob/main/SECURITY.md) to report vulnerabilities
+privately. Keep credentials and sensitive data out of public issues and pull requests.

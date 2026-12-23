@@ -32,7 +32,12 @@ class ManifestTests(unittest.TestCase):
         self.assertTrue(release.publication_blockers(self.manifest))
 
     def test_duplicate_target_does_not_cover_missing_interpreter(self):
-        self.manifest["targets"][3] = copy.deepcopy(self.manifest["targets"][0])
+        self.manifest["targets"].append(copy.deepcopy(self.manifest["targets"][0]))
+        with self.assertRaisesRegex(release.AssuranceError, "target"):
+            release.validate_manifest(self.manifest)
+
+    def test_release_requires_the_qualified_python_patch(self):
+        self.manifest["targets"][0]["python"] = "3.15"
         with self.assertRaisesRegex(release.AssuranceError, "target"):
             release.validate_manifest(self.manifest)
 
@@ -54,6 +59,17 @@ class ManifestTests(unittest.TestCase):
     def test_candidate_flag_cannot_enable_publication(self):
         self.manifest["publication"]["enabled"] = True
         with self.assertRaisesRegex(release.AssuranceError, "publication"):
+            release.validate_manifest(self.manifest)
+
+    def test_central_offline_security_requires_exact_source_evidence(self):
+        publication = self.manifest["publication"]
+        field = "central_offline_security"
+        self.assertIn(f"{field}: {publication[field]}", release.publication_blockers(self.manifest))
+        publication.pop(field)
+        with self.assertRaisesRegex(release.AssuranceError, "central offline-security"):
+            release.validate_manifest(self.manifest)
+        publication[field] = "passed"
+        with self.assertRaisesRegex(release.AssuranceError, "central offline-security"):
             release.validate_manifest(self.manifest)
 
     def test_optional_research_does_not_gate_candidate_validation(self):
@@ -87,7 +103,7 @@ class ManifestTests(unittest.TestCase):
             (None, "qualification", "pending"),
             ("workforce", "commit", "main"),
             ("workforce", "commit", None),
-            ("genomics", "python", "3.15.2"),
+            ("genomics", "python", "3.15.1"),
             ("workforce", "artifact_sha256", ""),
             ("workforce", "artifact_sha256", None),
         ):
@@ -120,7 +136,7 @@ class ManifestTests(unittest.TestCase):
 
     def test_dependency_versions_must_exist_in_the_lockfile(self):
         dependencies = [
-            {"name": "dapane-core", "version": "0.1.0"},
+            {"name": "dapane-core", "version": "0.1.1"},
             {"name": "dapane-cli", "version": "0.1.0"},
         ]
         release.verify_dependency_versions(dependencies, self.manifest)
@@ -365,6 +381,27 @@ class SourceTests(unittest.TestCase):
             patch.object(release, "input_hashes", return_value={"Cargo.lock": "1" * 64}),
         ):
             with self.assertRaisesRegex(release.AssuranceError, "input/lock/reference"):
+                release.verify_evidence(receipt, ROOT)
+
+    def test_receipt_cannot_drop_a_publication_blocker(self):
+        manifest = release.read_json(ROOT / "release/capabilities.json")
+        receipt = {
+            "format": release.FORMAT,
+            "purpose": "unpublished-candidate-verification",
+            "publication_ready": False,
+            "source": {"commit": "2" * 40},
+            "inputs": {"Cargo.lock": "1" * 64},
+            "publication_blockers": [
+                blocker
+                for blocker in release.publication_blockers(manifest)
+                if not blocker.startswith("central_offline_security:")
+            ],
+        }
+        with (
+            patch.object(release, "source_identity", return_value=receipt["source"]),
+            patch.object(release, "input_hashes", return_value=receipt["inputs"]),
+        ):
+            with self.assertRaisesRegex(release.AssuranceError, "publication blockers"):
                 release.verify_evidence(receipt, ROOT)
 
 

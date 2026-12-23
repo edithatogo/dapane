@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "source_repository": "edithatogo/mchs",
+  "observed_at_utc": "2026-12-12T08:58:50.269Z",
+  "receipt_generated_at_utc": "2026-12-12T09:00:41.997416+00:00",
+  "method": "Read-only GitHub connector GET collections and all comments on the ten source issues with comments. UTF-8 original content hashes compared locally; no raw bodies or operational identifiers retained in this receipt.",
+  "source_inventory_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "accepted_handoff_master": "223dd2be45d89bf42d1bcb135eff0aaa8c03897b",
+  "accepted_ref_delta": {
+    "ref": "refs/heads/master",
+    "from_inventory": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+    "accepted_current": "223dd2be45d89bf42d1bcb135eff0aaa8c03897b",
+    "reason": "Previously accepted donor PR438 handoff, restricted to README.md and docs/migration-to-dapane.md."
+  },
+  "observed_counts": {
+    "heads": 17,
+    "tags": 6,
+    "open_pull_requests": 0,
+    "open_issues": 36,
+    "comments": 24,
+    "published_releases": 5,
+    "published_assets": 16,
+    "draft_releases": 1,
+    "draft_assets": 0
+  },
+  "repository_state": {
+    "private": false,
+    "visibility": "public",
+    "archived": false,
+    "disabled": false,
+    "default_branch": "master"
+  },
+  "compared_fields": {
+    "refs": [
+      "names",
+      "object_sha",
+      "object_type"
+    ],
+    "issues": [
+      "number",
+      "original_title_sha256",
+      "original_body_sha256",
+      "state",
+      "state_reason",
+      "created_at",
+      "updated_at",
+      "comment_count",
+      "closed_at"
+    ],
+    "comments": [
+      "issue_number",
+      "id",
+      "original_body_sha256",
+      "created_at",
+      "updated_at",
+      "url",
+      "author_sha256"
+    ],
+    "releases": [
+      "id",
+      "tag_name",
+      "name_sha256",
+      "original_body_sha256",
+      "draft",
+      "prerelease",
+      "target_commitish",
+      "created_at",
+      "published_at",
+      "asset_names",
+      "asset_sizes",
+      "asset_digests",
+      "asset_urls"
+    ],
+    "assets": "All 16 current size/digest pairs also compared to the original byte-verified recovery receipt; asset bytes were not downloaded again in this reconciliation."
+  },
+  "baseline_sha256": {
+    "source-audit.json": "b0fd9cc3f71e656435958a3124c0b34f459788c1463ac5cd78b463ae50dd6556",
+    "open-issue-comments.json": "da4e778fb52b819f577684274ee5a8d96e7b47dc7c488cc1e10c6ad0de80fa0d",
+    "refs-and-history.json": "297ac2789d79b5bd869f4aa405a3824b17f42e189650520eeaa250e809772f70",
+    "release-recovery.json": "06e14ad1b82e85773489817355be236c66add72492654e247429946871b18561"
+  },
+  "sanitized_live_snapshot_sha256": "b09a0cc459b0e17282ea6a56f99b17f768d621f9291209e966ace3f2510173b4",
+  "mismatch_count": 1,
+  "mismatches": [
+    {
+      "scope": "release",
+      "identity": 323822084,
+      "field": "original_body_sha256",
+      "expected": "5dff3747a6f74b6e695bad5209b242166528b368c5a069a7eae104360b40b416",
+      "actual": "ac5158abfc4b023b9684bc272f9fbb2bd2817334edaac824c4904737f7e228ec"
+    }
+  ],
+  "remote_mutations_performed": false,
+  "receiving_repository_files_changed": false,
+  "retirement_readiness_assessed": false,
+  "draft_body_difference_assessment": {
+    "release_id": 323822084,
+    "tag": "v0.2.3",
+    "updated_at": "2026-12-12T07:41:13Z",
+    "matching_handoff_reference_lines": 1,
+    "current_body_sha256": "ac5158abfc4b023b9684bc272f9fbb2bd2817334edaac824c4904737f7e228ec",
+    "body_sha256_after_removing_pr438_line": "5dff3747a6f74b6e695bad5209b242166528b368c5a069a7eae104360b40b416",
+    "original_body_sha256": "5dff3747a6f74b6e695bad5209b242166528b368c5a069a7eae104360b40b416",
+    "only_added_handoff_pr438_line": true,
+    "publication_state": "Unpublished draft v0.2.3 remains empty; no additional release asset or source ref.",
+    "classification": "Preserved nonpublication metadata: one accepted handoff PR annotation; no runtime or asset drift.",
+    "current_body_sanitized": "## Release summary\n\n- Document migration to Dapane and retirement gates (#438) @edithatogo\n- ci: enforce existing Rust dependency policy through shared gate (#423) @edithatogo\n- Plan Dapane shared Rust microcosting and valuation framework (#411) @edithatogo\n- test(julia): native ED batch metamorphic assurance (#435) @edithatogo\n- feat(julia): expose existing Rust bootstrap and diagnostics (#431) @edithatogo\n- test: add bounded numerical and cohort accounting properties (#418) @edithatogo\n- test(julia): qualify Windows consumers and staged native binary delivery (#428) @edithatogo\n- fix(deps): qualify serde_json 1.0.157 security update (#436) @edithatogo\n- test(julia): rehearse registered history and native registry relocation (#429) @edithatogo\n- fix(julia): version consolidation candidate and resolve runtime defaults (#427) @edithatogo\n- test(julia): qualify installed consumers against the shared Rust core (#426) @edithatogo\n- docs(conductor): reconcile Rust-led Julia consolidation and registry migration (#425) @edithatogo\n- ci: add FAIR research software assessment (#420) @edithatogo\n- ci: add resolved SBOM and Grype publication gates (#419) @edithatogo\n- Conductor: retain MCHS Serde/decimal/tabular separation (#417) @edithatogo\n- Add Presidio and Gitleaks repository privacy checks (#412) @edithatogo\n- Calculate multi-year stay benchmarks and screen changes for sensitive data (#410) @edithatogo\n- feat(accel): Bleeding-Edge Cross-Platform & Hardware Acceleration Matrix (#409) @edithatogo\n- feat(polyglot): Zero-Copy Polyglot Wrappers (Python, R, Julia) (#408) @edithatogo\n- feat(polars): Pure Polars Migration & Pandas Decommissioning (#407) @edithatogo\n- feat(rust-core): Multi-Stream Rust Core Engine (ED, Mental Health, Outpatients, Subacute) (#406) @edithatogo\n- Qualify Python 3.15, modernise packaging and add NEP26 readiness (#400) @edithatogo\n- Refresh conda-forge feedstock submission evidence (#345) @edithatogo\n- Refresh CRAN registry submission evidence (#344) @edithatogo\n- Refresh Power Platform operational evidence blocker (#343) @edithatogo\n- Harden R binding package wrapper (#196) @edithatogo\n- Complete JVM and Kotlin binding evidence (#199) @edithatogo\n- Complete Scala Spark binding surface (#200) @edithatogo\n- Complete .NET binding adapter (#198) @edithatogo\n- Complete TypeScript WASM binding adapter (#197) @edithatogo\n- Rename Julia wrapper package (#195) @edithatogo\n- Complete Go binding adapters (#194) @edithatogo\n- Add Power Platform capability contracts (#193) @edithatogo\n- Add registry submission follow-up checklists (#192) @edithatogo\n- Restore strict quality gates contract (#191) @edithatogo\n- Add completed price registry lookups (#190) @edithatogo\n- Continue Rust core promotion gates (#189) @edithatogo\n- Ignore generated cleanup artifacts (#188) @edithatogo\n- Update registry gate publication evidence (#187) @edithatogo\n- Record Marketplace upload verification state (#186) @edithatogo\n- Refresh registry publication evidence (#184) @edithatogo\n- Track Open VSX Marketplace version drift (#185) @edithatogo\n- Update micromamba setup action to Node 24 (#183) @edithatogo\n- Refresh first-party GitHub Actions pins (#182) @edithatogo\n- Update Codecov action to v7 (#181) @edithatogo\n- Update CodeQL action to v4 (#180) @edithatogo\n- Refresh remaining registry blocker probes (#179) @edithatogo\n- Record Open VSX 0.1.1 propagation (#178) @edithatogo\n- Mark VS Code extension publication complete (#177) @edithatogo\n- Record CRAN submission pending maintainer confirmation (#176) @edithatogo\n- Refresh Maven Central blocker evidence (#175) @edithatogo\n- Replace CRAN placeholder maintainer metadata (#174) @edithatogo\n- Mark Open VSX extension publication verified (#173) @edithatogo\n- Mark VS Marketplace extension publication verified (#172) @edithatogo\n- Refresh registry blocker evidence (#170) @edithatogo\n- Add VS Code extension publish workflow (#171) @edithatogo\n- Tighten dependency automation policy (#169) @edithatogo\n- Tighten Codecov coverage policy (#168) @edithatogo\n- Harden registry gates and strict coverage (#167) @edithatogo\n- docs(power-platform): record service boundary recheck (#166) @edithatogo\n- docs(conductor): add missing registry track contexts (#165) @edithatogo\n- fix(registry): add language gate report script (#164) @edithatogo\n- docs(mcp): refresh Smithery CLI smoke evidence (#163) @edithatogo\n- docs(registry): record conda-forge rerun success (#162) @edithatogo\n- docs(registry): record conda-forge branch refresh (#161) @edithatogo\n- docs(registry): record ConanCenter CLA blocker (#160) @edithatogo\n- docs(registry): record ConanCenter job scheduler request (#159) @edithatogo\n- docs(registry): record Julia wrapper replacement registration (#158) @edithatogo\n- docs(smithery): close public discovery evidence (#157) @edithatogo\n- docs(smithery): record connection smoke evidence (#156) @edithatogo\n- docs(smithery): record cache-bypassed registry release (#155) @edithatogo\n- chore(registry): address language registry review blockers (#154) @edithatogo\n- Record Smithery republish blocker evidence (#153) @edithatogo\n- Set crates publish check user agent (#149) @edithatogo\n- Skip duplicate crates publish (#148) @edithatogo\n- Record Power Platform runtime blockers (#146) @edithatogo\n- Fix Docker registry PR reference (#145) @edithatogo\n- Record refreshed Smithery MCPB release (#144) @edithatogo\n- Record Power Platform tenant CLI observations (#143) @edithatogo\n- Record Power App runtime launch auth blocker (#142) @edithatogo\n- Record live Power Platform tenant blocker sweep (#141) @edithatogo\n- fix(ci): pin MCP publisher download (#136) @edithatogo\n- Fix publish workflow tag boundary validation (#135) @edithatogo\n- Close local Power Platform evidence checkpoints (#140) @edithatogo\n- Advance Rust Core GA phase 1 (#139) @edithatogo\n- Record MCP registry publication evidence (#138) @edithatogo\n\n## Maintenance\n\n- chore(deps): update dependency filelock to v4.3.0 [security] (#433) @[renovate[bot]](https://github.com/apps/renovate)\n- Bump astro from 7.4.4 to 7.4.12 in /docs-site (#414) @[dependabot[bot]](https://github.com/apps/dependabot)\n\n## Validation expectations\n\n- CI must be green.\n- `ty`, `ruff`, `pytest`, and Rust checks must pass.\n- The published docs site and release notes must match the tagged source.\n",
+    "current_sanitized_body_sha256": "ac5158abfc4b023b9684bc272f9fbb2bd2817334edaac824c4904737f7e228ec",
+    "redaction_counts": {
+      "known_operational_values": 0,
+      "email_patterns": 0,
+      "uuid_patterns": 0
+    },
+    "unchanged_fields": [
+      "release_id",
+      "tag_name",
+      "target_commitish",
+      "draft",
+      "prerelease",
+      "asset_count_zero",
+      "published_at_null"
+    ],
+    "current_release_metadata": {
+      "id": 323822084,
+      "tag_name": "v0.2.3",
+      "target_commitish": "master",
+      "draft": true,
+      "prerelease": false,
+      "published_at": null,
+      "assets": []
+    }
+  },
+  "unexpected_runtime_ref_issue_comment_or_published_asset_drift": false
+}

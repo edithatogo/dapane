@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import re
 import sys
 import tempfile
+import tomllib
 import unittest
 from pathlib import Path
 
@@ -18,6 +20,46 @@ SPEC.loader.exec_module(ci_select)
 
 
 class CiSelectTests(unittest.TestCase):
+    def test_project_patch_matches_installed_consumers_and_images(self):
+        version = (ROOT / ".python-version").read_text().strip()
+        pins = json.loads((ROOT / "docs/provider-consumers.lock.json").read_text())
+        for provider in ("workforce", "genomics"):
+            with self.subTest(provider=provider):
+                self.assertEqual(pins[provider]["python"], version)
+        genomics = ROOT / "adapters/genomics"
+        mchs = ROOT / "providers/mchs"
+        self.assertEqual((mchs / ".python-version").read_text().strip(), version)
+        project = tomllib.loads((genomics / "pyproject.toml").read_text())
+        lock = tomllib.loads((genomics / "uv.lock").read_text())
+        self.assertEqual(project["project"]["requires-python"], f"=={version}")
+        self.assertEqual(lock["requires-python"], f"=={version}")
+        for package in (genomics, mchs):
+            with self.subTest(package=package.name):
+                dockerfile = (package / "Dockerfile").read_text()
+                tags = re.findall(r"^FROM python:([^\s@-]+)", dockerfile, re.MULTILINE)
+                self.assertTrue(tags)
+                self.assertEqual(set(tags), {version})
+
+    def test_project_interpreter_changes_select_all_consumers(self) -> None:
+        for path in (".python-version", ".github/actions/project-python/action.yml"):
+            with self.subTest(path=path):
+                selected = ci_select.select_changes(
+                    ROOT, [ci_select.ChangeRecord(path, "M")], mode="pr"
+                )
+                self.assertTrue(selected.run_release_heavy)
+                self.assertTrue(selected.run_provider_consumers)
+                self.assertEqual(selected.lanes, ci_select.present_lanes(ROOT))
+                self.assertEqual(
+                    selected.python_versions, [(ROOT / ".python-version").read_text().strip()]
+                )
+
+    def test_dot_prefixed_workflow_path_selects_its_checks(self) -> None:
+        change = ci_select.ChangeRecord("./.github/workflows/runtime.yml")
+        selected = ci_select.select_changes(ROOT, [change])
+        self.assertTrue(selected.run_native)
+        self.assertTrue(selected.run_python)
+        self.assertEqual(selected.changed_files, [".github/workflows/runtime.yml"])
+
     def test_docs_only_change_only_runs_conductor(self) -> None:
         for path in ("conductor/tracks.md", "docs/quickstart.md"):
             with self.subTest(path=path):
@@ -59,7 +101,7 @@ class CiSelectTests(unittest.TestCase):
         )
         self.assertTrue(sel.run_native)
         self.assertTrue(sel.run_python)
-        self.assertEqual(sel.python_versions, ["3.12", "3.15"])
+        self.assertEqual(sel.python_versions, ["3.15.2"])
         self.assertEqual(sel.pytest_targets, ["tests/python"])
         self.assertTrue(sel.run_process_models)
         self.assertTrue(sel.run_provider_consumers)
@@ -74,7 +116,7 @@ class CiSelectTests(unittest.TestCase):
         )
         self.assertTrue(sel.run_python)
         self.assertTrue(sel.full_python_matrix)
-        self.assertEqual(sel.python_versions, ["3.12", "3.13", "3.14", "3.15"])
+        self.assertEqual(sel.python_versions, ["3.15.2"])
         self.assertEqual(sel.lanes, ["newborn", "mchs", "reporting"])
         self.assertTrue(sel.run_release_validate)
         self.assertTrue(sel.run_release_heavy)
@@ -84,9 +126,20 @@ class CiSelectTests(unittest.TestCase):
             ROOT, [ci_select.ChangeRecord("tests/python/test_errors.py", "M")], mode="pr"
         )
         self.assertTrue(sel.run_python)
-        self.assertEqual(sel.python_versions, ["3.12", "3.15"])
+        self.assertEqual(sel.python_versions, ["3.15.2"])
         self.assertEqual(sel.pytest_targets, ["tests/python/test_errors.py"])
         self.assertTrue(sel.run_provider_consumers)
+
+    def test_genomics_handoff_changes_select_provider_consumer_verification(self) -> None:
+        for path in (
+            "adapters/genomics/src/genomics_microcosting/dapane_adapter.py",
+            "adapters/genomics/src/genomics_microcosting/dapane_release.py",
+            "adapters/genomics/uv.lock",
+        ):
+            with self.subTest(path=path):
+                sel = ci_select.select_changes(ROOT, [ci_select.ChangeRecord(path, "M")], mode="pr")
+                self.assertTrue(sel.run_provider_consumers)
+                self.assertFalse(sel.run_release_heavy)
 
     def test_roadmap_script_change_selects_all_present_lanes(self) -> None:
         sel = ci_select.select_changes(
@@ -108,7 +161,7 @@ class CiSelectTests(unittest.TestCase):
         )
         self.assertTrue(sel.run_native)
         self.assertTrue(sel.run_python)
-        self.assertEqual(sel.python_versions, ["3.12", "3.13", "3.14", "3.15"])
+        self.assertEqual(sel.python_versions, ["3.15.2"])
         self.assertEqual(sel.lanes, ci_select.present_lanes(ROOT))
         self.assertTrue(sel.run_release_heavy)
 
@@ -122,7 +175,5 @@ class CiSelectTests(unittest.TestCase):
             content = dict(line.split("=", 1) for line in out.read_text().splitlines())
             self.assertEqual(content["run_native"], "true")
             self.assertEqual(content["run_release_heavy"], "true")
-            self.assertEqual(
-                json.loads(content["python_versions"]), ["3.12", "3.13", "3.14", "3.15"]
-            )
+            self.assertEqual(json.loads(content["python_versions"]), ["3.15.2"])
             self.assertEqual(json.loads(content["lanes"]), ci_select.present_lanes(ROOT))

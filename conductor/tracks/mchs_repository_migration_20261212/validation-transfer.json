@@ -1,0 +1,1135 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "baseline_commit": "ca20be9ea528f1aedaad9e0d96a468a269b55119",
+  "scope": "Retained MCHS Julia qualification transfer within the existing migration and issue 149 lane",
+  "status": "receiving_julia_qualification_passed",
+  "candidate_commit": "2d55eb137de439f054fa4f6b54873fc5494efad7",
+  "candidate_runtime_accepted": true,
+  "prior_receiving_main": {
+    "commit": "ca20be9ea528f1aedaad9e0d96a468a269b55119",
+    "checks_successful": 42,
+    "failed": 0,
+    "pending": 0,
+    "skipped": 0,
+    "mchs_provider_run": 48965297860,
+    "qualifies": "bounded installed Python, Rust CPU contracts and Go; not receiving Julia or complete provider validation"
+  },
+  "source_ledger": {
+    "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+    "source_entries": 7765,
+    "imported_source_files": 1733,
+    "documented_adaptations": 98,
+    "added_files": 8,
+    "receiving_files_verified": 1741,
+    "donor_tree_verified": true
+  },
+  "receiving_workflows": [
+    {
+      "path": ".github/workflows/mchs-julia-qualification.yml",
+      "scope": "Installed Julia and ephemeral native C ABI",
+      "platforms": [
+        {
+          "os": "ubuntu-latest",
+          "julia": "1.11.9"
+        },
+        {
+          "os": "macos-latest",
+          "julia": "1.13.4"
+        },
+        {
+          "os": "windows-latest",
+          "julia": "1.13.4"
+        }
+      ],
+      "hosted_result": "success",
+      "native_upload": false,
+      "receiving_revision": "b22505e66577e085da529d4fc83208413f160023",
+      "receiving_run_id": 49036641014
+    },
+    {
+      "path": ".github/workflows/mchs-julia-registry-history.yml",
+      "scope": "Four disposable registry/history routes",
+      "hosted_result": "success",
+      "production_registry_mutation": false,
+      "actual_history_import": false,
+      "receiving_revision": "b22505e66577e085da529d4fc83208413f160023",
+      "receiving_run_id": 49036640970
+    },
+    {
+      "path": ".github/workflows/mchs-julia-synthetic-transfer.yml",
+      "scope": "Fixed synthetic text transfer between separate jobs",
+      "hosted_result": "success",
+      "compiled_library_transport": false,
+      "receiving_revision": "b22505e66577e085da529d4fc83208413f160023",
+      "receiving_run_id": 49036641007
+    }
+  ],
+  "local_checks": [
+    {
+      "check": "MCHS tooling unittest suite",
+      "passed": true,
+      "tests": 61,
+      "skips": 0
+    },
+    {
+      "check": "Ten receiving workflow/preflight guards",
+      "passed": true,
+      "baseline_rejected_without_executing_legacy_rehearsal": true,
+      "negative_check_scope": "Original nine guards rejected the baseline without executing the legacy rehearsal; the added toolchain and trigger assertions produced three expected failures before correction."
+    },
+    {
+      "check": "Three new receiving workflows and updated provider workflow, actionlint 1.7.12",
+      "passed": true
+    },
+    {
+      "check": "New Python guard Ruff 0.17.6 lint and format",
+      "passed": true
+    },
+    {
+      "check": "Shell syntax and read-only inputs preflight",
+      "passed": true
+    },
+    {
+      "check": "Complete donor/receiving source ledger",
+      "passed": true
+    },
+    {
+      "check": "Conductor validation",
+      "passed": true,
+      "tracks": 18,
+      "requirements": 12,
+      "tasks": 226,
+      "local_links": 1185
+    },
+    {
+      "check": "Original acceptance/retirement, Julia identity, native manifests, licence and historical workflow invariants",
+      "passed": true
+    },
+    {
+      "check": "git diff --check",
+      "passed": true
+    }
+  ],
+  "remaining_owner_records": {
+    "testing_ci": "https://github.com/edithatogo/dapane/issues/149",
+    "security_privacy_coverage": "https://github.com/edithatogo/dapane/issues/148",
+    "operational_evidence": "https://github.com/edithatogo/dapane/issues/167",
+    "capability_truth": "https://github.com/edithatogo/dapane/issues/174",
+    "year_stream_scope": "https://github.com/edithatogo/dapane/issues/175",
+    "native_rights_notices": "https://github.com/edithatogo/dapane/issues/142",
+    "dependency_assurance": "https://github.com/edithatogo/dapane/issues/143"
+  },
+  "complete_retained_validation_transfer": false,
+  "registry_tags_uuids_licenses_or_retirement_changed": false,
+  "donor_pin_refresh": {
+    "repository": "edithatogo/NationalWeightedActivityUnitWrapper.jl",
+    "previous_head": "5a7851d20f6f8f8fa39ff0519563b0412811c3a4",
+    "current_head": "6be2560f1b8068104286797c67335d89e10a580d",
+    "comparison": "https://github.com/edithatogo/NationalWeightedActivityUnitWrapper.jl/compare/5a7851d20f6f8f8fa39ff0519563b0412811c3a4...6be2560f1b8068104286797c67335d89e10a580d",
+    "ahead_by": 1,
+    "behind_by": 0,
+    "changed_paths": [
+      ".github/dependabot.yml",
+      ".github/workflows/privacy-secrets.yml",
+      ".pre-commit-config.yaml"
+    ],
+    "registered_tag_object": "b351c6ed230d164e37a608d6c3764e9efd72e11b",
+    "registered_commit": "56ddec5ae29513e80717d4625f82c024a211c949",
+    "registered_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+    "registered_identity_unchanged": true,
+    "full_rehearsal_executed": true,
+    "receiving_rehearsal_run": 49036640970
+  },
+  "candidate": {
+    "commit": "2d55eb137de439f054fa4f6b54873fc5494efad7",
+    "base": "ca20be9ea528f1aedaad9e0d96a468a269b55119",
+    "tree": "d4b2a118f3b2dee9777772d1b34073dafd5afa59",
+    "pull_request": "https://github.com/edithatogo/dapane/pull/180",
+    "check_summary": {
+      "success": 32,
+      "skipped": 10,
+      "failure": 0,
+      "pending": 0
+    },
+    "installed_run": 48979636866,
+    "installed_artifacts": [
+      {
+        "platform": "linux",
+        "id": 16618393364,
+        "sha256": "10ea910a9d7a8069f999006bcdbe8b2aa08015ef00866900fe9e67954881c660"
+      },
+      {
+        "platform": "macos",
+        "id": 16619058068,
+        "sha256": "d5e9647afd37d01e31e6451d334e4e7906d101f74dd777c40952e81e98858e99"
+      },
+      {
+        "platform": "windows",
+        "id": 16619481599,
+        "sha256": "5047fc0d01e35339c385b0be804de13761545535eaf4ec345dfae88dc2788d9a"
+      }
+    ],
+    "registry_run": 48979636860,
+    "registry_artifact": 16619510177,
+    "registry_artifact_sha256": "54dd55944878be97cd11a46b640f723bed2e9e8a2902480fc9bac2cc8514843f",
+    "synthetic_run": 48979636882,
+    "synthetic_producer_artifact": 16619177247,
+    "synthetic_consumer_artifact": 16618787610,
+    "retained_receipts_previously_downloaded_and_verified": true,
+    "evidence_record": "https://github.com/edithatogo/dapane/pull/180"
+  },
+  "acceptance": {
+    "basis": "Explicit owner approval in the ordinary ChatGPT conversation on 13 December 2026 accepted the completed checks and automated review for PR #180 only.",
+    "automated_review": "https://github.com/edithatogo/dapane/pull/180#issuecomment-7652826239",
+    "automated_review_commit": "2d55eb137de439f054fa4f6b54873fc5494efad7",
+    "automated_review_findings": 0,
+    "formal_github_reviews": [],
+    "independent_github_approval_claimed": false,
+    "merge_method": "merge",
+    "merge_expected_head": "2d55eb137de439f054fa4f6b54873fc5494efad7",
+    "merge_commit": "b22505e66577e085da529d4fc83208413f160023",
+    "merged_at_utc": "2026-12-12T22:50:30Z",
+    "repository_protection_changed": false,
+    "qualified_head_branch_retained": "fix/mchs-julia-validation-transfer-20261212",
+    "scope_excludes_followup_pr_merge_authorisation": true
+  },
+  "receiving_main": {
+    "commit": "b22505e66577e085da529d4fc83208413f160023",
+    "parents": [
+      "ca20be9ea528f1aedaad9e0d96a468a269b55119",
+      "2d55eb137de439f054fa4f6b54873fc5494efad7"
+    ],
+    "tree": "d4b2a118f3b2dee9777772d1b34073dafd5afa59",
+    "tree_matches_qualified_candidate": true,
+    "package_tree": "96a3421f8d56ba2894ba57c9241d55ade88e9f20",
+    "checks": {
+      "source_revision": "b22505e66577e085da529d4fc83208413f160023",
+      "summary": {
+        "success": 48,
+        "skipped": 0,
+        "failure": 0,
+        "pending": 0
+      },
+      "total": 48,
+      "checks": [
+        {
+          "id": 150834178407,
+          "name": "attest",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641071/job/150834178407",
+          "completed_at": "2026-12-12T22:54:45Z"
+        },
+        {
+          "id": 150834045108,
+          "name": "matrix",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641071/job/150834045108",
+          "completed_at": "2026-12-12T22:54:29Z"
+        },
+        {
+          "id": 150833950572,
+          "name": "aggregate",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150833950572",
+          "completed_at": "2026-12-12T22:54:07Z"
+        },
+        {
+          "id": 150833841815,
+          "name": "provider-candidate / installed-providers",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641071/job/150833841815",
+          "completed_at": "2026-12-12T22:54:02Z"
+        },
+        {
+          "id": 150833736679,
+          "name": "provider-candidate / changes",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641071/job/150833736679",
+          "completed_at": "2026-12-12T22:53:23Z"
+        },
+        {
+          "id": 150833082597,
+          "name": "native",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640967/job/150833082597",
+          "completed_at": "2026-12-12T22:52:09Z"
+        },
+        {
+          "id": 150833082547,
+          "name": "python (3.15.2)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640967/job/150833082547",
+          "completed_at": "2026-12-12T22:51:59Z"
+        },
+        {
+          "id": 150833079727,
+          "name": "process-models",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641430/job/150833079727",
+          "completed_at": "2026-12-12T22:52:20Z"
+        },
+        {
+          "id": 150833079449,
+          "name": "decision-provider-d2",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641135/job/150833079449",
+          "completed_at": "2026-12-12T22:51:29Z"
+        },
+        {
+          "id": 150833078167,
+          "name": "supply-chain",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641071/job/150833078167",
+          "completed_at": "2026-12-12T22:51:47Z"
+        },
+        {
+          "id": 150833078135,
+          "name": "candidate (3.15.2)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641071/job/150833078135",
+          "completed_at": "2026-12-12T22:53:03Z"
+        },
+        {
+          "id": 150833063590,
+          "name": "qualify (newborn)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150833063590",
+          "completed_at": "2026-12-12T22:52:22Z"
+        },
+        {
+          "id": 150833063584,
+          "name": "qualify (bindings)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150833063584",
+          "completed_at": "2026-12-12T22:53:44Z"
+        },
+        {
+          "id": 150833063569,
+          "name": "qualify (mchs)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150833063569",
+          "completed_at": "2026-12-12T22:52:15Z"
+        },
+        {
+          "id": 150833063566,
+          "name": "qualify (static)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150833063566",
+          "completed_at": "2026-12-12T22:52:00Z"
+        },
+        {
+          "id": 150833063547,
+          "name": "qualify (observed)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150833063547",
+          "completed_at": "2026-12-12T22:51:35Z"
+        },
+        {
+          "id": 150833063538,
+          "name": "qualify (decisions)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150833063538",
+          "completed_at": "2026-12-12T22:51:45Z"
+        },
+        {
+          "id": 150833063536,
+          "name": "qualify (reporting)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150833063536",
+          "completed_at": "2026-12-12T22:52:41Z"
+        },
+        {
+          "id": 150833057584,
+          "name": "installed-providers",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641434/job/150833057584",
+          "completed_at": "2026-12-12T22:52:29Z"
+        },
+        {
+          "id": 150833036460,
+          "name": "consumer",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641007/job/150833036460",
+          "completed_at": "2026-12-12T22:51:07Z"
+        },
+        {
+          "id": 150832959182,
+          "name": "Analyze (actions)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640153/job/150832959182",
+          "completed_at": "2026-12-12T22:51:07Z"
+        },
+        {
+          "id": 150832959168,
+          "name": "Analyze (rust)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640153/job/150832959168",
+          "completed_at": "2026-12-12T22:58:35Z"
+        },
+        {
+          "id": 150832959159,
+          "name": "Analyze (csharp)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640153/job/150832959159",
+          "completed_at": "2026-12-12T22:51:57Z"
+        },
+        {
+          "id": 150832959145,
+          "name": "Analyze (python)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640153/job/150832959145",
+          "completed_at": "2026-12-12T22:52:02Z"
+        },
+        {
+          "id": 150832959121,
+          "name": "Analyze (c-cpp)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640153/job/150832959121",
+          "completed_at": "2026-12-12T22:51:23Z"
+        },
+        {
+          "id": 150832959108,
+          "name": "Analyze (java-kotlin)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640153/job/150832959108",
+          "completed_at": "2026-12-12T22:51:51Z"
+        },
+        {
+          "id": 150832959046,
+          "name": "Analyze (go)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640153/job/150832959046",
+          "completed_at": "2026-12-12T22:51:39Z"
+        },
+        {
+          "id": 150832958893,
+          "name": "Installed Julia (macos-latest, 1.13.4)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641014/job/150832958893",
+          "completed_at": "2026-12-12T22:56:23Z"
+        },
+        {
+          "id": 150832958870,
+          "name": "Installed Julia (ubuntu-latest, 1.11.9)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641014/job/150832958870",
+          "completed_at": "2026-12-12T22:53:58Z"
+        },
+        {
+          "id": 150832958858,
+          "name": "Analyze (javascript-typescript)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640153/job/150832958858",
+          "completed_at": "2026-12-12T22:51:35Z"
+        },
+        {
+          "id": 150832958693,
+          "name": "changes",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641430/job/150832958693",
+          "completed_at": "2026-12-12T22:50:57Z"
+        },
+        {
+          "id": 150832958547,
+          "name": "changes",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641434/job/150832958547",
+          "completed_at": "2026-12-12T22:50:52Z"
+        },
+        {
+          "id": 150832958546,
+          "name": "Installed Julia (windows-latest, 1.13.4)",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641014/job/150832958546",
+          "completed_at": "2026-12-12T22:57:38Z"
+        },
+        {
+          "id": 150832958009,
+          "name": "offline-ai-security / offline-security",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641257/job/150832958009",
+          "completed_at": "2026-12-12T23:02:44Z"
+        },
+        {
+          "id": 150832957823,
+          "name": "changes",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641135/job/150832957823",
+          "completed_at": "2026-12-12T22:50:57Z"
+        },
+        {
+          "id": 150832957803,
+          "name": "controls",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150832957803",
+          "completed_at": "2026-12-12T22:50:53Z"
+        },
+        {
+          "id": 150832957576,
+          "name": "manifest",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641071/job/150832957576",
+          "completed_at": "2026-12-12T22:50:56Z"
+        },
+        {
+          "id": 150832957506,
+          "name": "discovery",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641006/job/150832957506",
+          "completed_at": "2026-12-12T22:50:53Z"
+        },
+        {
+          "id": 150832957492,
+          "name": "MCHS Rust contract tests",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640977/job/150832957492",
+          "completed_at": "2026-12-12T22:51:11Z"
+        },
+        {
+          "id": 150832957472,
+          "name": "MCHS Go module compatibility",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640977/job/150832957472",
+          "completed_at": "2026-12-12T22:51:13Z"
+        },
+        {
+          "id": 150832957432,
+          "name": "validate",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641000/job/150832957432",
+          "completed_at": "2026-12-12T22:50:55Z"
+        },
+        {
+          "id": 150832957350,
+          "name": "producer",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641007/job/150832957350",
+          "completed_at": "2026-12-12T22:50:48Z"
+        },
+        {
+          "id": 150832957302,
+          "name": "community-standards",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641026/job/150832957302",
+          "completed_at": "2026-12-12T22:50:48Z"
+        },
+        {
+          "id": 150832957290,
+          "name": "registry-history",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640970/job/150832957290",
+          "completed_at": "2026-12-12T22:50:58Z"
+        },
+        {
+          "id": 150832957284,
+          "name": "fair-software",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641051/job/150832957284",
+          "completed_at": "2026-12-12T22:51:10Z"
+        },
+        {
+          "id": 150832957260,
+          "name": "privacy-and-secrets",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641015/job/150832957260",
+          "completed_at": "2026-12-12T22:51:09Z"
+        },
+        {
+          "id": 150832957217,
+          "name": "MCHS installed Python compatibility",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640977/job/150832957217",
+          "completed_at": "2026-12-12T22:51:22Z"
+        },
+        {
+          "id": 150832957135,
+          "name": "changes",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036640967/job/150832957135",
+          "completed_at": "2026-12-12T22:50:57Z"
+        }
+      ],
+      "required_checks": [
+        {
+          "id": 150832958009,
+          "name": "offline-ai-security / offline-security",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641257/job/150832958009",
+          "completed_at": "2026-12-12T23:02:44Z"
+        },
+        {
+          "id": 150832957432,
+          "name": "validate",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641000/job/150832957432",
+          "completed_at": "2026-12-12T22:50:55Z"
+        },
+        {
+          "id": 150832957260,
+          "name": "privacy-and-secrets",
+          "head_sha": "b22505e66577e085da529d4fc83208413f160023",
+          "status": "completed",
+          "conclusion": "success",
+          "app_id": 15368,
+          "url": "https://github.com/edithatogo/dapane/actions/runs/49036641015/job/150832957260",
+          "completed_at": "2026-12-12T22:51:09Z"
+        }
+      ],
+      "ruleset_id": 28132375,
+      "ruleset_enforcement": "active",
+      "required_app_id": 15368,
+      "security_artifact_metadata": [
+        {
+          "id": 16644280148,
+          "name": "dapane-hosted-offline-security-49036641257-1",
+          "sha256": "20f0ea42ec95f6d7eacc2990effd42692a15d38769c9955057a6d3cc47447470",
+          "size_in_bytes": 2863775,
+          "source_revision": "b22505e66577e085da529d4fc83208413f160023",
+          "downloaded_for_this_reconciliation": false
+        }
+      ]
+    },
+    "native_installed": {
+      "schema_version": 1,
+      "run_id": 49036641014,
+      "run_url": "https://github.com/edithatogo/dapane/actions/runs/49036641014",
+      "run_attempt": 1,
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "source_revision": "b22505e66577e085da529d4fc83208413f160023",
+      "receiving_source_tree": "d4b2a118f3b2dee9777772d1b34073dafd5afa59",
+      "native_source_tree": "7de4c3383bc89002cb05ae17b68ae7b9e903e3bf",
+      "workflow_blob": "f8f84e8fa200a22235e38558eb677265a3da02a5",
+      "consumer_script_blob": "c1d4b21bcb768a6cfd67a33baae53dcb71f664cc",
+      "cargo_lock_blob": "c589df49bb310c1d58017fb3cdbd633306d3e975",
+      "platforms": [
+        {
+          "platform": "linux",
+          "job_id": 150832958870,
+          "job_url": "https://github.com/edithatogo/dapane/actions/runs/49036641014/job/150832958870",
+          "job_conclusion": "success",
+          "artifact_id": 16642494192,
+          "artifact_url": "https://github.com/edithatogo/dapane/actions/runs/49036641014/artifacts/16642494192",
+          "artifact_zip_sha256": "c1079e7fec4939d8b41e9fb5b49b1f6096d4b0c9a2dd56d5257adac99eb3fad8",
+          "artifact_size_bytes": 6904,
+          "artifact_expires_at": "2027-03-12T22:50:33Z",
+          "source_revision": "b22505e66577e085da529d4fc83208413f160023",
+          "package_tree": "96a3421f8d56ba2894ba57c9241d55ade88e9f20",
+          "candidate_subdir": "providers/mchs/julia-binding",
+          "julia_version": "1.11.9",
+          "rust_host": "x86_64-unknown-linux-gnu",
+          "julia_runtime_platform": "x86_64-linux-gnu",
+          "native_file_name": "libnwau_c_abi.so",
+          "native_sha256": "73a158c743b138ada047a3ca55aa6ad5d04ce4c3e2a23108032e735e65ff0ebd",
+          "native_staging_archive_sha256": "4c855137a4a8fd0d6d135c5051d3d08ae065e5283f340e04aff91e13d448c2ba",
+          "checks": {
+            "artifact_digest_verified": true,
+            "exact_source_and_package_tree_verified": true,
+            "nine_allowed_text_files_only": true,
+            "installed_native_digest_matches_staging": true,
+            "native_library_outside_checkout": true,
+            "baseline_pkg_test": "passed",
+            "candidate_pkg_test": "passed",
+            "rollback_pkg_test": "passed",
+            "candidate_environment_override_after_precompile": true
+          },
+          "suite_totals": {
+            "subdirectory_guards": {
+              "passed": 24,
+              "total": 24
+            },
+            "registered_baseline": {
+              "passed": 13,
+              "total": 13
+            },
+            "installed_candidate": {
+              "passed": 25,
+              "total": 25
+            },
+            "runtime_defaults_after_precompile": {
+              "passed": 4,
+              "total": 4
+            },
+            "rust_bootstrap_and_diagnostics": {
+              "passed": 16,
+              "total": 16
+            },
+            "c_abi_batch_tabular": {
+              "passed": 20,
+              "total": 20
+            },
+            "c_abi_five_scalar_streams": {
+              "passed": 10,
+              "total": 10
+            },
+            "registered_rollback": {
+              "passed": 13,
+              "total": 13
+            }
+          },
+          "registered_baseline_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+          "registered_rollback_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+          "rollback_verified": true,
+          "rollback_project_sha256": "17ac53b6edd180f3e3a27410411f8d7793fa2d4db75f73f21f602ab5073d281c",
+          "rollback_manifest_sha256": "ba827e1837ba984dca66cc13f451d0b1854a7dbd9282ec7d6ec133b5cde93946",
+          "receipt_status": "declared_contracts_passed",
+          "receipt_migration_accepted": false,
+          "receipt_release_accepted": false
+        },
+        {
+          "platform": "macos",
+          "job_id": 150832958893,
+          "job_url": "https://github.com/edithatogo/dapane/actions/runs/49036641014/job/150832958893",
+          "job_conclusion": "success",
+          "artifact_id": 16643303821,
+          "artifact_url": "https://github.com/edithatogo/dapane/actions/runs/49036641014/artifacts/16643303821",
+          "artifact_zip_sha256": "efaf91cc6e7b2ea26eedd57aa0fc9296971a681b81731220423ab9fc66ab8060",
+          "artifact_size_bytes": 7066,
+          "artifact_expires_at": "2027-03-12T22:50:33Z",
+          "source_revision": "b22505e66577e085da529d4fc83208413f160023",
+          "package_tree": "96a3421f8d56ba2894ba57c9241d55ade88e9f20",
+          "candidate_subdir": "providers/mchs/julia-binding",
+          "julia_version": "1.13.4",
+          "rust_host": "aarch64-apple-darwin",
+          "julia_runtime_platform": "arm64-apple-darwin27.2.0",
+          "native_file_name": "libnwau_c_abi.dylib",
+          "native_sha256": "bae6bd24b8cdaa7cc524a9f7da544734fb6d85ee3f36b0febac47bfa33206b5c",
+          "native_staging_archive_sha256": "b88b74eac3237f20234c1e46164e2e418a06625a27f1a3afa7555e6a4519bb4d",
+          "checks": {
+            "artifact_digest_verified": true,
+            "exact_source_and_package_tree_verified": true,
+            "nine_allowed_text_files_only": true,
+            "installed_native_digest_matches_staging": true,
+            "native_library_outside_checkout": true,
+            "baseline_pkg_test": "passed",
+            "candidate_pkg_test": "passed",
+            "rollback_pkg_test": "passed",
+            "candidate_environment_override_after_precompile": true
+          },
+          "suite_totals": {
+            "subdirectory_guards": {
+              "passed": 24,
+              "total": 24
+            },
+            "registered_baseline": {
+              "passed": 13,
+              "total": 13
+            },
+            "installed_candidate": {
+              "passed": 25,
+              "total": 25
+            },
+            "runtime_defaults_after_precompile": {
+              "passed": 4,
+              "total": 4
+            },
+            "rust_bootstrap_and_diagnostics": {
+              "passed": 16,
+              "total": 16
+            },
+            "c_abi_batch_tabular": {
+              "passed": 20,
+              "total": 20
+            },
+            "c_abi_five_scalar_streams": {
+              "passed": 10,
+              "total": 10
+            },
+            "registered_rollback": {
+              "passed": 13,
+              "total": 13
+            }
+          },
+          "registered_baseline_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+          "registered_rollback_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+          "rollback_verified": true,
+          "rollback_project_sha256": "17ac53b6edd180f3e3a27410411f8d7793fa2d4db75f73f21f602ab5073d281c",
+          "rollback_manifest_sha256": "773cb76b8dc18c467ae520df240706060e015678a9e03c2df845ba83659889ed",
+          "receipt_status": "declared_contracts_passed",
+          "receipt_migration_accepted": false,
+          "receipt_release_accepted": false
+        },
+        {
+          "platform": "windows",
+          "job_id": 150832958546,
+          "job_url": "https://github.com/edithatogo/dapane/actions/runs/49036641014/job/150832958546",
+          "job_conclusion": "success",
+          "artifact_id": 16643860659,
+          "artifact_url": "https://github.com/edithatogo/dapane/actions/runs/49036641014/artifacts/16643860659",
+          "artifact_zip_sha256": "40cdb5c6fed31bd08f58a8447eb3c655531869f2a752832cd785db018394d424",
+          "artifact_size_bytes": 7282,
+          "artifact_expires_at": "2027-03-12T22:50:33Z",
+          "source_revision": "b22505e66577e085da529d4fc83208413f160023",
+          "package_tree": "96a3421f8d56ba2894ba57c9241d55ade88e9f20",
+          "candidate_subdir": "providers/mchs/julia-binding",
+          "julia_version": "1.13.4",
+          "rust_host": "x86_64-pc-windows-msvc",
+          "julia_runtime_platform": "x86_64-w64-mingw32",
+          "native_file_name": "nwau_c_abi.dll",
+          "native_sha256": "92dbc7e3557a997753a859a2f807c11e0269a8c4d7c0cdcc331ce7c4010403d8",
+          "native_staging_archive_sha256": "ed002d94c342e3288d960e379bf42a09e719bbc617c56a0cfa2488497d5430ed",
+          "checks": {
+            "artifact_digest_verified": true,
+            "exact_source_and_package_tree_verified": true,
+            "nine_allowed_text_files_only": true,
+            "installed_native_digest_matches_staging": true,
+            "native_library_outside_checkout": true,
+            "baseline_pkg_test": "passed",
+            "candidate_pkg_test": "passed",
+            "rollback_pkg_test": "passed",
+            "candidate_environment_override_after_precompile": true
+          },
+          "suite_totals": {
+            "subdirectory_guards": {
+              "passed": 24,
+              "total": 24
+            },
+            "registered_baseline": {
+              "passed": 13,
+              "total": 13
+            },
+            "installed_candidate": {
+              "passed": 25,
+              "total": 25
+            },
+            "runtime_defaults_after_precompile": {
+              "passed": 4,
+              "total": 4
+            },
+            "rust_bootstrap_and_diagnostics": {
+              "passed": 16,
+              "total": 16
+            },
+            "c_abi_batch_tabular": {
+              "passed": 20,
+              "total": 20
+            },
+            "c_abi_five_scalar_streams": {
+              "passed": 10,
+              "total": 10
+            },
+            "registered_rollback": {
+              "passed": 13,
+              "total": 13
+            }
+          },
+          "registered_baseline_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+          "registered_rollback_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+          "rollback_verified": true,
+          "rollback_project_sha256": "17ac53b6edd180f3e3a27410411f8d7793fa2d4db75f73f21f602ab5073d281c",
+          "rollback_manifest_sha256": "773cb76b8dc18c467ae520df240706060e015678a9e03c2df845ba83659889ed",
+          "receipt_status": "declared_contracts_passed",
+          "receipt_migration_accepted": false,
+          "receipt_release_accepted": false
+        }
+      ],
+      "limits": {
+        "scope": "Receiving installed compatibility and same-job native archive staging at the merged head.",
+        "native_library_downloaded": false,
+        "native_library_retained_in_artifacts": false,
+        "independent_native_producer_to_consumer_transfer_verified": false,
+        "bit_reproducibility_claimed": false,
+        "target_resolved_cargo_graph_retained": false,
+        "digest_bound_linked_library_closure_retained": false,
+        "spdx_notice_or_rights_acceptance": false,
+        "formal_review_performed_by_this_receipt_audit": false
+      },
+      "windows_native_digest_note": "The receiving Windows native digest differs from the earlier PR candidate digest; this receipt verifies the receiving build against its own staging and installed evidence."
+    },
+    "registry_and_synthetic": {
+      "receiving_revision": "b22505e66577e085da529d4fc83208413f160023",
+      "registry": {
+        "run_id": 49036640970,
+        "job_id": 150832957290,
+        "conclusion": "success",
+        "artifact_id": 16643322819,
+        "artifact_sha256": "9d89c6910907b993e1d117c6e854733e7b3add341e5a1b0e3c9a85dd65e66c2b",
+        "artifact_digest_verified": true,
+        "history": {
+          "receiver_revision": "b22505e66577e085da529d4fc83208413f160023",
+          "receiver_tree": "d4b2a118f3b2dee9777772d1b34073dafd5afa59",
+          "candidate_subdir": "providers/mchs/julia-binding",
+          "candidate_tree": "96a3421f8d56ba2894ba57c9241d55ade88e9f20",
+          "donor_head": "6be2560f1b8068104286797c67335d89e10a580d",
+          "registered_release": "56ddec5ae29513e80717d4625f82c024a211c949",
+          "registered_tree": "bb22d4bd44689549064bd441092fd540b5d852cf",
+          "original_tag_object": "b351c6ed230d164e37a608d6c3764e9efd72e11b",
+          "synthetic_merge": "2e242fb22059f4a3ef1f2b71bd6d2ba5127d147b",
+          "fresh_clone_tree_and_ancestry_verified": "true",
+          "actual_history_import": "false",
+          "registry_mutation": "false"
+        },
+        "routes": {
+          "original": {
+            "actual_history_import": false,
+            "candidate_subdir": "providers/mchs/julia-binding",
+            "git_tree_sha1": "bb22d4bd44689549064bd441092fd540b5d852cf",
+            "isolated_depot": true,
+            "load_passed": true,
+            "migration_accepted": false,
+            "package_server_disabled": true,
+            "registry_mutation": false,
+            "route": "original",
+            "uuid": "58dad789-f56a-4ab3-a66f-c15139bf9cbe",
+            "version": "0.1.0"
+          },
+          "relocated_old": {
+            "actual_history_import": false,
+            "candidate_subdir": "providers/mchs/julia-binding",
+            "git_tree_sha1": "bb22d4bd44689549064bd441092fd540b5d852cf",
+            "isolated_depot": true,
+            "load_passed": true,
+            "migration_accepted": false,
+            "package_server_disabled": true,
+            "registry_mutation": false,
+            "route": "relocated_old",
+            "uuid": "58dad789-f56a-4ab3-a66f-c15139bf9cbe",
+            "version": "0.1.0"
+          },
+          "relocated_candidate": {
+            "actual_history_import": false,
+            "candidate_subdir": "providers/mchs/julia-binding",
+            "git_tree_sha1": "96a3421f8d56ba2894ba57c9241d55ade88e9f20",
+            "isolated_depot": true,
+            "load_passed": true,
+            "migration_accepted": false,
+            "package_server_disabled": true,
+            "registry_mutation": false,
+            "route": "relocated_candidate",
+            "uuid": "58dad789-f56a-4ab3-a66f-c15139bf9cbe",
+            "version": "0.2.0"
+          },
+          "restored_original": {
+            "actual_history_import": false,
+            "candidate_subdir": "providers/mchs/julia-binding",
+            "git_tree_sha1": "bb22d4bd44689549064bd441092fd540b5d852cf",
+            "isolated_depot": true,
+            "load_passed": true,
+            "migration_accepted": false,
+            "package_server_disabled": true,
+            "registry_mutation": false,
+            "route": "restored_original",
+            "uuid": "58dad789-f56a-4ab3-a66f-c15139bf9cbe",
+            "version": "0.1.0"
+          }
+        }
+      },
+      "synthetic": {
+        "run_id": 49036641007,
+        "producer_job": 150832957350,
+        "consumer_job": 150833036460,
+        "conclusion": "success",
+        "producer_artifact": 16642464685,
+        "producer_zip_sha256": "eefa32126de7cb5a7c99704f3be3c6c83e53a19651da54bb67f5295b5935e28d",
+        "consumer_artifact": 16642802903,
+        "consumer_zip_sha256": "8db27f07e8b0cbba52a4d3533b3cf4efb454a1119d1d0b908333ed7510a37354",
+        "artifact_digests_verified": true,
+        "consumer_matches_retained_verifier": true,
+        "receipt": {
+          "archive_sha256": "46c36b811821b033a285c6205f7385d2c409a834a267665913695a6eec53a249",
+          "file_name": "synthetic-payload.txt",
+          "fixture_kind": "synthetic",
+          "migration_accepted": false,
+          "package_tree": "96a3421f8d56ba2894ba57c9241d55ade88e9f20",
+          "release_accepted": false,
+          "sha256": "f61bca4349292aa7a1731912088ffafa0d6c76a538b51d646fb18b6af9fa71d8",
+          "source_revision": "b22505e66577e085da529d4fc83208413f160023",
+          "transfer_verified": true
+        }
+      },
+      "native_library_downloaded": false,
+      "builds_rerun": false,
+      "registry_mutation": false,
+      "actual_history_import": false
+    },
+    "qualification_complete": true
+  },
+  "prepublication_local_limitations": [
+    "Julia and PowerShell were unavailable locally; the later hosted receiving results above executed those checks.",
+    "The original local preparation suite and commands are retained as historical evidence and were not rerun for this documentation reconciliation."
+  ],
+  "not_performed": [
+    "Actual registered Git-history import or production registry mutation",
+    "Actual native producer-to-consumer transfer or public native release",
+    "Target-specific locked Cargo graph, binary-bound linked closure, SPDX/notice acceptance or rights determination",
+    "External consumer repin, additional repository visibility or archival change"
+  ],
+  "receiving_julia_validation_transfer_complete": true,
+  "source_integration_performed": true,
+  "release_native_publication_or_deployment_performed": false,
+  "documentation_reconciliation": {
+    "date": "2026-12-13",
+    "qualified_runtime_revision": "b22505e66577e085da529d4fc83208413f160023",
+    "scope": "Six existing Conductor documentation/receipt files; runtime, tests and workflows unchanged",
+    "local_commands": [
+      {
+        "command": "python scripts/validate_conductor.py",
+        "result": "passed",
+        "tracks": 18,
+        "requirements": 12,
+        "tasks": 226,
+        "local_links": 1186
+      },
+      {
+        "command": "git diff --check",
+        "result": "passed"
+      }
+    ],
+    "historical_P1_P4_and_original_metadata_verification_unchanged": true,
+    "retirement_source_ledger_and_related_audit_unchanged": true,
+    "runtime_tests_repeated_locally": false,
+    "followup_documentation_merge_authorised_by_PR180_approval": false
+  }
+}

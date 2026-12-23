@@ -1,0 +1,69 @@
+{
+  "accepted_base_commit": "424d059faa6efeb39692d8ad84e0441921d6a9fb",
+  "branch": "codex/mchs-retirement-readiness-20261212",
+  "elapsed_seconds": 0.478,
+  "exit_status": 0,
+  "kind": "mchs-go-tag-readback-targeted-pinned-sast",
+  "method": "scan_opengrep.scan_paths",
+  "observed_at_utc": "2026-12-12T10:10:45.752Z",
+  "opengrep_version": "2.0.0",
+  "outcome": {
+    "errors": 0,
+    "failures": 0,
+    "findings": 0,
+    "parse_failures": 0,
+    "scanned": 2,
+    "tracked": 2,
+    "uninitialized_submodules": 0
+  },
+  "parent_index_supported_source_count": 684,
+  "policy_commit": "d71c7e8614a6e570b4970600a8a65307958d4d9b",
+  "policy_files_match_immutable_git_commit": true,
+  "python_isolated_mode": true,
+  "python_version": "3.15.2",
+  "repository": "edithatogo/dapane",
+  "scanner_options": [
+    "--no-git-ignore",
+    "--semgrepignore-filename=/dev/null",
+    "--max-target-bytes=0",
+    "--strict",
+    "--disable-nosem",
+    "--taint-intrafile",
+    "--timeout=30",
+    "--error",
+    "--json"
+  ],
+  "schema_version": 1,
+  "scope": "Targeted local scan of the two reviewed repair files. This does not qualify the full repository, a rebuilt image, network isolation, or hosted execution.",
+  "selected_paths_validated_against_parent_git_index": true,
+  "selected_sources_sha256": {
+    "scripts/mchs_go_continuity.py": "d860840bfb91466a33c04d160341908f8a92cbb69296dc611501427d1b2df5b9",
+    "tests/tooling/test_mchs_continuity.py": "2128a1b66ff5f04a44602d2d5d6521290b30b03b523c413da16a03c03e54cf1d"
+  },
+  "source_bytes_stable_before_after": true,
+  "source_diagnostics_retained": false,
+  "status": "passed",
+  "strict_parser": "Unchanged parse_sources: isolated Python syntax compilation with SyntaxWarning treated as error, then strict Opengrep AST parsing.",
+  "targeted_source_count": 2,
+  "tool_hashes_match_verified_G_image_manifest": true,
+  "tool_sha256": {
+    "esbuild": "e1698a3d5c6c0798fee4fd3b5cc816651f460c63d390a7a26ea4beb0b1884100",
+    "opengrep": "37e93f4da5fd04a18c5c1febbdd12f7e98dfccd4d0c9cf2593bcb25eeb462da0"
+  },
+  "policy_files": [
+    {
+      "path": "scripts/secrets_scan.py",
+      "sha256": "f0d5740e8c0d3e72f51d49b9c4badc3f4be07da3038b8b108e8aefdbac7c1b3c"
+    },
+    {
+      "path": "security/offline-ai/.opengrep/rules.yaml",
+      "sha256": "8300114df84237fc9d5beef84be1b1c58eed0db741ce7a763a97d0d854c95712"
+    },
+    {
+      "path": "security/offline-ai/scripts/scan_opengrep.py",
+      "sha256": "665d6cafb6fc2b6717c796b84eee25bf6d660636d1c11080b5467d6f9caf4b40"
+    }
+  ],
+  "original_receipt_sha256": "58a32ef41a99b89d60abb9868dccd97fd3c92bfde91f2e20341acbdd866c933c",
+  "presentation_change": "Policy source fingerprints use explicit path/sha256 records. Every original path and digest is preserved and independently matched to the pinned Git file; these values are source-code checksums, not credentials. Scanner rules and scan outcomes are unchanged."
+}

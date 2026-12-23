@@ -28,8 +28,10 @@ their repository owners.
 - [Implemented contract 0.1](../docs/contract-v0.1.md), [quickstart](../docs/quickstart.md) and [runtime verification](../docs/runtime-verification.md): the working bounded Rust/CLI/Python candidate.
 - [Event/process/object model](../docs/event-process-object-model.md) and [provider boundaries](../docs/provider-boundaries.md): independent core and optional Kairos/provider integration.
 - [Installed workforce and genomics consumers](../docs/python-provider-verification.md): dated quotation composition, canonical/legacy imports and selected historical-workbook qualification.
-- [Release handoff and qualification](../docs/release-handoff-2026-11-15.md): incorporated archives, exact hosted baseline, distribution notices and remaining publication/security blockers.
+- [Published artifacts](../docs/release-assurance.md#published-artifacts) records current downloads, qualified source revisions and verification.
+- [Historical release handoff and qualification](../docs/release-handoff-2026-11-15.md): incorporated archives, exact hosted baseline, distribution notices and the gates recorded at handoff.
 - [Post-merge `main` release qualification and attestation](../docs/release-qualification-2026-11-19.md): `0658d94` verified matrix, exact-artifact providers, signed provenance and cancelled central offline security status.
+- [Qodana OpenGrep supplemental assurance (30 Nov 2026)](evidence/opengrep-qodana-20261130.md): pinned rule profiles, aggregate local evidence and the bounded integrator handoff.
 
 - [Roadmap](roadmap.md): capability milestones and optional delivery paths.
 - [Track registry](tracks.md): status and entry points for all tracks.

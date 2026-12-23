@@ -66,17 +66,17 @@ def find_docker_socket() -> str | None:
             proc = subprocess.run(["docker", "info"], capture_output=True, timeout=3)
             if proc.returncode == 0:
                 return "default"
-        except (OSError, subprocess.SubprocessError):
+        except OSError, subprocess.SubprocessError:
             pass
     return None
 
 
 def resolve_runner(requested: str) -> tuple[str, str | None, str]:
     """Resolve `auto`/`act`/`native` into `(effective_runner, docker_host, note)`."""
+    if requested == "native":
+        return "native", None, "native runner explicitly selected"
     act_bin = shutil.which("act")
     docker_host = find_docker_socket()
-    if requested == "native":
-        return "native", docker_host, "native runner explicitly selected"
     if requested == "act":
         if not act_bin:
             raise RuntimeError("`act` binary not found on PATH (install with `brew install act`).")
