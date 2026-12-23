@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "scope": "MCHS provider full regression comparison; not a retirement or source-rights qualification",
+  "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "destination_base": "d291ef20e48938692ef0712df04d8d69211e16a4",
+  "python": "CPython 3.15.2",
+  "pytest_command": "python -m pytest -q --continue-on-collection-errors",
+  "source_archive_handling": "Donor archive read from external NWAU_SOURCE_ROOT; no raw source archive copied to receiving repository",
+  "runs": [
+    {
+      "name": "initial receiving provider, no archive supplied",
+      "source_root": null,
+      "passed": 820,
+      "failed": 32,
+      "skipped": 16,
+      "collection_errors": 5,
+      "seconds": 5.49,
+      "log": "mchs-full-no-archive.log"
+    },
+    {
+      "name": "unchanged donor baseline",
+      "source_root": null,
+      "passed": 850,
+      "failed": 1,
+      "skipped": 17,
+      "collection_errors": 3,
+      "seconds": 5.12,
+      "log": "mchs-donor-full.log"
+    },
+    {
+      "name": "receiving provider with external archive after portability repairs",
+      "source_root": "NWAU_SOURCE_ROOT=/workspace/scratch/d9d0d982c536/mchs",
+      "passed": 858,
+      "failed": 3,
+      "skipped": 17,
+      "collection_errors": 3,
+      "seconds": 3.28,
+      "log": "mchs-full-external-sources-closeout.sanitized.log",
+      "log_sha256": "d3cb9cb629dae39d2bd76d14cfe86b85959679b501e97b0c27f175e6affc709a"
+    }
+  ],
+  "remaining_failures": [
+    {
+      "test": "tests/test_acute.py::test_calculate_acute_polars_native_input_and_output",
+      "category": "same as donor baseline",
+      "reason": "Optional nwau_py._rust native extension unavailable"
+    },
+    {
+      "test": "tests/test_power_platform_deployment_evidence.py::test_power_platform_operational_evidence_contracts_are_precise",
+      "category": "intentional migration boundary",
+      "reason": "Operational screenshots withheld from public import; original evidence requirement retained"
+    },
+    {
+      "test": "tests/test_power_platform_deployment_evidence.py::test_power_platform_operational_evidence_validator_passes",
+      "category": "intentional migration boundary",
+      "reason": "Operational evidence validator correctly rejects omitted screenshots"
+    }
+  ],
+  "remaining_collection_errors": [
+    "tests/test_hardware_acceleration.py: optional nwau_py._rust unavailable",
+    "tests/test_polyglot_cross_language_parity.py: optional nwau_py._rust unavailable",
+    "tests/test_polyglot_polars_plugins.py: optional nwau_py._rust unavailable"
+  ],
+  "comparison": "All donor test failure/error cases remain native-extension availability. Receiving adds 10 passing migration tests and retains two extra failures for intentionally withheld operational evidence. No expected numerical values changed and no new skips introduced.",
+  "quality": {
+    "full_provider_ruff_check": "passed",
+    "changed_python_format_check": "passed"
+  },
+  "additional_checks": {
+    "focused_source_tests": 16,
+    "compatibility_tests": 16,
+    "isolated_installed_wheel_tests": 10,
+    "go": "Go 1.27.5 go test ./... passed cmd/mchsbind and interop"
+  },
+  "changed_files": [
+    "MANIFEST.in",
+    "bindings/dotnet/DotNetBinding.csproj",
+    "bindings/go/README.md",
+    "bindings/go/cmd/mchsbind/main.go",
+    "bindings/go/cmd/mchsbind/main_test.go",
+    "bindings/go/go.mod",
+    "bindings/go/interop/adapter.go",
+    "bindings/go/interop/bindingfile.go",
+    "bindings/go/interop/bindingfile_test.go",
+    "bindings/go/interop/jsonfile.go",
+    "bindings/go/interop/service.go",
+    "bindings/go/interop/service_test.go",
+    "bindings/jvm/build.gradle.kts",
+    "nwau_py/README.md",
+    "nwau_py/cli/main.py",
+    "nwau_py/compat.py",
+    "nwau_py/data/paths.py",
+    "nwau_py/scoring/scorer.py",
+    "nwau_py/utils.py",
+    "pyproject.toml",
+    "r-binding/DESCRIPTION",
+    "rust/Cargo.toml",
+    "rust/crates/nwau-c-abi/Cargo.toml",
+    "rust/crates/nwau-core/Cargo.toml",
+    "rust/crates/nwau-py/Cargo.toml",
+    "rust/crates/nwau-py/pyproject.toml",
+    "src/nwau_py/scoring/scorer.py",
+    "wasm-binding/package.json",
+    "nwau_py/source_paths.py",
+    "nwau_py/mcp_assets/interop/cli-file-interop.contract.json",
+    "tests/test_migration_source_paths.py",
+    "tests/test_migration_packaging.py",
+    "tests/test_ahr.py",
+    "tests/test_ed.py",
+    "tests/test_scorer.py",
+    "tests/test_community_mh_inventory.py",
+    "tests/test_helpers_and_formula.py",
+    "tests/test_utils.py",
+    "tests/test_ihacpa_source_archive_gap_closure_track.py",
+    "scripts/validate_power_platform_capabilities.py",
+    "tests/test_power_platform_binding_track.py"
+  ]
+}

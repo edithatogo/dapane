@@ -1,0 +1,15 @@
+{
+  "moca7_cb2025_128_l23_smo_0_40fte.json": {
+    "expected_rounded_aud": "196728.00",
+    "expected_exact_numerator": "196728",
+    "expected_exact_denominator": "1",
+    "annualised_1_00fte_aud": "491820.00",
+    "basis": "Queensland Health HR Policy C24 section 1 (MV allowance excluded from 12.75% super base)"
+  },
+  "moca7_cb2025_128_roster_mix.json": {
+    "expected_rounded_aud": "691792.45",
+    "expected_exact_numerator": "13835849",
+    "expected_exact_denominator": "20",
+    "components": "1.0 SMO L23 (491820.00) + 10h SMO OT 270% (3255.40) + 100h On-Call (2650.00) + 5h SMO Recall 270% (1674.15) + 1.0 PHO (190000.00) + 10h PHO OT 2x (1414.40) + 10h Intern OT 2x (978.50)"
+  }
+}

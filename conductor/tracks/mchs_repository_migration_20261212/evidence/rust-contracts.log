@@ -1,0 +1,102 @@
+warning: failed to save last-use data
+This may prevent cargo from accurately tracking what is being used in its global cache. This information is used for automatically removing unused data in the cache.
+
+database or disk is full
+
+Caused by:
+  Error code 13: database or disk is full
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running unittests src/lib.rs (rust/target/debug/deps/nwau_core-f626274c76af1f93)
+
+running 46 tests
+test acute::tests::test_metamorphic_mr3_private_deduction_bounded ... ok
+test acute::tests::test_metamorphic_mr2_icu_additivity ... ok
+test acute::tests::test_metamorphic_mr1_los_monotonicity ... ok
+test acute::tests::test_metamorphic_mr4_permutation_invariance ... ok
+test diagnostics::tests::diagnostic_collector ... ok
+test diagnostics::tests::diagnostic_levels ... ok
+test diagnostics::tests::nwau_error_display ... ok
+test ed::tests::test_ed_aecc_basic_pricing ... ok
+test ed::tests::test_ed_decimal_exact_no_drift ... ok
+test ed::tests::test_ed_eligibility_exclusion ... ok
+test file_io::tests::read_episode_csv_roundtrip ... ok
+test cli::tests::parse_list_calculators ... ok
+test cli::tests::parse_info ... ok
+test cli::tests::parse_calculate_command ... ok
+test accel::tests::test_cpu_batch_evaluation ... ok
+test kernels::tests::acute_2026_kernel_label ... ok
+test kernels::tests::registry_lookup ... ok
+test kernels::tests::acute_kernel_calculates_nwau ... ok
+test file_io::tests::write_and_verify_output_csv ... ok
+test file_io::tests::read_reference_csv_roundtrip ... ok
+test accel::tests::test_device_auto_selection ... ok
+test kernels::tests::acute_kernel_label ... ok
+test manifest::tests::manifest_json_roundtrip ... ok
+test manifest::tests::manifest_with_adjustments ... ok
+test mental_health::tests::test_mh_admitted_lso ... ok
+test mental_health::tests::test_mh_admitted_inlier ... ok
+test accel::tests::test_cpu_bootstrap_distribution ... ok
+test outpatients::tests::test_outpatients_decimal_exact ... ok
+test mental_health::tests::test_mh_decimal_exact_inlier ... ok
+test accel::invariants::tests::test_invariant_determinism ... ok
+test acute::tests::test_numerical_precision_accumulator_drift ... ok
+test outpatients::tests::test_outpatients_multiprovider_adjustment ... ok
+test provenance::tests::provenance_creation ... ok
+test provenance::tests::provenance_json_normalizes_offsets_and_rejects_invalid_timestamps ... ok
+test provenance::tests::provenance_with_optional_fields ... ok
+test registries::tests::drg_registry_acute_fixtures ... ok
+test outpatients::tests::test_outpatients_event_level_basic ... ok
+test registries::tests::drg_registry_bbb_has_bundled_icu ... ok
+test subacute::tests::test_subacute_decimal_exact ... ok
+test registries::tests::separation_mode_registry_defaults ... ok
+test subacute::tests::test_subacute_inlier_pricing ... ok
+test types::tests::episode_output_from_acute ... ok
+test provenance::tests::provenance_json_preserves_legacy_utc_timestamps ... ok
+test types::tests::calculator_id_support_state ... ok
+test types::tests::pricing_year_suffix ... ok
+test types::tests::stream_labels ... ok
+
+test result: ok. 46 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/acute_2025_contract.rs (rust/target/debug/deps/acute_2025_contract-3303853108035306)
+
+running 3 tests
+test acute_2025_contract_records_provenance_and_validation_behavior ... ok
+test acute_2025_kernel_applies_paediatric_and_private_adjustments ... ok
+test acute_2025_fixture_rows_match_the_python_golden_values ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ed_mh_contracts.rs (rust/target/debug/deps/ed_mh_contracts-99b7322b37b2d6af)
+
+running 6 tests
+test test_mh_community_contact_linearity ... ok
+test test_ed_metamorphic_eligibility_zeroing ... ok
+test test_ed_and_mh_decimal_exact_fixed_point_invariants ... ok
+test test_ed_metamorphic_monotonicity_of_weights ... ok
+test test_mh_metamorphic_los_monotonicity_in_lso ... ok
+test test_mh_metamorphic_private_deduction_bounded ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/outpatient_subacute_contracts.rs (rust/target/debug/deps/outpatient_subacute_contracts-568a62ce4a1deb9b)
+
+running 5 tests
+test test_outpatients_metamorphic_multiprov_boost ... ok
+test test_outpatients_metamorphic_multiprov_exemption ... ok
+test test_subacute_metamorphic_inlier_constancy ... ok
+test test_subacute_and_outpatient_decimal_exact ... ok
+test test_subacute_metamorphic_lso_monotonicity ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/phase2_promotion_gate.rs (rust/target/debug/deps/phase2_promotion_gate-a31c3d74d3e668a2)
+
+running 4 tests
+test phase2_defaults_expose_only_acute_as_a_promotable_kernel ... ok
+test phase3_subacute_canary_calculates_inside_bounded_slice ... ok
+test phase3_acute_kernel_remains_promotable ... ok
+test phase3_subacute_non_canary_remains_unsupported_for_promotion ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

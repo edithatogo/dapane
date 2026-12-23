@@ -7,6 +7,7 @@
 #![forbid(unsafe_code)]
 
 mod capacity;
+mod discount;
 mod intervals;
 mod json;
 mod numeric;
@@ -21,6 +22,7 @@ use num_rational::BigRational;
 use num_traits::{ToPrimitive, Zero};
 use serde::{Deserialize, Serialize};
 
+pub use discount::*;
 pub use intervals::*;
 pub use types::*;
 

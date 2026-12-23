@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-12",
+  "scope": "Local application to freshly downloaded exact public source blobs; no remote writes, package installs or hosted acceptance.",
+  "all_patch_application_checks_passed": true,
+  "registry_schema_url": "https://github.com/edithatogo/repository-standards/blob/ea335c0cead1a710bd6696f468538c7509ad277c/schemas/repository-entry.schema.json",
+  "registry_schema_blob_sha": "64c0545023cc60d7f3649a68bb3449c287f8a8d9",
+  "checks": [
+    {
+      "repository": "edithatogo/homebrew-mchs",
+      "baseline_commit": "52ef9fab01bafc0bc8b26b8640b0257538f13d78",
+      "baseline_blob_sha": "0c4ff1f56fcb72f304683cf3dcd5f0092a880761",
+      "patch": "homebrew-mchs-homepage.patch",
+      "patch_sha256": "bc4378ab4074e1bcb0cc128019f302500d306338ebffde65f250fec4ea6c724b",
+      "patch_applied_in_temporary_checkout": true,
+      "remote_changed": false,
+      "before_sha256": "6f987bc4a81f3ac78cbc893d6a502fc572a534905f9f1f89cfc05600ff4ddff3",
+      "after_sha256": "b225d2baab331723e4f66c3bd761e8ab00df71aa25bf2550064842f7f5b07551",
+      "only_homepage_changed": true,
+      "whitespace_check_passed": true
+    },
+    {
+      "repository": "edithatogo/NwauCore.jl",
+      "baseline_commit": "011f7d390877f0bb85b79d9b06a02846d9ae3f2e",
+      "baseline_blob_sha": "de8a9b9f65b174e973e68a29758224e2eeca0073",
+      "patch": "nwaucore-maintenance-links.patch",
+      "patch_sha256": "a956ca8e880b5d4f90d475dc696b18e2a7d8661ba4c570f63ab57308bb623bc2",
+      "patch_applied_in_temporary_checkout": true,
+      "remote_changed": false,
+      "before_sha256": "fb4ec627855f0a85816e1cc01b091a590ae2b7d1335e32e4d3b19d404a6ad8aa",
+      "after_sha256": "ea1811115afb2906f38c6ea6c877f37d79f6e6e399be83f5e7e439725d3eca8a",
+      "only_three_current_guidance_lines_changed": true,
+      "whitespace_check_passed": true
+    },
+    {
+      "repository": "edithatogo/repository-standards",
+      "baseline_commit": "ea335c0cead1a710bd6696f468538c7509ad277c",
+      "baseline_blob_sha": "13911ab877209a83b0c60b234cd03c71904cf1f2",
+      "patch": "repository-standards-retirement.patch",
+      "patch_sha256": "b4e79c900dab3c02eeb6e8bf2c48ed1e56479719323d36e77c69ee90bf1b83aa",
+      "patch_applied_in_temporary_checkout": true,
+      "remote_changed": false,
+      "before_sha256": "2715015aaeb38e5b5c0534479c20474181dbc4d887abddd469c928b63cf79b06",
+      "after_sha256": "196a4b8aa2be37f7a2894c614a1a16dbba462227da5b3419e24226000566053e",
+      "schema_valid": true,
+      "only_three_mchs_fields_changed": true,
+      "all_other_registry_content_unchanged": true,
+      "crlf_preserved": true,
+      "repository_entry_count": 183,
+      "whitespace_check_passed": true
+    }
+  ],
+  "external_acceptance": "not_executed",
+  "ready_to_archive": false,
+  "ready_to_make_private": false,
+  "conductor_validation": {
+    "command": "python scripts/validate_conductor.py",
+    "exit_code": 0,
+    "tracks": 18,
+    "requirements": 12,
+    "tasks": 220,
+    "local_links": 1115,
+    "qualification_scope": "Project records only; runtime and scientific qualification separate."
+  }
+}

@@ -77,7 +77,7 @@ source revision.
 
 | Runner | OS and architecture | Interpreter | ABI |
 | --- | --- | --- | --- |
-| ubuntu-24.04 | Linux x86_64 | CPython 3.15.1 | Interpreter-specific |
+| ubuntu-24.04 | Linux x86_64 | CPython 3.15.2 | Interpreter-specific |
 
 Receipts record the actual Python patch version, libc, operating-system identity,
 Rust/Cargo versions, source commit/tree and input hashes. Wheel tags alone do not
@@ -110,7 +110,7 @@ the workspace, which legitimately also contains the PyO3 wrapper.
 After all candidate builds pass, the release workflow calls the existing provider
 workflow with the same run's CPython 3.15 CLI and wheel. It verifies the candidate
 receipt before checking out the immutable providers, then uses their existing
-verifier in separate locked Python 3.15.2 and 3.15.1 environments. The aggregate
+verifier in separate locked CPython 3.15.2 environments. The aggregate
 matrix depends on this job as well as the build and supply-chain jobs. Standalone
 provider checks remain available on pull requests and pushes to main.
 

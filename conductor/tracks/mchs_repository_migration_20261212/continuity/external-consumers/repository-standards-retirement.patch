@@ -1,0 +1,17 @@
+diff --git a/registry/repositories.json b/registry/repositories.json
+--- a/registry/repositories.json
++++ b/registry/repositories.json
+@@ -2346,10 +2346,10 @@
+       "quality_issue": "https://github.com/edithatogo/mchs/issues/367",
+       "policy_version": 1,
+       "profile": "python",
+-      "support_status": "active",
++      "support_status": "unsupported",
+-      "maintenance_tier": "review_required",
++      "maintenance_tier": "historical",
+       "release_maturity": "review_required",
+-      "canonical_status": "review_required",
++      "canonical_status": "superseded",
+       "supply_chain_profile": "baseline",
+       "managed_files": "detect_and_issue",
+       "verification_receipt": "required",

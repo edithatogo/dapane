@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "scope": "Console-only follow-up to the independently reviewed Pages packet; complete source/build/public verification functions and receipt serialization remain unchanged.",
+  "path": "scripts/verify_mchs_docs.py",
+  "before_sha256": "ca07b623e577fa49ece75495936092f0d72cdf5144be7d531b7a92e1ccaa3045",
+  "after_sha256": "6008d4cc9f1e0206889b22570b08240ba3ee4b41990c49e55bf3251d45920847",
+  "changed_functions": [
+    "main"
+  ],
+  "change": "Retain structured evidence in the receipt and print only fixed completion messages. No public content or receipt fields are copied to routine logs.",
+  "verification_functions_ast_unchanged": [
+    "digest",
+    "safe_relative",
+    "reject_symlinks",
+    "file_for_url",
+    "page_url",
+    "verify_local",
+    "stage",
+    "public_bytes",
+    "verify_public"
+  ],
+  "tests": {
+    "command": "python -m unittest discover -s tests/tooling -p test_mchs_docs.py -v",
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0
+  },
+  "pinned_opengrep": {
+    "version": "2.0.0",
+    "files_scanned": 1,
+    "findings": 0,
+    "errors": 0
+  }
+}

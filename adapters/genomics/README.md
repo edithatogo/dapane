@@ -7,12 +7,12 @@ independently installable.
 
 ## Installation
 
-Build or sync this project with CPython 3.15.1. The `visualization`, `reporting`
+Build or sync this project with CPython 3.15.2. The `visualization`, `reporting`
 and `security` extras select the legacy optional capabilities. The `native`
 extra installs the Dapane binding for valuation.
 
 ```sh
-uv sync --locked --python 3.15.1 --all-extras --no-editable
+uv sync --locked --python 3.15.2 --all-extras --no-editable
 .venv/bin/python --version
 ```
 
@@ -84,7 +84,7 @@ checks the original formula at every target.
 ```
 
 From the checkout or unpacked source distribution, compare two installed
-genomics wheels on the authorised v15 workbook. Use separate Python 3.15.1
+genomics wheels on the authorised v15 workbook. Use separate Python 3.15.2
 environments for the baseline and candidate. Run the comparison script with
 the wheel built alongside it.
 

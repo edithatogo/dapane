@@ -1,0 +1,12 @@
+diff --git a/Formula/nwau-py.rb b/Formula/nwau-py.rb
+--- a/Formula/nwau-py.rb
++++ b/Formula/nwau-py.rb
+@@ -2,7 +2,7 @@
+   include Language::Python::Virtualenv
+ 
+   desc "Utilities for calculating IHACPA National Weighted Activity Units"
+-  homepage "https://github.com/edithatogo/mchs"
++  homepage "https://github.com/edithatogo/dapane/blob/main/docs/mchs-migration.md"
+   url "https://files.pythonhosted.org/packages/90/5f/b64f960d692ac550af6ac05239f34c61f40093cc41d7d9f529c434bb204b/nwau_py-0.2.2.tar.gz"
+   sha256 "c0998035a2e0ceebe913717170994ef668159c6e384524932c55c18fc1ce0480"
+   license "MIT"

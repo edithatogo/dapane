@@ -76,7 +76,7 @@ CAPABILITIES = {
     "installed-workforce-quotation-consumer",
     "installed-manual-extraction-consumer",
 }
-PYTHONS = {"3.15.1"}
+PYTHONS = {"3.15.2"}
 
 
 class AssuranceError(ValueError):
@@ -179,7 +179,7 @@ def validate_provider_lock(pins):
     require(pins.get("qualification") == "passed", "provider qualification is incomplete")
     expected = {
         "workforce": ("edithatogo/microcosting_healthworkforce", "3.15.2"),
-        "genomics": ("edithatogo/microcosting_genomics", "3.15.1"),
+        "genomics": ("edithatogo/microcosting_genomics", "3.15.2"),
     }
     for name, (repository, python) in expected.items():
         provider = pins.get(name, {})

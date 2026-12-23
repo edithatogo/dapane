@@ -4,13 +4,165 @@ Track: [python_two_consumers_20261108](../conductor/tracks/python_two_consumers_
 Status: completed and archived in place after implementation, review and fixes,
 15 November 2026 (Australia/Brisbane; earlier local receipts dated 14 November UTC).
 
+## Workforce conditions and costing on 17 December 2026
+
+The candidate pins Workforce [`cbd28689eb4b2bb74c124879b9d5e9e1901e4977`](https://github.com/edithatogo/microcosting_healthworkforce/commit/cbd28689eb4b2bb74c124879b9d5e9e1901e4977).
+The provider distinguishes an on-call return to finish a remote matter from
+a new workplace recall. A reviewed fixed annual allowance can use the active
+salary divisor. The workbook records how shared exploratory draws replace
+inputs. The WA source records remain candidates. The provider retains
+responsibility for eligibility and for the assumptions in the uncertainty model.
+
+The merged tree matched the tested wheel's source tree. All 109 packaged
+Python files matched the tracked sources, source archive and fresh installation.
+With both wheels installed outside the repositories, the Workforce stage of
+`scripts/verify_provider_consumers.py` passed all 16 checks on Python 3.15.2,
+including exact comparisons with the native CLI. The existing quotation
+digest and Genomics revision are unchanged.
+
+## Workforce dependency-lock refresh on 17 December 2026
+
+The previous candidate pinned Workforce `99a54a11ce7decee5a3215f8f449fc7fb27ef1eb`,
+which includes the security update to `filelock` 4.3.0 in its development
+dependency lock. The provider runtime source is unchanged from the earlier
+first-pay-period candidate; Workforce's automation and source-evidence records
+also changed. The existing quotation artifact digest is unchanged.
+
+## Workforce first-pay-period source refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `e11822be8b2f714b5ab8b3f35fd27d76d61966bc`.
+The provider preserves a published first-pay-period trigger separately from a
+first-full-pay-period trigger. A caller-reviewed interpretation and payroll
+boundary, bound to the complete candidate fingerprint, is required before
+the former becomes an unaccepted quote. The provider's private South Australian
+award-minimum candidate contains 125 rows checked against two PDF extractors;
+its source rights, worker applicability and actual payroll boundary remain unresolved.
+The installed Workforce and Dapane wheels and previously qualified native CLI
+passed the existing Workforce consumer verifier on Python 3.15.2. Dapane does
+not select an entitlement or reproduce the provider's review logic. Hosted
+qualification, including offline security, remains separate.
+
+## Workforce on-call major-day refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `0b40b09581fed0a7eefa477c28c447b5cdfce0f5`.
+Its installed Python 3.15.2 wheel checks the strict-majority local day of a
+continuous reviewed on-call period before reusing its existing started-unit
+pricer. A fictional source-bound Saturday example produced exactly AUD 43.17;
+two periods produced AUD 86.34. The caller reviews the quote, eligibility,
+day category and grouping. Ties and periods without a strict-majority day
+remain for separate interpretation. This is Workforce costing, not a Dapane
+entitlement calculation. The existing Workforce consumer verifier passed with
+the installed provider and Dapane wheels and the previously qualified native
+CLI. Hosted qualification, including offline security, remains separate.
+
+## Workforce historical review refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `702d60acf7469c0052f388dc2def13783f4bea38`.
+Its installed Python 3.15.2 wheel resolves a reviewed historical pay period
+after the supporting instrument has ended. Separately reviewed historical
+salary, payroll-divisor and derived-rule sources produce the same exact AUD 105
+in the Workforce static and dynamic calculations. Source scope, hash,
+publication, retrieval and entitlement-date checks remain separate from the
+review cutoff. The caller must review later changes and actual applicability.
+This is Workforce costing; Dapane does not infer an entitlement or duplicate
+the provider's arithmetic. The existing native quotation artifact is unchanged.
+The existing Workforce consumer verifier also passed with the separately
+installed provider and Dapane wheels and the previously qualified native CLI.
+Hosted qualification, including offline security, is a separate checkpoint.
+
+## Workforce recall-history refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `beb4396c5de0c5328b4ab896b6569eeb2b5bf201`.
+The installed-provider check compares whole and split synthetic recall histories
+and rejects reuse of a processed event or segment ID. Older and externally
+supplied histories cannot detect identities they did not retain. This is a
+Workforce history guard, not a Dapane recall or entitlement calculation.
+The existing native quotation and provider comparisons also passed with the
+installed Python 3.15.2 wheels and previously qualified native CLI. Hosted
+checks, including offline security, remain separate from this local result.
+
+## Workforce wage-quote boundary refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `44092ab95fdf4002e71d8a28cd1babbf7447806e`.
+The installed-provider check selects two published transitional wage
+candidates and confirms that their final published day is usable while a
+later quote is rejected. It also checks that a calendar-dated candidate
+accepts its stated start and rejects intervals starting before it. These
+are Workforce candidate-conversion boundaries; Dapane does not determine
+the rule, an employee's applicability or a payroll period. The prior native
+quotation artifact remains unchanged.
+On Python 3.15.2, separately installed Dapane and Workforce wheels passed
+the Workforce consumer verifier with the previously qualified native CLI;
+the Rust source and lock used by that CLI are unchanged. Hosted checks,
+including offline security, remain separate from this local result.
+
+## Workforce reimbursement provider refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `60ceb0eb798ddf2c3a70d608b111beb978dcdb97`.
+The installed-provider check exercises its explicitly reviewed reimbursement
+sub-limit with fictional course, device and course claims. The Workforce ledger
+prices them at AUD 1,000, 2,000 and 1,000 within their shared balance and
+rejects an unknown claim identity. This is a separate provider calculation;
+Dapane does not calculate or validate the reimbursement sub-limit. The case
+does not establish an actual appointment, approved expense or payment.
+
+## NSW TESL funding provider refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `5a4e26238eddedc280a149802ea0a1f98434b71e`.
+The installed-consumer check reads its source-bound 2022/23 Level 1 TESL
+candidate. For a fictional 3/5 full-time-equivalent year, the
+installed Rust extension and native CLI both calculate AUD 22,800 as funding.
+The separate AUD 76,000 accumulated-balance ceiling is retained as candidate
+data, not added as income, salary or expense. The bulletin was published on
+4 November 2022; the retained bulletin and policy copies were retrieved in
+December 2026. The example prices the historical period using a 4 December 2026
+review cutoff and rejects a cutoff before the retained copies were captured.
+It also rejects an economic-cost policy. Appointment applicability, approved
+claims, historical source identity and actual payment remain separate questions.
+
+## Medicare provider refresh on 4 December 2026
+
+That earlier candidate pinned Workforce `98f66b6a9baa0560582a678407f37c314bfd3503`.
+The installed-consumer check carries its fictional procedural and
+consultation-only recall examples through the same Rust engine and native CLI.
+The procedural item terms total exact AUD `533/2` (266.50); the consultation
+snapshot totals `3693/50` (73.86). The original procedural item counts remain
+one each; the quantities sent for native pricing are explicitly labelled
+pricing weights. These examples do not establish real eligibility, a minimum
+payment or total payroll. Hosted checks remain required on the final revision.
+
+## Recall vehicle provider refresh on 4 December 2026
+
+The earlier candidate pinned Workforce `90d4646954d3950dd7250038d2eb623623bdbf03`.
+The installed-provider check now carries two fictional, reviewed South
+Australian recall journeys through the shared Rust engine: 12 actual kilometres
+and 8.5 deemed kilometres at fictional dated rates. Workforce's exact ledger,
+the installed Dapane extension and the native CLI agree on AUD `403/20`
+(20.15). This checks transport and arithmetic, not actual employee eligibility
+or an applicable mileage rate. The existing Queensland quotation digest remains
+unchanged. Hosted checks remain required on the final revision.
+
+## Provider refresh on 3 December 2026
+
+That candidate pinned Workforce `90c8efa41d095046e64b13ae01c696a4db08d6c1`.
+From its committed source and this Dapane checkout, separately installed
+CPython 3.15.2 wheels passed the Workforce quotation and dated-overtime checks
+and the Genomics handoff checks, including six batch occupancies and a failed
+attempt with retry. Both used the same locally built native wheel and CLI on
+macOS arm64; their exact reports agreed. The package source and wheel passed
+the Genomics distribution check. These local results do not replace the hosted
+Linux release, package, dashboard or security gates on the final PR revision.
+The historical workbook and previous release receipts below retain their
+original source and interpreter identities.
+
 ## Maintained Genomics consumer
 
 Hosted provider runs install Genomics from `adapters/genomics` at the exact
 Dapane revision they check. The `genomics-handoff` stage exercises the Workforce
 quotation, batch and retry cases, native parity and invalid inputs from that
 installed wheel. The Genomics entry in the provider lock identifies the
-historically qualified predecessor revision. [Genomics package](../adapters/genomics/README.md)
+historically qualified predecessor revision; its Python field describes the
+maintained adapter runtime selected for the current qualification. [Genomics package](../adapters/genomics/README.md)
 
 To repeat the historical comparisons with an authorised v15 workbook, run
 `scripts/verify_provider_consumers.py genomics` in the installed environment
@@ -138,11 +290,11 @@ this qualified slice.
 
 ## Installation and compatibility
 
-Workforce retains **CPython 3.15.2**; genomics retains **3.15.1**. They run in
+The current workflow targets **CPython 3.15.2** for both providers. They run in
 separate environments with their own locked dependencies, exchanging the exact
 JSON artifact. Both load the same built CPython 3.15 Dapane wheel and compare
 complete reports against the native CLI built from the same Rust source.
-This does not assert co-installability of the differently pinned providers.
+This does not assert co-installability of the separately locked providers.
 
 The [qualification workflow](../.github/workflows/provider-consumers.yml)
 builds provider wheels and installs them without editable source imports.
@@ -162,10 +314,10 @@ selects the prior provider release or historical entry point, original source
 artifact and recorded policy. It does not silently relabel historical outputs
 under a corrected rate or method.
 
-The historical Linux x86_64 CPython 3.12–3.15 runs are recorded in [runtime verification](runtime-verification.md) and the CI evidence below. The current [release matrix](release-assurance.md) selects CPython 3.15.1.
+The historical Linux x86_64 CPython 3.12–3.15 runs are recorded in [runtime verification](runtime-verification.md) and the CI evidence below. The current [release matrix](release-assurance.md) selects CPython 3.15.2.
 No new macOS, Windows, ARM, PyPy, free-threaded or stable-ABI support is inferred.
-The packages remain unpublished candidates; licence and release-assurance work
-retain their separate prerequisites.
+The current provider and Dapane candidates retain their own release-assurance
+prerequisites. Published Dapane releases are recorded in [release assurance](release-assurance.md).
 
 ## Verification record
 
@@ -332,4 +484,8 @@ One declared hour over three elapsed hours splits into one third and two
 thirds. The exact total is AUD `11453/300` and the native line-rounded total
 is AUD 38.18.
 
-The current provider pin is the Workforce main merge `88583ba8b101e105cba27be6f06a433cd1d51ca6`. The qualification also checks the existing Queensland HP3.1 artifact against its recorded digest. [Workforce #308](https://github.com/edithatogo/microcosting_healthworkforce/pull/308)
+At that checkpoint the provider pin was the Workforce main merge
+`40bb1216e4f02f4b8af712885eb1ebe6bfe99dfe`. The installed Workforce
+check on Python 3.15.2 reproduced the Queensland HP3.1 quotation digest and
+the dated overtime results above.
+[Workforce #507](https://github.com/edithatogo/microcosting_healthworkforce/pull/507)

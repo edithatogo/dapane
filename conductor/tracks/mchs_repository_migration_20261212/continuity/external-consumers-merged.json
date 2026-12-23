@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "status": "merged_and_verified",
+  "prepared_at_utc": "2026-12-12T09:27:09.185Z",
+  "source_repository": "edithatogo/mchs",
+  "destination_repository": "edithatogo/dapane",
+  "receiving_main_confirmed": true,
+  "receiving_main_sha": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+  "required_receiving_paths": [
+    "docs/mchs-migration.md",
+    "providers/mchs/julia-binding/",
+    "providers/mchs/conductor/tracks/julia_monorepo_consolidation_20261101/"
+  ],
+  "receiving_links_verified": true,
+  "consumers": [
+    {
+      "repository": "edithatogo/homebrew-mchs",
+      "number": 11,
+      "url": "https://github.com/edithatogo/homebrew-mchs/pull/11",
+      "state": "closed",
+      "draft": false,
+      "merged": true,
+      "expected_head_sha": "5014c7ca8b255eef1bbeb523a4da54cea7e87af5",
+      "observed_head_sha": "5014c7ca8b255eef1bbeb523a4da54cea7e87af5",
+      "observed_pr_base_sha": "52ef9fab01bafc0bc8b26b8640b0257538f13d78",
+      "current_main_sha": "54b5ff3bdd4a28c815ec0950ddce3a154491f56d",
+      "branch_reports_protected": false,
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "allowed_merge_methods": {
+        "merge": false,
+        "squash": true,
+        "rebase": false
+      },
+      "planned_merge_method": "squash",
+      "files": [
+        {
+          "path": "Formula/nwau-py.rb",
+          "blob_sha": "477f9eb10d52278add534baeb4144db0e06209ea",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "accepted_concurrent_work": {
+        "commits": 3,
+        "files": [
+          {
+            "path": ".github/dependabot.yml",
+            "blob_sha": "ca79ca5b4d5245d3dbcf49889b73d7fd0f076132",
+            "status": "added"
+          },
+          {
+            "path": ".github/workflows/privacy-secrets.yml",
+            "blob_sha": "96b55a5ea7a1244375e25b98d23f864473127462",
+            "status": "modified"
+          },
+          {
+            "path": ".pre-commit-config.yaml",
+            "blob_sha": "c99b8480e8193a74df9f4240af419c59a39cc475",
+            "status": "added"
+          },
+          {
+            "path": "renovate.json",
+            "blob_sha": "1c5b3ba6a04034c0ab4d4e0becdcd9c370177780",
+            "status": "added"
+          }
+        ],
+        "overlaps_cutover_files": false
+      },
+      "checks": [
+        {
+          "id": 150558323444,
+          "name": "privacy-and-secrets",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "5014c7ca8b255eef1bbeb523a4da54cea7e87af5",
+          "url": "https://github.com/edithatogo/homebrew-mchs/actions/runs/48951115069/job/150558323444"
+        }
+      ],
+      "ready_transition_performed": true,
+      "merge_performed": true,
+      "merge_result": {
+        "sha": "54b5ff3bdd4a28c815ec0950ddce3a154491f56d",
+        "merged": true,
+        "message": "Pull Request successfully merged"
+      },
+      "pr_id": 5789694272,
+      "actual_merge_method": "squash",
+      "merged_at": "2026-12-12T09:32:38Z",
+      "premerge_main_sha": "0b026af08a5ae34b0b347bb7858c521f2d8a8006",
+      "final_verified_blob_sha": "477f9eb10d52278add534baeb4144db0e06209ea",
+      "final_file_url": "https://github.com/edithatogo/homebrew-mchs/blob/54b5ff3bdd4a28c815ec0950ddce3a154491f56d/Formula/nwau-py.rb",
+      "expected_head_accepted": true,
+      "premerge_checks": [
+        {
+          "id": 150558323444,
+          "name": "privacy-and-secrets",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "5014c7ca8b255eef1bbeb523a4da54cea7e87af5",
+          "url": "https://github.com/edithatogo/homebrew-mchs/actions/runs/48951115069/job/150558323444"
+        }
+      ],
+      "postmerge_verification": {
+        "pr_closed_and_merged": true,
+        "default_branch_matches_merge_commit": true,
+        "parent_is_observed_current_main": true,
+        "diff_from_current_main_paths": [
+          {
+            "path": "Formula/nwau-py.rb",
+            "blob_sha": "477f9eb10d52278add534baeb4144db0e06209ea",
+            "additions": 1,
+            "deletions": 1
+          }
+        ],
+        "only_expected_metadata_file_changed": true,
+        "expected_target_blob_verified": true,
+        "all_unrelated_accepted_main_files_preserved": true
+      }
+    },
+    {
+      "repository": "edithatogo/NwauCore.jl",
+      "number": 14,
+      "url": "https://github.com/edithatogo/NwauCore.jl/pull/14",
+      "state": "closed",
+      "draft": false,
+      "merged": true,
+      "expected_head_sha": "a62e5eb2f73d32c1d09664890a420f7d35d0ac86",
+      "observed_head_sha": "a62e5eb2f73d32c1d09664890a420f7d35d0ac86",
+      "observed_pr_base_sha": "011f7d390877f0bb85b79d9b06a02846d9ae3f2e",
+      "current_main_sha": "acc17c25b51daa1af60711de227913c07f55d164",
+      "branch_reports_protected": false,
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "allowed_merge_methods": {
+        "merge": false,
+        "squash": true,
+        "rebase": false
+      },
+      "planned_merge_method": "squash",
+      "files": [
+        {
+          "path": "README.md",
+          "blob_sha": "4c12fb94390b1684a80bbfedf2477ef511b95bb9",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 3
+        }
+      ],
+      "accepted_concurrent_work": {
+        "commits": 2,
+        "files": [
+          {
+            "path": ".github/dependabot.yml",
+            "blob_sha": "ca79ca5b4d5245d3dbcf49889b73d7fd0f076132",
+            "status": "added"
+          },
+          {
+            "path": ".github/workflows/privacy-secrets.yml",
+            "blob_sha": "3adfafe6f3c24238ef9d6e01f9f8f1360d1d8786",
+            "status": "modified"
+          },
+          {
+            "path": ".pre-commit-config.yaml",
+            "blob_sha": "c99b8480e8193a74df9f4240af419c59a39cc475",
+            "status": "added"
+          },
+          {
+            "path": "renovate.json",
+            "blob_sha": "1c5b3ba6a04034c0ab4d4e0becdcd9c370177780",
+            "status": "added"
+          }
+        ],
+        "overlaps_cutover_files": false
+      },
+      "checks": [
+        {
+          "id": 150558591043,
+          "name": "fair-software",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a62e5eb2f73d32c1d09664890a420f7d35d0ac86",
+          "url": "https://github.com/edithatogo/NwauCore.jl/actions/runs/48951195526/job/150558591043"
+        },
+        {
+          "id": 150558590992,
+          "name": "privacy-and-secrets",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a62e5eb2f73d32c1d09664890a420f7d35d0ac86",
+          "url": "https://github.com/edithatogo/NwauCore.jl/actions/runs/48951195498/job/150558590992"
+        }
+      ],
+      "ready_transition_performed": true,
+      "merge_performed": true,
+      "merge_result": {
+        "sha": "acc17c25b51daa1af60711de227913c07f55d164",
+        "merged": true,
+        "message": "Pull Request successfully merged"
+      },
+      "pr_id": 5789701653,
+      "actual_merge_method": "squash",
+      "merged_at": "2026-12-12T09:33:06Z",
+      "premerge_main_sha": "f8f67205d57ac0ef01ad78257e877d767d9977c1",
+      "final_verified_blob_sha": "4c12fb94390b1684a80bbfedf2477ef511b95bb9",
+      "final_file_url": "https://github.com/edithatogo/NwauCore.jl/blob/acc17c25b51daa1af60711de227913c07f55d164/README.md",
+      "expected_head_accepted": true,
+      "premerge_checks": [
+        {
+          "id": 150558591043,
+          "name": "fair-software",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a62e5eb2f73d32c1d09664890a420f7d35d0ac86",
+          "url": "https://github.com/edithatogo/NwauCore.jl/actions/runs/48951195526/job/150558591043"
+        },
+        {
+          "id": 150558590992,
+          "name": "privacy-and-secrets",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a62e5eb2f73d32c1d09664890a420f7d35d0ac86",
+          "url": "https://github.com/edithatogo/NwauCore.jl/actions/runs/48951195498/job/150558590992"
+        }
+      ],
+      "postmerge_verification": {
+        "pr_closed_and_merged": true,
+        "default_branch_matches_merge_commit": true,
+        "parent_is_observed_current_main": true,
+        "diff_from_current_main_paths": [
+          {
+            "path": "README.md",
+            "blob_sha": "4c12fb94390b1684a80bbfedf2477ef511b95bb9",
+            "additions": 3,
+            "deletions": 3
+          }
+        ],
+        "only_expected_metadata_file_changed": true,
+        "expected_target_blob_verified": true,
+        "all_unrelated_accepted_main_files_preserved": true
+      }
+    }
+  ],
+  "scope": "Homepage/current development links only. Package identities, downloads, dependency metadata and accepted concurrent policy work must remain preserved. Normal squash merge is the only enabled merge method in both repositories; no bypass or forced update.",
+  "remote_mutations": [
+    {
+      "repository": "edithatogo/homebrew-mchs",
+      "pr_number": 11,
+      "operation": "mark_ready"
+    },
+    {
+      "repository": "edithatogo/homebrew-mchs",
+      "pr_number": 11,
+      "operation": "squash_merge",
+      "expected_head_sha": "5014c7ca8b255eef1bbeb523a4da54cea7e87af5",
+      "result_commit_sha": "54b5ff3bdd4a28c815ec0950ddce3a154491f56d"
+    },
+    {
+      "repository": "edithatogo/NwauCore.jl",
+      "pr_number": 14,
+      "operation": "mark_ready"
+    },
+    {
+      "repository": "edithatogo/NwauCore.jl",
+      "pr_number": 14,
+      "operation": "squash_merge",
+      "expected_head_sha": "a62e5eb2f73d32c1d09664890a420f7d35d0ac86",
+      "result_commit_sha": "acc17c25b51daa1af60711de227913c07f55d164"
+    }
+  ],
+  "receiving_link_receipt": "mchs-consumer-destination-links.json",
+  "completed_at_utc": "2026-12-12T09:33:24.822Z",
+  "no_bypass_used": true,
+  "repository_settings_changed": false,
+  "receiving_link_verification": {
+    "observed_at_utc": "2026-12-12T09:32:11.678193+00:00",
+    "authentication": "none",
+    "accepted_receiving_sha": "d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98",
+    "requests": [
+      {
+        "url": "https://github.com/edithatogo/dapane/blob/d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98/docs/mchs-migration.md",
+        "status": 200,
+        "final_url": "https://github.com/edithatogo/dapane/blob/d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98/docs/mchs-migration.md",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://github.com/edithatogo/dapane/tree/d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98/providers/mchs/julia-binding",
+        "status": 200,
+        "final_url": "https://github.com/edithatogo/dapane/tree/d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98/providers/mchs/julia-binding",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://github.com/edithatogo/dapane/tree/d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98/providers/mchs/conductor/tracks/julia_monorepo_consolidation_20261101",
+        "status": 200,
+        "final_url": "https://github.com/edithatogo/dapane/tree/d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98/providers/mchs/conductor/tracks/julia_monorepo_consolidation_20261101",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://github.com/edithatogo/dapane/blob/main/docs/mchs-migration.md",
+        "status": 200,
+        "final_url": "https://github.com/edithatogo/dapane/blob/main/docs/mchs-migration.md",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://github.com/edithatogo/dapane/tree/main/providers/mchs/julia-binding",
+        "status": 200,
+        "final_url": "https://github.com/edithatogo/dapane/tree/main/providers/mchs/julia-binding",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://github.com/edithatogo/dapane/tree/main/providers/mchs/conductor/tracks/julia_monorepo_consolidation_20261101",
+        "status": 200,
+        "final_url": "https://github.com/edithatogo/dapane/tree/main/providers/mchs/conductor/tracks/julia_monorepo_consolidation_20261101",
+        "content_type": "text/html; charset=utf-8"
+      }
+    ],
+    "all_passed": true
+  },
+  "receiving_link_receipt_sha256": "6626ff38d7ebdb2e5908bbb724b412fcc1d847627ae766cd8393133cf3098f03"
+}

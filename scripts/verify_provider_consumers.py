@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Qualify installed domain consumers; all valuation stays in the Rust engine.
+"""Qualify installed consumers and the separate Workforce expense ledger.
 
+Native Dapane valuation stays in the Rust engine. The Workforce-only expense
+check calls its own ledger; it does not add a reimbursement rule to Dapane.
 This is verification tooling, not an alternative costing implementation.
 Expected values are independently specified constants. Generated requests,
 workbook observations and reports stay in the caller's temporary output directory.
@@ -17,7 +19,8 @@ import importlib.util
 import json
 import subprocess
 import sys
-from datetime import date
+from dataclasses import replace
+from datetime import UTC, date, datetime, timedelta
 from fractions import Fraction
 from pathlib import Path
 
@@ -147,6 +150,386 @@ def verify_dated_workforce(args, adapter):
     assert split_report["totals"]["rounded"] == "38.18"
 
 
+def verify_sa_quote_parity(
+    args,
+    adapter,
+    dapane,
+    release,
+    quantities,
+    *,
+    target,
+    unit,
+    component_basis,
+    digest,
+    total,
+    rounded,
+    expected_lines,
+):
+    """Export reviewed fictional quantities and compare both native entry points."""
+    bindings = tuple(
+        adapter.DapaneQuoteBinding(
+            provider_quote_id=quote.quote_id,
+            quote_id=quote.quote_id,
+            target=target,
+            unit=unit,
+            per_quantity="1",
+            components=(quote.component,),
+            component_basis=component_basis,
+            price_year=2022,
+        )
+        for quote in release.quotes
+    )
+    artifact = adapter.export_dapane_quotes(release, bindings)
+    encoded = json.dumps(artifact, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    assert adapter.load_dapane_quotes_json(encoded, expected_sha256=digest) == artifact
+    options = {
+        "expected_sha256": digest,
+        "run_id": target,
+        "knowledge_cutoff": date(2026, 12, 4),
+    }
+    packet = adapter.build_dapane_request(encoded, quantities, **options)
+    before = copy.deepcopy(packet)
+    report = dapane.evaluate(packet)
+    assert packet == before
+    assert report == adapter.evaluate_dapane(encoded, quantities, **options)
+    assert exact(report["totals"]["exact"]) == total
+    assert report["totals"]["rounded"] == rounded
+    assert len(report["lines"]) == len(expected_lines)
+    assert {
+        line["source"]["id"]: exact(line["exact"]) for line in report["lines"]
+    } == expected_lines
+    native_parity(packet, args.cli, report)
+    return report
+
+
+def verify_sa_recall_vehicle(args, adapter, dapane):
+    """Carry reviewed fictional recall distances through the native engine."""
+    recall = importlib.import_module("microcosting_healthworkforce.sa_recall_vehicle")
+    quotes = importlib.import_module("microcosting_healthworkforce.unit_quotes")
+    example = args.provider_root / "examples/unit_quotes"
+    release = quotes.UnitQuoteRelease.model_validate_json(
+        (example / "sa_recall_vehicle_release.json").read_bytes()
+    )
+    request = recall.SaRecallVehicleRequest.model_validate_json(
+        (example / "sa_recall_vehicle_request.json").read_bytes()
+    )
+    selection = recall.price_sa_recall_vehicle(release, request)
+    assert selection.distance_bases == ("actual_shortest", "deemed")
+    quantities = tuple(row.quantity for row in selection.prices.rows)
+    assert tuple(quantity.quantity for quantity in quantities) == (Fraction(12), Fraction(17, 2))
+    assert selection.prices.total == Fraction(403, 20)
+    report = verify_sa_quote_parity(
+        args,
+        adapter,
+        dapane,
+        release,
+        quantities,
+        target="fictional-sa-recall-vehicle",
+        unit="km",
+        component_basis="Fictional reviewed private-vehicle mileage",
+        digest="c849247c2cc50f09a3bcb252da6c754360102f22811c215c60bf940bc2606e14",
+        total=selection.prices.total,
+        rounded="20.15",
+        expected_lines={row.quantity.quantity_id: row.cost for row in selection.prices.rows},
+    )
+    (args.output / "workforce-sa-recall-vehicle.json").write_text(
+        json.dumps({"distance_bases": selection.distance_bases, "report": report}, sort_keys=True),
+        encoding="utf-8",
+    )
+
+
+def verify_sa_medicare_recall(args, adapter, dapane):
+    """Price provider-selected item factors without relabelling the item counts."""
+    recall = importlib.import_module("microcosting_healthworkforce.sa_medicare_recall")
+    quotes = importlib.import_module("microcosting_healthworkforce.unit_quotes")
+    example = args.provider_root / "examples/unit_quotes"
+    release = quotes.UnitQuoteRelease.model_validate_json(
+        (example / "sa_medicare_release.json").read_bytes()
+    )
+    request = recall.SaMedicareRecallRequest.model_validate_json(
+        (example / "sa_medicare_request.json").read_bytes()
+    )
+    selection = recall.price_sa_medicare_recall(release, request)
+    assert tuple(row.quantity.quantity for row in selection.base_prices.rows) == (1, 1, 1)
+    assert selection.item_factors == (Fraction(13, 10), Fraction(39, 40), Fraction(39, 40))
+    assert selection.item_amounts == (Fraction(130), Fraction(78), Fraction(117, 2))
+    assert selection.item_terms_total == Fraction(533, 2)
+    weights = tuple(
+        quotes.QuoteQuantity(
+            quantity_id=row.quantity.quantity_id,
+            quote_id=row.quote.quote_id,
+            unit="item",
+            quantity=row.quantity.quantity * factor,
+            valued_on=row.quantity.valued_on,
+            quantity_kind="analyst_assumption",
+            basis="Fictional pricing weight; the original item count remains one",
+        )
+        for row, factor in zip(selection.base_prices.rows, selection.item_factors, strict=True)
+    )
+    report = verify_sa_quote_parity(
+        args,
+        adapter,
+        dapane,
+        release,
+        weights,
+        target="fictional-sa-medicare-recall",
+        unit="item",
+        component_basis="Fictional procedural payment pricing weight",
+        digest="a48bc26a8d34dfb07f5f948685d10db5bbc031568f5ca74753d0c25ee0cc776f",
+        total=selection.item_terms_total,
+        rounded="266.50",
+        expected_lines={
+            item.item_id: amount
+            for item, amount in zip(request.items, selection.item_amounts, strict=True)
+        },
+    )
+    (args.output / "workforce-sa-medicare-recall.json").write_text(
+        json.dumps(
+            {
+                "item_counts": [str(row.quantity.quantity) for row in selection.base_prices.rows],
+                "factors": [str(f) for f in selection.item_factors],
+                "report": report,
+            },
+            sort_keys=True,
+        ),
+        encoding="utf-8",
+    )
+
+
+def verify_sa_consultation(args, adapter, dapane):
+    """Compare the existing snapshot calculation with native pricing."""
+    quotes = importlib.import_module("microcosting_healthworkforce.unit_quotes")
+    example = args.provider_root / "examples/unit_quotes"
+    release = quotes.UnitQuoteRelease.model_validate_json(
+        (example / "sa_consultation_release.json").read_bytes()
+    )
+    request = json.loads((example / "sa_consultation_request.json").read_text())
+    quantities = tuple(
+        quotes.QuoteQuantity.model_validate_json(json.dumps(row)) for row in request["quantities"]
+    )
+    assert tuple(q.quantity for q in quantities) == (Fraction(3, 8), Fraction(3, 4))
+    selection = quotes.price_units(release, quantities)
+    assert tuple(row.cost for row in selection.rows) == (Fraction(45), Fraction(1443, 50))
+    assert selection.total == Fraction(3693, 50)
+    report = verify_sa_quote_parity(
+        args,
+        adapter,
+        dapane,
+        release,
+        quantities,
+        target="fictional-sa-consultation",
+        unit="hour",
+        component_basis="Fictional consultation pricing allocation",
+        digest="718d9daaef9254909d3f71f1eab3504ee2dc8ac398184edb557a7c9bd919e06a",
+        total=selection.total,
+        rounded="73.86",
+        expected_lines={row.quantity.quantity_id: row.cost for row in selection.rows},
+    )
+    (args.output / "workforce-sa-consultation.json").write_text(
+        json.dumps(report, sort_keys=True), encoding="utf-8"
+    )
+
+
+def verify_nsw_tesl_funding(args, dapane):
+    """Value a fictional funding allocation without creating an expense."""
+    candidates = importlib.import_module("microcosting_healthworkforce.condition_candidates")
+    coverage = importlib.import_module("microcosting_healthworkforce.source_coverage_handoff")
+    path = (
+        args.provider_root / "conductor/reviews/workforce-nsw-tesl-funding-source-candidates.json"
+    )
+    candidate = candidates.PublishedFundingCandidate.model_validate_json(path.read_bytes())
+    sources = coverage.load_coverage_handoff(args.provider_root).portfolio.sources
+    candidate.check_sources(sources)
+    source = next(item for item in sources.records if item.source_id == candidate.source_id)
+    policy = next(item for item in sources.records if item.source_id == candidate.policy_source_id)
+    assert source.applicability == "unresolved" and source.published_on == date(2022, 11, 4)
+    assert policy.applicability == "unresolved" and policy.published_on == date(2019, 9, 3)
+    assert (candidate.allocation_unit, candidate.ceiling_unit) == ("AUD/year", "AUD")
+    assert (candidate.annual_allocation_aud, candidate.accumulation_ceiling_aud) == (
+        "38000",
+        "76000",
+    )
+    reviewed_on = date(2026, 12, 4)
+    for record in (source, policy):
+        record.require_published_by(reviewed_on)
+        record.require_retrieved_by(reviewed_on)
+
+    request = json.loads((args.dapane_root / "fixtures/activity-funding.json").read_text())
+    assert len(request["quotes"]) == len(request["usage"]) == 1, (
+        "The funding fixture must contain one quote and one usage"
+    )
+    request["run_id"] = "fictional-nsw-tesl-funding"
+    request["knowledge_cutoff"] = reviewed_on.isoformat()
+    request["policy"]["price_year"] = 2022
+    quote = request["quotes"][0]
+    quote.update(
+        target="nsw_tesl_funding",
+        unit="fte_year",
+        amount=candidate.annual_allocation_aud,
+        price_year=2022,
+        valid_from=candidate.starts_on.isoformat(),
+        valid_to=candidate.ends_on.isoformat(),
+        known_from=reviewed_on.isoformat(),
+        source={
+            "id": source.source_id,
+            "version": "2022-23",
+            "evidence": "derived",
+            "access": "public",
+            "validation": "source_verified",
+            "content_digest": "sha256:" + candidate.source_sha256,
+            "locator": source.uri,
+        },
+    )
+    usage = request["usage"][0]
+    usage.update(
+        target=quote["target"],
+        unit=quote["unit"],
+        quantity={"numerator": "3", "denominator": "5"},
+        service_date=source.published_on.isoformat(),
+    )
+    report = dapane.evaluate(request)
+    assert report["policy"]["basis"] == "funding"
+    assert report["quote_snapshots"][0]["source"]["content_digest"] == (
+        "sha256:" + candidate.source_sha256
+    )
+    assert len(report["lines"]) == 1
+    assert exact(report["totals"]["exact"]) == Fraction(22800)
+    assert report["totals"]["rounded"] == "22800.00"
+    native_parity(request, args.cli, report)
+    wrong_basis = copy.deepcopy(request)
+    wrong_basis["policy"]["basis"] = "economic_cost"
+    rejected(lambda: dapane.evaluate(wrong_basis), "valuation_mismatch")
+    before_capture = date(2022, 11, 4)
+    for record in (source, policy):
+        rejected(lambda: record.require_retrieved_by(before_capture))
+    before_review = copy.deepcopy(request)
+    before_review["knowledge_cutoff"] = before_capture.isoformat()
+    rejected(lambda: dapane.evaluate(before_review), "quote_not_known")
+    before_publication = copy.deepcopy(request)
+    before_publication["knowledge_cutoff"] = "2022-11-03"
+    rejected(lambda: dapane.evaluate(before_publication), "quote_not_known")
+    (args.output / "workforce-nsw-tesl-funding.json").write_text(
+        json.dumps(report, sort_keys=True), encoding="utf-8"
+    )
+
+
+def verify_workforce_subcaps(args):
+    """Check the installed provider's expense caps independently of Dapane."""
+    reimbursement = importlib.import_module("microcosting_healthworkforce.reimbursement")
+    path = args.dapane_root / "fixtures/workforce/nsw-tesl-subcaps.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    period = reimbursement.ReimbursementPeriod.model_validate_json(json.dumps(payload))
+    ledger = reimbursement.build_reimbursement_ledger(period)
+    assert [row.cost for row in ledger.rows] == [Fraction(1000), Fraction(2000), Fraction(1000)]
+    assert ledger.total == Fraction(4000)
+    assert [(item.subcap_id, item.remaining) for item in ledger.subcaps_remaining] == [
+        ("device", Fraction(0))
+    ]
+    invalid = copy.deepcopy(payload)
+    invalid["subcaps"][0]["claim_ids"] = ["missing"]
+    rejected(lambda: reimbursement.ReimbursementPeriod.model_validate_json(json.dumps(invalid)))
+    (args.output / "workforce-nsw-tesl-subcaps.json").write_text(
+        json.dumps(
+            {
+                "claim_costs": [str(row.cost) for row in ledger.rows],
+                "total": str(ledger.total),
+                "subcaps_remaining": {
+                    item.subcap_id: str(item.remaining) for item in ledger.subcaps_remaining
+                },
+            },
+            sort_keys=True,
+        ),
+        encoding="utf-8",
+    )
+
+
+def verify_workforce_wage_boundary(args):
+    """Check the provider's published dates without inferring eligibility."""
+    candidates = importlib.import_module("microcosting_healthworkforce.condition_candidates")
+    source = args.provider_root / "conductor/reviews/workforce-national-award-source-rates.json"
+    batch = candidates.PublishedWageCandidates.model_validate_json(source.read_bytes())
+    for candidate_id in (
+        "ma000027-dental-assistant-level3-20260701",
+        "ma000027-pathology-collector-level5-20260701",
+    ):
+        wage = next(row for row in batch.records if row.candidate_id == candidate_id)
+        assert wage.last_published_day == date(2026, 12, 31)
+        kwargs = {"component": "salary", "known_from": date(2026, 12, 1)}
+        quote = candidates.published_wage_quote(
+            wage, "hour", period=(date(2026, 12, 31), date(2027, 1, 1)), **kwargs
+        )
+        assert quote.status == "candidate"
+        assert str(quote.amount) == wage.amounts_aud["hour"]
+        try:
+            candidates.published_wage_quote(
+                wage, "hour", period=(date(2027, 1, 1), date(2027, 2, 1)), **kwargs
+            )
+        except ValueError as error:
+            assert "last published day" in str(error)
+        else:
+            raise AssertionError("Workforce accepted a quote beyond the published table")
+
+    source = args.provider_root / "conductor/reviews/workforce-held-public-wage-source-rates.json"
+    batch = candidates.PublishedWageCandidates.model_validate_json(source.read_bytes())
+    wage = next(
+        row
+        for row in batch.records
+        if row.candidate_id == "nt-schedule-11-ao3-salary-row-1-2025-11-17"
+    )
+    assert wage.date_basis == "calendar" and wage.trigger_on == date(2025, 11, 17)
+    kwargs = {"component": "salary", "known_from": date(2025, 11, 18)}
+    quote = candidates.published_wage_quote(
+        wage, "year", period=(date(2025, 11, 17), date(2025, 11, 18)), **kwargs
+    )
+    assert quote.status == "candidate" and str(quote.amount) == wage.amounts_aud["year"]
+    for period in (
+        (date(2025, 11, 16), date(2025, 11, 17)),
+        (date(2025, 11, 16), date(2025, 11, 18)),
+    ):
+        try:
+            candidates.published_wage_quote(wage, "year", period=period, **kwargs)
+        except ValueError as error:
+            assert "published calendar trigger" in str(error)
+        else:
+            raise AssertionError("Workforce accepted a quote before the published date")
+
+
+def verify_workforce_recall_history(args):
+    """Check the installed provider's cross-batch identity guard."""
+    recall = importlib.import_module("microcosting_healthworkforce.recall_exclusions")
+    start = datetime(2026, 1, 1, 10, tzinfo=UTC)
+
+    def episode(identity, at):
+        segment = recall.RecallSegment(identity + ":work", "work", at, at + timedelta(minutes=5))
+        return recall.RecallEpisode(identity, "synthetic-worker", at, (segment,))
+
+    events = (episode("first", start), episode("later", start + timedelta(hours=2)))
+    history = recall.RecallHistory("synthetic-worker", start, None, complete=True)
+    method, window = "previous_commencement_half_open_v1", timedelta(hours=1)
+    whole = recall.partition_repeat_recalls(events, window, history, method)
+    first = recall.partition_repeat_recalls(events[:1], window, history, method)
+    later = recall.partition_repeat_recalls(events[1:], window, first.next_history, method)
+    assert whole.recalls == first.recalls + later.recalls
+    assert whole.next_history == later.next_history
+    for duplicate in (
+        replace(events[1], event_id=events[0].event_id),
+        replace(
+            events[1],
+            segments=(replace(events[1].segments[0], segment_id=events[0].segments[0].segment_id),),
+        ),
+    ):
+        try:
+            recall.partition_repeat_recalls((duplicate,), window, first.next_history, method)
+        except ValueError as error:
+            assert "unique" in str(error)
+        else:
+            raise AssertionError("Workforce accepted a reused recall identity")
+    (args.output / "workforce-recall-history.json").write_text(
+        json.dumps({"whole_and_split_equal": True, "duplicate_ids_rejected": True}),
+        encoding="utf-8",
+    )
+
+
 def workforce(args, dapane):
     """Export a real provider release and price explicit synthetic staff exposure."""
     assert sys.version_info[:3] == (3, 15, 2), sys.version
@@ -240,6 +623,13 @@ def workforce(args, dapane):
         encoding="utf-8",
     )
     verify_dated_workforce(args, adapter)
+    verify_sa_recall_vehicle(args, adapter, dapane)
+    verify_sa_medicare_recall(args, adapter, dapane)
+    verify_sa_consultation(args, adapter, dapane)
+    verify_nsw_tesl_funding(args, dapane)
+    verify_workforce_subcaps(args)
+    verify_workforce_wage_boundary(args)
+    verify_workforce_recall_history(args)
     return [
         "installed-workforce-and-legacy-identity",
         "source-selected-dated-release",
@@ -248,6 +638,14 @@ def workforce(args, dapane):
         "duplicate-components-and-tampered-artifact-rejected",
         "exact-hour-minute-transport",
         "dated-workforce-award-overtime-and-legacy-parity",
+        "sa-recall-vehicle-distance-selection-and-native-parity",
+        "sa-medicare-procedural-weights-and-native-parity",
+        "sa-consultation-snapshot-and-native-parity",
+        "nsw-tesl-funding-view-and-native-parity",
+        "workforce-only-reviewed-reimbursement-subcaps",
+        "workforce-only-published-wage-boundary",
+        "workforce-only-calendar-wage-start",
+        "workforce-only-recall-history-identities",
     ]
 
 
@@ -472,7 +870,7 @@ def verify_genomics_cost_stages(args, dapane, workbook, legacy):
 
 def genomics(args, dapane):
     """Consume the workforce file in the independently pinned genomic environment."""
-    assert sys.version_info[:3] == (3, 15, 1), sys.version
+    assert sys.version_info[:3] == (3, 15, 2), sys.version
     installed("genomics_microcosting", "genomics-microcosting", args.provider_root)
     assert importlib.util.find_spec("microcosting_healthworkforce") is None
     adapter = importlib.import_module("genomics_microcosting.dapane_adapter")

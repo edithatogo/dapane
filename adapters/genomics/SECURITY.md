@@ -2,7 +2,7 @@
 
 ## Supported configuration
 
-Use the locked environment on Python 3.15.1. Static, package, privacy and hosted
+Use the locked environment on Python 3.15.2. Static, package, privacy and hosted
 qualification gates are recorded in Conductor; local test success does not establish
 production deployment or scientific acceptance.
 

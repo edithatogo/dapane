@@ -223,7 +223,7 @@ def _check_metadata(wheel_metadata: Message, source_metadata: Message) -> None:
             message = f"Distribution metadata disagrees: {field}"
             raise ValueError(message)
     if (
-        wheel_metadata["Requires-Python"] != "==3.15.1"
+        wheel_metadata["Requires-Python"] != "==3.15.2"
         or wheel_metadata["License-Expression"] != "Apache-2.0"
     ):
         message = "Distribution runtime/licence policy disagrees with the project"

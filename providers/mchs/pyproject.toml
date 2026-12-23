@@ -1,0 +1,115 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nwau_py"
+version = "0.2.2"
+description = "Utilities for calculating IHACPA National Weighted Activity Units"
+authors = [{name="IHACPA"}]
+readme = "nwau_py/README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.15.1,<3.16"
+dependencies = [
+    "click",
+    "lightgbm",
+    "msgpack>=1.2.1",
+    "numpy",
+    "pyarrow",
+    "pydantic",
+    "polars",
+    "narwhals>=2.28.0",
+    "pyreadstat",
+    "pyxlsb",
+    "pyyaml>=6.0.3",
+]
+
+[dependency-groups]
+dev = [
+    "maturin>=1.16.0",
+    "ruff",
+]
+test = [
+    "pytest",
+]
+coverage = [
+    "pytest-cov",
+]
+security = [
+    "bandit",
+    "idna>=3.15",
+    "pip-audit",
+]
+typing = [
+    "ty",
+    "pytest",
+]
+property = [
+    "hypothesis",
+]
+mutation = [
+    "mutmut",
+]
+profiling = [
+    "scalene",
+]
+docs = [
+    "vale",
+]
+privacy = [
+    "presidio-analyzer==2.2.366",
+]
+
+[project.scripts]
+funding-calculator = "nwau_py.cli.main:cli"
+mchs-mcp = "nwau_py.mcp_server:main"
+mchs-mcp-http = "nwau_py.mcp_http_server:main"
+
+[project.urls]
+Homepage = "https://github.com/edithatogo/dapane/tree/main/providers/mchs"
+Repository = "https://github.com/edithatogo/dapane"
+Issues = "https://github.com/edithatogo/dapane/issues"
+
+[project.optional-dependencies]
+pricing-import = [
+    "openpyxl==3.1.5",
+]
+
+[tool.setuptools.packages.find]
+where = [".", "excel_calculator/src"]
+include = ["nwau_py*", "excel_calculator*"]
+exclude = ["archive*", "build*", "dist*", "examples*", "scripts*", "tests*"]
+
+[tool.setuptools.package-data]
+nwau_py = [
+    "README.md",
+    "data/*.csv",
+    "data/*.json",
+    "docs/*.md",
+    "mcp_assets/canonical/*.schema.json",
+    "mcp_assets/interop/*.contract.json",
+]
+
+[tool.ruff]
+target-version = "py315"
+line-length = 88
+exclude = ["archive/*", ".agents/plugins/**"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "PERF", "S", "RUF", "NPY"]
+ignore = ["UP042"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S", "NPY", "E501"]
+"property_tests/**/*.py" = ["S101"]
+"nwau_py/compat.py" = ["S", "E501"]
+"**/helpers/**/*.py" = ["S", "NPY"]
+"scripts/**/*.py" = ["S", "NPY"]
+"examples/**/*.py" = ["S", "NPY"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "excel_calculator/tests"]

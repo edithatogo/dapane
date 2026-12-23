@@ -1,0 +1,1442 @@
+[
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/optimize/moduleTNC.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "c1b09df26ab50744e25b7dc045bcdb3829f0d379",
+    "kind": "blob",
+    "size_bytes": 51200,
+    "source_sha256": "1c46b79658336d7f5b080a5fac877473b837bc96f501845dbb82d5f579ce1c77",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/signal/_max_len_seq_inner.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "561fd18f7b408d4756cc22b5f760f6a84eaf78d1",
+    "kind": "blob",
+    "size_bytes": 39424,
+    "source_sha256": "a9238bcc9f8fb83d04a0be526a90543a213fdcd47f6f57c24516bae7399c6c20",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/signal/_peak_finding_utils.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "ce585ef296f5c3c48477a914a5bcf480d6b33820",
+    "kind": "blob",
+    "size_bytes": 189440,
+    "source_sha256": "4efab3d879de13611dd4db8c973168464b99e0c794906269fbae4fc70affab27",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/signal/_sosfilt.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "9072f8ac63bcccee2fa15c9b72727b6fde268236",
+    "kind": "blob",
+    "size_bytes": 215040,
+    "source_sha256": "e02186169ce1ebcf74f51e6ab2a3bf5909c2b94bbc18c3f9b00b195c416647ab",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/signal/_spectral.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "e5db2ae5cf056dd9debdb3ae33d1ccbe65b9c07c",
+    "kind": "blob",
+    "size_bytes": 51712,
+    "source_sha256": "54cb9c3cab98013496b36218b69b8ba0fbb06b06d7390938799690d51fad866e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/signal/_upfirdn_apply.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "b9347ae552afec697cbdb4bcc679a24a56bbd468",
+    "kind": "blob",
+    "size_bytes": 245760,
+    "source_sha256": "478e40be15eaee7b69bf0bac6b572c67078dd4b7de3adc3865ce29144674e620",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/signal/sigtools.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "5be4ec0db0d130388b87bce5ffde591d18235b57",
+    "kind": "blob",
+    "size_bytes": 96768,
+    "source_sha256": "b3adaf1b0232bf2d6f6a42f664848cbee4867cba52ca194a415fd5b036751c4e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/signal/spline.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "db55c77aa3e4488a502b1ec2c6fc2732e98e70de",
+    "kind": "blob",
+    "size_bytes": 38912,
+    "source_sha256": "57574bd88de48249905ae52efe1cae3aa1a11a618bcb0f519dd123b157cf2b19",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/_csparsetools.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "c9d0be943cffd4e47819d2a237e7151c30171511",
+    "kind": "blob",
+    "size_bytes": 473600,
+    "source_sha256": "24d21d076cc3245e163ddbb413824b8a354b9762e7bbb45f319ef2cd76381669",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/_sparsetools.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "c16ed34d2366ee5802cabe09c596d47334c2ba2c",
+    "kind": "blob",
+    "size_bytes": 2177024,
+    "source_sha256": "c55ae1c02b628eb4d1b2a7651657a5d4831c2512a1cf9e7d2fc313dff4e5a88c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/csgraph/_flow.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "977d49a22f8b8e56d4257f4cefc3e9513daf0e46",
+    "kind": "blob",
+    "size_bytes": 201216,
+    "source_sha256": "1fa1ddd74e363ed265accc800261f9a9dff7ae37d5ca99ee781bf6b4dc1df8a6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/csgraph/_matching.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "9be065da067c76b11681fdd00bad9140ea1b2a0e",
+    "kind": "blob",
+    "size_bytes": 226304,
+    "source_sha256": "83179d522e8fa590583b68e3ad9b7706f97165edbb54eddef08db6fc6b424840",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/csgraph/_min_spanning_tree.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "20988efb1bcc015f72ac68fce67e68e26472a9d2",
+    "kind": "blob",
+    "size_bytes": 160768,
+    "source_sha256": "2593c6c8e2ea37a0aa218bedec29ef2f8d9db05a3dacb6d85102a9c6d12a28c1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/csgraph/_reordering.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "72e38af268e81892f37e42c8fb6ff4cd186a9262",
+    "kind": "blob",
+    "size_bytes": 210432,
+    "source_sha256": "a63a8e9aff24dd00f4f56ad23f53f0dfeecd91eca3e8a8a96d5786eb5e4e5b97",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/csgraph/_shortest_path.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "828c9ccdb67da25ffa554c64f634510edb53d1d3",
+    "kind": "blob",
+    "size_bytes": 327680,
+    "source_sha256": "7779bea37c8b40823a21e2efe2ddaf1d821a73f15734cdd14e2fb796238288c8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/csgraph/_tools.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "514a6c3b40ce8e9fcaa55501b679bdd9417048dc",
+    "kind": "blob",
+    "size_bytes": 124416,
+    "source_sha256": "ace166ec2b528969c4f9be8e186b945b6e43fc47d6a4b8f3f63be31801bb8ae0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/csgraph/_traversal.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "abf32dde827f946b55d0dad4d8ec97cbbe61c993",
+    "kind": "blob",
+    "size_bytes": 119296,
+    "source_sha256": "3c7fb54308fef680a5a7caaeed31679ada24f9d240e5d6b9c959643350e8d3ed",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/linalg/dsolve/_superlu.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "86013549a3ef517534e1346a66af7be61a2a9569",
+    "kind": "blob",
+    "size_bytes": 282112,
+    "source_sha256": "051b33926267915a7ec947dac8d60278054d426648dff6236f6ac46ecd35c3f8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/linalg/eigen/arpack/_arpack.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "60c4cc1db0f53b53b62ff2a2bd4143716f24270c",
+    "kind": "blob",
+    "size_bytes": 138240,
+    "source_sha256": "860420f1372156385114993ea3a257ea3a70a8c16fb54530b49b297544b2e5aa",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/sparse/linalg/isolve/_iterative.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "8dc5d769e06d4c349faf94cef05ae2beae51ab41",
+    "kind": "blob",
+    "size_bytes": 114176,
+    "source_sha256": "81192701433e6b7b7664ca4e1c3143e9687d3a13c80ae84c4dee11219f21591b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/spatial/_distance_pybind.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "42c318803693724ebe4be47c05318b5688895e43",
+    "kind": "blob",
+    "size_bytes": 255488,
+    "source_sha256": "27981f654a496cc6995b105a922516e45380094c82e33b662172ef8f18428c66",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/spatial/_distance_wrap.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "301b648cb29211c579850e88dd2f20e1e6af750d",
+    "kind": "blob",
+    "size_bytes": 123392,
+    "source_sha256": "c1e6f297d099b912eb8616eb2ac5fe546b158227b5946d5337e8e9adb293704b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/spatial/_hausdorff.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "5f07e20de201e0e2ec2dc720758aa7a23c2eb175",
+    "kind": "blob",
+    "size_bytes": 151552,
+    "source_sha256": "7f22ec29cef633bf3bc6a1a2a0d15cdb467d11500c2a93798310244ab1c51505",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/spatial/_voronoi.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "7318f18755982c7ee341c27bb3a092b44c946ad6",
+    "kind": "blob",
+    "size_bytes": 150528,
+    "source_sha256": "c4ec897cc294b602bca11199ce8fbe177d2ffec40a9fbf790b4d21fffb19dd17",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/spatial/ckdtree.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "698ef3353ea79924edd6c4c7ed304390cc89cd9b",
+    "kind": "blob",
+    "size_bytes": 519680,
+    "source_sha256": "073d40c75ffbdb9f6dc727c87fc62547b4e5b4a28fec6e15aecd29103f79bd68",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/spatial/qhull.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "7e7d9725bb8062b86f5e0cbeff53cc3fc2538bc3",
+    "kind": "blob",
+    "size_bytes": 831488,
+    "source_sha256": "f7d00b5738203c87da61d5f4651018c7bf2f0699fa6c108624cbff383b6b9d6d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/spatial/transform/rotation.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "c80edf7b16ce768428d0f3469647d3ff90142a8c",
+    "kind": "blob",
+    "size_bytes": 485888,
+    "source_sha256": "2df748b5c8baf44b71305aaf0d00dc1e532b6ede327868edde0ef8cfe978a7fa",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/special/_comb.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "b1bb467492acafeb98c58bd74843a9a08a550d3f",
+    "kind": "blob",
+    "size_bytes": 31232,
+    "source_sha256": "1b0b7c0ae2022fe5ef9e92a220646edecaaf8556635f6a6d463a56e450e20dd8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/special/_ellip_harm_2.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "3e0b03b0734066802cb05234bb1f807dc10ed83c",
+    "kind": "blob",
+    "size_bytes": 66560,
+    "source_sha256": "c48b196998ddb1a1edd892ff1938b3c65846d90756c4ddc466f44db925bbc1d6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/special/_ufuncs.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "b5413081181e37cbb685378f45195ea10fe57e7f",
+    "kind": "blob",
+    "size_bytes": 793088,
+    "source_sha256": "c0deab073cb847a22358f50586a00b9123fbd06827a68cef07821d323a6a3a79",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/special/_ufuncs_cxx.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "43ea4ac900bbedd35a123e764066cfc993fba527",
+    "kind": "blob",
+    "size_bytes": 108032,
+    "source_sha256": "f8b556cd1b6fd551410e69f54c4077457bbb96c75f65ca2310c1d60abd0d5b66",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/special/cython_special.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "5581ce1ab656e6fa8dc0d2d9e3cffc1d82efc6f0",
+    "kind": "blob",
+    "size_bytes": 1355776,
+    "source_sha256": "4747b1df54e2ebbd38be8ee643995c62712770636fccd2e7a852f65caeedaa90",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/special/specfun.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "3f936179f123c50ec40917b1e47075997f673b61",
+    "kind": "blob",
+    "size_bytes": 76800,
+    "source_sha256": "e6bf9f3ae571df5d7756dad1e27ce078902ccce5e03b6f94d5eaaae4d361f8c9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/stats/_boost/beta_ufunc.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "52ecf7915af6b88766989c7a3ab7e100cf80f3dc",
+    "kind": "blob",
+    "size_bytes": 267776,
+    "source_sha256": "3a0cfc579b58687851bc293a208926308729843069e83ed8036e341ddee69053",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/stats/_boost/binom_ufunc.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "38db8b7e3932098fd6cfda892051d63552fa40d9",
+    "kind": "blob",
+    "size_bytes": 233472,
+    "source_sha256": "b4937bfea2921a81e21dc36d5c6ce866213adf47c8ef3976c317b04c35587ad4",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/stats/_boost/nbinom_ufunc.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "a7b5a96aaac08f282fd490db14d0df4865dc2571",
+    "kind": "blob",
+    "size_bytes": 237568,
+    "source_sha256": "f441cbb530f51194c362ef6565c614dfee0466c2884f2592ad9c49dc56270433",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/stats/_qmc_cy.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "5182c080f184cfa71ea144359d0467cc891fc729",
+    "kind": "blob",
+    "size_bytes": 176640,
+    "source_sha256": "50ff977ee11504915b84f810b39b4e332189afda660966868925b4a21434ccdc",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/stats/_sobol.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "6b137d59eb65c883a7cb7347f702dae23ebc19d4",
+    "kind": "blob",
+    "size_bytes": 179712,
+    "source_sha256": "df681405f91d6c82dec4412954473757f04bfc7d3b7bb1fb7ea1325c820c642f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/stats/_stats.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "a8f62052d4e0a8290442cbf33ec2cda0f8b28515",
+    "kind": "blob",
+    "size_bytes": 417792,
+    "source_sha256": "bdd04af4f89c0d6c335a02b55f8bb3a08718c158adfccc53ebca4b2196633ff3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/stats/biasedurn.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "fb34e6a30b6e5122e0dac439510432c4c78bab11",
+    "kind": "blob",
+    "size_bytes": 122368,
+    "source_sha256": "3fa1cddf02ffe014a57de003fade5edf0f98e2f8c92808bbb0f45a591e9cb539",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/stats/mvn.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "ff9f2fe4803c3ac8ea334f004e7fd3bc49af831d",
+    "kind": "blob",
+    "size_bytes": 35840,
+    "source_sha256": "ea95fe9aeaa18143f33ae6a83d01b99f567ce34953c7335c71b65f8dc585dd19",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/scipy/stats/statlib.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "ef453ef174f7033ced1916f2ca4cf69d972f2513",
+    "kind": "blob",
+    "size_bytes": 30208,
+    "source_sha256": "f623cb9b75d48285c6a82a3232cc0c4fd3b8d572c1c6c86b8896abb391fa6446",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/select.pyd",
+    "git_mode": "100644",
+    "git_object": "65d110fcc1a1beec0dddd66e9448f6da7a8fc85f",
+    "kind": "blob",
+    "size_bytes": 26640,
+    "source_sha256": "4595675949851bd0ff65521e936647fcc5c8d2f32f0ac2641a262fb6323896dd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/.libs/vcomp140.dll",
+    "git_mode": "100644",
+    "git_object": "b3ea4306fe5fd7dc9ad5dd8275ac289901d9a0da",
+    "kind": "blob",
+    "size_bytes": 180624,
+    "source_sha256": "f33d7393bd27de380d29a3fe55b05b9ebada56355dbcd939d9deb477305387ca",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/.libs/vcruntime140.dll",
+    "git_mode": "100644",
+    "git_object": "a54172e321bad4c0b80091f2a49c34d1b0350dbb",
+    "kind": "blob",
+    "size_bytes": 97168,
+    "source_sha256": "d8faf8ebf360ed0b3b1a43877a04863f7e044b3d19b641d88737e0829d683b36",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/.libs/vcruntime140_1.dll",
+    "git_mode": "100644",
+    "git_object": "831e7f5ce6c15b86b77931b27b61b7793a468ae6",
+    "kind": "blob",
+    "size_bytes": 37264,
+    "source_sha256": "0d8217dbb0d52a3f8cd233b089131ca19aa6e0fc0c0fb10081f3c50761f5d15e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/__check_build/_check_build.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "ae63f7096aa33c0527bcaca451adef298744a496",
+    "kind": "blob",
+    "size_bytes": 19968,
+    "source_sha256": "05e542220f116a5d1279db34aa498da8846f4c72e6928bdb395ad4d48cc764b5",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/_isotonic.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "eede2aa9fd161d237d3da8e0f72eb93081f8c7fe",
+    "kind": "blob",
+    "size_bytes": 206336,
+    "source_sha256": "f29585ff2d01bf75aa994c329dc543427a34d9bb37ef499a89aac9717ea19f4f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/cluster/_dbscan_inner.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "a21a2f5d53830ad7ba068773025aa59fb1a281f3",
+    "kind": "blob",
+    "size_bytes": 57856,
+    "source_sha256": "efd48cc034518b4428a5b9ee562bd066370ef1533913c465563b29a44271e07a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/cluster/_hierarchical_fast.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "c3b175b1ae9db4f0f8873c1392dbaa53f3756e20",
+    "kind": "blob",
+    "size_bytes": 233984,
+    "source_sha256": "abcf5749447f4ae0632901626e12688ff70599ad1150847dc2dbc8814b332f84",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/cluster/_k_means_common.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "a4ea34839040f35d3d3174fa7f6dead63341dab5",
+    "kind": "blob",
+    "size_bytes": 333824,
+    "source_sha256": "47ef543f325fddc59990fa42f04845d1955f43ba43ab0496ee2ee161fa8dad20",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/cluster/_k_means_common.pxd",
+    "git_mode": "100644",
+    "git_object": "8eefa10e64e789071c3be421621d50c4239b3543",
+    "kind": "blob",
+    "size_bytes": 713,
+    "source_sha256": "58cd6d4e257801e6fd6174af9d17be76816ed24b6236c0009ab31934f95e1b33",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/cluster/_k_means_elkan.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "2192a76680795d8a77303a5ba9f8e18453449d97",
+    "kind": "blob",
+    "size_bytes": 351744,
+    "source_sha256": "91c2064d6ee1c7ea78e3733cd42a3dc56ed523c13b08dfeef1405586655669ae",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/cluster/_k_means_lloyd.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "0981fe0a5e2366523bf43ad476bbf46a091f8b84",
+    "kind": "blob",
+    "size_bytes": 269824,
+    "source_sha256": "441d3aee58f7edd779b07e3fdec57e0946d2860f4b69a0519ec2a8f62d052a55",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/cluster/_k_means_minibatch.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "5671b544bd6488c026f578c34c6327bfed78261b",
+    "kind": "blob",
+    "size_bytes": 217600,
+    "source_sha256": "a77284224afccac7ad3a7a567a7cfa0e42955fcbe033fb678bf41d4d8252d879",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/data/boston_house_prices.csv",
+    "git_mode": "100644",
+    "git_object": "61193a5d646cc190ec2b10b87a975c234bfe03eb",
+    "kind": "blob",
+    "size_bytes": 34742,
+    "source_sha256": "d98212636026544fc9b9c0f372e5f819872e6fa6fa757ab025efdda22180f2d6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/data/breast_cancer.csv",
+    "git_mode": "100644",
+    "git_object": "979a3dcb6786a29213bec3ea3a427c514c79975b",
+    "kind": "blob",
+    "size_bytes": 119913,
+    "source_sha256": "fed3eb72d0575ef6192293f5093c6e801b1476b577d0386bf4455504522172ed",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/data/diabetes_data.csv.gz",
+    "git_mode": "100644",
+    "git_object": "60217e8e40d6447ca5163f64a116f8d404919af0",
+    "kind": "blob",
+    "size_bytes": 23803,
+    "source_sha256": "5a21b8e4ecef9a4fd738f72b09f9ddfb786cbbf4e401f78b43050b6b92eedea8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/data/diabetes_target.csv.gz",
+    "git_mode": "100644",
+    "git_object": "3667a13689bada8f8d002abbce4a481a55bed802",
+    "kind": "blob",
+    "size_bytes": 1050,
+    "source_sha256": "8e53f65eb811df43c206f3534bb3af0e5fed213bc37ed6ba36310157d6023803",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/data/digits.csv.gz",
+    "git_mode": "100644",
+    "git_object": "e191a13019b607d4477d1031503ab46218e21040",
+    "kind": "blob",
+    "size_bytes": 57523,
+    "source_sha256": "09f66e6debdee2cd2b5ae59e0d6abbb73fc2b0e0185d2e1957e9ebb51e23aa22",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/data/iris.csv",
+    "git_mode": "100644",
+    "git_object": "b7f746072794309a9a971949562a050e7366ceb1",
+    "kind": "blob",
+    "size_bytes": 2734,
+    "source_sha256": "f13ffa8fdd56fd8e6c8d16d4081a3fbd3114bcd0aae4256c43205169cd9d1449",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/data/linnerud_exercise.csv",
+    "git_mode": "100644",
+    "git_object": "ac0db1b7606bda4324d365d22d0f3039bec6e12b",
+    "kind": "blob",
+    "size_bytes": 212,
+    "source_sha256": "cb8d8c24937643fa2459682efb86c5e667bcd6dd93109eef81964d9e9f11bf8c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/data/linnerud_physiological.csv",
+    "git_mode": "100644",
+    "git_object": "68bd0cd595695d59bc968844e7ef39d3593364db",
+    "kind": "blob",
+    "size_bytes": 219,
+    "source_sha256": "2bf7e05c1cd7d0adf0eca1e456941f624bed0a4fc96694d60d0ff7853ec5fcf7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/data/wine_data.csv",
+    "git_mode": "100644",
+    "git_object": "6c7fe81952aa6129023730ced4581b42ecd085af",
+    "kind": "blob",
+    "size_bytes": 11157,
+    "source_sha256": "10e8a802908b34f86e5da8ce962f3c806694bc98450a18f61851af59f324bede",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/boston_house_prices.rst",
+    "git_mode": "100644",
+    "git_object": "948bccf080c82b2404312ba1f799ed4e94397264",
+    "kind": "blob",
+    "size_bytes": 2347,
+    "source_sha256": "1d4d7df7b12134c0bd5255c843f8a7e544537cb40d6e841075dc8fc9543ef552",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/breast_cancer.rst",
+    "git_mode": "100644",
+    "git_object": "bc4d60b9a363db7b67e42c2dbda99d3f11b7f9c9",
+    "kind": "blob",
+    "size_bytes": 5044,
+    "source_sha256": "f45e8035b24b5c0515c4fd7a18d1d1d65ec1f0d051564c803ef0f6166c5693f7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/california_housing.rst",
+    "git_mode": "100644",
+    "git_object": "494803a125d12bff26bfc69a6cfb319f9066ca90",
+    "kind": "blob",
+    "size_bytes": 1776,
+    "source_sha256": "7aa7d8ee71d5f42a023a11c8c9cb106aa9ce6813715efb4e110f6f751dd3f157",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/covtype.rst",
+    "git_mode": "100644",
+    "git_object": "0090b8e4a6b7d6b20411a61637e9d689ab0cfed3",
+    "kind": "blob",
+    "size_bytes": 1215,
+    "source_sha256": "e233fb0348e300ffd823e024ded0da0f31d9491c79bc3dccfbf5625c6a01437f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/diabetes.rst",
+    "git_mode": "100644",
+    "git_object": "04651c01633072fd17b18a094052a98dcdba10c4",
+    "kind": "blob",
+    "size_bytes": 1463,
+    "source_sha256": "13aac1b255b474ef19765b63b0229c22f29e7051c473ae4d132d67c5950a65ab",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/digits.rst",
+    "git_mode": "100644",
+    "git_object": "244f34f31686531397bcd09145b6d34766dabfb2",
+    "kind": "blob",
+    "size_bytes": 2028,
+    "source_sha256": "0169c12ec98069ddd16fcff040019018d8dc1549f06c9cad1cc1350df61d3b82",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/iris.rst",
+    "git_mode": "100644",
+    "git_object": "e05206454d218d26162ad6c5a5b0091fdc5965e9",
+    "kind": "blob",
+    "size_bytes": 2782,
+    "source_sha256": "45865560d4b0cd10c7ce7dec6eff327497cf654b0fb9ed86997b6b62f05459f7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/kddcup99.rst",
+    "git_mode": "100644",
+    "git_object": "d53a7c878dd1749df66fecbcce2f042f75a4a369",
+    "kind": "blob",
+    "size_bytes": 4091,
+    "source_sha256": "1097e49382b9dbc69eb0a36fa60d4d3c0298e3206f93528632d5d2502a5e80aa",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/lfw.rst",
+    "git_mode": "100644",
+    "git_object": "e7fc35c3caabcc4a3552bcddcd402a9d18d7c70d",
+    "kind": "blob",
+    "size_bytes": 4280,
+    "source_sha256": "40cab31c3e5ad19a2f6fa8e829f5dc7ba3445623151a4320bec59563a16bcc67",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/linnerud.rst",
+    "git_mode": "100644",
+    "git_object": "f7c10a95423d0df503aa2bd9251d56e3ebb10625",
+    "kind": "blob",
+    "size_bytes": 711,
+    "source_sha256": "97f88d8f6df4a72ff618d7593f9966561bf336236184d273305726ec58c4889d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/olivetti_faces.rst",
+    "git_mode": "100644",
+    "git_object": "c6193d5056538b1b124bcbcad332f72c5271f39a",
+    "kind": "blob",
+    "size_bytes": 1888,
+    "source_sha256": "1b4864ccee29374bcabe56a754dd9fdb91b508a18a7dcfbb2729a127b4ca0d62",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/rcv1.rst",
+    "git_mode": "100644",
+    "git_object": "afaadbfb45afcfd0bb3e17a3465638d7c82af5c7",
+    "kind": "blob",
+    "size_bytes": 2503,
+    "source_sha256": "8a1d71816320a62b3be3b11e26e88fc60b0d657b233b0ef010bdbc853f41243e",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/twenty_newsgroups.rst",
+    "git_mode": "100644",
+    "git_object": "a7542ea57d529b0ebf2b4b91b8dac9d57687bcc0",
+    "kind": "blob",
+    "size_bytes": 10619,
+    "source_sha256": "f138b98a5aaefe348ddafd22f01eb0c907f57a641a5620412f68452d7585edc1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/descr/wine_data.rst",
+    "git_mode": "100644",
+    "git_object": "bfde9288fa4dd7dbf6282dce9a2cabca5334ea62",
+    "kind": "blob",
+    "size_bytes": 3479,
+    "source_sha256": "a0259ff304bbdf3e3105c78ec96bafb172647e3a88a8d98c87cb8fd9eb71df22",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/images/README.txt",
+    "git_mode": "100644",
+    "git_object": "a95a5d42500d45079dedc65c12fd9aff32337ec4",
+    "kind": "blob",
+    "size_bytes": 712,
+    "source_sha256": "3f7f62fdf7275c2f6a4c7860970a39ecb8859dcfb50625a01468d1960fccc06f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/images/china.jpg",
+    "git_mode": "100644",
+    "git_object": "e6105b5d477883e457ce3cbdd526adac65f3ac47",
+    "kind": "blob",
+    "size_bytes": 196653,
+    "source_sha256": "8378025ad2519d649d02e32bd98990db4ab572357d9f09841c2fbfbb4fefad29",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/images/flower.jpg",
+    "git_mode": "100644",
+    "git_object": "988f972277f1acbbb15fbf07a7d790953fd3540f",
+    "kind": "blob",
+    "size_bytes": 142987,
+    "source_sha256": "a77f6ec41e353afdf8bdff2ea981b2955535d8d83294f8cfa49cf4e423dd5638",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1/api-v1-jd-1.json.gz",
+    "git_mode": "100644",
+    "git_object": "ba544db4916374d870531fbfcdb4e88718569d30",
+    "kind": "blob",
+    "size_bytes": 1786,
+    "source_sha256": "862e08520a2433a495a3bd3ae9fd9e6c7c540a9c632db29bb8252784cbdad779",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1/api-v1-jdf-1.json.gz",
+    "git_mode": "100644",
+    "git_object": "5dc44ca5cab308f05c2863259e78c46212a51c0e",
+    "kind": "blob",
+    "size_bytes": 889,
+    "source_sha256": "a966dad58cf5fbc914a374ad5556c0414f5ed962237ed55a379fe96e308d00de",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1/api-v1-jdq-1.json.gz",
+    "git_mode": "100644",
+    "git_object": "d89342c9bd358c57b610bd98f7c6c6b98bda2dd7",
+    "kind": "blob",
+    "size_bytes": 145,
+    "source_sha256": "84a8726d2c3f8bbca79d54d8b191158744b1993146f8f083b111a8ea78536057",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1/data-v1-dl-1.arff.gz",
+    "git_mode": "100644",
+    "git_object": "cdf3254add760d126b36ffa0e1d1a8b571d29daa",
+    "kind": "blob",
+    "size_bytes": 1841,
+    "source_sha256": "cfe8945b949770b0da42daf58ce67d1c5fee25cf7b4fd145161837c2abc09429",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1119/api-v1-jd-1119.json.gz",
+    "git_mode": "100644",
+    "git_object": "286e57672339a1ad99633afd2ea918d62c8c13b3",
+    "kind": "blob",
+    "size_bytes": 711,
+    "source_sha256": "c41e5fbb3e59cd4de881ed7c8f88f9b03a750d537ba63581cafde6aafd77adc1",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1119/api-v1-jdf-1119.json.gz",
+    "git_mode": "100644",
+    "git_object": "b8a81c9e40068bb8f60f32453609a7720abf1520",
+    "kind": "blob",
+    "size_bytes": 1108,
+    "source_sha256": "82f899edc59cb41fdd671b256a228e5e06dfc5e24c92712e75005b251b000865",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1119/api-v1-jdl-dn-adult-census-l-2-dv-1.json.gz",
+    "git_mode": "100644",
+    "git_object": "f0225303025e47eeb3ac22116afda18acb8b51eb",
+    "kind": "blob",
+    "size_bytes": 364,
+    "source_sha256": "4a5dc36ca9758313978b2a9d79cce763c6f84d5d95f15ac557b3d7482f22ee21",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1119/api-v1-jdl-dn-adult-census-l-2-s-act-.json.gz",
+    "git_mode": "100644",
+    "git_object": "5bbb680e52fa2e37865f0f804b139d25377e5b7b",
+    "kind": "blob",
+    "size_bytes": 363,
+    "source_sha256": "6ec0955788914fa81f698e97a4d1aff773d7a125ed6e769c6271a0b48fc4011d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1119/api-v1-jdq-1119.json.gz",
+    "git_mode": "100644",
+    "git_object": "10ae7e4791847bded98d181092498ad4c0f78635",
+    "kind": "blob",
+    "size_bytes": 1549,
+    "source_sha256": "ef7cbcb58c2edcfea45c058b751faf7783e710462a924e9aacad8d47a7e9f94b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_1119/data-v1-dl-54002.arff.gz",
+    "git_mode": "100644",
+    "git_object": "da54d98d7b132dd3e81f345dbb41803e3dc7efd9",
+    "kind": "blob",
+    "size_bytes": 1190,
+    "source_sha256": "6931af256195fcdd2e47dd8b0f9edf16fbf03b198e77b70e3dfd9877cdf09515",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_2/api-v1-jd-2.json.gz",
+    "git_mode": "100644",
+    "git_object": "921326973b21228f939cf767d06fffd1aae106b0",
+    "kind": "blob",
+    "size_bytes": 1363,
+    "source_sha256": "a672d435b97a6033dfd1d2a5c823d237ad1865101bd5e403cd99b5be0ba4e03b",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_2/api-v1-jdf-2.json.gz",
+    "git_mode": "100644",
+    "git_object": "cb3d2750095bdacbfef721b7d64a6afb0e7632f6",
+    "kind": "blob",
+    "size_bytes": 866,
+    "source_sha256": "c1b8387a7d08014a1c09807ae458ca7666ab8a3c579cbfb189e09c6d7de892a6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_2/api-v1-jdl-dn-anneal-l-2-dv-1.json.gz",
+    "git_mode": "100644",
+    "git_object": "a95a8131dde4ccfb4b23fd9e9d4c200b6ac77a10",
+    "kind": "blob",
+    "size_bytes": 309,
+    "source_sha256": "e900b190795224ff48e46a1c02b10020d4c986ba142880c02c86f0b472ded3c9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_2/api-v1-jdl-dn-anneal-l-2-s-act-.json.gz",
+    "git_mode": "100644",
+    "git_object": "e85c1b5ff9d8de9701f21b4749bbb9cdeecb4076",
+    "kind": "blob",
+    "size_bytes": 346,
+    "source_sha256": "ff6225cb98260ca4ebec015a1a2754f2a7b0dbfb4d0f17dcf6727542154e2a10",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_2/api-v1-jdq-2.json.gz",
+    "git_mode": "100644",
+    "git_object": "c1abe1f9c6b81befd4ccaec9002551ed38acae40",
+    "kind": "blob",
+    "size_bytes": 1501,
+    "source_sha256": "c46f6c5f221d877de604b906403b20cbdf674f1225bcdbb3e15bd1882a69a471",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_2/data-v1-dl-1666876.arff.gz",
+    "git_mode": "100644",
+    "git_object": "cdf3254add760d126b36ffa0e1d1a8b571d29daa",
+    "kind": "blob",
+    "size_bytes": 1841,
+    "source_sha256": "cfe8945b949770b0da42daf58ce67d1c5fee25cf7b4fd145161837c2abc09429",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_292/api-v1-jd-292.json.gz",
+    "git_mode": "100644",
+    "git_object": "17caf8a8dcc7b1b33bca8f5dfd6d90b66a6b2e3a",
+    "kind": "blob",
+    "size_bytes": 551,
+    "source_sha256": "1e6a38d79d8f9e53a2ce11b68b4153062d4e96ec0b368d02b2e64f1b33c51693",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_292/api-v1-jd-40981.json.gz",
+    "git_mode": "100644",
+    "git_object": "9fd04cf4a73cb3799757bb1c677df329708ed35b",
+    "kind": "blob",
+    "size_bytes": 553,
+    "source_sha256": "c26dcbe30cfb39161f305b2b3d43a9b50adc8b368d0749568c47106cbdb20897",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_292/api-v1-jdf-292.json.gz",
+    "git_mode": "100644",
+    "git_object": "29016cc36bab6f488a0dec84a540a78276f7e693",
+    "kind": "blob",
+    "size_bytes": 306,
+    "source_sha256": "255c16f33ed2967fe100cd8011a7e69f789603724b1ec2ecf91dfeb72067c190",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_292/api-v1-jdf-40981.json.gz",
+    "git_mode": "100644",
+    "git_object": "29016cc36bab6f488a0dec84a540a78276f7e693",
+    "kind": "blob",
+    "size_bytes": 306,
+    "source_sha256": "255c16f33ed2967fe100cd8011a7e69f789603724b1ec2ecf91dfeb72067c190",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_292/api-v1-jdl-dn-australian-l-2-dv-1-s-dact.json.gz",
+    "git_mode": "100644",
+    "git_object": "8cb61626e1bb31c08d7fd9b4de3b73ea1fdf9fb2",
+    "kind": "blob",
+    "size_bytes": 327,
+    "source_sha256": "8ef6025425fdfc5f736555ea385252af5bcbf62383615db82489366d4f96a0a7",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_292/api-v1-jdl-dn-australian-l-2-dv-1.json.gz",
+    "git_mode": "100644",
+    "git_object": "0e2c4395f1c234118fd039f2d0598f2ab41ea61b",
+    "kind": "blob",
+    "size_bytes": 99,
+    "source_sha256": "9da09e9a6031d060ec416f639a6bf34989e6c88ce641d10621eb906ba1d8c293",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_292/api-v1-jdl-dn-australian-l-2-s-act-.json.gz",
+    "git_mode": "100644",
+    "git_object": "b91949b9e48bad6237d2f295b7fdb390a172597e",
+    "kind": "blob",
+    "size_bytes": 319,
+    "source_sha256": "35890d08165c804526b48aad462d7ccc09e808bd7975ba604bd612b9608797ac",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_292/data-v1-dl-49822.arff.gz",
+    "git_mode": "100644",
+    "git_object": "6821829e1e43a250e8dee84c85287a55a2291ac0",
+    "kind": "blob",
+    "size_bytes": 2532,
+    "source_sha256": "b7ee24adabd4aaed6419b43fe9d3f86d55fcf4bee0f1698ae21d86c2701314e3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_3/api-v1-jd-3.json.gz",
+    "git_mode": "100644",
+    "git_object": "b9c00b60f6bad4c292540b506b1b8ca844adf5fd",
+    "kind": "blob",
+    "size_bytes": 2473,
+    "source_sha256": "066a216679b197cc51946e17ee9a2e28215425991b0ceb7f10988c14f7f3f869",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_3/api-v1-jdf-3.json.gz",
+    "git_mode": "100644",
+    "git_object": "0ba571d61fcdaae8dd507cf1d9770ed0fe56c005",
+    "kind": "blob",
+    "size_bytes": 535,
+    "source_sha256": "ec4f2d6bc4df3882b08bba01571e0792a56f79e0a922d984897773acd284b426",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_3/api-v1-jdq-3.json.gz",
+    "git_mode": "100644",
+    "git_object": "46775cf9fec52f0622c5c8a3862e5077ccd37e7d",
+    "kind": "blob",
+    "size_bytes": 1407,
+    "source_sha256": "09ef19cfad25c5de487ddbaef3c4d068ca3063777730a288dfd6f5096a0c6f46",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_3/data-v1-dl-3.arff.gz",
+    "git_mode": "100644",
+    "git_object": "fe8c928abaa7309d3a727856c0d580987a7e9247",
+    "kind": "blob",
+    "size_bytes": 19485,
+    "source_sha256": "c63fdf8861761f1ca70509f7d2d169a7cc053988c7b7c09c09a6db6124e208be",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40589/api-v1-jd-40589.json.gz",
+    "git_mode": "100644",
+    "git_object": "97089490a18c9e01f6a30a0936dc49cea9bf18cb",
+    "kind": "blob",
+    "size_bytes": 598,
+    "source_sha256": "59d1aa6b02d2358c16fa9e4fbeff523a3bd10ebd38c7c371911fa8335e7bdcbf",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40589/api-v1-jdf-40589.json.gz",
+    "git_mode": "100644",
+    "git_object": "155460906a7b72b46a1f7e28ab3973524a810e23",
+    "kind": "blob",
+    "size_bytes": 856,
+    "source_sha256": "826bab057a3929f41189bc51afa0a1752695e63ccf20e128ca6129e9e3321fc2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40589/api-v1-jdl-dn-emotions-l-2-dv-3.json.gz",
+    "git_mode": "100644",
+    "git_object": "01e6648a91ce382767332dbb1d6bb12eaa993bc7",
+    "kind": "blob",
+    "size_bytes": 315,
+    "source_sha256": "19e6b2a2a8fec5403c146642a4dc2e077d66a3a1ac87e8239bd1dd31c928ab9c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40589/api-v1-jdl-dn-emotions-l-2-s-act-.json.gz",
+    "git_mode": "100644",
+    "git_object": "0fc8d5ba1f7ef919a32418caa6e2c324569bd01b",
+    "kind": "blob",
+    "size_bytes": 318,
+    "source_sha256": "4da63a60163340b6e18922abfe7f1f2a7a7da23da63c269324985d61ffaa6075",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40589/api-v1-jdq-40589.json.gz",
+    "git_mode": "100644",
+    "git_object": "b019974c965c4ae68265b8ca0aaecf67dc6b8a67",
+    "kind": "blob",
+    "size_bytes": 913,
+    "source_sha256": "d0f7973193eb35d19e99d1d8bca3c7f3a8b8d0410508af34ad571aee8ec5ab05",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40589/data-v1-dl-4644182.arff.gz",
+    "git_mode": "100644",
+    "git_object": "96ed11d9695574155b6bc8c64cc1f655acfe7146",
+    "kind": "blob",
+    "size_bytes": 4344,
+    "source_sha256": "2c4226550827ceff3509c67179c473e14385cee206536362e57c5e0dfc7751bf",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40675/api-v1-jd-40675.json.gz",
+    "git_mode": "100644",
+    "git_object": "6f21ade9d3ebaa6707a50cb26d442802a99a0dec",
+    "kind": "blob",
+    "size_bytes": 323,
+    "source_sha256": "a787772d60fbfcc21a0e96fd81906f03542e0b942d19dcc95dae47498953a4fd",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40675/api-v1-jdf-40675.json.gz",
+    "git_mode": "100644",
+    "git_object": "2d5c6f8a302e0cab0e7c14f60c0fd02517c4a7c2",
+    "kind": "blob",
+    "size_bytes": 307,
+    "source_sha256": "d48d9679789d6baf7d0d3c346e3576d7589b663c3640942f9c1dba76e355faaa",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40675/api-v1-jdl-dn-glass2-l-2-dv-1-s-dact.json.gz",
+    "git_mode": "100644",
+    "git_object": "f038de419649c1a1cff24940fd1117a279672cf2",
+    "kind": "blob",
+    "size_bytes": 317,
+    "source_sha256": "21ed1ecc5d874956e951a9361f251afb2165adda92798c89ca5e2f97ae80dd8f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40675/api-v1-jdl-dn-glass2-l-2-dv-1.json.gz",
+    "git_mode": "100644",
+    "git_object": "df1665b1db71425abaede66655700e841a252905",
+    "kind": "blob",
+    "size_bytes": 85,
+    "source_sha256": "ad0a4a5477605380f8819ce840dbb928a3d084267c512f6cb50d5be2f7c76bc2",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40675/api-v1-jdl-dn-glass2-l-2-s-act-.json.gz",
+    "git_mode": "100644",
+    "git_object": "ff46d678f6457305a7abca2f0dd707b48d7109fd",
+    "kind": "blob",
+    "size_bytes": 88,
+    "source_sha256": "141ba630e039ea44bbaef92a288e2d964fc3aa2ef805a9723b4aac738a26a627",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40675/api-v1-jdq-40675.json.gz",
+    "git_mode": "100644",
+    "git_object": "74953820e70b77c5e0c88d2574061bd5b93e2969",
+    "kind": "blob",
+    "size_bytes": 886,
+    "source_sha256": "88fcdc3a6fed5697f36dc262f69bfffb814767ce336ff28a21def3aac937b08c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40675/data-v1-dl-4965250.arff.gz",
+    "git_mode": "100644",
+    "git_object": "c59c3b769e11465a8cf5915a7e631b33b0fc6f43",
+    "kind": "blob",
+    "size_bytes": 3000,
+    "source_sha256": "543d0887312f43d9f65a7e1d08be78a2436369f632d7382b4134cebb525a48a3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40945/api-v1-jd-40945.json.gz",
+    "git_mode": "100644",
+    "git_object": "aaafa4a2def68bd770c4c6c646af842e6122145f",
+    "kind": "blob",
+    "size_bytes": 437,
+    "source_sha256": "02882c6b02c4e068ef2b16f37f33ae3d5e9dd17ca29d01662c6924e16427eb5d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40945/api-v1-jdf-40945.json.gz",
+    "git_mode": "100644",
+    "git_object": "24cb46957f27d595d63e0c11a68c0894f259afb0",
+    "kind": "blob",
+    "size_bytes": 320,
+    "source_sha256": "95f0938dfdf1b87d0ffc4d526f2c91e097ef7689480b693970126d908f291030",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40945/api-v1-jdq-40945.json.gz",
+    "git_mode": "100644",
+    "git_object": "279a0bd82ad663e5c09d2fa7ef448472ee82b205",
+    "kind": "blob",
+    "size_bytes": 1042,
+    "source_sha256": "9c7e5a46554ab6a8121832dc0cd9f7a60f5034cef1a5a7d61346bbd912516b54",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40945/data-v1-dl-16826755.arff.gz",
+    "git_mode": "100644",
+    "git_object": "824fd370dd582102afba8a87ac98e40e6ae96cb9",
+    "kind": "blob",
+    "size_bytes": 32243,
+    "source_sha256": "516e961f519876e5f89b339a0364a08dd64160ac3a4d76d5ec62955bfd6d6ce5",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40966/api-v1-jd-40966.json.gz",
+    "git_mode": "100644",
+    "git_object": "f1deb65592a9f3095fee9ee37f5b499e6b9d757d",
+    "kind": "blob",
+    "size_bytes": 1660,
+    "source_sha256": "36c63c3ac8c9db59910acbf4c772cd53040ccd0eac0b0452611dd7ad8da50474",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40966/api-v1-jdf-40966.json.gz",
+    "git_mode": "100644",
+    "git_object": "a372f9a7be7514e698a4afad073d35c4ce84e3ec",
+    "kind": "blob",
+    "size_bytes": 3690,
+    "source_sha256": "8adac8e2f8cbcbfa9677acdd4927a961430465d2c99401832160be455cfaced8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40966/api-v1-jdl-dn-miceprotein-l-2-dv-4.json.gz",
+    "git_mode": "100644",
+    "git_object": "0931e0b2daddcc6e5b8a28973b6014d3b6dfbdc8",
+    "kind": "blob",
+    "size_bytes": 325,
+    "source_sha256": "f0c203b4627175cebbf527d81917a499911af915f6f2f46ee7248428a948d603",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40966/api-v1-jdl-dn-miceprotein-l-2-s-act-.json.gz",
+    "git_mode": "100644",
+    "git_object": "190571cb65d9048cd6a0fffd0d95179c6bc2c242",
+    "kind": "blob",
+    "size_bytes": 328,
+    "source_sha256": "301396b4a42c814b1a15038ddfcbcf5c8590501231747d0dc2a500b84b2fd0df",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40966/api-v1-jdq-40966.json.gz",
+    "git_mode": "100644",
+    "git_object": "f030c25582749b462c530c62907dfab11b5550f7",
+    "kind": "blob",
+    "size_bytes": 934,
+    "source_sha256": "3dee83987fffa8ec20e23b3cabc00d42beb7a469af6bd803909998c1687fa634",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_40966/data-v1-dl-17928620.arff.gz",
+    "git_mode": "100644",
+    "git_object": "43ec977bf67acca1421e65a62f1c6b699de94ebc",
+    "kind": "blob",
+    "size_bytes": 6471,
+    "source_sha256": "1c5fd93ffec7deb63a940fd698534dd7ebb7db349fc183930041cbf17e60e2cc",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_42585/api-v1-jd-42585.json.gz",
+    "git_mode": "100644",
+    "git_object": "6c8fa689f269e414897f7aa54e89b71427cb4e45",
+    "kind": "blob",
+    "size_bytes": 1492,
+    "source_sha256": "7ccbf138e0663895f9cf511136bc6395c153f6238af2eacb6a367e86e15d1a71",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_42585/api-v1-jdf-42585.json.gz",
+    "git_mode": "100644",
+    "git_object": "d0239769ba485c9d8d1c9d085ac9624f2682a507",
+    "kind": "blob",
+    "size_bytes": 312,
+    "source_sha256": "0985045a454c8186b4e690ebefb6cea1ef7c13292c98d50abda470a0ff3ad425",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_42585/api-v1-jdq-42585.json.gz",
+    "git_mode": "100644",
+    "git_object": "91dc9d91bb10b72ac1c3e1438628570335975568",
+    "kind": "blob",
+    "size_bytes": 348,
+    "source_sha256": "3736e7feb7ad30c68675c2c4e48a9fb262e80308c9083b100ddd0339da1fc282",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_42585/data-v1-dl-21854866.arff.gz",
+    "git_mode": "100644",
+    "git_object": "e048536c7762ef46f85608431faa9619a2855504",
+    "kind": "blob",
+    "size_bytes": 4519,
+    "source_sha256": "c8d00c6690576a9ec39e1cb77054e13296be0fdebab0fb35a64a0e8627b6e6f3",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_561/api-v1-jd-561.json.gz",
+    "git_mode": "100644",
+    "git_object": "e4df6060ca0b8ce93ae90b67199074d3bba123b5",
+    "kind": "blob",
+    "size_bytes": 1798,
+    "source_sha256": "a1d38fdd601b67bb9c6d16152f53ddf166a0cfcfef4fa86438e899bfe449226c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_561/api-v1-jdf-561.json.gz",
+    "git_mode": "100644",
+    "git_object": "54a3ab6a7a9764e34a2d5b0f14aa951ffb0db12e",
+    "kind": "blob",
+    "size_bytes": 425,
+    "source_sha256": "407424fb79cc30b8e9ff90900b3bf29244ac7f3797f278b5be602843f959b4ee",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_561/api-v1-jdl-dn-cpu-l-2-dv-1.json.gz",
+    "git_mode": "100644",
+    "git_object": "872c5a82052e23a802235d1d4c2e3702c71d11c4",
+    "kind": "blob",
+    "size_bytes": 301,
+    "source_sha256": "0703b0ae20b9ff75087dc601640ee58f1c2ad6768858ea21a245151da9ba8e4c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_561/api-v1-jdl-dn-cpu-l-2-s-act-.json.gz",
+    "git_mode": "100644",
+    "git_object": "99a631470ef490cff8cdb5a123d19d93985e0137",
+    "kind": "blob",
+    "size_bytes": 347,
+    "source_sha256": "70d4596ad879547863109da8675c2b789d07df66b526d7ebcbce9616c4c9b94c",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_561/api-v1-jdq-561.json.gz",
+    "git_mode": "100644",
+    "git_object": "bacdb6e6c1c4222bad87c75986a58cc6eabdecb7",
+    "kind": "blob",
+    "size_bytes": 1074,
+    "source_sha256": "8743b2d93d2c62a82fb47e1fbc002b97e25adcfb5bf1fcb26b58ad0bed15bd48",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_561/data-v1-dl-52739.arff.gz",
+    "git_mode": "100644",
+    "git_object": "eeb088c224a01f55aacecc6ffec3b9fea8470b0f",
+    "kind": "blob",
+    "size_bytes": 3303,
+    "source_sha256": "e96142b5e00dfec2617b0c22d7192b340ae2c28ec3ffc3a894c5be746b970a59",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_61/api-v1-jd-61.json.gz",
+    "git_mode": "100644",
+    "git_object": "83c3ececcfab948b9d6ac6f60ee8479fd0207dda",
+    "kind": "blob",
+    "size_bytes": 898,
+    "source_sha256": "a5c7e79aa41ef580838fb9fc1906280f076c47be1741fddd5004ddb500eb57fe",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_61/api-v1-jdf-61.json.gz",
+    "git_mode": "100644",
+    "git_object": "6df4cf0dadbf96e017651f1c81384927b007ad96",
+    "kind": "blob",
+    "size_bytes": 268,
+    "source_sha256": "33cbd6ae945ba04969370ab35604e9363c87256393493382b5118a89d59386d6",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_61/api-v1-jdl-dn-iris-l-2-dv-1.json.gz",
+    "git_mode": "100644",
+    "git_object": "71b0c876adc8a1062f1ae01de009f87fc99a86aa",
+    "kind": "blob",
+    "size_bytes": 293,
+    "source_sha256": "0bce20aae7fd903796d96d5b3a3677b7058fbc5f3fe0996ee9d491e4ee23d132",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_61/api-v1-jdl-dn-iris-l-2-s-act-.json.gz",
+    "git_mode": "100644",
+    "git_object": "7ea17070fbb506c1a14b291aba4dcce372957fcf",
+    "kind": "blob",
+    "size_bytes": 330,
+    "source_sha256": "a9f4b9317997df63ed8d2bb073a3906344c0e0be017fd384eaec36ced8b94bae",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_61/api-v1-jdq-61.json.gz",
+    "git_mode": "100644",
+    "git_object": "463b09d386eb40c03fa4e067bb6fe432d6581b53",
+    "kind": "blob",
+    "size_bytes": 1121,
+    "source_sha256": "424cd47c12a51c7bb8d8169fac80fb5601f152bd78468b241d4b115bf7d22f20",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_61/data-v1-dl-61.arff.gz",
+    "git_mode": "100644",
+    "git_object": "b05dadf99fb0e6e0b6e8ec7c2e35ede873488d6d",
+    "kind": "blob",
+    "size_bytes": 2342,
+    "source_sha256": "afe4736924606638984e573235191025d419c545d31dc8874c96b72f5ec5db73",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_62/api-v1-jd-62.json.gz",
+    "git_mode": "100644",
+    "git_object": "892c3fb847822709af00edd6ff9bae180c38c530",
+    "kind": "blob",
+    "size_bytes": 656,
+    "source_sha256": "7ef3551ad47d48023c5a1f1cf077047a9a4b95544bb91d4a86097f8b574f8d07",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_62/api-v1-jdf-62.json.gz",
+    "git_mode": "100644",
+    "git_object": "f1f6c97fea19f4d3ceb83c109c3f1bb6f9632d50",
+    "kind": "blob",
+    "size_bytes": 817,
+    "source_sha256": "489b177126cb7f335cb220709233b946d3a0ad71d38bba6d48b79187146e585a",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_62/api-v1-jdq-62.json.gz",
+    "git_mode": "100644",
+    "git_object": "bbfc761a9ca587463dbdfc5ad081be1e1a4e724d",
+    "kind": "blob",
+    "size_bytes": 805,
+    "source_sha256": "278a52a52d569f07d14c6a7877b104762c77daac429fb1fd9817a0378d6ec634",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/openml/id_62/data-v1-dl-52352.arff.gz",
+    "git_mode": "100644",
+    "git_object": "1157c7ae3291dce9e145add9982375d400da20e1",
+    "kind": "blob",
+    "size_bytes": 1625,
+    "source_sha256": "fb5830c82112f62a400c82ac1f1b5eb61c29c0a7cc72ba56d2aeff0fae8a60f9",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/svmlight_classification.txt",
+    "git_mode": "100644",
+    "git_object": "a3c4a3364cac126a91738c780ff668156f151611",
+    "kind": "blob",
+    "size_bytes": 254,
+    "source_sha256": "eaef102b43de1cec6fc7b7ce61d3ec2594e025f4ba483e7c5963d8818cf80775",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/svmlight_invalid.txt",
+    "git_mode": "100644",
+    "git_object": "05601f6ca6eef3276c6c16c0983262836023eb78",
+    "kind": "blob",
+    "size_bytes": 54,
+    "source_sha256": "b9e0af74f7a47626291fc1401ff016f4c1e2c8c77d4ae961ae427c1509b7a25f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/svmlight_invalid_order.txt",
+    "git_mode": "100644",
+    "git_object": "2160abf15ea4298d728e4fb2bed37655c8bbb7ed",
+    "kind": "blob",
+    "size_bytes": 23,
+    "source_sha256": "c5234a54d70ced3b96913c936674124d372805d111c542a8336cb3fe01426870",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/datasets/tests/data/svmlight_multilabel.txt",
+    "git_mode": "100644",
+    "git_object": "a8194e5fef163ba9fa255e8f5c3ed9e593793769",
+    "kind": "blob",
+    "size_bytes": 105,
+    "source_sha256": "3efb35a7f9d014a2ce7e32c911736325e39a755a95ba543f0065648fb26ce6f0",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/decomposition/_cdnmf_fast.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "1abe169bb354fc339d147c8ae8b37dc73c49bc02",
+    "kind": "blob",
+    "size_bytes": 172544,
+    "source_sha256": "2e78066a601c1252aceeb6d9b52ac5c927a3078eea2db0fb43be41a85122d9d8",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/decomposition/_online_lda_fast.cp37-win_amd64.pyd",
+    "git_mode": "100644",
+    "git_object": "a3c73f2b49fd9481b09e0e6be1422f10006c5b41",
+    "kind": "blob",
+    "size_bytes": 58368,
+    "source_sha256": "9849ff3e2a70a793daf97be935a46915b42681ccfbf8c97ca392c60100322b6f",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/ensemble/_hist_gradient_boosting/_bitset.pxd",
+    "git_mode": "100644",
+    "git_object": "4aea8276c4398fd5ad1494fd0986bb58b241afbc",
+    "kind": "blob",
+    "size_bytes": 647,
+    "source_sha256": "95d968889c5a934103f0f098622dcdaae7402fb569f520a5e123b632d3cc540d",
+    "disposition": "external_source_archive"
+  },
+  {
+    "source_path": "archive/sas/NEP23_SAS_NWAU_calculator/calculators/Scorer_v4/sklearn/ensemble/_hist_gradient_boosting/common.pxd",
+    "git_mode": "100644",
+    "git_object": "16ff7645aa7402781657fa52f3b4ff2925e9a7c8",
+    "kind": "blob",
+    "size_bytes": 1269,
+    "source_sha256": "db941ec0fe4ee98db4f1abda44b9576f7d4f5a08525a4ad7397696eff17c0a78",
+    "disposition": "external_source_archive"
+  }
+]

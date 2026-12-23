@@ -1,0 +1,2472 @@
+{
+  "schema_version": 1,
+  "scope": "Exact locked non-Rust SAST and strict parser replay outside the hosted container; final hosted image isolation, model and Rust-engine checks remain separate.",
+  "policy_commit": "d71c7e8614a6e570b4970600a8a65307958d4d9b",
+  "opengrep_version": "2.0.0",
+  "opengrep_sha256": "37e93f4da5fd04a18c5c1febbdd12f7e98dfccd4d0c9cf2593bcb25eeb462da0",
+  "esbuild_version": "0.28.2",
+  "rules_sha256": "8300114df84237fc9d5beef84be1b1c58eed0db741ce7a763a97d0d854c95712",
+  "outcome": {
+    "tracked": 609,
+    "scanned": 609,
+    "findings": 0,
+    "errors": 0,
+    "parse_failures": 0,
+    "failures": 0,
+    "uninitialized_submodules": 0
+  },
+  "exit_code": 0,
+  "source_inventory_sha256": "bbed6e0d516976454fa96c6e4bbd3ad52255e77749332b47fce6609b978a1522",
+  "source_files": [
+    {
+      "path": "adapters/decision_draws/verification/policy_parity.py",
+      "sha256": "f427ce9a694a8f3f108e5f4a1c7102b49f18bd36c71657c7a79a7b01941e7c5c"
+    },
+    {
+      "path": "adapters/decision_provider_d2/bridge.py",
+      "sha256": "5d56a7fd1e812fd04ef63f5a428a5cad6db94aef24d0404467034224aeb4767f"
+    },
+    {
+      "path": "adapters/decision_provider_d2/innovate_prediction.py",
+      "sha256": "a0319efd6569e68d17ddd127e802bf3ee9acbd8575a26b8a032a554eddfd6642"
+    },
+    {
+      "path": "adapters/decision_provider_d2/native_voiage.py",
+      "sha256": "d9751a1b4d12e9f881288046dca11ac24a4a70506ce6a44956ff4dfa571aa95c"
+    },
+    {
+      "path": "adapters/decision_provider_d2/perspective_table.py",
+      "sha256": "929e42cb869c092bfa342a4a7785537dd0cd8a2ba4258a7a56e60adc40987261"
+    },
+    {
+      "path": "adapters/decision_provider_d2/study.py",
+      "sha256": "27ce8f1c934b0862163732b5b5bb4553a081a7e2b0eb1c4d228efb98310ef3ac"
+    },
+    {
+      "path": "adapters/decision_provider_d2/tests/test_bridge.py",
+      "sha256": "87967dc1314c354fbec89cf303e6d11aa94852131d516b4e775b728bb259a33c"
+    },
+    {
+      "path": "adapters/decision_provider_d2/tests/test_innovate_prediction.py",
+      "sha256": "e69d3fce62ed73ed04edfaa06c6df3f4448fba87184536ab8ac25b8ebf9cc6cc"
+    },
+    {
+      "path": "adapters/decision_provider_d2/tests/test_native_runner.py",
+      "sha256": "f51ac3f13c1fbbb93968ec83b54dcf962543209a3fcabcd0221989b0cfeb60b2"
+    },
+    {
+      "path": "adapters/decision_provider_d2/tests/test_perspective_table.py",
+      "sha256": "bc13ef5e4fa1a27aec04787e1cacc8372535280da468b9d728b560c30173a7ab"
+    },
+    {
+      "path": "adapters/decision_provider_d2/tests/test_study.py",
+      "sha256": "53e3b90dd27037773078744c720d647d031c5690cf2b56c5e2c9b58c1b661c7e"
+    },
+    {
+      "path": "adapters/genomics/scripts/__init__.py",
+      "sha256": "04a6a15c13228fab9efc68aff4de5a12d2266704526d359045e4c683882a6b2b"
+    },
+    {
+      "path": "adapters/genomics/scripts/advanced_validation.py",
+      "sha256": "2c69c01c1d0eb349a1ff98c77ac44734ab8f2d3fe1f5dfcf611b7d5265fad8d9"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_benchmarking.py",
+      "sha256": "0cb61a41deb51ebd27a1c2cad1daeaa4d009e061195c36afc5e99e4115e56d99"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_break_even.py",
+      "sha256": "89721e5cc5633f7f64fd8e587bc2fb8cc291103f434346975f8d6ca61e6aec90"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_budget_impact.py",
+      "sha256": "6a06a75575ca3650452fdfbb165c57aeab75b14aa21ca9c52a722db35c7c36d9"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_cost_drivers.py",
+      "sha256": "69ad432ec120b43809896fae8ca88ec891ce61b61efd3abf03ca438beb41f5f8"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_cost_effectiveness.py",
+      "sha256": "341dfade411f70ab3bcd4836aa4c61cc567657c4a2a402dddbe789e006e1eb0a"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_dsa.py",
+      "sha256": "3833e553605570b498fbffd012997dff6d47c762a8bbd4e14850ede90c2248ac"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_model_consistency.py",
+      "sha256": "158f9089f013442e17fe06fe703fd702951f24d6f76e42bdea81652efe3a2355"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_psa.py",
+      "sha256": "e748d27d241acb5f51f77af932b3ce85ba966db53ef67f2198fe866ffa42022e"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_scenarios.py",
+      "sha256": "75b78af5174027a41e122ccdf850ce27a8227ade96b3883536427d2f7538c0fa"
+    },
+    {
+      "path": "adapters/genomics/scripts/analyze_voi.py",
+      "sha256": "ed2fc85794e1a917c05caf18e083832090dbb0784458b2e2ce35fecacf50a56f"
+    },
+    {
+      "path": "adapters/genomics/scripts/automated_standardization.py",
+      "sha256": "d5e591bd26f1144f2cb5b013608e6bb8a270aacbcd701c571e765d7a28c61989"
+    },
+    {
+      "path": "adapters/genomics/scripts/compare_performance.py",
+      "sha256": "aeec946bb85cb624a3ee1298a3dd2b3d4f6581935ab4344e12a7cdc443ae1ada"
+    },
+    {
+      "path": "adapters/genomics/scripts/convert_to_csv.py",
+      "sha256": "da75a93f6f2d5a760f12a7239e859bb88c02a3b9c724ec5531e9c636821d6e97"
+    },
+    {
+      "path": "adapters/genomics/scripts/create_ground_truth.py",
+      "sha256": "8980d5b35d7ae934d53a65c6a145e45bcf64f4229899cc2cd848ce8043b3cec5"
+    },
+    {
+      "path": "adapters/genomics/scripts/debug_engine.py",
+      "sha256": "c35a103cb6dfacdb83cbe4456d6b3bff98817b22ce21ee9d4f13bad82a379bbb"
+    },
+    {
+      "path": "adapters/genomics/scripts/debug_excel.py",
+      "sha256": "1259d5d41d0da04bd8ff28f514931d101e52575131183638a2eee9ef66cafa41"
+    },
+    {
+      "path": "adapters/genomics/scripts/debug_excel_cells.py",
+      "sha256": "75e569c094fd71e34c06ca565bdacf98d05d8fb251982e61abc40be9c812d4c6"
+    },
+    {
+      "path": "adapters/genomics/scripts/debug_parser.py",
+      "sha256": "f14f9189e9fb9da5fed2f6a8a47e619ce5fcd6e6ff86956acd44ddf963c0aaef"
+    },
+    {
+      "path": "adapters/genomics/scripts/demonstrate_analysis_config.py",
+      "sha256": "2fbece5e8233d320d534e97e44197bfb817300125ab273b4ded8e98a1e3c205e"
+    },
+    {
+      "path": "adapters/genomics/scripts/demonstrate_excel_version_control.py",
+      "sha256": "b89362f3cc66cd4ca29ca4fecea2da69b6304842e229d37e321ad7a891086b10"
+    },
+    {
+      "path": "adapters/genomics/scripts/demonstrate_extensibility.py",
+      "sha256": "9f4192376d5ae3144f8912e1a3ccc726061f145beddce5c0bfc22796b7258084"
+    },
+    {
+      "path": "adapters/genomics/scripts/demonstrate_plugins.py",
+      "sha256": "d26600d2fd954b7d937b5e7106659695820e27abf4c2e46b214ddc247432cc70"
+    },
+    {
+      "path": "adapters/genomics/scripts/enhanced_reporting.py",
+      "sha256": "dcfaadca84daf89711339a01a4ea57599f03d1af0684c5facd921375b03e3a0d"
+    },
+    {
+      "path": "adapters/genomics/scripts/establish_performance_baselines.py",
+      "sha256": "3d07216371cdff56b3399bbfb6ffa8916aa89d7c077559630b2a347e3e84ecef"
+    },
+    {
+      "path": "adapters/genomics/scripts/excel_data_extractor.py",
+      "sha256": "50b6b31742b850644f2ce897b7b34e2bfc10366f950d0ac04f98304e358d53fe"
+    },
+    {
+      "path": "adapters/genomics/scripts/extract_excel_comprehensive.py",
+      "sha256": "7026b6d2d312756c00549753f448ced003eb5febf760d97c88cf47bae81be86a"
+    },
+    {
+      "path": "adapters/genomics/scripts/extract_excel_data_properly.py",
+      "sha256": "47ede7e497ffb51206909518dddb04b4b5cec7c816bdaca060d17854b3a1015e"
+    },
+    {
+      "path": "adapters/genomics/scripts/generate_advanced_visualizations.py",
+      "sha256": "b96708ce02cc923236f366c8b7e211cd8731a699fe91d42495ad903b704d63d9"
+    },
+    {
+      "path": "adapters/genomics/scripts/generate_comprehensive_report.py",
+      "sha256": "52a83c3d7a8228586ae3819d15760b7d0e739feb4c9c25293924489a7e98d11e"
+    },
+    {
+      "path": "adapters/genomics/scripts/generate_report.py",
+      "sha256": "5c1a20972ffc2101030ac5143bb0f228717ab51cc2910022514d50a367d7102f"
+    },
+    {
+      "path": "adapters/genomics/scripts/generate_templates.py",
+      "sha256": "ff7cc89c63decc006abad9238fe78ffaf0ab7ad41dfab983dcbc497f0735b74a"
+    },
+    {
+      "path": "adapters/genomics/scripts/generate_test_coverage_report.py",
+      "sha256": "857c7eb2a7003317dfa4b6f4462d636cb8cd891f55ba9464e0a9e37a9ba4a8a0"
+    },
+    {
+      "path": "adapters/genomics/scripts/list_excel_sheets.py",
+      "sha256": "a0d0b739abbfa723c46c57374385fbc8cee52c9819b11d7073918a1376126961"
+    },
+    {
+      "path": "adapters/genomics/scripts/manage_data.py",
+      "sha256": "4368d60d0b2b5c677861d9013b955d6e4e263522577f8c17f71c1b6043963546"
+    },
+    {
+      "path": "adapters/genomics/scripts/model_transformation.py",
+      "sha256": "b5f1e938465b70690326f5737242960098d38a0ddf4f0aeff132b901a0bd7447"
+    },
+    {
+      "path": "adapters/genomics/scripts/optimize_monte_carlo.py",
+      "sha256": "31c7a3aeacf0ce3a1abd94614d88fae0c9c2b0122ea5db58afaa2cafa0c09c15"
+    },
+    {
+      "path": "adapters/genomics/scripts/parse_additional_tables.py",
+      "sha256": "64b83ee1e8b8b16a3268a271ff8cb0311d379493990f48c521a0eebc5fc05408"
+    },
+    {
+      "path": "adapters/genomics/scripts/parse_cost_tables.py",
+      "sha256": "1916838278b98460ecba01cef45525e4a7f39ac72f1f9db757ae68a2292dade0"
+    },
+    {
+      "path": "adapters/genomics/scripts/phase3_data_enhancement.py",
+      "sha256": "fa93d0c4435f2cb3048111254a957da39e0a76f8d5e6c48007a07a90f71fadb6"
+    },
+    {
+      "path": "adapters/genomics/scripts/prepare_all_sheets.py",
+      "sha256": "6c6284a2e67fd5dfd1696119855208937d1015025b95d6a8304f2e854efaf06e"
+    },
+    {
+      "path": "adapters/genomics/scripts/prepare_publication_tables.py",
+      "sha256": "f74f6b12cdfd492c6ee18e279947c77c43e6fe7c9e44a618a16e51c2ae9707b0"
+    },
+    {
+      "path": "adapters/genomics/scripts/prepare_reference_tables.py",
+      "sha256": "07e4ecbeea79a90cb0acd2fac208249363e4eb555f22ed2e6a86ca05a8558326"
+    },
+    {
+      "path": "adapters/genomics/scripts/profile_and_optimize.py",
+      "sha256": "0b215b538daac7cee8c142f8dfffc640412dfe7f5d82c4ac231f48988bc1151c"
+    },
+    {
+      "path": "adapters/genomics/scripts/replicate_bi_comp_stor_costs.py",
+      "sha256": "7be6d04997491016fe885ca8e88803b1805246c89f21f42aa399e6934f4e7f33"
+    },
+    {
+      "path": "adapters/genomics/scripts/replicate_calculations.py",
+      "sha256": "4223aa70717bb5e9a1dab6f3c5a8d18eaf7bc34db330cafb291661739ce95820"
+    },
+    {
+      "path": "adapters/genomics/scripts/replicate_consumable_costs.py",
+      "sha256": "c6fabb9c050a9c60c522b15dce8ceee5a53eeee38aafc2beb5138f4170dec908"
+    },
+    {
+      "path": "adapters/genomics/scripts/replicate_detailed_table.py",
+      "sha256": "124f3e53ab30904b9edd9bf030707484d46024936e2b6a28ebc6169c0b8da336"
+    },
+    {
+      "path": "adapters/genomics/scripts/replicate_equipment_costs.py",
+      "sha256": "a94ed1583b3227bdf8fe0870b2f8fd33a58d9094dc239ae1dc2faf03357f68ea"
+    },
+    {
+      "path": "adapters/genomics/scripts/replicate_labour_costs.py",
+      "sha256": "373afd222ebbb39f950a11688509ca4c41a2d38c7ac117f0a2985c75b8785311"
+    },
+    {
+      "path": "adapters/genomics/scripts/run_advanced_scenario_analysis.py",
+      "sha256": "6bf8d7fbd52a26c5d73f5e66e5aa846a2d2baa84a0ea6dee7c1e4a090586902e"
+    },
+    {
+      "path": "adapters/genomics/scripts/run_scenario_analysis.py",
+      "sha256": "86a249c16eacefb8e767236d8dc2780dd48fbcc019f993992983fd695659e52d"
+    },
+    {
+      "path": "adapters/genomics/scripts/run_web.py",
+      "sha256": "86a067a7a969d494b0b6494a958f8107c5b85b51d82d5a1ac40c26ce63716d18"
+    },
+    {
+      "path": "adapters/genomics/scripts/test_web_ui.py",
+      "sha256": "73a61c70dde7714d4bb994817646f17e6fc141107891458da4cbb7d1bbc09f41"
+    },
+    {
+      "path": "adapters/genomics/scripts/transfer_validate_tables.py",
+      "sha256": "382b4de270f0c33326a261156165b541b4566649fa6f894f9e1fe848cb9681f7"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_all_sheets.py",
+      "sha256": "f37ef352ed0e0f0c86a2fe80796bb616b8f77204a8098c50a7c05724d0d18988"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_bi_comp_stor_costs.py",
+      "sha256": "8b8dd23b28a6c97e45740fc55abfb7bef55bd0072c4efcd07198f7bcdefbc50c"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_calculation_engine.py",
+      "sha256": "bfacd1f1293ea041a05d4f596a6a7f3f8cef3edce5f9abf282ffc7e7cc01e176"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_calculations.py",
+      "sha256": "00bda224e1f9bccef6a770c19410aaf2c4632a0352b3a414a6c5e60b433bd1c5"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_data_consistency.py",
+      "sha256": "28db616d36d28c63bf49d6dc6b23b9191fcf112777bb341ac11c0120e46acfeb"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_data_integrity.py",
+      "sha256": "f44861f2b1eeb9cb6ae6d7bb6bcb24e67daceed5333808ac8b0e60fdf8ce5360"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_engine.py",
+      "sha256": "804acc3d0c85da7c1a499ff183654b9e13ef12dfb115ebbf28765492bb6d84e2"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_excel_comparison.py",
+      "sha256": "b4b996bd41c9acabe660e01f6c0e47f9cd64cb352768b0df51b2045077eca9cd"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_labour_usage.py",
+      "sha256": "55f1d6804be59724a429d3916aca61754510e09bdce8bd864c1e7a326dc996f5"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_process_sheet.py",
+      "sha256": "bebbeba377dde9bbc4745fc5cc0f6b52ce2206fe40ddfdd2e913f11fffb4c623"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_simple_tables.py",
+      "sha256": "43bf775efffc3d96bdc98a292239b67dc3bc7828eb7719d7d32b93661c433948"
+    },
+    {
+      "path": "adapters/genomics/scripts/validate_standardization.py",
+      "sha256": "a0a5c8b243f7364c84d03f2cb48c243a13e6b191129d4d11ae7ccf3bc03d5bf2"
+    },
+    {
+      "path": "adapters/genomics/scripts/validation_pipeline.py",
+      "sha256": "2fd4bbcd1c1623097e903136fb2ccfdd8765d1d831c05e1ed6c50ce84278804f"
+    },
+    {
+      "path": "adapters/genomics/scripts/visualize_costs.py",
+      "sha256": "07b5099f9ac79b2089f657b5962d521c8cf6bc149cd2eeb62ea45fd445bfe448"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/__init__.py",
+      "sha256": "0869305f75092e9aa19827236734254dc626ffc800036bcd45b2d8f782567f48"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/benchmark.py",
+      "sha256": "b5cda9b8d29f52b8abec2ea8009e10e4865808a1031705201efe730d573b0b2e"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/legacy_models.py",
+      "sha256": "d9b2917d7f54ae6c2ed71201a97295e056778a8a977f27af23ed8a1bf748b7ac"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/legacy_performance.py",
+      "sha256": "413dabef0389d75c89c1418db05cda845a4ffaa245673115b785507a0ffa0482"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/legacy_workbooks.py",
+      "sha256": "ff4d51bc062c934639fe3f87f744ef3ead9594d42717c90a9239576d74389c5c"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/model_tables.py",
+      "sha256": "a4343a744ab5e9d7eebf69257bcaf73bb62cafcecfae72deb44ce9fddcf881c2"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/model_web.py",
+      "sha256": "6beedc90d492944894c2e61f801d5577c697f862a0a6271a0cb61060fb3f2faa"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/operational_checks.py",
+      "sha256": "22e46d4696698869936761831ff779cfbb112c68b5172587f4abb4ae4cb3c33b"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/planning_analysis.py",
+      "sha256": "7dd21f9ce8fc0de17e5952e9bff0e7fb0c1d546328f451e4d8fb059b1f9ac2f3"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/prediction.py",
+      "sha256": "3abb2e3e088152ca8cf809821a76dea44194e856efd0fc8e5cc383e003fa9314"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/pricing.py",
+      "sha256": "5be529621231096e95444da71a58b3ddb31e69bdae27a21a2a729e1c0d1aea40"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/reporting.py",
+      "sha256": "3b94d8fcd0b29206046c3885148a4963b26068cf8ca3e15a3f211fdbd07814a4"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/v15_pathways.py",
+      "sha256": "4e926a8bb82181716465aff95895ca10f521364881d951cb643d2a95404cd1c2"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/v15_replay.py",
+      "sha256": "1bad1fe331cedf200b492d6152cc612adccf061a7902a399a258ebdcd9e2bc8e"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/web_access.py",
+      "sha256": "4a07c9bd69081ba70455862607e5e27dcae1e42c6800ba47c9218fc97e7d9536"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/web_operations.py",
+      "sha256": "d9e2b810b34259eb62a4890c902052923c620b207537e720682855b479849a3e"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/workbook_ledger.py",
+      "sha256": "af7db28e1f0ef9c0164c29db79725c4a37fb037e398d235654865d6db7430e0c"
+    },
+    {
+      "path": "adapters/genomics/src/dapane_genomics/workbook_migration.py",
+      "sha256": "cd3a3898030736526f89c8ea3629bb6b1e71a27d66ecd7051daf4f337f21b53c"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/__init__.py",
+      "sha256": "cd7e605dbe2048b0aa0380604479f2953b23d01f71168a1943fd7edd5468195b"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/advanced_scenario_modeling.py",
+      "sha256": "0ef2af2c1fdcf56147709dc6153ada0b74b76c4dff5531c33dbc003213258d36"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/advanced_visualization.py",
+      "sha256": "a7978409d11a4fb8152ec698d909607445f5605512b9566a4703cf73790314f9"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/alternative_research.py",
+      "sha256": "76df760fd936ba41d1a88428c7bddf410968a70197ab629368c08b2373a90e99"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/analysis_config.py",
+      "sha256": "178a9332f6df2d8ae590bd867978e369f0ccebc9bec8600a5643f1f1b5ac8c12"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/arithmetic_parser.py",
+      "sha256": "d636fe1b24ec6a555182e41406ca55163d6fd31313dce782de28411925765b6b"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/baseline_repairs.py",
+      "sha256": "8fb6aa0ec3bccf1ed7c49a57202ea26c0612ccd67478885537ba927c076b1f90"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/batch_compute_search.py",
+      "sha256": "ed691c93f6d38b52386031b189d4d14dc90ae65cd652eb1073248e4ce2103ee7"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/batch_policy_search.py",
+      "sha256": "8bb8a7b11f46d0080f411d9737717b5329458d6252eba1b774e18b84f47bdbf9"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/batch_uncertainty.py",
+      "sha256": "91b6b23da0db1517faaa24ab40200cef089176a64f053495a1169810740a2829"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/benchmarking_analysis.py",
+      "sha256": "3aa1415f025abd9ebc3f759843109df86ed41537433ab8b75fbbd02009ac30d1"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/break_even_analysis.py",
+      "sha256": "9f2397ae065a1bd9f1f39cc49c93cf29ff5ff71616118517d7a7ae6fc922ae5b"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/budget_impact_analysis.py",
+      "sha256": "8b3b0b14ea685e90980e1c3fe0fc3e2d153440324ae657accf2a7194ead46b03"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/calculation_engine.py",
+      "sha256": "6bf349a8a18893c23939218e918471c04db8aa2abb4e88660d3099ae61682b08"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/candidate_dispositions.py",
+      "sha256": "8c02de60c0cd6beb61f0f1c982c2629b4cefd4bfb13da587a9dfc94def8151ed"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/cloud_billing.py",
+      "sha256": "0a767337d2c13c7c4a14850150644a3692e5aadd9917c70306a482facfe83e71"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/component_allocations.py",
+      "sha256": "3d04d8590e4407ba32e6e4a6e56e53062a619d0c46b85b3c0b2053f40b264cbd"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/component_contracts.py",
+      "sha256": "73682ee394d4d7d6a212c56ce183e55b16af3d8c2334f7fc197cb3ccacb740fa"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/comprehensive_reporting.py",
+      "sha256": "121d73a6b3b17bb4825831bc1ceeb423974d2be5c3b3424776570bd99f6c5d31"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/compute_cost.py",
+      "sha256": "abd89a2c8c0e37cdf43471a25ff33de0a8ea149d607d8c56bb6af3452553ee23"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/config.py",
+      "sha256": "1b5f0dfb94befb3b7c9ab6fa43483421ae0c8f33be81a4cb32505043346ff18d"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/config_validation.py",
+      "sha256": "3253549a5b1fe126435820f4c61cd6bc70d1c558621cdeffc90cdb6c990fbf38"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/cost_components.py",
+      "sha256": "d5fc7cbd576e195ff8de6c1c6b1459a6fd8986bf8f21fb0d505c8beec12c37a0"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/cost_denominators.py",
+      "sha256": "fce848fdde4bb86f3afd20987987ea1841751ac243f9d585a6191df6ab5783da"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/cost_driver_analysis.py",
+      "sha256": "e50d4893f9c5b003a2da150b9cd89e9d268755427f5434f4e5fdea2e282ed5a5"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/cost_driver_tables.py",
+      "sha256": "c35e1c26b2ef1cb9febb8b2355d8f1e2256de8fc5962f0ebb57e85e5678c9433"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/cost_effectiveness_analysis.py",
+      "sha256": "b873b91bdc5ed6776b200b151175a459ff13d23df35c32dca8f0c782b5efae4d"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/dapane_adapter.py",
+      "sha256": "f858ae2e720769602d2aeaf3d3ca3e197c2f7199ab50d00bcaaeb18c39ae62cd"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/dapane_release.py",
+      "sha256": "8f3ca799b55ca9c62892c2f463666100fe6cbec7c552722120ee3aa71f94656e"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/dapane_stage_replay.py",
+      "sha256": "3570c7f5e016195a994765ecbd8d4acef5207b984c89bb0cef699c47cd4847ef"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/dapane_workbook.py",
+      "sha256": "17a792343ef662f4dec3a5e0cdd4ffc15c550b27def8beeb7d9e5ebafffb6ec6"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/data_consistency_validator.py",
+      "sha256": "987d57c0a23876ccbe563a8cae03e9453e01d7802c329c00bb405832a5a06999"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/data_management.py",
+      "sha256": "c5d970b6a44e0077e0df80f9dcbd3031f0114620616f93cceea369b2309be4a7"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/data_manager.py",
+      "sha256": "3b1e740b6b0fc7fd8768409b0ca0aa83c09b321d5bcd199496253bf1aa1f08f5"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/data_pipeline.py",
+      "sha256": "9fefed1e2d20f520f56e57e755f20fd45de5cb0eee8073cfbde440d524f0afaf"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/data_quality_assurance.py",
+      "sha256": "3b45f004e6815c3d90a024649deaeb5455ff929f67c8129fd348d6114a607753"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/dsa_analysis.py",
+      "sha256": "f6c57d0ac7e55af73629e453b5a838fd632a48a985e77720deba18b02a6830e3"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/dynamic_batch.py",
+      "sha256": "f5b3d9c49e11bdbc464dfd456d49b262a84820d96bcb52f884dfa41a32557a29"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/enhanced_plugin_system.py",
+      "sha256": "1565ebe7c7b217c2c61363e682360be7de0e60cc199ce1349d176a5cdd289494"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/error_handling.py",
+      "sha256": "d25491be6a9660085154e745746163806b4f67a2dbd2e4947be6f14b0ef73cf5"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/excel_utils.py",
+      "sha256": "ce0f812d3d70ada61a0ae858ec01861f31ad257f19e35d9df0d5f85aeab49f0d"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/excel_version_control.py",
+      "sha256": "a9d50ca5eb119aba15cfd3ea4ea3087a1396400696bba9ee8d9c353a252494e9"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/execution_contracts.py",
+      "sha256": "38ea335e534a069444f1d2f0090411a4bef72873ae763df5e0f97ba48bfbb9c1"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/execution_reconciliation.py",
+      "sha256": "283aceac541eae5338c22ea8c7ef1c0cf84f1b6d4d04e06246276191c01b57d9"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/extensibility_framework.py",
+      "sha256": "864b373e5800dc1cc5770c77e6b1bb112488d9f495dd2d1bb42707f6cbddd696"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/extractors.py",
+      "sha256": "fc869e23f3f2851c658505758cb6707031640062ccd2006dccd8d6bd80f04b18"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/formula_contracts.py",
+      "sha256": "46a911acf6798a4a1f589af1905e9d39d63c33e59910edda7c70b423a99d5565"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/formula_parser.py",
+      "sha256": "2c18c465a030563331c1166fde31c1fc2b9231e4c220608ca1a1e288535c73a5"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/input_validation.py",
+      "sha256": "0ccbdbc57934507bd00c889568c9b9584f1bfe0070d01c5c6f0eefa79b0eefd1"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/inventory_ledger.py",
+      "sha256": "fb184fc3d3573190066a25c9dbfc0acdd3334916bfa6fadb5127b1f020eb20b5"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/loader_options.py",
+      "sha256": "6d2bfa3dea433f6de7046c9bb2b28d103c69a3a6b6c3ad06aaebed75e4081504"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/loaders.py",
+      "sha256": "958b8ce37327d8c3c5fd7f93b156bd91f789e72f92f939f977124cbe4e9285e4"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/logging_config.py",
+      "sha256": "d04f5ca62ba8fac19cb6ebcb91002d73c8ec540a21824ec400aeb3e08cd2f5b3"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/monitoring.py",
+      "sha256": "cc6a25c1b06b1c02e26bf05c44571f6877ec5932e8157fdb00a12b3511a2f7fb"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/monitoring_contracts.py",
+      "sha256": "adac51080a76e670738c3f2f1fc578a9193364e4c4f0bf1b537423cd2df5c037"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/monte_carlo_optimizer.py",
+      "sha256": "38d0d598ee748c7f1884c2db7cbeed25349bd44882ef8eb1cc3c493095b44c74"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/native_usage.py",
+      "sha256": "bfeb90c005eaf284810231bc2eec7ba307595b71ac7497821265c64cb1ce301a"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/nextflow_trace.py",
+      "sha256": "dbda2c01430265c4de39996b7124e91d80ae099f239da25078a8efdae5905864"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/onprem_cost.py",
+      "sha256": "c9f2de6a62288184fa78ba66e81ee833dd4a9e8222fd55a759e1a05e35fd2864"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/parameter_provenance.py",
+      "sha256": "116ec84fb374321f1f030ee048cbad7e36c59f47a1712f26ec0d8240f5bd2b1b"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/parameter_units.py",
+      "sha256": "e2e826eccd696dfaa344a1d00bc76240f4406987dc13f0c56b0445a68c304e12"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/performance.py",
+      "sha256": "9bb4afd7bbb607858efbb62c44628836b0bba2a8fc8f6612883a59f03671a8cd"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/plugin_system.py",
+      "sha256": "621221bd598e05e8371b6cd30d17b56dd53f0e61287119cf0714c8f915bf124b"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/plugins/__init__.py",
+      "sha256": "4f42f6fc69b1690824d1a8981b79dcc20a88b471c2a1a1ff9fcdf89000d78995"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/plugins/enhanced_cost_analysis.py",
+      "sha256": "a004140b21b9db623719cb4127697f28a2a0a8d120f37f10ae4fc2908cb17d43"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/plugins/example_cost_analysis.py",
+      "sha256": "c16ec1fc4e906a26ca932854a42194d3556d94fa645ad43d99987c06e916f56d"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/plugins/sample_enhanced_plugin.py",
+      "sha256": "b4c8093a276095c0887d5eaa32a195fe51592e8e1b66cf70adf04ac088654567"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/polars_costing.py",
+      "sha256": "041f1ce4b536d9b62d7f4c38f5ce6a6b44d57daf6274f1de6b24db87cbbaa897"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/prepare_data.py",
+      "sha256": "efa37d4d372490a121e03f0f959861f70e8f2902651eac2404ac0d7f0525e132"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/provenance_ledger.py",
+      "sha256": "5c99de5d5239d9955b74459bdbbc8ab559cb8715e11c6569f1ac77e639ee3c97"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/psa_analysis.py",
+      "sha256": "a3b4c613da6054c9090d53b545f7b4160603585b414f15a06ae5a4feb42c88f7"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/reader_options.py",
+      "sha256": "a77f6f1383756d53522c2ccb7bed095c238e0537a3a9dd82f6b2b264da2d027c"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/resource_accounting.py",
+      "sha256": "e1ab61eb4372fa3614039378866e613f2d15df8a9d97a0650ef9095ae2d5ea47"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/resource_comparison.py",
+      "sha256": "80cf09f29066157cb7480540d4825d976adcc3b55b529e2d87c5651c468cb2d4"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/sample_allocations.py",
+      "sha256": "db640fc3c90d02b6711db81d7e4f0bac0f630b690dd8079cc9976d3b07133a5a"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/scenario_comparison.py",
+      "sha256": "cf35a1ada5ab0bb2e57c90bc68c4a760d43ae5e3b6fecf9d3f30ad116bdc84ed"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/scenario_modeling.py",
+      "sha256": "fe7d9e73912189ca181ec9644f1170a0ef148b18c9233e4d1e325f657c4cb670"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/security.py",
+      "sha256": "c20083a1bcab73e84735f579c05ff7ae3ee22adc042604c1d858ad545eea87b0"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/sensitivity_evidence.py",
+      "sha256": "44596e4352552fdb94e0a13a089a55cc7f3b98c5cac3753735bc237275bd0ec7"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/sheet_manager.py",
+      "sha256": "f9996e0a3ab89b2e69e552d6b6838ed8d23251776a46d107994b1d535c2dd476"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/static/model_templates.js",
+      "sha256": "b205d537e748039f1ad27e0b73b1e7b5f17da7c468e4df886e5db0f66ef81e97"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/static/scripts.js",
+      "sha256": "3373d8762be724c0a8878b58e284d9a2a1dd6085553a096fbd2c8cd12c4fc320"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/static_batch.py",
+      "sha256": "efad9f3f705d064ebcba47c287e1f54fa385e458eb44a7b3ae51de45944b1c6d"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/static_batch_cost.py",
+      "sha256": "48bd46007ad971e4adfb75a5875108980a9481df935cd9ccc59e00211e3180e2"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/storage_usage.py",
+      "sha256": "1907232a0826b72813f8ba2dea70a1e6a9a0aa7d6701b697a25a66cfdf0107cf"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/strategies.py",
+      "sha256": "41e83c71512c562cd2b672935a8b2173c1123ecb34176fc7ebc97d4eb1105c7b"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/strategy_contracts.py",
+      "sha256": "03753c049d94dc37bfb4c1da4daf1d69a7c949b26f58429bd72fbf0de8cf0bc3"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/subtotal_audit.py",
+      "sha256": "f79d10ab5655fa7542a2212f8f9747abceee3c37a2b8ac2a91d5de206535fe09"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/t1_baseline_lineage.py",
+      "sha256": "36ef24796a0bcd7fdbbcad78427761669e7208b21e01192d92fdca4b3f175052"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/t1_workbook_builder.py",
+      "sha256": "f748c90b2b51ddfd14c49e83b8da8e808b392734bd94be7e3f4a2fcb411c629a"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/trace_capacity_reference.py",
+      "sha256": "02ba33a06344bbb82f7ef6b86360007549fc0614896e67f049e2e3444a7893fe"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/trace_registry.py",
+      "sha256": "e68cf6454ce8ff9446dc2e1024026a3f9d17d7d1ff4759ed00956da31e778652"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/trace_workload.py",
+      "sha256": "40c6c3f23ab25faef4e82733f943dac7860d51499eff0e3bec3823df2a0700a9"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/transformers.py",
+      "sha256": "346100c8cdb65e56d9dd1597d27de1a9f7a95e1e1540d1ada979edbd4ba9c2ae"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/type_specifications.py",
+      "sha256": "f35a972537a4ff089b88510b533eb15ac66669f1aaedb2b1f4fc7f6e341e8cf1"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/uncertainty_provenance.py",
+      "sha256": "6dd851097a3d9f249f35b8f2ec96d1219e56911d7981949f585b40106babb81b"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/utils.py",
+      "sha256": "762fd3e385acb3cb76e7739e7b25d475a396a357ca40bb4f967bae45ddce0f26"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/validate_engine.py",
+      "sha256": "4d6661f22ec394bfbb373497f488c650dc68758b7af6a2401d1ae3c795985e85"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/visualization.py",
+      "sha256": "fec432cff264ffb2a3bef6de336840bac834f3877b93affd65a66b2188d243ad"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/voi_analysis.py",
+      "sha256": "ec162706342d83447085f61c956470e835600a4834f9d9df3e96ee0bf13d3258"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/web.py",
+      "sha256": "ef637a93f54948fd8868bcef7148b37f50f2797e70513704e23f1309f32c9ec3"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/web_viz.py",
+      "sha256": "583c4477e630fa95c8f67cee6c3209ac8c46eade6a8aad40ce3cef84e4ac4cac"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/workflow_allocations.py",
+      "sha256": "34a3c58b5b79f6092989c10de1ab9fd34259b94345625dc10dcf2337c8115623"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/workflow_baseline.py",
+      "sha256": "679b48a5b60b3e4d8aa38d3b0d0fb3c3e2564c446e04fc49ff0765f00a72cf95"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/workflow_cost.py",
+      "sha256": "93d05585ba4fb20a67129f6a31df26c58a498cbee4a7cfbabb162753b4e748ed"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/workflow_events.py",
+      "sha256": "7dd068dcfc203853b4110c04ed0e4e8e7199baad2b3e5d292c0b7cf7c3a7f47f"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/workflow_mdt.py",
+      "sha256": "4ef844f9efb1671daebff28f6fdd86c504260cbf3e931b5e8c6dc8832bed83bf"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/workflow_pilot.py",
+      "sha256": "6241504f408e623b5b68f63a5cdd3a4bce9b92cf323645bd181ed83b8f514d83"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/workflow_schedule.py",
+      "sha256": "377b64c40910da94d99e237be4a3c3855be8b6866e334e7bd5879b7600b43190"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/workflow_uncertainty.py",
+      "sha256": "6f42192eba2420d71b6531d65e7eb06fe87cf42fdc67e64c927800638487bb17"
+    },
+    {
+      "path": "adapters/genomics/src/genomics_microcosting/workload_contract.py",
+      "sha256": "cd46ad9e8dd170343449f62319ec6b0da3e3b20c04c2060c973c44fbd6cebf70"
+    },
+    {
+      "path": "adapters/genomics/tests/__init__.py",
+      "sha256": "94209c96d70464c146924e38d291983039eb4ac3e77fea0477d362f27db79b41"
+    },
+    {
+      "path": "adapters/genomics/tests/checks.py",
+      "sha256": "b29c3edb6b56329e2e73baf7e087d8002cae52b1e6b142628443c04cd3cd55e5"
+    },
+    {
+      "path": "adapters/genomics/tests/test_benchmark.py",
+      "sha256": "f71d229ebee5c0753e2b6ec0b9ef6613eb50c7c32bf70ea1453d42728a82a91f"
+    },
+    {
+      "path": "adapters/genomics/tests/test_checkpoint_restart.py",
+      "sha256": "9bf412f720d010ac635ce387053ba5ec0d21174c0525f3dc15037f8f5291f58f"
+    },
+    {
+      "path": "adapters/genomics/tests/test_compute_cost.py",
+      "sha256": "eeea2b43a55ea04bf0f032a6e988ee0475c52cdc2d5738118c5a45bc1f39c49b"
+    },
+    {
+      "path": "adapters/genomics/tests/test_config_validation.py",
+      "sha256": "a8e11ee892d04350015d20bd1c2170e8ab2ae6c1596b4d7e56970fb9b3d77d6c"
+    },
+    {
+      "path": "adapters/genomics/tests/test_cost_driver_dsa_integration.py",
+      "sha256": "377299ebd50e210afa0f49347673f5cd196e72e9bd944a371eea4ffd30d8c090"
+    },
+    {
+      "path": "adapters/genomics/tests/test_data_quality_assurance.py",
+      "sha256": "635496c4d025eb1b70a1fccff4abc74ac2e1154ba08774aeaa75c15c9f0fab57"
+    },
+    {
+      "path": "adapters/genomics/tests/test_input_pipeline.py",
+      "sha256": "10b5cfbf0c7c34c3b6d3b8c6b1458c164ed41fa2f61c1b1b4d1f36fba319249a"
+    },
+    {
+      "path": "adapters/genomics/tests/test_lab_equipment.py",
+      "sha256": "7eb21b00573f6882b0bfcc2a2a4d67d8b197caa7992ceefd9ed0af5bc74a985b"
+    },
+    {
+      "path": "adapters/genomics/tests/test_legacy_cost_commands.py",
+      "sha256": "2b4976e01ea866c568e014c9125c8e9626515d457df0a97d754f40786f355945"
+    },
+    {
+      "path": "adapters/genomics/tests/test_legacy_integrations.py",
+      "sha256": "0073b1e8b29e2a452da37a1edde5b6e200d13fdbb6d2f0053c98f35b63dc34f3"
+    },
+    {
+      "path": "adapters/genomics/tests/test_load_testing.py",
+      "sha256": "020ded4c482d16d3b71a824e66292e25d3e5fdc250f4b905e36721a7d0034078"
+    },
+    {
+      "path": "adapters/genomics/tests/test_model_tables.py",
+      "sha256": "7511f7d4ea5d166f2af059b96d7b0a3ddc4cc8796f3517d3076657e5a35b8df3"
+    },
+    {
+      "path": "adapters/genomics/tests/test_monitoring.py",
+      "sha256": "0c19d228ea284e7c2ab4a6f24bc8bf8f9d42b131b9ca18b3c9e30dffa46d669a"
+    },
+    {
+      "path": "adapters/genomics/tests/test_optional_plotting.py",
+      "sha256": "cb2bc610c98d7ff80a5a8f6e982dffcdac6ddf253c027603e8a2f6a0431bce49"
+    },
+    {
+      "path": "adapters/genomics/tests/test_package_payload.py",
+      "sha256": "109564e6060b9e568858a79ef86e0c465644b2ec097d1d259e110e4648ae33cd"
+    },
+    {
+      "path": "adapters/genomics/tests/test_performance.py",
+      "sha256": "ac7b4888a5e8f8521ffa67eb535276ace0d9c5d0a0d5b918c55f25da3275a046"
+    },
+    {
+      "path": "adapters/genomics/tests/test_planned_pricing.py",
+      "sha256": "8103d4d858980bab1feb9684d24311bb54d20234e0f3cb10980e3c7e2541f2ae"
+    },
+    {
+      "path": "adapters/genomics/tests/test_planning_analysis.py",
+      "sha256": "253ae9808085524d7bf2f498fa9e59452ac5cebca2a9949d05898927a8ddd5e5"
+    },
+    {
+      "path": "adapters/genomics/tests/test_psa_voi_integration.py",
+      "sha256": "cb0761cc688122fcf61bcc991459d0b4fd9af1ebd6c9577b1531222ace8bf600"
+    },
+    {
+      "path": "adapters/genomics/tests/test_scalability.py",
+      "sha256": "c2032dd194c25a485add8149f5777ca10df9818156b5de4a13f008cad15ed263"
+    },
+    {
+      "path": "adapters/genomics/tests/test_security_hardening.py",
+      "sha256": "64086237b05c22a93133d86707142fced8555dc2a98c0a5ab680f6d885481aed"
+    },
+    {
+      "path": "adapters/genomics/tests/test_storage_usage.py",
+      "sha256": "3b67f15dee0f9da5b6c50023137b27ffe841a98fb802b7b0a7739af8ffc0980e"
+    },
+    {
+      "path": "adapters/genomics/tests/test_v15_replay.py",
+      "sha256": "db1986a13599b0c193805f9dace4f6c5871b2df02c0585eeee2deb9a82a3c06d"
+    },
+    {
+      "path": "adapters/genomics/tests/test_v15_scenarios.py",
+      "sha256": "2cc3be857cc0b2162cd8c8ae05f0965aa2cc43bf3d9ceff6e5bc348a116df766"
+    },
+    {
+      "path": "adapters/genomics/tests/test_web_operations.py",
+      "sha256": "845eb89237a90b2eac320fcf67daacbe05297b5919e0a7588678b7a04c3f21f6"
+    },
+    {
+      "path": "adapters/genomics/tests/test_workbook_migration.py",
+      "sha256": "203e32ba77ba217089f7b2575ecf2bf7c9b99f10283a310559e1697fa8274d0c"
+    },
+    {
+      "path": "adapters/genomics/tools/__init__.py",
+      "sha256": "6b544557c8379537e7bd98bc1b5a3f778d256dfeb89c7de93ef7924d78c8b922"
+    },
+    {
+      "path": "adapters/genomics/tools/build_t1_scenario.py",
+      "sha256": "e1de6bc369bfd38d106d0dff44d11e0ac1d7bac0f348566f7a64a780fc83081b"
+    },
+    {
+      "path": "adapters/genomics/tools/check_package.py",
+      "sha256": "c766ec89374c462d16f7577358a6b166f460fdf205208e283684347f49aa73de"
+    },
+    {
+      "path": "adapters/genomics/tools/feature_inventory.py",
+      "sha256": "8d489cdfc386e7e6b867cd421f9dbc53d8e07fecd9736c5b349b7cb9e2995264"
+    },
+    {
+      "path": "adapters/genomics/tools/run_installed.py",
+      "sha256": "42672ebea5abbd342c083d5d999363e4b1c79b2571854e4e3f819c0b4d82a199"
+    },
+    {
+      "path": "adapters/genomics/tools/screen_release.py",
+      "sha256": "8ed13a9742483cf3018bde53c5957c067c254e154c83809c4d12f167b7d854cc"
+    },
+    {
+      "path": "adapters/genomics/tools/select_tests.py",
+      "sha256": "d2940f3c4f8bbf2cd07d7d3212833aa08f6cac87a71459859fc0e7e0521471c8"
+    },
+    {
+      "path": "adapters/genomics/tools/verify_v15_scenarios.py",
+      "sha256": "85f9798cd0649f40497744ce4eb1520845ed9d1179c55385e7da45391dfbd250"
+    },
+    {
+      "path": "adapters/mchs_sources/src/dapane_mchs_atlas/__init__.py",
+      "sha256": "cf08ccf28687aab177361929fcf3e92523804ad4eccac62e59b8cc6463b74059"
+    },
+    {
+      "path": "adapters/mchs_sources/src/dapane_mchs_atlas/_validation.py",
+      "sha256": "0f3335a591286525eff45379710e75acc25fbd07a2aaf12451c135a4ff5cd921"
+    },
+    {
+      "path": "adapters/mchs_sources/src/dapane_mchs_atlas/adapter.py",
+      "sha256": "7adb13a1c4d16ce975ba50a7890ca11e38937dd9d67e8f0690d85b0d126c0f72"
+    },
+    {
+      "path": "adapters/mchs_sources/tests/installed_smoke.py",
+      "sha256": "8ee45972187c5b3453d86a113b7412ef02c455e29549909ad198b27a944eb9d2"
+    },
+    {
+      "path": "adapters/mchs_sources/tests/test_adapters.py",
+      "sha256": "583e33acdd49cc4b48ae10c71e8126ccf6c9f80a2ac659954b5f775d144b18f2"
+    },
+    {
+      "path": "adapters/observed_events/tests/test_fixtures.py",
+      "sha256": "33fc0ef425c527bf5455b0ec2b92102e87f13d2182e35c9af316d3a8863a93b5"
+    },
+    {
+      "path": "adapters/process_models/tests/test_process_models.py",
+      "sha256": "eb2ee3a2e12e95b5be2754f22674249cd4312d547d27999b550a9b57f48ef457"
+    },
+    {
+      "path": "adapters/reporting_profiles/__init__.py",
+      "sha256": "18d0ee1cff87eec35d7b30bcfbef7d1e353e1bfba76475120abfbb7d160c451a"
+    },
+    {
+      "path": "adapters/reporting_profiles/__main__.py",
+      "sha256": "31338fdccb620ad7f887851c8163a8dddc012ae1ff374f84e9241d1c6ca90a04"
+    },
+    {
+      "path": "adapters/reporting_profiles/catalogue.py",
+      "sha256": "845f6200822c9844232c6f8413bc972982925ecbe725a8de1bc24d103966488c"
+    },
+    {
+      "path": "adapters/reporting_profiles/evidence.py",
+      "sha256": "bb40e475f652a43401dc14b83ec9e1aedb9b59f46c53aba19664561c5c22d903"
+    },
+    {
+      "path": "adapters/reporting_profiles/tests/test_reporting.py",
+      "sha256": "e51644fd0abf98751d12c0433813e9ea24279192436745d2260309ea725eec36"
+    },
+    {
+      "path": "adapters/reporting_profiles/transport.py",
+      "sha256": "981e62214cc3936d77b6d24b58dfa7e70e0ce3c0d73c2b001f42cf1b1a358377"
+    },
+    {
+      "path": "benchmarks/static/__init__.py",
+      "sha256": "df19cd03a5ec367435e680279ee4dc9cd0fdd1dbc17c82fabebc7b759c5eb40e"
+    },
+    {
+      "path": "benchmarks/static/build.py",
+      "sha256": "5c1d92d19530f26f9143b48597a82a420af8bd459aa0489a2de9053ec5dabdf6"
+    },
+    {
+      "path": "benchmarks/static/cache.py",
+      "sha256": "be623ba7e1fb12ed4c53bf936cf0044fd0a3d6452a5e81531bf8433ab45dcb44"
+    },
+    {
+      "path": "benchmarks/static/cms_funding_transport.py",
+      "sha256": "c8be908eee5950a4a4047a4c97b8026a20247f74a2e2147f1d5894b11b1194f2"
+    },
+    {
+      "path": "benchmarks/static/common.py",
+      "sha256": "e9dc326e27f9795f01804b40c9aa311f2be8d3b13e8ceaa0625590375293cb90"
+    },
+    {
+      "path": "benchmarks/static/decision_slice.py",
+      "sha256": "cb6e9b69a9e55843e0fe1b645fc66ccdd0b19afe85affcd8259fdc1cb726d115"
+    },
+    {
+      "path": "benchmarks/static/native_experiments.py",
+      "sha256": "e1a553bd8615cd1ce724d922fa1b89e2565428b323e0367a00246fd9c80f2a60"
+    },
+    {
+      "path": "benchmarks/static/native_pathway.py",
+      "sha256": "431dd416ed9074e46bef60ac2f7b0e62f89db81e730f7986a67411469f099751"
+    },
+    {
+      "path": "benchmarks/static/oracle.py",
+      "sha256": "9f5016eeb5c34fb0d09595ab2e5f1c6e6a05a38b621a478360c3c67117b77eaa"
+    },
+    {
+      "path": "benchmarks/static/pathway.py",
+      "sha256": "7d5e3c71fd3c4dbf9f382d7572827e29c9087e5c656cec252875a9750e7c4bcb"
+    },
+    {
+      "path": "benchmarks/static/run.py",
+      "sha256": "e74ef09690442e49f0d773459ece5692805b5f8af81d4d111e48c3842686c6ca"
+    },
+    {
+      "path": "benchmarks/static/suite.py",
+      "sha256": "a00e2cc9bbe9135b0d532f14ce3ed07c2561b4f8de908829bd7317470b6e1934"
+    },
+    {
+      "path": "benchmarks/static/tests/test_bundle_gate.py",
+      "sha256": "271e12b1b812daf47238f54736ea99ae8092efdec429527e31a55e57610c3445"
+    },
+    {
+      "path": "benchmarks/static/tests/test_cms_funding.py",
+      "sha256": "bab21a55b96d960994c2328142923eb7879256bfe2db3ac03f68c91716c3ed43"
+    },
+    {
+      "path": "benchmarks/static/tests/test_decision_slice.py",
+      "sha256": "2fc3afcd7919db4acbd803156b1bf0ad7376eed64675c14b2bf25d8ca0d7c515"
+    },
+    {
+      "path": "benchmarks/static/tests/test_native_pathway.py",
+      "sha256": "842054694375e667cd84a61cd2c9fa536ded01498638ef50cbccc0447bf29470"
+    },
+    {
+      "path": "benchmarks/static/tests/test_pathway.py",
+      "sha256": "1191816807b765166c11c9957be2eb33a5e401dcb79a835b9de8d3c8c502f90a"
+    },
+    {
+      "path": "benchmarks/static/tests/test_static.py",
+      "sha256": "2a292fcff6b38232525b4ae13547cc48e3890cf08f1bb1f521a1f14dc1787399"
+    },
+    {
+      "path": "benchmarks/static/verify.py",
+      "sha256": "a33249dfe07ab14e378f018667a92b7adb3c20924a49bfd17b7feb83e645372c"
+    },
+    {
+      "path": "bindings/polyglot/package_julia.py",
+      "sha256": "825ec7a0d448f2baf34f50e12aec225744ecddf7e62d799e830fdbdb71907c90"
+    },
+    {
+      "path": "bindings/polyglot/stage_r.py",
+      "sha256": "7a34e6a6e1271aba2b7283e58b6aead451ddc9941362c2925995f079fef1e4c5"
+    },
+    {
+      "path": "bindings/polyglot/tests/prepare_cases.py",
+      "sha256": "a32d850aab10fdf981566a6d1bbce6411654c5371ff954b3ab7fd2e76ad77ee0"
+    },
+    {
+      "path": "bindings/polyglot/tests/test_packaging.py",
+      "sha256": "4c48d390382a63fd92ebf020930c008d296b37c072c7f22de2cc6d04b8816deb"
+    },
+    {
+      "path": "power_platform/manual_exchange.py",
+      "sha256": "c1d46dfc5c722f14c8bf8725a351434958ccc0e95d900afb864895d29d2f6a36"
+    },
+    {
+      "path": "power_platform/test_manual_exchange.py",
+      "sha256": "f4b07ed8644a05ee4af5f2d137555742bb2324bc46e174844d1aab153e72bfa7"
+    },
+    {
+      "path": "providers/mchs/.github/scripts/validate_mcp_package_artifacts.py",
+      "sha256": "a015a6813c9018461876d2f935a8ab405b71095fbee5af80624ac73ed4c4e54d"
+    },
+    {
+      "path": "providers/mchs/.github/scripts/validate_release_metadata.py",
+      "sha256": "f30b916fc754b63064af5b7294e6aa956669e2046fcccb142c20dd6a10d1a603"
+    },
+    {
+      "path": "providers/mchs/docs-site/astro.config.mjs",
+      "sha256": "50122b47c4acfb1179676e3565bf416016685d9cb360d23f8e265226b591c492"
+    },
+    {
+      "path": "providers/mchs/docs-site/src/content.config.ts",
+      "sha256": "d463fdecd1562d0d6ddd37c2017657e2cf64d156acf59ba27f1256420ebe7cc7"
+    },
+    {
+      "path": "providers/mchs/examples/run_acute.py",
+      "sha256": "ed71ae7b8006aa35ad57e0b1da8a590a3e9e95a9febc10b71bd61659c51848e6"
+    },
+    {
+      "path": "providers/mchs/excel_calculator/scripts/extract_all.py",
+      "sha256": "95392074d77e6888263c1ddedb523ca185a99610489aebc35d799b21b225be87"
+    },
+    {
+      "path": "providers/mchs/excel_calculator/scripts/extract_formula.py",
+      "sha256": "4312c46d03ca9566b74c304d03c9847af50a8536671bac7e89432e3cd37e3cd9"
+    },
+    {
+      "path": "providers/mchs/excel_calculator/scripts/extract_weights.py",
+      "sha256": "5feebb04caf33b560abce38e8cca4d988aee9c0bd7d9471908fcc45a0d903c5a"
+    },
+    {
+      "path": "providers/mchs/excel_calculator/src/__init__.py",
+      "sha256": "f9ef794195f8a9ba6127d1d476b94992a10182675871d7e33a6e68eded68619d"
+    },
+    {
+      "path": "providers/mchs/integrations/vscode/extension.js",
+      "sha256": "1ce45ba79418892405a840c950771e91510688507e708068d25d603fb08110c4"
+    },
+    {
+      "path": "providers/mchs/julia-binding/test/fixtures/cli_boundary.py",
+      "sha256": "9d692fdeb40319f224722b466c57a67f1e3f07d5933e42ca4908b8b3a4502696"
+    },
+    {
+      "path": "providers/mchs/nwau_py/__init__.py",
+      "sha256": "ea0ac804c579247f64829111a414a7c8cf920b5a738e02b1793c47012ddde66c"
+    },
+    {
+      "path": "providers/mchs/nwau_py/abstraction_doctrine.py",
+      "sha256": "0e713fdd446aae776fb36e4ae336cf8de0abafb38c2bba6d7538080b5c8a54bf"
+    },
+    {
+      "path": "providers/mchs/nwau_py/ar_drg_grouper.py",
+      "sha256": "dee845802bc02503c9cd8778d62451811c11e880a0947d6abdda1879e325544f"
+    },
+    {
+      "path": "providers/mchs/nwau_py/ar_drg_mapping_registry.py",
+      "sha256": "28f9a080bfc613d1e2721578e2aadb61e7367d04ff7d368e965b6bc50c8d10f3"
+    },
+    {
+      "path": "providers/mchs/nwau_py/ar_drg_mapping_registry_data.py",
+      "sha256": "2dd5f1361a46533edbf2f38a0e2e83e322b60e1853121b47827a3eaa82dc37e7"
+    },
+    {
+      "path": "providers/mchs/nwau_py/ar_drg_version_parity_fixtures.py",
+      "sha256": "d62e60379ee045c240364cef49e11c1109ff9651a30b5e2b5adf733d4989d94e"
+    },
+    {
+      "path": "providers/mchs/nwau_py/ar_drg_version_parity_fixtures_data.py",
+      "sha256": "7220cc02af2ae63b0129db08f878b7011c938171839b53ae14ee253f41af99e5"
+    },
+    {
+      "path": "providers/mchs/nwau_py/bundles.py",
+      "sha256": "23bd6e15a31d63be87fa6bb555b07ad16c79f7a9e7c1c72f0cfda88dc7dc358f"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/__init__.py",
+      "sha256": "1d05a4ddc26b700ec78503048ba40d483b1d28ff3f7e66dc2f532cc4f46f423e"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/acute.py",
+      "sha256": "12b05009ce3d025219f6d7c2b557999b8b1b94ff84a7001785c343daa181fc56"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/adjust.py",
+      "sha256": "d0a0127e45b7f1c98da5f5093299d4bf572286b1b4c4fab436c02d259e95fef8"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/community_mh_calculator.py",
+      "sha256": "153a069e5d91e82045580a929f422454ff0dfc980f437f241d9dbcfc756fc8c4"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/community_mh_contract.py",
+      "sha256": "6bfa0085b40016c59bb7f166d0732117a8a65a49397975187fbb2fabe6dd1ab9"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/community_mh_inventory.py",
+      "sha256": "7a9ebb7e55b1787d1fcde27aa5d7522e48e16abf228a33432bc7e100d7678c18"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/ed.py",
+      "sha256": "22b77308205970ac67a9089dce8cb5330b194d56930ab7a89b7fcf51ddb69593"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/funding_formula.py",
+      "sha256": "c0fe365ab275c67383b26aead9d27b7b14157a4f77bebaef02d5b0e7fe544e93"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/mh.py",
+      "sha256": "ef7f07cfad5dc6f7e0e14b55d4293f429aa5d6bb14a33bb44b0dede9f5456756"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/nep26_equation.py",
+      "sha256": "9b17e5c1395cdf69cf7e0a2a404f0a0de8eb19bb1f66ae69440fa5a6008572e6"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/outpatients.py",
+      "sha256": "68b90368cb4a1c44d5f116e4f074a59207459e63e5d2e41872ac44c3ba005c95"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/relative_stay.py",
+      "sha256": "6dc57a5bb51426ff167afa561b3a5d06af43fa47a9b3be3bf70bd1e2a3e76623"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/stay_benchmarks.py",
+      "sha256": "26762d4bd000f4db748d10aff0ee3629ac5055c009c2d5dce4bd35bdeeed459c"
+    },
+    {
+      "path": "providers/mchs/nwau_py/calculators/subacute.py",
+      "sha256": "b3bdd7b8a40ceb8d9027ae2e05e99db8b46c594c36c308919512d06fe9900fa5"
+    },
+    {
+      "path": "providers/mchs/nwau_py/classification_validation.py",
+      "sha256": "fe79432ca279f8e3785c2603517cdfc940f5abbbdd41e57aef7b648522aa71e5"
+    },
+    {
+      "path": "providers/mchs/nwau_py/cli/__init__.py",
+      "sha256": "76d9406cd3d30a905e0ed7dd0a9a338f76e709dc0b1cc28502808ff391fec8d6"
+    },
+    {
+      "path": "providers/mchs/nwau_py/cli/main.py",
+      "sha256": "5ce3553e81fa802362a1083456a29633bc2e68d0524f18b8ab3d02f5bd3eaf88"
+    },
+    {
+      "path": "providers/mchs/nwau_py/coding_set_registry.py",
+      "sha256": "4a5f45f9babcba9ab1d529830fb0c05cc9cd65ef780382155bb9d4983aa346f1"
+    },
+    {
+      "path": "providers/mchs/nwau_py/coding_set_registry_data.py",
+      "sha256": "b67fcbba4d38f697c7db9ddd24256fd61c911c14228177bf1628f399e5f49527"
+    },
+    {
+      "path": "providers/mchs/nwau_py/compat.py",
+      "sha256": "363b33117f8ccc6718afb7849de88421137615d48e3e339a6713e9961142dc6f"
+    },
+    {
+      "path": "providers/mchs/nwau_py/contracts.py",
+      "sha256": "fcf871b8830d097a1aee6750718cac0625e8cd065c09abf9b3817f2fb4d2f426"
+    },
+    {
+      "path": "providers/mchs/nwau_py/data/__init__.py",
+      "sha256": "7c67f72df285ffe07f5e78c62cde6a173a9b545b7c81fbb9fcd018480ba647b8"
+    },
+    {
+      "path": "providers/mchs/nwau_py/data/loader.py",
+      "sha256": "9e344741c427c9331c1393484adafa26a77afa32049c7c5a9c63e6c8a2d1be56"
+    },
+    {
+      "path": "providers/mchs/nwau_py/data/paths.py",
+      "sha256": "1def701676dac504d36a66efe409edb7d88efa1d7bdc00c90dca6362f06a7deb"
+    },
+    {
+      "path": "providers/mchs/nwau_py/emergency_classification_parity_fixtures.py",
+      "sha256": "95124bd080ec5b9e9921cba5e04c02f2c581ef25c06237ac4a657df6540c75e6"
+    },
+    {
+      "path": "providers/mchs/nwau_py/emergency_classification_parity_fixtures_data.py",
+      "sha256": "c10aa697f6f8354f87bbacf1ac8ab873ece01b32f235a8d858087f06bc2ff7bd"
+    },
+    {
+      "path": "providers/mchs/nwau_py/emergency_code_mapping_pipeline.py",
+      "sha256": "c60f9017bb8d7090bed12d610534630be7fd47a4097c9c68c30d218460ec6dbe"
+    },
+    {
+      "path": "providers/mchs/nwau_py/emergency_grouper.py",
+      "sha256": "d9f528c8c150bf5663da9698f55639fbce48af15ddc06124d248d9014d85191d"
+    },
+    {
+      "path": "providers/mchs/nwau_py/emergency_transition_registry.py",
+      "sha256": "6f2d94bb324ecf53337a9c4898831830ec5edcbb4ffeff0807fdf2a30643602d"
+    },
+    {
+      "path": "providers/mchs/nwau_py/fixtures.py",
+      "sha256": "b8bac91d7dfaa2886b263e73a1a4c73a20b6f860a3c182b6be825ef081e9ed4c"
+    },
+    {
+      "path": "providers/mchs/nwau_py/formula_parameter_bundle.py",
+      "sha256": "843cd22074fabbbb5c28cfdb8a278d5b3c8d26f46aa469cb795544e660d1a4e2"
+    },
+    {
+      "path": "providers/mchs/nwau_py/groupers/__init__.py",
+      "sha256": "02934453d8a713c89efb5a94c38d86f060d5ca8abde92ce61fc6e854b3c24295"
+    },
+    {
+      "path": "providers/mchs/nwau_py/groupers/ahr.py",
+      "sha256": "e37f6b492f15f6effd202665692ba7d197469cf65a79769129c493807bd96115"
+    },
+    {
+      "path": "providers/mchs/nwau_py/groupers/hac.py",
+      "sha256": "bb950463222a2e11a0faea0e9e78d01c4144daa36b76756f2f6ad2d8ff06f03b"
+    },
+    {
+      "path": "providers/mchs/nwau_py/grouping_readiness.py",
+      "sha256": "fc136c30862afcd25085735d705e2210b0aa9749921bc81c6eddbde7c1dd660f"
+    },
+    {
+      "path": "providers/mchs/nwau_py/licensed_product_workflow.py",
+      "sha256": "5ebc4caedf324ffee8c452915665e98206b944bd0913382c271b23c283cc46e7"
+    },
+    {
+      "path": "providers/mchs/nwau_py/licensed_product_workflow_data.py",
+      "sha256": "e1ff29e0b60a1d48ab7a0e198fc6cae0b187ac2c78be46e9535441b05c04712e"
+    },
+    {
+      "path": "providers/mchs/nwau_py/mcp_http_server.py",
+      "sha256": "713d9b7190f5e75c574e7b7e167ba235ea861252890a74f4dfdd158c827aa81d"
+    },
+    {
+      "path": "providers/mchs/nwau_py/mcp_server.py",
+      "sha256": "6624d77fcddf37f850510050f495d384e5dbcc781c001dc72132459132d1ce27"
+    },
+    {
+      "path": "providers/mchs/nwau_py/price_registry.py",
+      "sha256": "402de8dedf27eb2a7d90d804b0de784095cb1ba1bf74a819917f6cc4060f2198"
+    },
+    {
+      "path": "providers/mchs/nwau_py/pricing_constants.py",
+      "sha256": "7f0319e8e6b7d13c53a307f3597e25563d202068e507de7c9253fb3425e4a3fa"
+    },
+    {
+      "path": "providers/mchs/nwau_py/pricing_year_diff.py",
+      "sha256": "c16cfbb846ade4ebe7e40db13bc9848d7a845bfa11b8bf52209f03ea2d0a49ba"
+    },
+    {
+      "path": "providers/mchs/nwau_py/pricing_year_validation.py",
+      "sha256": "3b56a92a8caaf819de88fb45581c1e651cace9d93547d5749ba33087d2b67268"
+    },
+    {
+      "path": "providers/mchs/nwau_py/provenance.py",
+      "sha256": "372f4cb481eda4bf51cd6808262a37c84034a80d7378877afa80cba591d4560a"
+    },
+    {
+      "path": "providers/mchs/nwau_py/reference_data.py",
+      "sha256": "e39e3f8f966b0ea205c6dcb3c568f54575196d8624f76de43cc22fac2e8eaab0"
+    },
+    {
+      "path": "providers/mchs/nwau_py/reference_manifest.py",
+      "sha256": "ad90ffed3b75ec885b2a31c9e93b890b2da166e44dfc0360d86595a75f14c3b6"
+    },
+    {
+      "path": "providers/mchs/nwau_py/runtime.py",
+      "sha256": "76b9e0f20d5820a0eee53c6c654dad03efcb06a309263902953c553be6a625c8"
+    },
+    {
+      "path": "providers/mchs/nwau_py/rust_bridge.py",
+      "sha256": "9116cbe2b4d0eb9d73a87e97a6f849a35bb706bb16760e6ee54f3321409c089f"
+    },
+    {
+      "path": "providers/mchs/nwau_py/scoring/__init__.py",
+      "sha256": "23a36eed238998b2c4cb9c3ec33649addbee89d3fd5adf5b36d22d621e7721cf"
+    },
+    {
+      "path": "providers/mchs/nwau_py/scoring/score.py",
+      "sha256": "9bc68e8b0ecb67ce6350e89ebc857307881d778bb465469866f5dd50b2589520"
+    },
+    {
+      "path": "providers/mchs/nwau_py/scoring/scorer.py",
+      "sha256": "fe789a5cc0c16d9b8b4c53a11222b64d887392a63e5766e57421387fa9c9fe38"
+    },
+    {
+      "path": "providers/mchs/nwau_py/source_paths.py",
+      "sha256": "b06c0c03cfd15a71315bfa0eb10b599ea52d28d856bb1d861b18358633d791ec"
+    },
+    {
+      "path": "providers/mchs/nwau_py/source_scanner.py",
+      "sha256": "d2a7bef7dcf0261ce454643889e24c7fe0a829bb01fa9d3b2ebdcc3ae5525c66"
+    },
+    {
+      "path": "providers/mchs/nwau_py/utils.py",
+      "sha256": "947e378f53726c162e4dbd593d7402c0c07567f7d7e4eb9283195579e0236224"
+    },
+    {
+      "path": "providers/mchs/packaging/conan/conanfile.py",
+      "sha256": "196e4bb4090e838a93a2772dcdd60fac7f49d00db7117b60289332abb0a69459"
+    },
+    {
+      "path": "providers/mchs/packaging/conan/test_package/conanfile.py",
+      "sha256": "8d96d01cb2a88fc97d8660bd0b5a29372f683c2848ba6de398968ffa4c21b0f1"
+    },
+    {
+      "path": "providers/mchs/power-platform/service/boundary.py",
+      "sha256": "85b34bb462ad6906de1cc56ab34f7b4fa0e6f04cfb049c167ac73bc7fe3420de"
+    },
+    {
+      "path": "providers/mchs/power-platform/service/mchs_power_platform_service.py",
+      "sha256": "91bdf6fa99ef6335aff05a9ef6d8ab3d1ba2a58d2b65e47668368965271778ac"
+    },
+    {
+      "path": "providers/mchs/power-platform/tests/playwright-smoke/smoke.spec.ts",
+      "sha256": "44924b58fdb844c76edc3248e39df30f192e470a9d665d59018ece1b519002c2"
+    },
+    {
+      "path": "providers/mchs/property_tests/test_calculation_invariants.py",
+      "sha256": "0871b7d77ac8c42e8d439f3779183d3f0281c65fa1863c0023a0b14dc897079f"
+    },
+    {
+      "path": "providers/mchs/scripts/archive_ihacpa_sources.py",
+      "sha256": "b42e46c8d4cbaf7789b5f8515caf49fa1c5ad23305487376df69f36a550b1348"
+    },
+    {
+      "path": "providers/mchs/scripts/capture_power_platform_pac_observations.py",
+      "sha256": "95887d22a543923486d2cc8cbf0d64cca7d7ba5ad0f1884940a04d25be6191b9"
+    },
+    {
+      "path": "providers/mchs/scripts/generate_pricing_constants.py",
+      "sha256": "220467d300c9311e3708ba498d907cfc2d5a00cdd6a42df3b4a5e9406f0d2c6a"
+    },
+    {
+      "path": "providers/mchs/scripts/import_pricing_alos.py",
+      "sha256": "53846fd3519d2448c801b48c1899e74cbd69d8f37688137109fc0a663d828389"
+    },
+    {
+      "path": "providers/mchs/scripts/language_registry_external_gate_report.py",
+      "sha256": "072c69f1480a6912099a31e0acf819480832ea727c8c8e8e3d819b464236b688"
+    },
+    {
+      "path": "providers/mchs/scripts/local_tool_output.py",
+      "sha256": "e6395da4925e270c4e7d726c2b5b7ee1496caba8f2bad7441abcb18c6046f969"
+    },
+    {
+      "path": "providers/mchs/scripts/preflight_power_platform_readiness.py",
+      "sha256": "69af384a9c6f3f62f430f0b4bd9a6b2a54ebb78eb4efc3b571fcb7671d4abf0d"
+    },
+    {
+      "path": "providers/mchs/scripts/preflight_power_platform_service_boundary_endpoint_operator_package.py",
+      "sha256": "8cc416d92aa6aab5a1fb25b6ff25602743eee7ca0ea172806531e093075d5488"
+    },
+    {
+      "path": "providers/mchs/scripts/privacy_scan.py",
+      "sha256": "6119279da18f984c058d64805e5080f158318548f58e4dc9ad30c1ada246c0ce"
+    },
+    {
+      "path": "providers/mchs/scripts/rehearse_julia_native_transfer.py",
+      "sha256": "b2507c280b60efedc8f02a44bd59cfb3218d6332c60f2fd3627d1f2d53893be5"
+    },
+    {
+      "path": "providers/mchs/scripts/render_power_platform_readiness_checklist.py",
+      "sha256": "995f567bef9cd45c265dc9004fe51aca46b3ea4af0f8f1bc223f9c148dea0e76"
+    },
+    {
+      "path": "providers/mchs/scripts/smoke_mcp_container.py",
+      "sha256": "765f14a172b6b65438dfe608b7109c35dcd9ac4940812db70d10577c18e99c2e"
+    },
+    {
+      "path": "providers/mchs/scripts/update_power_platform_flow_smoke_evidence.py",
+      "sha256": "4024e288ff39c1cb7f510fbbdfcc0ddb5494bc4b19e3190089fc03b82e93a26a"
+    },
+    {
+      "path": "providers/mchs/scripts/update_power_platform_monitoring_dlp_evidence.py",
+      "sha256": "091f33bcb2f527625e33f29436e872c87bfbfac41a94aef11486546d6034e044"
+    },
+    {
+      "path": "providers/mchs/scripts/update_power_platform_service_boundary_endpoint_evidence.py",
+      "sha256": "803ee5cbc174cc26a06aefe53e13b5a0c88188e7645f1d428f2602831a5b5829"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_conductor_status_matrix.py",
+      "sha256": "31d91e3a23c9d1c58e97eeea9396e9bd553e04cfc5f15f206e269618701d6993"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_historical_ihacpa_inventory.py",
+      "sha256": "10b24c8823d0af6740b737246358131c8904327fd00ab2ab4f9e1f9989151291"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_alm_gates.py",
+      "sha256": "9c8ec184b570be6352b6b1cbb981975ce5e01b85dd5044a7d83c94f179678b75"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_capabilities.py",
+      "sha256": "430301a479f0a77e08fb65cd1254f416b24c5b616cdfeeae53ea6bc496d06f50"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_connector_artifacts.py",
+      "sha256": "c969561df3a96437f24e69d4f817379e3d5683e352131b63c0a78cbdd501b34d"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_github_live_gate.py",
+      "sha256": "d19d000a6a0135495ff6dd8029e828682dd0bfc8cb70221cf7249ae915a167e8"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_operational_evidence.py",
+      "sha256": "e7b0e4e16ba609a76b76a6cd1517ef5c7cb99c4dd166986366dd6c2b3a6923d6"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_page_function_coverage.py",
+      "sha256": "808bc33d5478cffeab1d9ac6516cd25dfc5ac0a6efcd1e400db3ea460568f43e"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_platform_tests.py",
+      "sha256": "336e9c620e4599663f367352324dab3f917b60154b1c9164e147fdcb3a2e8fa7"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_repo_health.py",
+      "sha256": "932ab68988f41f6880a925b070008254857ec597fbe79501c4d7c14162f22b83"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_service_boundary_endpoint.py",
+      "sha256": "5a5929e87d76053d91a705a2c1574da508516bb952886fc574c1e2dc0acb9001"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_sota_capabilities.py",
+      "sha256": "af7b55cdb689efbb6b8e5f68efcc4bac249238a1a39e0319fb266da6947615a9"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_static.py",
+      "sha256": "6d143c6fcdf47ecc56e475ef3a89ba7cf073a8c8a2f6656236f895187b1cc8f8"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_toolchain.py",
+      "sha256": "82ac3918c1e0a56756f1c72f9611279b27ac3038999d55c5f33840dcfae3d146"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_power_platform_visual_contract.py",
+      "sha256": "6d033bd64642efc924ba2c07998eea39fc7f6f095b90bc914534d246255ae37d"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_rust_cli_mcp_promotion.py",
+      "sha256": "6235d2c6cdf4608403e8257e77190dd110ff5b3390306f3a74e86a99fca3a5ae"
+    },
+    {
+      "path": "providers/mchs/scripts/validate_rust_migration_track_governance.py",
+      "sha256": "53becf5a860f9939ff6a077d682661a34b16303691c77675b52bed528484be72"
+    },
+    {
+      "path": "providers/mchs/scripts/write_power_platform_subrepo_closure.py",
+      "sha256": "2964c74e91885016113db0e98ee0a878184797c5a6edcd892035bbbe482750ad"
+    },
+    {
+      "path": "providers/mchs/src/nwau_py/__init__.py",
+      "sha256": "4fad6ebdf1cee7f402f6a8c779499554b2855a226bf67b0506343e0037ab8a76"
+    },
+    {
+      "path": "providers/mchs/src/nwau_py/scoring/__init__.py",
+      "sha256": "594d814c4e779a1f86ad48affa28431d4e1ed273eb0a6f7ee31490533ae58d27"
+    },
+    {
+      "path": "providers/mchs/src/nwau_py/scoring/scorer.py",
+      "sha256": "0af5fbc6a37e030bb65e74ea614834601f0f41e86bc831828d80f51801e43f15"
+    },
+    {
+      "path": "providers/mchs/tests/test_abstraction_doctrine_enforcement_track.py",
+      "sha256": "12ddab934c050bcaf88ac857da74dbc253b993236163ea37298481e196eb2600"
+    },
+    {
+      "path": "providers/mchs/tests/test_acute.py",
+      "sha256": "6117d36a148dabf491a2e9279754f3000a0c0498d2816b78ddc95f395b51b36d"
+    },
+    {
+      "path": "providers/mchs/tests/test_adjust.py",
+      "sha256": "aec78a8a8db491d17978fe993e341907e77e66a599eb3030adb30a2461ddc19b"
+    },
+    {
+      "path": "providers/mchs/tests/test_ahpcs_model.py",
+      "sha256": "ba253631ca06954c0e2f287a53f74e88b9a3b5dc4faf956e622801eb0281793a"
+    },
+    {
+      "path": "providers/mchs/tests/test_ahr.py",
+      "sha256": "4adf8756222fe610787004dc9529fdc1ed47ebb543199d2813a5ecff915a3aeb"
+    },
+    {
+      "path": "providers/mchs/tests/test_alternative_format_publication_status.py",
+      "sha256": "65811e1ba517a4b959886d51e7fd8d333fe7aa0f886f2ffec9bb369a6250208b"
+    },
+    {
+      "path": "providers/mchs/tests/test_ar_drg_grouper_integration_track.py",
+      "sha256": "4f0e160fdf920b7c6e091a6d06995091b721e583ff251372be80eacd368f514a"
+    },
+    {
+      "path": "providers/mchs/tests/test_ar_drg_icd_mapping_registry_track.py",
+      "sha256": "94813305aef146388297b52089de766b198fd2f081987d8af17ff62fd4cf85d2"
+    },
+    {
+      "path": "providers/mchs/tests/test_ar_drg_version_parity_fixtures.py",
+      "sha256": "21bcba273d960a2b62acafe1806b63f400ddb3ac20687cf7ed46d9b660412617"
+    },
+    {
+      "path": "providers/mchs/tests/test_ar_drg_version_parity_fixtures_track.py",
+      "sha256": "f85fc32c376aad47e7b11c3f13d6739b4a203f17a3e48346606a9c2e211e9da9"
+    },
+    {
+      "path": "providers/mchs/tests/test_archive_ihacpa_page_parser.py",
+      "sha256": "c826a9dda076c91f0026d1a8b0cc4c2306a1ea2721afd473cb379f7729ef16a5"
+    },
+    {
+      "path": "providers/mchs/tests/test_archive_ihacpa_sources.py",
+      "sha256": "30b98daf335119cf6ed33991a6c60ae8922f1e0455b84e54e2aaf912872580bd"
+    },
+    {
+      "path": "providers/mchs/tests/test_browser_delivery_boundaries.py",
+      "sha256": "e17979d946e4ae56f2707cf311504772e34c8d2148249f15a6e06b4e165d9ec4"
+    },
+    {
+      "path": "providers/mchs/tests/test_bundles.py",
+      "sha256": "46a7f9ab66ca7acfca58f1a7535f3bd6719c0076f6a83a1923543e47fd2aa1fa"
+    },
+    {
+      "path": "providers/mchs/tests/test_c_abi_binding_track.py",
+      "sha256": "972fcf72bc91244db112973b80e1dcf83f733c0c416ee2fb38e276ff45c244bc"
+    },
+    {
+      "path": "providers/mchs/tests/test_classification_validation.py",
+      "sha256": "67edd8b25761d9e095cc1565e7f299222ce0cac99df0817d67fdade6467be4b0"
+    },
+    {
+      "path": "providers/mchs/tests/test_cli.py",
+      "sha256": "1c49fab2279388bdf7337197d591576d1f475f9577f497eb4098fc054808ddc0"
+    },
+    {
+      "path": "providers/mchs/tests/test_cli_file_interop_binding_track.py",
+      "sha256": "da2f32b669b3f19dc02c86545a31f3d0b8292599f3ff519ef1d37b03fd6ea3a9"
+    },
+    {
+      "path": "providers/mchs/tests/test_cli_integration.py",
+      "sha256": "a615ed8f3f258158045bcf7befcf5d574bade824f17c8a40aa409065e76edcf6"
+    },
+    {
+      "path": "providers/mchs/tests/test_coding_set_version_registry.py",
+      "sha256": "a53c90cdf705f8cc5d792cf1b3f2bcebeacdcd45ed1d8e05768243100978474d"
+    },
+    {
+      "path": "providers/mchs/tests/test_community_mh_calculator.py",
+      "sha256": "a88f0c3b82bbc48bd28a4cd2bf44392a4b286ab3fd4420732fe2d01340ae4f81"
+    },
+    {
+      "path": "providers/mchs/tests/test_community_mh_contract.py",
+      "sha256": "8ecd4c9f586e642daf524bc996ce8df0800fdda988697260f78e2ed7ae556526"
+    },
+    {
+      "path": "providers/mchs/tests/test_community_mh_inventory.py",
+      "sha256": "1037fdc5c99505a86dc7973b67f1d27dc92011cb9aba64e32f0bcc5e3ebcfb6e"
+    },
+    {
+      "path": "providers/mchs/tests/test_compat_coverage.py",
+      "sha256": "4e3045dd34c74715f993e77f4a47c6dd5ce96bac4c17888e2ddf626e1d9f183c"
+    },
+    {
+      "path": "providers/mchs/tests/test_conductor_review_automation.py",
+      "sha256": "509a8e9fb33e8052dc0ecff5fe7cb4c5b98d7afdadc8897641de6b29017b5e98"
+    },
+    {
+      "path": "providers/mchs/tests/test_conductor_status_matrix.py",
+      "sha256": "8d2ff391866e4aa167a4a2eb3048ebf46beb4525749fdad33e2b120b05403815"
+    },
+    {
+      "path": "providers/mchs/tests/test_contract_schema_export.py",
+      "sha256": "b0038f05d46a09a0bf7de9f632fb62982683aaf2840534d0da3d5e2297c0b35e"
+    },
+    {
+      "path": "providers/mchs/tests/test_contracts.py",
+      "sha256": "ebfa293e0ad217eb37ac78ca422df8d73fa420cb14fa071b1b261e49aa86c54f"
+    },
+    {
+      "path": "providers/mchs/tests/test_coordination_and_evidence_tracks.py",
+      "sha256": "f1c2832db741865054ff30f80f23f8fbc9c45e5fd9fd27fd9acd92c7d91d0900"
+    },
+    {
+      "path": "providers/mchs/tests/test_core_contract_surface_tracks.py",
+      "sha256": "7b25580177a2588415d81344a1fd7cdaa9a0670e12fafd6c99aed0b45d9c09cf"
+    },
+    {
+      "path": "providers/mchs/tests/test_cost_bucket_registry.py",
+      "sha256": "d6b451bb79953c4c5a2da7a784005f320e3fec8bba2ce0a478e5ec6c9323bda0"
+    },
+    {
+      "path": "providers/mchs/tests/test_csharp_architecture.py",
+      "sha256": "777597e20d1f40a1d57f36a80d00a112d0bf6aa437921568e734ce15e46c8e6f"
+    },
+    {
+      "path": "providers/mchs/tests/test_csharp_dotnet_binding_track.py",
+      "sha256": "e3695f3c35c8548d616dac8182e3b86e374b7ee138b266b48b1d671f41499839"
+    },
+    {
+      "path": "providers/mchs/tests/test_current_calculator_boundary_audit.py",
+      "sha256": "e2e79baa9f2604e2049f93085b72f34cdcf525c8d7229ab0bc54c0db4cdd995e"
+    },
+    {
+      "path": "providers/mchs/tests/test_docs_release_publication_readiness_track.py",
+      "sha256": "a57c0a02df4a0d004655232dbb3ef30038a80ab0c23e68bbe86589f2ef45edf7"
+    },
+    {
+      "path": "providers/mchs/tests/test_docs_site_migration.py",
+      "sha256": "5bc5906eca93236323d10a12ee32d2f3f4069d4d23543555666518a86db0baf1"
+    },
+    {
+      "path": "providers/mchs/tests/test_docs_site_sota_refresh.py",
+      "sha256": "a79d682f460374089c12eafdcac3b6a1452747d30f5a3ad2a42fd4bce33fc29a"
+    },
+    {
+      "path": "providers/mchs/tests/test_downstream_packaging_plans.py",
+      "sha256": "daa7d460537759a386f2d984f8f4847f4dce865bbb5281327d1cd1cd8a4f45c9"
+    },
+    {
+      "path": "providers/mchs/tests/test_ecosystem_language_readiness_track.py",
+      "sha256": "f47420424a3c9f0e37dbfb95284b793146f04946eb337c3d0bc3a1feea5c5cbb"
+    },
+    {
+      "path": "providers/mchs/tests/test_ed.py",
+      "sha256": "fded3b78b9668837d7d9a73cf84e35ecb726c70f56f4d684571e094202aef719"
+    },
+    {
+      "path": "providers/mchs/tests/test_emergency_classification_parity_fixtures_track.py",
+      "sha256": "dd9a809366f04337737f8f1b5ac5f3142ac87373406de95b328c9825a5939127"
+    },
+    {
+      "path": "providers/mchs/tests/test_emergency_code_mapping_pipeline_track.py",
+      "sha256": "d062b73c3ef40757fcadcb1be994894208eea495444c2afa0b04b8c0bd7906ed"
+    },
+    {
+      "path": "providers/mchs/tests/test_emergency_grouper_integration_track.py",
+      "sha256": "47882e380c6fb3b9f544c197740499b27af352bc1256908312f15569bd5eb735"
+    },
+    {
+      "path": "providers/mchs/tests/test_emergency_udg_aecc_transition_registry_track.py",
+      "sha256": "8a13d80542159f64db78dc33d36e4f9764d0e7cd6de86a00083a6eebdaadcdd5"
+    },
+    {
+      "path": "providers/mchs/tests/test_fixture_consumption.py",
+      "sha256": "5b7f9693a1aad0aca54d753dda208715e6eba86f03ca1f541e18e2f64270625d"
+    },
+    {
+      "path": "providers/mchs/tests/test_fixture_cross_engine.py",
+      "sha256": "ab6d8697be7bc0a75021c2c60124005715e13dc5f261ebd6e5f07589b60259c5"
+    },
+    {
+      "path": "providers/mchs/tests/test_fixture_manifest.py",
+      "sha256": "c325ae7ff6e0b09af10659564c5d56a7922ecbc20dafe05fe6a3468819bed1a8"
+    },
+    {
+      "path": "providers/mchs/tests/test_fixture_runner.py",
+      "sha256": "d80d4bb736d50cdc03bbed34ff62e8d0e4b091ce3f2f09f308df355bc674edc0"
+    },
+    {
+      "path": "providers/mchs/tests/test_formula_parameter_bundle_pipeline.py",
+      "sha256": "ae99530fe85f1bc60cebc0c98dedb6e2fdac23b38b044d3fa7311ab268e5f248"
+    },
+    {
+      "path": "providers/mchs/tests/test_github_live_gate_bootstrap.py",
+      "sha256": "37c1f5da39c7a8f2a3c66711c9cda6e023b545b786655bc392cd3534c5d0bbf3"
+    },
+    {
+      "path": "providers/mchs/tests/test_go_binding_track.py",
+      "sha256": "17c061d608c23680c93544aa4d9275645e484160b3c10cd05badd99e9b37c6cd"
+    },
+    {
+      "path": "providers/mchs/tests/test_governance_contracts.py",
+      "sha256": "f39ad48fab62cc740b1b28364691b20975418ea623722f04d91fe56d209c2b26"
+    },
+    {
+      "path": "providers/mchs/tests/test_grouping_readiness.py",
+      "sha256": "be8ba4330385854e1900e8023b1e13493241b62f0694010087167e24e43e822e"
+    },
+    {
+      "path": "providers/mchs/tests/test_hac.py",
+      "sha256": "a13441c391cd901d584e1f4422732381ef8676069617b00f9a758e1563ef87f1"
+    },
+    {
+      "path": "providers/mchs/tests/test_hardware_acceleration.py",
+      "sha256": "4b21d35804b75a88ed7e838c1c87ffd3201a7fadaec237710e71de867fd36b9e"
+    },
+    {
+      "path": "providers/mchs/tests/test_helpers_and_formula.py",
+      "sha256": "944b9d429150e781a8d6ee0cf1b84fc72f4fe15474f57e867fe1d4c0358188d1"
+    },
+    {
+      "path": "providers/mchs/tests/test_historical_ihacpa_coverage_track.py",
+      "sha256": "60da44c9d29ad347eb858e638ba2be12a73a7ce272b0bbd8d428b838eed878dc"
+    },
+    {
+      "path": "providers/mchs/tests/test_hosted_delivery_boundaries.py",
+      "sha256": "fd2c56176436fcdbb4a3e0101a2ded7075eb0fbb7f3b69a1e6931d0c42efb5b8"
+    },
+    {
+      "path": "providers/mchs/tests/test_icd_achi_acs_license_workflow_track.py",
+      "sha256": "db9d7129b51619f17194e36260da044e2625a328748984226622e2f638dd7bad"
+    },
+    {
+      "path": "providers/mchs/tests/test_ihacpa_2026_27_track.py",
+      "sha256": "4a88488c2f090c08eb48e83bf8f74883356330c3b802522f3e6420fc469e75d5"
+    },
+    {
+      "path": "providers/mchs/tests/test_ihacpa_feature_incorporation_roadmap_track.py",
+      "sha256": "e10767f67edb1ecc9d0203a863eff15d9b9b83573d5fa925032e4d7eca964464"
+    },
+    {
+      "path": "providers/mchs/tests/test_ihacpa_matrices.py",
+      "sha256": "cc5f3bdd0dda0da0969cc03629cfb0ed730fb8f343459a344b3a3c7c8a110d10"
+    },
+    {
+      "path": "providers/mchs/tests/test_ihacpa_source_archive_gap_closure_track.py",
+      "sha256": "a902bdfe72bfa0ec5349d2f6c056bb03666c6f504b846b389eef15594fc33240"
+    },
+    {
+      "path": "providers/mchs/tests/test_ihacpa_source_scanner.py",
+      "sha256": "e466a9c208bfe7ee366aab6df96cef9497d6cd05626b1be0df8d93aa637236ed"
+    },
+    {
+      "path": "providers/mchs/tests/test_julia_binding_track.py",
+      "sha256": "5cf9a31cc6fec1491b22072b023a815cca918397a8aaf6c51530014459d8fba2"
+    },
+    {
+      "path": "providers/mchs/tests/test_julia_native_transfer.py",
+      "sha256": "38d0fdfe5f2334d88be7e29b235bd832ff671ec2512a53a767fe050516dde1dc"
+    },
+    {
+      "path": "providers/mchs/tests/test_jvm_maven_central_registry_submission_track.py",
+      "sha256": "f9130739a65b29c5fc9fb08a88a164f4544f72dc5c3ee77d59e90b9c6aa3c7c0"
+    },
+    {
+      "path": "providers/mchs/tests/test_kotlin_native_binding_track.py",
+      "sha256": "9988c2e2bd95e1ca3b70f2cfa215fcf4b2e7dd118f15a08d1efffd8881743524"
+    },
+    {
+      "path": "providers/mchs/tests/test_language_registry_external_gate_report.py",
+      "sha256": "4f549f22904a097463143cd59ec8d2ca3181f5816258e3a716ff0a4a390a93ec"
+    },
+    {
+      "path": "providers/mchs/tests/test_lazyframe_and_loader.py",
+      "sha256": "abb1045bb24dce4552c7d1f814d5341e3fada1febcc6f5db4a68313cb4066a37"
+    },
+    {
+      "path": "providers/mchs/tests/test_loader.py",
+      "sha256": "25d4f7e06092da91bc85ef53b1896a9874c16e99cdf39dcb93dad92e7cab4932"
+    },
+    {
+      "path": "providers/mchs/tests/test_maintenance_configuration.py",
+      "sha256": "366f795003928a83abd36948d842b395cd2c825c4c0b263b7b98c14f0ef11ecc"
+    },
+    {
+      "path": "providers/mchs/tests/test_matlab_interop_binding_track.py",
+      "sha256": "03dc518e73075baacc8d731d8a1e656fbbcb86b078c812dd90fbc448656ff664"
+    },
+    {
+      "path": "providers/mchs/tests/test_mcp_server.py",
+      "sha256": "e34d90e0fe4742906ac918db76cd6446bfc8279683baac16f6326a65d9a723e6"
+    },
+    {
+      "path": "providers/mchs/tests/test_mh.py",
+      "sha256": "2f169dc3614bd67ed5f03c3d5af318bb2e86f0f7ccd85b752f87ede5e5a02027"
+    },
+    {
+      "path": "providers/mchs/tests/test_migration_packaging.py",
+      "sha256": "266e784c0677a29fa6adc2a0f74fe9c2bc82cdf23ca226dd5b92f782d744b8e9"
+    },
+    {
+      "path": "providers/mchs/tests/test_migration_source_paths.py",
+      "sha256": "3231558be3c3c27b4882a5e6af79944ad3e22a7deb949f47aa9d971bfaa0898b"
+    },
+    {
+      "path": "providers/mchs/tests/test_multi_surface_binding_roadmap.py",
+      "sha256": "7aa64ad047e7953164eef81f5570b981a4bc9b19297fd8ac908479ee13507ab3"
+    },
+    {
+      "path": "providers/mchs/tests/test_nep26_equation.py",
+      "sha256": "fb83f9321a9bad43cd70583d7ce6a72986c38d6a35ad829f87c2b1cd231f4462"
+    },
+    {
+      "path": "providers/mchs/tests/test_nhcdc_ingestion.py",
+      "sha256": "569901dc9942ce4d61006b6332e8bc8dd2eb9f230f82491457f0532268c74f81"
+    },
+    {
+      "path": "providers/mchs/tests/test_options.py",
+      "sha256": "c838ed4b3d2be9c44e1e087c389b9c639f0ea624ebddf264056cccae5597b222"
+    },
+    {
+      "path": "providers/mchs/tests/test_outpatients.py",
+      "sha256": "a185dc10b0573d383f4b4d224437220c04a51887c5c6be12112613d6bd3844e2"
+    },
+    {
+      "path": "providers/mchs/tests/test_polyglot_cross_language_parity.py",
+      "sha256": "080a803e617eaa76db25be6b7fb8ca74fecea6701e84053e124854f342618481"
+    },
+    {
+      "path": "providers/mchs/tests/test_polyglot_polars_plugins.py",
+      "sha256": "cd9986181138af8048e4e33f495fb3fe42330bc31f348e4ab2775455c99065a2"
+    },
+    {
+      "path": "providers/mchs/tests/test_polyglot_rust_core_roadmap_track.py",
+      "sha256": "cd9ea454666f81f26fe133119c6023835c739553d2b6092878d6cd5a566bae6f"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_bi_cli_tooling_track.py",
+      "sha256": "99f7a94f5357e8d1b29a8ad03363add2b634e8215e2ddb3289d48cda7f26ec6b"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_alm_app_track.py",
+      "sha256": "9b058e1bc4c4431c1e2ec87d64822ae8966fa04fa6c3408d5427c1abcc5ed0b9"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_alm_lifecycle_gates.py",
+      "sha256": "026a7a05650e0670242a7d7831ca3c141521a02b13fa6bd8b1f5966d3a5c3cfa"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_binding_track.py",
+      "sha256": "5a7b1926c960473c82bb84d2d48472249c644d61e458ea9127cceb84e3ad63ae"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_blocker_issue_templates.py",
+      "sha256": "925e4fc47e921dfca6f846381f30d7f1b187d11917402bd6e19ea52a9b1dec19"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_completion_program.py",
+      "sha256": "73737ea967c966dcdf8f347bf2c6ab2548c9ca723558270987ce53280115ba0c"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_connector_artifacts.py",
+      "sha256": "7f60aaeaa8e19a1a81eceea2ec1ee4b5b42dd908e15fad80d0ee242498f35a1c"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_deployment_evidence.py",
+      "sha256": "3344def73b3690a85766d5294ddd6a2d6822da2d7986fb5e79aa0e437399af10"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_flow_smoke_evidence_update.py",
+      "sha256": "68d7543c127162adcca750cfaa3aca204e2a658c2245c2dd39e1d529a1b767a1"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_operator_template_safety.py",
+      "sha256": "eed1ed462b59b499bfc778b90779e64ffa27ca11bad9ad317b2bca479f8ffb50"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_pac_observation_capture.py",
+      "sha256": "c6e5a27f6d8d93dc4dca0c2d3fca55e1b3b0d48467137442d5a35a566b5a3021"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_page_function_coverage.py",
+      "sha256": "353c2ba9a9524e9513b5578174f2ee348bfa96faf91f5e23c58c7bad1735fe00"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_platform_tests.py",
+      "sha256": "7c55becf6f6fed47f3291fa2b5d180f78116f57d13447e0931e1cbecb6aa6b37"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_readiness_contract.py",
+      "sha256": "10031bdeccbc84c87d48a121bf1653f04f56eeb2f98fa8cfe7b2ad90ce4182b6"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_readiness_preflight.py",
+      "sha256": "945311a4f6485465e782d42e2d059a4965a04e9a3a76ef4f9acbfc3ce4e9caab"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_service_boundary.py",
+      "sha256": "07a56d7c57c6422b6d7109079bb60c86ec7873df57a97095d415f788671ac696"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_service_boundary_endpoint.py",
+      "sha256": "26162ff138765b33c8b7d0af616df3186df51b06c19b1e76d8a9b24e497d49f2"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_solution_assets.py",
+      "sha256": "2361a79d4979b6e764e4286841b1e0b7ae6d399dc148c3125f24b334274f5327"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_sota_capabilities.py",
+      "sha256": "a206999ba5b3e7c813359032cdde3c55fc74fba7f4640af84fbf9f5b820f05d7"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_subrepo_closure_writer.py",
+      "sha256": "82bb3e2a7cf2a70f894a2a857cff33124790cdb940cff50b5ed9d4e8e926dfe3"
+    },
+    {
+      "path": "providers/mchs/tests/test_power_platform_toolchain_and_visual_contract.py",
+      "sha256": "11a7aedf14f3610db76eec46b2914726b2c8c85d333512615440ea16b390c93b"
+    },
+    {
+      "path": "providers/mchs/tests/test_price_registry.py",
+      "sha256": "33a77c074232c484b1722aff4ad526b771c13dc36a910a0af1e7cd89e6ed2806"
+    },
+    {
+      "path": "providers/mchs/tests/test_pricing_constants.py",
+      "sha256": "51bc4b45fd2907275e5c4a17cb2bebca9502f73a1e10cba089f70e699b6048f6"
+    },
+    {
+      "path": "providers/mchs/tests/test_pricing_hwau_strategy_tracks.py",
+      "sha256": "6effe9f5beef479bda3cb279fb6b37df13142adbe6168f9777e7a1d69705833a"
+    },
+    {
+      "path": "providers/mchs/tests/test_pricing_year_diff_tooling.py",
+      "sha256": "e1b9271f631b5953b6c7f040458d49f90f12a96ecfc76268675023b7c58a3ada"
+    },
+    {
+      "path": "providers/mchs/tests/test_pricing_year_validation_gates.py",
+      "sha256": "45b01d731e41473ff777e57700f2356de36eadaa4ee887c60a7f3e68c625818c"
+    },
+    {
+      "path": "providers/mchs/tests/test_pure_polars.py",
+      "sha256": "f1bb5d7663fac62e598bf7a2a570fe4503de81ce747eaf0744a9bd1e309e6f3d"
+    },
+    {
+      "path": "providers/mchs/tests/test_python_rust_binding_stabilization_track.py",
+      "sha256": "cf873776a296efc5291a669e41978d91cfb17c006285e72f0b35b05fa9f926b2"
+    },
+    {
+      "path": "providers/mchs/tests/test_r_binding_track.py",
+      "sha256": "396079e11f893b57ece7e3445f92ce2d7633a9ed3e779357b2027a158ff0eb47"
+    },
+    {
+      "path": "providers/mchs/tests/test_reference_data.py",
+      "sha256": "3de75081fd40f2ac31ea04d998b846f7a4a1f0e6fb21a4c571983ebf6537f6bf"
+    },
+    {
+      "path": "providers/mchs/tests/test_reference_data_manifest_schema.py",
+      "sha256": "0ab6f04228eb26ecfaf5fbe3cdb1979c4364deea0e84327c92839556f61a89f4"
+    },
+    {
+      "path": "providers/mchs/tests/test_registry_readiness_contract.py",
+      "sha256": "caa9c26bd89e5f90c8f7be6c25eed623d03c417abab34194713e53b8fc223993"
+    },
+    {
+      "path": "providers/mchs/tests/test_registry_submission_checklists.py",
+      "sha256": "c8fc5f91d631bcf1d3de5090cff8042f9a1a553bbc0dbb044159d177028cda47"
+    },
+    {
+      "path": "providers/mchs/tests/test_regression.py",
+      "sha256": "3f3b86dccadaf3d986e13761e6fa65250d8a51a2fe3849894b5ce1220ddb550e"
+    },
+    {
+      "path": "providers/mchs/tests/test_relative_stay.py",
+      "sha256": "9d890ea47164554576d7f3a847086d64c5d8553ba2ea38244f47130efb3819aa"
+    },
+    {
+      "path": "providers/mchs/tests/test_release_evidence_automation.py",
+      "sha256": "87cc20f4fdb69d0f73cdc7d3f39ddc35b6939dc4cc31d2b47304d300f3a1acd1"
+    },
+    {
+      "path": "providers/mchs/tests/test_release_governance.py",
+      "sha256": "2a4ac33cafbcfd5d8c402a0d01cbf5b0bc1ffe6ccb45444f82967fc395cd66ce"
+    },
+    {
+      "path": "providers/mchs/tests/test_render_power_platform_readiness_checklist.py",
+      "sha256": "7da249c8647399e36cc840b81dd7ae22de86da4546c01a90709cd9335ace79ec"
+    },
+    {
+      "path": "providers/mchs/tests/test_runtime_stream.py",
+      "sha256": "75f347525ffa48eef38de1514e5d83b83dfccd5b2591fc26bc5486c1a678eebb"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_acute_binding.py",
+      "sha256": "18f1f74e4c7812b78a41dad0e13b14afc56f80f9d460f391c2e046459a9c3d2a"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_acute_formula_contract.py",
+      "sha256": "ac1fa75ce33ceea8bb748cd98da4f0a76416252073d0eee5ce2c2dc213886005"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_acute_parity.py",
+      "sha256": "f95d1852596745e6ac8667f0395d03edb5f0b9f137d6969765f06115ef9aa6aa"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_acute_status_doc.py",
+      "sha256": "a1b32e41e743c0e18fcd05baca3f2211e9d6b760aa5575b5091f6b152ff05147"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_bridge.py",
+      "sha256": "3209c569a889be00632e4734e4dbad5747756c47355ad7386c5c43c7682a3984"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_cli_core_migration.py",
+      "sha256": "9577e37d0ebab044d9222b925a3535882cbd3d6a167fc19b159bc177ee9965ac"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_cli_mcp_promotion_evidence.py",
+      "sha256": "206814e1104473b4853941517ba14632c65121059611006789f11a4d2021feb7"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_core_architecture_track.py",
+      "sha256": "4beb84123e4e7a9d7b63f8c4c323881789670ecc38fa18f08ff2372dd1a0e3af"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_core_boundary_contracts.py",
+      "sha256": "ac7180ab5e822671a4b2bc9d0a51cd42c3b78fc71e7e15ea33ee433f1f070e53"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_core_continuation_track.py",
+      "sha256": "91d88dd7db4df3c90c545bb5a8a8e1f6c6e77ab9c6267add4a124adf99856199"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_core_ga_roadmap.py",
+      "sha256": "376e3d241ec58f866fdf596d529348d002f6e38f1be4de58378ac88fa7ee9d80"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_core_migration_policy.py",
+      "sha256": "6c15385d9b4fce8e6085fc4b473b9a2476638440ccf435e004921839163ac59a"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_mcp_core_migration.py",
+      "sha256": "550c19a534f05a2a19faba74d9631f284a06d7bea72b0b770f6bc8c02eee5969"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_migration_track_hardening.py",
+      "sha256": "60fb080b2b1a0dff25fa0dbeabadbe6129e7ddd6d929072e1089e3c2bc336b44"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_parity/__init__.py",
+      "sha256": "9c6aa96d7c281e7dcb214912f5a8815e7c35f261b0c0a59c7cc429a2153006b5"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_parity/test_phase2_promotion_gate.py",
+      "sha256": "8814a9ab47448e65e5a976ef83edbdab88b86d93a7d8e276e5444da8e329ca47"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_parity/test_python_parity.py",
+      "sha256": "cfd26dbdb4d097a1d597a0eabc2f226755ba02356ac249dee3d6f6dd2df46bca"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_parity/test_sas_parity.py",
+      "sha256": "87f38a5defdd62b830e333d7796fa0c153d93e1a79db73e073ce5278763d222a"
+    },
+    {
+      "path": "providers/mchs/tests/test_rust_workspace_scaffold.py",
+      "sha256": "ad267f4fd73ed352c9229e3a42266eae8d87d9a9dc4cf4235de846f7cedeb09e"
+    },
+    {
+      "path": "providers/mchs/tests/test_sas_tables.py",
+      "sha256": "d24996401f2d558e2f613a698ba8d287b62c66c5983dd1cd760c1ede87197f76"
+    },
+    {
+      "path": "providers/mchs/tests/test_scala_spark_binding_track.py",
+      "sha256": "43d2b1c58cc60e6a210e822e0c3462456af952108de958dc4233a50fe11d41b7"
+    },
+    {
+      "path": "providers/mchs/tests/test_scorer.py",
+      "sha256": "b0d10662e6c7fe67d96c77e3a28bc0f1f0554afa70e525323411bc8485d04f67"
+    },
+    {
+      "path": "providers/mchs/tests/test_source_archive_manifest.py",
+      "sha256": "0271d16f36165ce63179823133826ab8f4cdd3fa1cad16029b9de03c60840dbc"
+    },
+    {
+      "path": "providers/mchs/tests/test_starlight_docs_site_track.py",
+      "sha256": "23859181c568f7c8afc06729aa5676b51e481c4b5a4007271dcee5d173c3f8bc"
+    },
+    {
+      "path": "providers/mchs/tests/test_starlight_site_scaffold.py",
+      "sha256": "97eb0237a48f003aecaa1460c268b3792efed26f304341f6d3226c0f65602f36"
+    },
+    {
+      "path": "providers/mchs/tests/test_stata_interop_binding_track.py",
+      "sha256": "4adb575563c0bd8f8c253f60aab4902a93ac6b6aaf8d508bc9773e630766ab56"
+    },
+    {
+      "path": "providers/mchs/tests/test_stay_benchmarks.py",
+      "sha256": "9843a88935e4cee7185d650d59b088d0243370e29388c420b8ffa1ffcfae8fe0"
+    },
+    {
+      "path": "providers/mchs/tests/test_strict_quality_gates_contract.py",
+      "sha256": "0b2eb45bd4742062225a82dcfabdfc5425d2317f2d415a1e8aae2582aaf86e7d"
+    },
+    {
+      "path": "providers/mchs/tests/test_subacute.py",
+      "sha256": "7eabce45fa15fe9f2fd8307876d5f260cc1d8077e07c6b7b815540413564e6d8"
+    },
+    {
+      "path": "providers/mchs/tests/test_tooling_configuration.py",
+      "sha256": "0c64ff51eacf84a91d8726513eb8abb13ac88a1593f9937263675a3908a58f27"
+    },
+    {
+      "path": "providers/mchs/tests/test_tracks_registry.py",
+      "sha256": "fcd421231f79c7e102cf245f3d48583491e60d2d9c5e76f032f00250842003d1"
+    },
+    {
+      "path": "providers/mchs/tests/test_typescript_wasm_binding_track.py",
+      "sha256": "ffbd057b6cba355a5473d75c8843cac041c73469ad8903f847ba9d3c05accedd"
+    },
+    {
+      "path": "providers/mchs/tests/test_utils.py",
+      "sha256": "b71bf376df9bad2bd620c099895318f8e99db9aeaf9b793172cfa860149d9c1c"
+    },
+    {
+      "path": "providers/mchs/tests/test_validation_tooling.py",
+      "sha256": "6e85eec62df5f212c230b253ec32dfef1042b19156f4234764eb6eb859fb09db"
+    },
+    {
+      "path": "providers/mchs/tests/test_vscode_extension_publish_workflow.py",
+      "sha256": "eafd0dad1821ff8632a3cfff608922e27098c127e29700d8a24c9325bb76f303"
+    },
+    {
+      "path": "providers/mchs/tests/test_web_demo.py",
+      "sha256": "1f76868a7ea9c05f18157c7725a108d7399189609010c9a83d2621c63bb43643"
+    },
+    {
+      "path": "providers/mchs/tests/validation_tooling.py",
+      "sha256": "8fdbd685b00f917a5a53b5bc862e19fed6db86aa62d7987d374a999f0dd0ece6"
+    },
+    {
+      "path": "providers/mchs/wasm-binding/src/adapter.ts",
+      "sha256": "d99f8a748e43719cb64df7165e2e5974823a8015793d337a5625750938b05cc7"
+    },
+    {
+      "path": "providers/mchs/wasm-binding/src/index.ts",
+      "sha256": "ac4addacfe60cd316919cd62590c7f013c70e4c94adca159f055c0a7630c8f41"
+    },
+    {
+      "path": "providers/mchs/wasm-binding/src/types.ts",
+      "sha256": "aa0b7db0c44cfd5da4fd103179cce560739047486997b7e83551e350acdca50d"
+    },
+    {
+      "path": "providers/mchs/wasm-binding/test/adapter.test.ts",
+      "sha256": "ef3662b3e345abb565dbe8a01267e696fa2eb2a03855ac3accc518bfd1f98965"
+    },
+    {
+      "path": "providers/mchs/web/app.js",
+      "sha256": "2f0ddedaebc36488bf254abb600bc9a83d2421796d4b2026e21c2a0d7498ee43"
+    },
+    {
+      "path": "python/dapane/__init__.py",
+      "sha256": "b9355d1660c38a50c5b6c92505a095735d617971bf1f2abed26e9f39f86d4bfd"
+    },
+    {
+      "path": "python/dapane/_native.pyi",
+      "sha256": "011cbcf972115fe21e6c8d3325983156fd4414fce5a1b6cdcbaaf47455384ef2"
+    },
+    {
+      "path": "scripts/benchmark_cli.py",
+      "sha256": "a5ec0d74686340629b21caf03b782825f4c1e357a828ffecc3d49f199d2dfef4"
+    },
+    {
+      "path": "scripts/check_json_hygiene.py",
+      "sha256": "cf6f98697141dc39e6c3cb322b110c91e121f28516a0b745e80be1edc4020cd6"
+    },
+    {
+      "path": "scripts/ci_profile.py",
+      "sha256": "2e02cda8bf70310a03a913ccacf558511c1862661efa5fe0d2bbf78105f818b7"
+    },
+    {
+      "path": "scripts/ci_select.py",
+      "sha256": "3501ec11c444893305cc6fd1a917ba8b1f7c723c77dcd53ff8804d14735c0fd6"
+    },
+    {
+      "path": "scripts/distribution_notices.py",
+      "sha256": "20e521349c84ee6f23fd4576ee456a1e12ac5d290da71d5c5daa01f6fe8d7a24"
+    },
+    {
+      "path": "scripts/mchs_go_continuity.py",
+      "sha256": "14fb3603ca465e157d2c84298230a268a7f09f361bfcd35086f0e38146796a56"
+    },
+    {
+      "path": "scripts/mchs_history_recovery.py",
+      "sha256": "b622b7e96fc956d81a9c3c3102fcf770e52eef11bf13adc58b7c7682fdc58825"
+    },
+    {
+      "path": "scripts/mchs_release_continuity.py",
+      "sha256": "05c5b9b3b12200c1dd45cebd828c2c84da8446c6b02895b6890f86f7a80f1351"
+    },
+    {
+      "path": "scripts/qualify_kernel.py",
+      "sha256": "6d9a6ee831c9752d14e781c5e66e0083542efb8fa12ccdad3e7254300fc3d08e"
+    },
+    {
+      "path": "scripts/qualify_roadmap.py",
+      "sha256": "be180b8ab02f71135b1c55243c9cc3bbc13863d46a7ff37ff0c6194f0773f252"
+    },
+    {
+      "path": "scripts/release_assurance.py",
+      "sha256": "187f979e0bb0f41ab47f0fca02c043cbdc70ebc1e24c8c6848b6ae1d0d302f15"
+    },
+    {
+      "path": "scripts/run_local_ci.py",
+      "sha256": "326ff1c838e1ab50316b781a465804e2b4165dc8e7eaf7f692f740843247f6d2"
+    },
+    {
+      "path": "scripts/validate_conductor.py",
+      "sha256": "5471204e7887aaf3292cfb938bcf2f2fcd05305d8cc2a1483c3d9ccc66fab4fd"
+    },
+    {
+      "path": "scripts/validate_contract.py",
+      "sha256": "721b7c4db171fbd20a1ff113c08c33a96f25fdfd9f83105c416bbfa9357ffe80"
+    },
+    {
+      "path": "scripts/validate_intervals.py",
+      "sha256": "48fc08c78262cdc823aa1b30eda53d11f30ef99c630e1411805d5524e95bc770"
+    },
+    {
+      "path": "scripts/verify_mchs_docs.py",
+      "sha256": "6008d4cc9f1e0206889b22570b08240ba3ee4b41990c49e55bf3251d45920847"
+    },
+    {
+      "path": "scripts/verify_mchs_migration.py",
+      "sha256": "2828f52a1196c3550c596bb7a85722bb0927f9dad8ab23850d54b729643149c0"
+    },
+    {
+      "path": "scripts/verify_mchs_provider.py",
+      "sha256": "01a17e2c494091698409111ceac15c677f6546a5a95c0681c0840cd5f06bd3f1"
+    },
+    {
+      "path": "scripts/verify_provider_consumers.py",
+      "sha256": "9558062cdd43efaf82b74495858f36303b3385d9feaa1783f3d3ccda4fdd0320"
+    },
+    {
+      "path": "scripts/verify_run_bundle.py",
+      "sha256": "9f29f0b1d16794f7b5039092bb83f3d53471ca2733960b7a34d59ee44298f57d"
+    },
+    {
+      "path": "tests/python/conftest.py",
+      "sha256": "a11126cc97b2677f5d8a28336db9d8abd77813386ee0191301fcfb9401c0b482"
+    },
+    {
+      "path": "tests/python/test_bundle_review.py",
+      "sha256": "38f435baaf8e4d0be8270fde192cbb5068fd12560bb5334a6dd35473785abb8a"
+    },
+    {
+      "path": "tests/python/test_conductor_archive.py",
+      "sha256": "232925174f129e7545ce7e9017e626cf6d1ac08a3137ba68659841695510e150"
+    },
+    {
+      "path": "tests/python/test_consumers.py",
+      "sha256": "70f7d6c8cd48a7af1da41054778fe00e363aa379c4dbfc96e4a7ceae73b3de09"
+    },
+    {
+      "path": "tests/python/test_core_contract_completion.py",
+      "sha256": "52fac82952dd115f455ce1b9d3bcad05d50cafc64e079adef7ec407070bf7e53"
+    },
+    {
+      "path": "tests/python/test_errors.py",
+      "sha256": "aa9d706654a07da27c42e4bef268cf3af315f0566be3ab1bee90ba77f1d3b01d"
+    },
+    {
+      "path": "tests/python/test_genomics_capacity.py",
+      "sha256": "ea1482975950289a4071aed533b27629f738a0ca25611b3e07e5953df986f140"
+    },
+    {
+      "path": "tests/python/test_newborn_qld_nbs.py",
+      "sha256": "2622b48bb36b4ff513b2ada568e85259016ff4f92fa20e925f03c5d3e9870c56"
+    },
+    {
+      "path": "tests/python/test_newborn_synthetic.py",
+      "sha256": "4d2449bb8e8bd817e42e27c2005156eb8da0209c6fd7e44955e24786a911b4f5"
+    },
+    {
+      "path": "tests/release/test_distribution_notices.py",
+      "sha256": "fe5405f7d84017301fd367ae4cabc3fde08a67152ec4dd3235aa2c228f95810c"
+    },
+    {
+      "path": "tests/release/test_release_assurance.py",
+      "sha256": "3d60b6093c8d856c898dc8083fd80fcca18a944a67cccb5b90677980a8e0abd8"
+    },
+    {
+      "path": "tests/test_conductor_validation.py",
+      "sha256": "3218904bc8d90b60421bdce88e01426c3fa74aea2f041e2a4a09a69abf9b4849"
+    },
+    {
+      "path": "tests/tooling/test_ci_profile.py",
+      "sha256": "0c095dbab35031201de6a4615b508d9e1a0ae37b4dd88868a9c7b44d788dd170"
+    },
+    {
+      "path": "tests/tooling/test_ci_select.py",
+      "sha256": "253a3161fa8db1f19bc61356a44fca20ef538e0d06613d5c0f04e09726deda0f"
+    },
+    {
+      "path": "tests/tooling/test_json_hygiene.py",
+      "sha256": "f7c8076a7b29f19038cd27f8a2c7fc7f9a9ec6209aa745631db5316a42f326c1"
+    },
+    {
+      "path": "tests/tooling/test_mchs_continuity.py",
+      "sha256": "f938b09d749ade5c447c1c6f9839619d402148ff2828e7e9d46096af43446f5a"
+    },
+    {
+      "path": "tests/tooling/test_mchs_docs.py",
+      "sha256": "18b152ff789a02f35b8abef4948058ca141213aad3612f682f454d01fb87127c"
+    },
+    {
+      "path": "tests/tooling/test_mchs_migration.py",
+      "sha256": "37e6c9f0e45dfb084ee31132b0b15cfb44fe40250b10d1fcad25f9645e7870c0"
+    },
+    {
+      "path": "tests/tooling/test_mchs_provider_verification.py",
+      "sha256": "ae61d8b8e1a4e01304a38a929adf539960562e44a75fbd64da7e2521376d60cc"
+    },
+    {
+      "path": "tests/tooling/test_qualify_kernel.py",
+      "sha256": "e46cd1ca2dda15e6675dcba0e47609c505ad5a8e6ee8fe73fdd06e816c36eb5a"
+    },
+    {
+      "path": "tests/tooling/test_roadmap_qualification.py",
+      "sha256": "377d6243d56b038dd4e223b5ab1894233c8497e9db85f94b0739c95c134965c6"
+    },
+    {
+      "path": "tests/tooling/test_run_local_ci.py",
+      "sha256": "6935e731c5795017c6ef6d4f28994e0eca23991c524be031b29b0d29e8dad288"
+    }
+  ],
+  "typing_function_ast_comparison": [
+    {
+      "path": "providers/mchs/nwau_py/cli/main.py",
+      "original_sha256": "12dc6013a172f83fe69e19e3d14e96d395a12af2ea6b3ac6d61d9ab410425265",
+      "candidate_sha256": "5ce3553e81fa802362a1083456a29633bc2e68d0524f18b8ab3d02f5bd3eaf88",
+      "all_function_bodies_arguments_annotations_and_decorators_identical_except_type_parameter_declaration": true
+    },
+    {
+      "path": "providers/mchs/nwau_py/runtime.py",
+      "original_sha256": "5a3fdfcf0a5f488b1a919eaf268c0abbb6c2d235a2a6313bbc407d362366236b",
+      "candidate_sha256": "76b9e0f20d5820a0eee53c6c654dad03efcb06a309263902953c553be6a625c8",
+      "all_function_bodies_arguments_annotations_and_decorators_identical_except_type_parameter_declaration": true
+    }
+  ]
+}

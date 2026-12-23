@@ -266,6 +266,31 @@ broader migration and external asset inclusion retain their existing requirement
 Automated registry publication stays disabled. The authorised GitHub prerelease
 has its own verified publication record. [Release evidence](tracks/release_consolidation_20261108/evidence.md#verified-github-prerelease-and-in-place-archive)
 
+## ADR-015 — Maintain the MCHS provider inside Dapane
+
+Status: accepted for migration, **12 December 2026**. Requirements: RQ-04,
+RQ-05 and RQ-12. The owner directed migration of `edithatogo/mchs` into Dapane
+and requested a safe point to make the donor private and archive it.
+
+The optional provider moves to `providers/mchs/` with its public names,
+specialist equations, contracts and component licences retained. This supersedes
+the separate-repository ownership decision recorded in Dapane issue #123;
+it does not merge provider arithmetic into the generic valuation kernel or
+complete that issue's installed provider-to-valuation acceptance case.
+
+The [migration track](tracks/mchs_repository_migration_20261212/index.md)
+owns source import, installed compatibility, public distribution continuity,
+open-work preservation and retirement evidence. Original raw source archives
+remain external under MCHS ADR 0001. Operational screenshots stay in the donor;
+copied tenant-specific context uses explicit synthetic placeholders. Original
+source identities remain recorded in the complete import manifest.
+
+Repository privacy and archival remain separate final decisions. Neither is
+ready until the receiving source, required checks, source/release recovery,
+public consumers and final donor readback pass their recorded gates. This
+decision authorises implementation and reviewable PRs; it does not waive
+security, source-rights or native redistribution requirements.
+
 ## Decisions intentionally left to their implementation tracks
 
 | Decision | Owner and constraint |

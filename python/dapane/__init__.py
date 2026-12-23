@@ -20,7 +20,16 @@ from typing import Any
 from . import _native
 from ._native import __version__
 
-__all__ = ["DapaneError", "__version__", "evaluate", "evaluate_json"]
+__all__ = [
+    "DapaneError",
+    "__version__",
+    "evaluate",
+    "evaluate_discount",
+    "evaluate_discount_json",
+    "evaluate_intervals",
+    "evaluate_intervals_json",
+    "evaluate_json",
+]
 
 
 class DapaneError(ValueError):
@@ -46,17 +55,12 @@ class DapaneError(ValueError):
         return type(self), (self.code, self.message, self.path)
 
 
-def evaluate_json(request_json: str) -> str:
-    """Evaluate a versioned JSON request in Rust and return its JSON report.
-
-    Exact numbers in JSON use decimal strings or numerator/denominator objects.
-    JSON numbers are not accepted for quantities or monetary values. Unknown
-    fields and unsupported methods fail in the core with a ``DapaneError``.
-    """
+def _call_native_json(fn: Any, request_json: str) -> str:
+    """Invoke a native JSON entry point with uniform transport diagnostics."""
     if not isinstance(request_json, str):
         raise DapaneError("invalid_transport", "request_json must be a string.")
     try:
-        return _native.evaluate_json(request_json)
+        return fn(request_json)
     except _native.CoreError as error:
         try:
             diagnostic = json.loads(str(error))
@@ -77,6 +81,31 @@ def evaluate_json(request_json: str) -> str:
         ) from error
 
 
+def _call_native_dict(fn: Any, request: dict[str, Any]) -> dict[str, Any]:
+    """Serialize a dict request and decode the native JSON report."""
+    if not isinstance(request, dict):
+        raise DapaneError("invalid_transport", "request must be a dictionary.")
+    prepared = _prepare_transport(request, "", set(), 0)
+    try:
+        request_json = json.dumps(prepared, allow_nan=False, separators=(",", ":"))
+    except (TypeError, ValueError, RecursionError) as error:
+        raise DapaneError("invalid_transport", "The request cannot be encoded as JSON.") from error
+    report = json.loads(_call_native_json(fn, request_json))
+    if not isinstance(report, dict):
+        raise DapaneError("internal_error", "The native engine returned a non-object report.")
+    return report
+
+
+def evaluate_json(request_json: str) -> str:
+    """Evaluate a versioned JSON request in Rust and return its JSON report.
+
+    Exact numbers in JSON use decimal strings or numerator/denominator objects.
+    JSON numbers are not accepted for quantities or monetary values. Unknown
+    fields and unsupported methods fail in the core with a ``DapaneError``.
+    """
+    return _call_native_json(_native.evaluate_json, request_json)
+
+
 def evaluate(request: dict[str, Any]) -> dict[str, Any]:
     """Evaluate a request dictionary through the same native JSON entry point.
 
@@ -85,17 +114,27 @@ def evaluate(request: dict[str, Any]) -> dict[str, Any]:
     Integers remain JSON integers for fields such as ``price_year`` and rounding
     scale; represent exact quantities as strings, Decimal or Fraction instead.
     """
-    if not isinstance(request, dict):
-        raise DapaneError("invalid_transport", "request must be a dictionary.")
-    prepared = _prepare_transport(request, "", set(), 0)
-    try:
-        request_json = json.dumps(prepared, allow_nan=False, separators=(",", ":"))
-    except (TypeError, ValueError, RecursionError) as error:
-        raise DapaneError("invalid_transport", "The request cannot be encoded as JSON.") from error
-    report = json.loads(evaluate_json(request_json))
-    if not isinstance(report, dict):
-        raise DapaneError("internal_error", "The native engine returned a non-object report.")
-    return report
+    return _call_native_dict(_native.evaluate_json, request)
+
+
+def evaluate_intervals_json(request_json: str) -> str:
+    """Evaluate a versioned interval JSON request in Rust and return its JSON report."""
+    return _call_native_json(_native.evaluate_intervals_json, request_json)
+
+
+def evaluate_intervals(request: dict[str, Any]) -> dict[str, Any]:
+    """Evaluate an interval request dictionary through the native Rust kernel."""
+    return _call_native_dict(_native.evaluate_intervals_json, request)
+
+
+def evaluate_discount_json(request_json: str) -> str:
+    """Evaluate a versioned real cash-flow discount JSON request in Rust."""
+    return _call_native_json(_native.evaluate_discount_json, request_json)
+
+
+def evaluate_discount(request: dict[str, Any]) -> dict[str, Any]:
+    """Evaluate a real cash-flow discount request dictionary through the native Rust kernel."""
+    return _call_native_dict(_native.evaluate_discount_json, request)
 
 
 def _prepare_transport(value: Any, path: str, ancestors: set[int], depth: int) -> Any:

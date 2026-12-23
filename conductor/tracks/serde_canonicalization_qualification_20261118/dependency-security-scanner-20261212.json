@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "kind": "qualified-central-dapane-scanner-reception",
+  "central_pr": "https://github.com/edithatogo/repository-standards/pull/427",
+  "qualified_head": "c2b5142d1cdc95f69247da6ace303c58fbcd9fd8",
+  "accepted_squash_commit": "dd5573873243149c3b97721d693ee4098a13e304",
+  "identical_source_tree": "420eae6ce05b8a024e03b907796838d738454ee0",
+  "workflow": "reusable-ai-sec-dapane.yml",
+  "run_id": 48950784204,
+  "job_id": 150557219987,
+  "artifact_id": 16606584752,
+  "artifact_zip_sha256": "343e7e924055a4e3923bef4cf3ff5b78cd2db419cce89ade4128af612a3a0120",
+  "qualification": {
+    "application_adapters_qualified": false,
+    "asset_manifest_sha256": "579488a3e06e29ea729e676638e34c65112868b01124845c94ac84f4f8d58579",
+    "cleanup_status": "not-needed",
+    "image": "localhost/offline-ai-security@sha256:c75899cc58a003cbf1c05fbe2cea67460c6a46e23be9b90121f89031cbb729b5",
+    "kind": "offline-image-qualification",
+    "policy_commit": "bd1f5ef0168cb303d0ebaa2f1aeedad05a94bf0d",
+    "runner_registration_qualified": false,
+    "schema_version": 1,
+    "stages": [
+      {
+        "name": "runtime",
+        "status": "passed"
+      },
+      {
+        "name": "network-preflight",
+        "status": "passed"
+      },
+      {
+        "name": "manifest-binding",
+        "status": "passed"
+      },
+      {
+        "name": "asset-preflight",
+        "status": "passed"
+      },
+      {
+        "name": "gitleaks-fixtures",
+        "status": "passed"
+      },
+      {
+        "name": "sast-fixtures",
+        "status": "passed"
+      },
+      {
+        "name": "dlp-model",
+        "status": "passed"
+      },
+      {
+        "name": "promptfoo-mock",
+        "status": "passed"
+      }
+    ],
+    "status": "passed"
+  },
+  "installed_byte_vulnerability_review": {
+    "backport_catalog_sha256": {
+      "glibc-2.44": "59cc71cc38af17b482a1584d00f6c1ba4b68af32271f52848dcb6d26b9e7ec6f",
+      "python-3.15": "ed31dc43becb2a3add9136425c1670ddafe4f09f21fb931b770ba73d9728d850"
+    },
+    "database_sha256": "34b147f5ac7a0226c52361805bd9fd61d8433a88591ed57372654f3cc2f6d2a9",
+    "findings": [
+      {
+        "advisory": "CVE-2026-115559",
+        "disposition": "verified_backport",
+        "package": "python-3.15",
+        "severity": "Medium",
+        "version": "3.15.2_git20261204-r0"
+      },
+      {
+        "advisory": "CVE-2026-16052",
+        "disposition": "verified_backport",
+        "package": "python-3.15",
+        "severity": "Low",
+        "version": "3.15.2_git20261204-r0"
+      },
+      {
+        "advisory": "CVE-2026-19552",
+        "disposition": "verified_backport",
+        "package": "python-3.15",
+        "severity": "Negligible",
+        "version": "3.15.2_git20261204-r0"
+      }
+    ],
+    "ignored_matches": 0,
+    "image": "localhost/offline-ai-security@sha256:c75899cc58a003cbf1c05fbe2cea67460c6a46e23be9b90121f89031cbb729b5",
+    "kind": "offline-wolfi-advisory-review",
+    "report_sha256": "f74ede9d5e8206bcda28380698106cd0293c0eb462e63598cfd6ea6e3f6afaad",
+    "review_catalog_sha256": "87ad7278b4f87956d965170b486d4f6ce5f3e4dd1a3159680c4d95fb9249ec3d",
+    "schema_version": 1,
+    "status": "passed"
+  },
+  "execution": {
+    "application_adapters_qualified": false,
+    "gitleaks_candidate_evidence_only": false,
+    "gitleaks_reviewed_build": true,
+    "image_exported": false,
+    "image_redistribution_qualified": false,
+    "kind": "offline-image-hosted-execution",
+    "last_stage": "complete",
+    "policy_commit": "bd1f5ef0168cb303d0ebaa2f1aeedad05a94bf0d",
+    "preparation_network_access": true,
+    "release_qualified": false,
+    "runner_registration_qualified": false,
+    "scanner_network_access": false,
+    "schema_version": 1,
+    "status": "passed"
+  },
+  "consumer_policy": "d71c7e8614a6e570b4970600a8a65307958d4d9b",
+  "consumer_receiving_status": "pending_current_head_checks",
+  "standards_general_policy_binding_followup": "https://github.com/edithatogo/repository-standards/pull/428",
+  "scope": "The accepted central tree is identical to the tested tree. The Dapane-only route receives fixed producer and consumer-policy commits independently of the separate general-pipeline self-reference. Existing check names and model flag are unchanged."
+}

@@ -10,6 +10,13 @@ specialist rules and source data. Installed R and Julia candidates exercise the 
 
 ## Current status
 
+The [MCHS repository migration](docs/mchs-migration.md) has moved the standalone
+NWAU provider into `providers/mchs/` while preserving its existing interfaces.
+The [retirement receipt](conductor/tracks/mchs_repository_migration_20261212/verification.md)
+records the completed public handover and the owner's private/archive decision.
+The [MCHS guides](https://edithatogo.github.io/dapane/mchs/) and historical
+downloads are served from Dapane.
+
 See [published artifacts](docs/release-assurance.md#published-artifacts)
 for current downloads, qualified source revisions and verification.
 
@@ -38,7 +45,7 @@ records independent review, installed artifacts and the supported bounds.
 The selected [installed provider composition](docs/python-provider-verification.md)
 connects a dated workforce base-pay quotation to manual DNA-extraction labour,
 with canonical/legacy compatibility and an explicit historical calculator path.
-The two provider environments keep their exact Python 3.15.2 and 3.15.1 pins.
+Both provider environments target CPython 3.15.2 with separate dependency locks.
 The [release handoff record](docs/release-handoff-2026-11-15.md) confirms that the
 setup, contracts, kernel and Python/provider archives are incorporated, and
 [post-merge `main` qualification](docs/release-qualification-2026-11-19.md)

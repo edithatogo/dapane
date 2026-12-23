@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-12",
+  "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "tracked_file_counts_by_root": {
+    ".DS_Store": {
+      "files": 1,
+      "bytes": 6148
+    },
+    ".cargo": {
+      "files": 1,
+      "bytes": 259
+    },
+    ".dockerignore": {
+      "files": 1,
+      "bytes": 138
+    },
+    ".github": {
+      "files": 39,
+      "bytes": 98019
+    },
+    ".gitignore": {
+      "files": 1,
+      "bytes": 548
+    },
+    ".gitmodules": {
+      "files": 1,
+      "bytes": 153
+    },
+    ".nojekyll": {
+      "files": 1,
+      "bytes": 1
+    },
+    ".pre-commit-config.yaml": {
+      "files": 1,
+      "bytes": 1713
+    },
+    ".python-version": {
+      "files": 1,
+      "bytes": 7
+    },
+    ".vale.ini": {
+      "files": 1,
+      "bytes": 82
+    },
+    ".vale": {
+      "files": 1,
+      "bytes": 722
+    },
+    ".zenodo.json": {
+      "files": 1,
+      "bytes": 594
+    },
+    "AGENTS.md": {
+      "files": 1,
+      "bytes": 372
+    },
+    "CITATION.cff": {
+      "files": 1,
+      "bytes": 1067
+    },
+    "CODE_OF_CONDUCT.md": {
+      "files": 1,
+      "bytes": 673
+    },
+    "CONTRIBUTING.md": {
+      "files": 1,
+      "bytes": 1501
+    },
+    "DEVELOPMENT.md": {
+      "files": 1,
+      "bytes": 3226
+    },
+    "Dockerfile": {
+      "files": 1,
+      "bytes": 367
+    },
+    "LICENSE": {
+      "files": 1,
+      "bytes": 1063
+    },
+    "MANIFEST.in": {
+      "files": 1,
+      "bytes": 366
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 19505
+    },
+    "ROADMAP.md": {
+      "files": 1,
+      "bytes": 4889
+    },
+    "SECURITY.md": {
+      "files": 1,
+      "bytes": 2065
+    },
+    "TODO.md": {
+      "files": 1,
+      "bytes": 152
+    },
+    "archive": {
+      "files": 6019,
+      "bytes": 1239253468
+    },
+    "bindings": {
+      "files": 54,
+      "bytes": 123702
+    },
+    "conda": {
+      "files": 3,
+      "bytes": 3328
+    },
+    "conductor": {
+      "files": 644,
+      "bytes": 1223432
+    },
+    "contracts": {
+      "files": 205,
+      "bytes": 868439
+    },
+    "dist": {
+      "files": 1,
+      "bytes": 69868
+    },
+    "docs-site": {
+      "files": 101,
+      "bytes": 519420
+    },
+    "docs": {
+      "files": 68,
+      "bytes": 213975
+    },
+    "examples": {
+      "files": 1,
+      "bytes": 516
+    },
+    "excel_calculator": {
+      "files": 12,
+      "bytes": 1943195
+    },
+    "integrations": {
+      "files": 4,
+      "bytes": 2544
+    },
+    "julia-binding": {
+      "files": 7,
+      "bytes": 54989
+    },
+    "mypy.ini": {
+      "files": 1,
+      "bytes": 265
+    },
+    "nwau_py": {
+      "files": 79,
+      "bytes": 826624
+    },
+    "packaging": {
+      "files": 13,
+      "bytes": 19339
+    },
+    "power-platform": {
+      "files": 130,
+      "bytes": 1405358
+    },
+    "property_tests": {
+      "files": 2,
+      "bytes": 7759
+    },
+    "pyproject.toml": {
+      "files": 1,
+      "bytes": 2101
+    },
+    "r-binding": {
+      "files": 12,
+      "bytes": 48236
+    },
+    "reference-data": {
+      "files": 3,
+      "bytes": 17026
+    },
+    "renovate.json": {
+      "files": 1,
+      "bytes": 2514
+    },
+    "requirements-dev.txt": {
+      "files": 1,
+      "bytes": 99
+    },
+    "requirements.txt": {
+      "files": 1,
+      "bytes": 63
+    },
+    "rust": {
+      "files": 49,
+      "bytes": 435669
+    },
+    "scripts": {
+      "files": 45,
+      "bytes": 316414
+    },
+    "src": {
+      "files": 3,
+      "bytes": 6443
+    },
+    "tests": {
+      "files": 228,
+      "bytes": 1594866
+    },
+    "ty.toml": {
+      "files": 1,
+      "bytes": 331
+    },
+    "uv.lock": {
+      "files": 1,
+      "bytes": 233637
+    },
+    "wasm-binding": {
+      "files": 8,
+      "bytes": 58706
+    },
+    "web": {
+      "files": 4,
+      "bytes": 4705
+    }
+  },
+  "archive_extensions": {
+    "(none)": {
+      "files": 2999,
+      "bytes": 3543502
+    },
+    ".json": {
+      "files": 1,
+      "bytes": 42951
+    },
+    ".xlsx": {
+      "files": 3,
+      "bytes": 270036
+    },
+    ".egp": {
+      "files": 5,
+      "bytes": 277291
+    },
+    ".txt": {
+      "files": 110,
+      "bytes": 28192523
+    },
+    ".sas": {
+      "files": 194,
+      "bytes": 1705259
+    },
+    ".sas7bdat": {
+      "files": 660,
+      "bytes": 104181760
+    },
+    ".sas7bndx": {
+      "files": 17,
+      "bytes": 168960
+    },
+    ".py": {
+      "files": 5,
+      "bytes": 21205
+    },
+    ".h": {
+      "files": 5,
+      "bytes": 100280
+    },
+    ".exe": {
+      "files": 5,
+      "bytes": 42640866
+    },
+    ".manifest": {
+      "files": 5,
+      "bytes": 6220
+    },
+    ".dll": {
+      "files": 422,
+      "bytes": 795605806
+    },
+    ".pyd": {
+      "files": 960,
+      "bytes": 253334224
+    },
+    ".zip": {
+      "files": 5,
+      "bytes": 3924595
+    },
+    ".pickle": {
+      "files": 10,
+      "bytes": 171555
+    },
+    ".tab": {
+      "files": 15,
+      "bytes": 206608
+    },
+    ".zi": {
+      "files": 5,
+      "bytes": 545644
+    },
+    ".pxd": {
+      "files": 86,
+      "bytes": 188914
+    },
+    ".csv": {
+      "files": 62,
+      "bytes": 1170212
+    },
+    ".gz": {
+      "files": 362,
+      "bytes": 1038195
+    },
+    ".rst": {
+      "files": 70,
+      "bytes": 217270
+    },
+    ".jpg": {
+      "files": 10,
+      "bytes": 1698200
+    },
+    ".lnk": {
+      "files": 1,
+      "bytes": 1012
+    },
+    ".bat": {
+      "files": 2,
+      "bytes": 380
+    }
+  },
+  "note": "Pre-migration donor composition. The integrator-owned source-manifest.json is authoritative for selected import paths, omissions, byte identity and receiving modifications."
+}

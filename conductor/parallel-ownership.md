@@ -1,5 +1,44 @@
 # Parallel roadmap ownership and integration
 
+## Release runtime repair — 15 December 2026
+
+The release integration branch `codex/dapane-icu-release-20261215` repairs
+the partial runtime update in #185 on `6426c3d`. The release manifest
+and the pinned Workforce package require CPython 3.15.2. The project,
+Genomics build and lock, and MCHS runtime use that patch together.
+Renovate can propose Python and MCHS changes for review. Each MCHS file
+change needs a receiving digest and a reason in the source inventory.
+The inventory also records the Scala version change already merged in
+#183. The donor hashes and Workforce revision are unchanged.
+
+Local checks on macOS arm64 passed the installed Workforce and Genomics
+handoff, 217 installed Dapane tests, 278 installed Genomics tests, 87 Rust
+tests, 67 release checks and 127 tooling tests. The migration verifier
+matched all 7,765 entries to the original donor tree and checked 1,741
+receiving files. The next step is hosted Linux qualification of the PR.
+The archived release record and published artifacts retain their original scope.
+
+## MCHS repository migration — 12 December 2026
+
+The owner's current migration instruction is implemented in
+[the MCHS repository migration track](tracks/mchs_repository_migration_20261212/index.md)
+and accepted [PR #141](https://github.com/edithatogo/dapane/pull/141), merged at
+`d28dfdb01a53e7cd3e1bdef451d16d1b3cfa4a98`. The release-readback repair was
+accepted in [PR #178](https://github.com/edithatogo/dapane/pull/178), producing
+`424d059faa6efeb39692d8ad84e0441921d6a9fb`. The
+[retirement receipt](tracks/mchs_repository_migration_20261212/verification.md)
+records the public handover and final acceptance conditions. The migration integrator owns the new
+`providers/mchs/` tree, source/issue/release inventories, installation verifier,
+dedicated provider CI and bounded receiving documentation changes. The existing
+MCHS/Atlas adapter implementation remains unchanged. Other open workstreams and
+the historical assignments below retain their scopes.
+
+This new instruction supersedes the historical prohibition on commencing MCHS
+repository consolidation. It does not authorise changing the donor's visibility
+or archive flag before the owner receives the completed retirement evidence.
+
+## Historical roadmap assignment
+
 Owner instruction recorded **15 November 2026**. This is the coordinating record
 for Dylan's seven existing Pro ChatGPT workstreams. The existing Dapane integration
 and release owner remains the **sole integrator**. This record creates no worker,
@@ -376,3 +415,10 @@ offline-security migration from the isolated CLI checkout listed above.
 The scope is the pinned scanner, Dapane workflow and release instructions.
 The next operation is GitHub Actions qualification of the migration before
 landing PR #73 and scanning the resulting `main` commit.
+
+On 24 November 2026, integration chat `01a1f635-4bc2-7b60-87f9-e6d3111f4cb3`
+uses the same isolated CLI checkout on `codex/dapane-optional-followups`.
+It owns the L3.3/L3.4 release evidence, F3.2 CMS benchmark and opt-in
+canonicalization experiment. The repository reads cover predecessor metadata,
+release assets and pinned consumer receipts. GitHub-hosted Actions qualifies
+the integration branch after its local recovery, benchmark and adapter checks.

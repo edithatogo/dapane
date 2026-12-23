@@ -1,0 +1,1687 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-12",
+  "source_repository": "edithatogo/mchs",
+  "source_commit": "269d6441bcf45d516cf7c76e12066ce068f6900f",
+  "open_pull_requests": [],
+  "issue_count": 36,
+  "release_count": 6,
+  "open_issues": [
+    {
+      "id": 6679047267,
+      "issue_number": 432,
+      "url": "https://github.com/edithatogo/mchs/issues/432",
+      "title": "Qualify Julia native binary redistribution rights and release notices",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-29T13:04:39Z",
+      "updated_at": "2026-11-29T13:30:10Z",
+      "closed_at": null,
+      "comments": 2,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "e40a46f6a6cad1cb9ba02383c0b66a1a2c284153dee8aab9a4a7c799f68f519e",
+      "body": "## Scope — Julia monorepo consolidation\nBlocking public native delivery, not the synthetic qualification PRs. Reuse #423/#424 dependency assurance and the existing release machinery; no separate calculator repository or automatic relicensing. At receiving master `48e94ccd77bfc847332df0bfbb89d2c59197c6b1`:\n\n- [`LICENSE`](https://github.com/edithatogo/mchs/blob/48e94ccd77bfc847332df0bfbb89d2c59197c6b1/LICENSE) and `julia-binding/LICENSE` are identical MIT text naming IHACPA (Git blob `0513bb2327ec98f7f9ea9fb5b9a3146601af2699`); Python metadata also declares MIT.\n- [`rust/Cargo.toml`](https://github.com/edithatogo/mchs/blob/48e94ccd77bfc847332df0bfbb89d2c59197c6b1/rust/Cargo.toml) and `nwau-core`, `nwau-c-abi`, `nwau-py` manifests each declare Apache-2.0. Recursive tree inventory finds no Rust-owned Apache licence/NOTICE file. The vendored `pyo3-polars` has distinct MIT notices (Ritchie Vink and NVIDIA); preserve these where applicable. Metadata inconsistency alone does not establish the correct licence or a right to redistribute.\n- #428's same-run native staging and #430's non-executable synthetic cross-runner transfer passed; neither authorizes distribution of compiled Rust binaries. #424 remains a separate Rust dependency-policy finding; determine whether the resolved native artifact actually includes the affected feature/dependency.\n\n## Done when\n- [ ] Rights holder/authorized maintainer determines the applicable licence(s) for owned Rust source and binary redistribution, preserving IHACPA and third-party notices; document provenance, do not infer relicensing authority from a manifest.\n- [ ] Reconcile crate metadata and applicable licence/NOTICE files under that determination; retain existing rights and historical releases.\n- [ ] For each supported target, derive locked actual dependency closure, SPDX expressions and required notices from the exact build, and reconcile with #423/#424 (no advisory suppression or invented exemptions).\n- [ ] Review artifact contents, non-public transfer authorization, exact-source/build/native digest and platform receipt; test actual separate-runner install, ABI and restoration. Public release only after release approval and exact-head receiving checks.\n\nRelated: #425–#431; Conductor `julia_monorepo_consolidation_20261101`. This issue is a release hold, not a request to weaken coverage, privacy, dependency or licensing gates.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/rust/",
+        "category": "Native rights and release notices",
+        "owner_role": "MCHS native release and component licence owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 6566857169,
+      "issue_number": 424,
+      "url": "https://github.com/edithatogo/mchs/issues/424",
+      "title": "Qualify Parquet encrypted Bloom-filter exposure and RustSec dependency findings",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-23T19:12:20Z",
+      "updated_at": "2026-11-29T13:25:55Z",
+      "closed_at": null,
+      "comments": 1,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "d34e7b3de89acc6685109e6c368782551f3107ab0525c2567132b855e7b495a6",
+      "body": "## Observed dependency-policy gate findings (24 November 2026)\n[PR #423](https://github.com/edithatogo/mchs/pull/423), hosted [run 45245042146](https://github.com/edithatogo/mchs/actions/runs/45245042146), evaluated the actual nested `rust/Cargo.toml` and `rust/deny.toml` (not the outer Python repo). Initial scan failed on four permissive OSI licence declarations and two advisories. The licence policy was amended in PR branch at `47af817` to admit only the observed third-party SPDX licences `Zlib`, `ISC`, and `BSL-1.0`. **No advisory suppression**.\n\n## Critical: Parquet encryption confidentiality boundary\n- `RUSTSEC-2026-0595`: `parquet 60.1.0` may write encrypted Parquet column Bloom filters in **plaintext**. Independently determine whether the MCHS pipeline writes encrypted Parquet with Bloom filters; for real patient data, do not assert encryption of those structures without qualification.\n- `RUSTSEC-2026-0543`: `chrono 0.4.45` marked unmaintained, all versions; requires replacement/risk evaluation distinct from vulnerabilities.\n\n## Required remediation and acceptance\n- [ ] Use `cargo tree -i parquet`, inspect feature/config/fixtures and determine exact exposure of encrypted Parquet / Bloom filters.\n- [ ] Upgrade to compatible patched Arrow/Parquet where available or disable vulnerable encrypted Bloom filter paths with explicit tests and contract; avoid broad audit ignores.\n- [ ] Evaluate Chrono replacement against application time semantics and reproducibility.\n- [ ] Rebuild `rust/Cargo.lock` deliberately and run nested Cargo tests, Python/C-ABI fidelity and exact-head cargo-deny CI.\n- [ ] Preserve provenance, confidentiality, scientific results, and existing MCHS Conductor approvals.\n\nSecurity scan is evidence of a finding, **not proof of actual data disclosure**. Current PR remains draft and unmerged pending checks.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/rust/",
+        "category": "Rust dependency assurance",
+        "owner_role": "MCHS dependency/security owner and Dapane CI integrator",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 6121424676,
+      "issue_number": 396,
+      "url": "https://github.com/edithatogo/mchs/issues/396",
+      "title": "Reconcile current-year costing, runtime and repository backlog",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-10-30T14:55:49Z",
+      "updated_at": "2026-10-30T15:46:24Z",
+      "closed_at": null,
+      "comments": 2,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "cf1182c4e831f7996744b97ecf74862532b626021bf5f732b2579ad99dd6050f",
+      "body": "Implement and qualify NEP26 equation/source contracts, Python 3.15.1 and latest compatible dependencies, and reconcile pending PRs and existing issues. Preserve historical calculator behavior, restricted reference assets and unrelated local work. Each implementation subissue receives its own PR. No study data or private evidence is included.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/conductor/",
+        "category": "Current-year/runtime backlog",
+        "owner_role": "MCHS calculator/source owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 5317380453,
+      "issue_number": 376,
+      "url": "https://github.com/edithatogo/mchs/issues/376",
+      "title": "Dependency update dashboard",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-09-01T22:16:11Z",
+      "updated_at": "2026-12-12T06:36:32Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": null,
+      "milestone": null,
+      "author_login": "renovate[bot]",
+      "assignees": null,
+      "source_body_sha256": "d657f387ead8e75e53bc498624380e4f3500246db247ee02ae8f3c04f9aacd6b",
+      "body": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this repository on the Mend.io Web Portal](https://developer.mend.io/github/edithatogo/mchs).\n\n## Config Migration Needed\n\n - [ ] <!-- create-config-migration-pr --> Select this checkbox to let Renovate create an automated Config Migration PR.\n\n## Pending Approval\n\nThe following branches are pending approval. To create them, click on a checkbox below.\n\n - [ ] <!-- approve-branch=renovate/github-actions -->chore(deps): pin dependencies (`actions/attest-build-provenance`, `actions/checkout`, `actions/dependency-review-action`, `actions/deploy-pages`, `actions/download-artifact`, `actions/setup-dotnet`, `actions/setup-java`, `actions/setup-node`, `actions/setup-python`, `actions/upload-artifact`, `actions/upload-pages-artifact`, `astral-sh/setup-uv`, `codecov/codecov-action`, `dotnet-sdk`, `github/codeql-action`, `java-jdk`, `julia-actions/setup-julia`, `microsoft/powerplatform-actions`, `node`, `prefix-dev/pixi`, `release-drafter/release-drafter`, `softprops/action-gh-release`, `taiki-e/install-action`)\n - [ ] <!-- approve-branch=renovate/go-module-dependencies -->chore(deps): pin go module directive to 1.27.5\n - [ ] <!-- approve-branch=renovate/rust-dependencies -->fix(deps): pin dependencies (`arrow`, `bytemuck`, `clap`, `csv`, `jiff`, `parquet`, `polars`, `pollster`, `pyo3`, `pyo3-polars`, `rayon`, `rust_decimal`, `rust_decimal_macros`, `serde`, `serde_json`, `thiserror`, `uuid`, `wgpu`, `zeroize`)\n - [ ] <!-- approve-branch=renovate/patch-github-actions -->chore(deps): update github actions (patch) (`anchore/sbom-action`, `astral-sh/uv`, `julia`, `python`)\n - [ ] <!-- approve-branch=renovate/patch-dockerfile-dependencies -->chore(deps): update python docker tag to v3.15.3\n - [ ] <!-- approve-branch=renovate/patch-node-package-dependencies -->fix(deps): update node package dependencies (patch) (`@astrojs/starlight`, `astro`, `starlight-links-validator`, `starlight-versions`)\n - [ ] <!-- approve-branch=renovate/gradle-package-dependencies -->chore(deps): update plugin org.jetbrains.kotlin.jvm to v2.5.0\n - [ ] <!-- approve-branch=renovate/node-package-dependencies -->fix(deps): update node package dependencies (minor) (`@astrojs/starlight`, `@vscode/vsce`, `astro`, `ovsx`, `typescript`, `vitest`, `vscode`)\n - [ ] <!-- approve-branch=renovate/major-github-actions -->chore(deps): update github actions (major) (`actions/attest-build-provenance`, `actions/checkout`, `actions/dependency-review-action`, `actions/deploy-pages`, `actions/download-artifact`, `actions/setup-dotnet`, `actions/setup-java`, `actions/setup-node`, `actions/setup-python`, `actions/upload-artifact`, `actions/upload-pages-artifact`, `astral-sh/setup-uv`, `dotnet-sdk`, `java-jdk`, `julia-actions/setup-julia`, `node`, `ubuntu`)\n - [ ] <!-- approve-branch=renovate/major-node-package-dependencies -->chore(deps): update node package dependencies (major) (`@vscode/vsce`, `ovsx`)\n - [ ] <!-- approve-branch=renovate/major-rust-dependencies -->fix(deps): update rust crate wgpu to v31\n - [ ] <!-- approve-all-pending-prs -->🔐 **Create all pending approval PRs at once** 🔐\n\n## Awaiting Schedule\n\nThe following updates are awaiting their schedule. To get an update now, click on a checkbox below.\n\n - [ ] <!-- unschedule-branch=renovate/pin-dependencies -->fix(deps): pin dependencies (`idna`, `maturin`, `msgpack`, `narwhals`, `python`, `pyyaml`, `setuptools`)\n\n\n---\n\n> [!WARNING]\n> Renovate failed to look up the following dependencies: `Could not determine new digest for update (github-tags package fair-software/howfairis-github-action)`.\n> \n> Files affected: `.github/workflows/fair-software.yml`\n\n---\n\n\n## Detected Dependencies\n\n<details><summary>cargo (2)</summary>\n<blockquote>\n\n<details><summary>rust/crates/nwau-core/Cargo.toml (16)</summary>\n\n - `serde 1` → [Updates: `=1.0.228`]\n - `serde_json 1` → [Updates: `=1.0.157`]\n - `csv 1.3` → [Updates: `=1.4.0`]\n - `clap 4` → [Updates: `=4.6.1`]\n - `thiserror 2` → [Updates: `=2.0.18`]\n - `jiff 1.1.1` → [Updates: `=1.1.1`]\n - `uuid 1` → [Updates: `=1.23.3`]\n - `arrow 60.2.0` → [Updates: `=60.2.0`]\n - `parquet 60.2.0` → [Updates: `=60.2.0`]\n - `rust_decimal 1.43.0` → [Updates: `=1.43.0`]\n - `rust_decimal_macros 1.40.0` → [Updates: `=1.40.0`]\n - `zeroize 1.9.1` → [Updates: `=1.9.1`]\n - `rayon 1.12.0` → [Updates: `=1.12.0`]\n - `bytemuck 1.25.2` → [Updates: `=1.25.2`]\n - `wgpu 30.0.1` → [Updates: `=30.0.1`, `31.0.0`]\n - `pollster 1.0.1` → [Updates: `=1.0.1`]\n\n</details>\n\n<details><summary>rust/crates/nwau-py/Cargo.toml (5)</summary>\n\n - `pyo3 0.29.0` → [Updates: `=0.29.0`, `0.30.0`]\n - `serde 1` → [Updates: `=1.0.228`]\n - `serde_json 1` → [Updates: `=1.0.157`]\n - `pyo3-polars 0.28.0` → [Updates: `=0.28.0`]\n - `polars 0.55.2` → [Updates: `=0.55.2`]\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>dockerfile (1)</summary>\n<blockquote>\n\n<details><summary>Dockerfile (1)</summary>\n\n - `python 3.15.1-slim` → [Updates: `3.15.3-slim`]\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>github-actions (27)</summary>\n<blockquote>\n\n<details><summary>.github/workflows/calculation-properties.yml (1)</summary>\n\n - `astral-sh/uv 0.13.7` → [Updates: `0.13.14`]\n\n</details>\n\n<details><summary>.github/workflows/codeql.yml (4)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `github/codeql-action v4` → [Updates: `v4.39.6`]\n - `github/codeql-action v4` → [Updates: `v4.39.6`]\n - `github/codeql-action v4` → [Updates: `v4.39.6`]\n\n</details>\n\n<details><summary>.github/workflows/conda-recipe.yml (3)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `prefix-dev/pixi v0.83.0` → [Updates: `v0.86.0`]\n\n</details>\n\n<details><summary>.github/workflows/docs-site.yml (8)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-node v6@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e` → [Updates: `v6.5.0`, `v7`, `v6`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-node v6@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e` → [Updates: `v6.5.0`, `v7`, `v6`]\n - `actions/upload-pages-artifact v4` → [Updates: `v4.0.0`, `v5`]\n - `actions/deploy-pages v4` → [Updates: `v4.0.5`, `v5`]\n - `node 24` → [Updates: `24.24.0`, `26`]\n - `node 24` → [Updates: `24.24.0`, `26`]\n\n</details>\n\n<details><summary>.github/workflows/fair-software.yml (1)</summary>\n\n - `fair-software/howfairis-github-action v0.2.1@4c11146488125aa6e1531184eed51d781bcd5871`\n\n</details>\n\n<details><summary>.github/workflows/grype.yml (2)</summary>\n\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `astral-sh/uv 0.13.6` → [Updates: `0.13.14`]\n\n</details>\n\n<details><summary>.github/workflows/hardware-matrix.yml (3)</summary>\n\n - `actions/checkout v4` → [Updates: `v4.4.0`, `v7`]\n - `dtolnay/rust-toolchain stable`\n - `astral-sh/setup-uv v5` → [Updates: `v5.4.2`, `v10.4.2`]\n\n</details>\n\n<details><summary>.github/workflows/julia-consumer-qualification.yml (6)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `julia-actions/setup-julia v2@4c0cb0fce8556fdb04a90347310e5db8b1f98fb9` → [Updates: `v2.7.0`, `v3`]\n - `actions/upload-artifact v6@b7c566a772e6b6bfb58ed0dc250532a479d7789f` → [Updates: `v6.0.0`, `v7`]\n - `rust 1.100.1`\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/julia-registry-history-rehearsal.yml (4)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `julia-actions/setup-julia v2@4c0cb0fce8556fdb04a90347310e5db8b1f98fb9` → [Updates: `v2.7.0`, `v3`]\n - `actions/upload-artifact v6@b7c566a772e6b6bfb58ed0dc250532a479d7789f` → [Updates: `v6.0.0`, `v7`]\n - `julia 1.13.4` → [Updates: `v1.13.5`]\n\n</details>\n\n<details><summary>.github/workflows/julia-synthetic-transfer.yml (9)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `actions/upload-artifact v6@b7c566a772e6b6bfb58ed0dc250532a479d7789f` → [Updates: `v6.0.0`, `v7`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `actions/download-artifact v7@37930b1c2abaa49bbe596cd826c3c89aef350131` → [Updates: `v7.0.0`, `v8`]\n - `actions/upload-artifact v6@b7c566a772e6b6bfb58ed0dc250532a479d7789f` → [Updates: `v6.0.0`, `v7`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/language-registry-live.yml (4)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `actions/upload-artifact v7@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a` → [Updates: `v7.0.2`, `v7`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/power-bi-devops.yml (3)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-node v6@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e` → [Updates: `v6.5.0`, `v7`, `v6`]\n - `node 22` → [Updates: `22.24.0`, `26`]\n\n</details>\n\n<details><summary>.github/workflows/power-platform-alm.yml (10)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/power-platform-official-actions.yml (10)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `microsoft/powerplatform-actions v1` → [Updates: `v1.10.0`]\n - `microsoft/powerplatform-actions v1` → [Updates: `v1.10.0`]\n - `microsoft/powerplatform-actions v1` → [Updates: `v1.10.0`]\n - `actions/upload-artifact v7@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a` → [Updates: `v7.0.2`, `v7`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `microsoft/powerplatform-actions v1` → [Updates: `v1.10.0`]\n - `microsoft/powerplatform-actions v1` → [Updates: `v1.10.0`]\n - `microsoft/powerplatform-actions v1` → [Updates: `v1.10.0`]\n - `microsoft/powerplatform-actions v1` → [Updates: `v1.10.0`]\n\n</details>\n\n<details><summary>.github/workflows/pr-ci.yml (28)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/dependency-review-action v4` → [Updates: `v4.9.0`, `v5.0.1`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `dtolnay/rust-toolchain stable`\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `dtolnay/rust-toolchain stable`\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `dtolnay/rust-toolchain stable`\n - `taiki-e/install-action v2` → [Updates: `v2.91.0`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `dtolnay/rust-toolchain stable`\n - `codecov/codecov-action v7` → [Updates: `v7.1.1`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/privacy-secrets.yml (2)</summary>\n\n - `actions/checkout v7.0.1@3d3c42e5aac5ba805825da76410c181273ba90b1`\n - `ubuntu 24.04` → [Updates: `26.04`]\n\n</details>\n\n<details><summary>.github/workflows/privacy.yml (2)</summary>\n\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/publish-maven-central.yml (3)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-java v4` → [Updates: `v4.9.1`, `v6`]\n - `java-jdk 17` → [Updates: `17.0.21+9`, `25`]\n\n</details>\n\n<details><summary>.github/workflows/publish-mcp-registry.yml (4)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/publish-registry-packages.yml (7)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `dtolnay/rust-toolchain stable`\n - `anchore/sbom-action v0.24.3@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c` → [Updates: `v0.24.4`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-dotnet v4` → [Updates: `v4.3.1`, `v6`]\n - `anchore/sbom-action v0.24.3@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c` → [Updates: `v0.24.4`]\n - `dotnet-sdk 8.0.x` → [Updates: `8.0.428`, `11.0.x`]\n\n</details>\n\n<details><summary>.github/workflows/publish-vscode-extension.yml (3)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-node v6@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e` → [Updates: `v6.5.0`, `v7`, `v6`]\n - `node 22` → [Updates: `22.24.0`, `26`]\n\n</details>\n\n<details><summary>.github/workflows/publish.yml (7)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `actions/upload-artifact v7@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a` → [Updates: `v7.0.2`, `v7`]\n - `pypa/gh-action-pypi-publish release/v1`\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/release-drafter.yml (2)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `release-drafter/release-drafter v7` → [Updates: `v7.11.0`]\n\n</details>\n\n<details><summary>.github/workflows/release.yml (8)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `actions/upload-artifact v7@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a` → [Updates: `v7.0.2`, `v7`]\n - `actions/attest-build-provenance v2` → [Updates: `v2.4.0`, `v4`]\n - `actions/upload-artifact v7@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a` → [Updates: `v7.0.2`, `v7`]\n - `softprops/action-gh-release v3` → [Updates: `v3.0.5`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/rust-cli-mcp-promotion.yml (3)</summary>\n\n - `actions/checkout v4` → [Updates: `v4.4.0`, `v7`]\n - `astral-sh/setup-uv v6` → [Updates: `v6.8.0`, `v10.4.2`]\n - `dtolnay/rust-toolchain stable`\n\n</details>\n\n<details><summary>.github/workflows/slow-validation-reusable.yml (12)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n<details><summary>.github/workflows/slow-validation.yml (12)</summary>\n\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `actions/checkout v6@df4cb1c069e1874edd31b4311f1884172cec0e10` → [Updates: `v6.1.0`, `v7`, `v6`]\n - `actions/setup-python v6@a309ff8b426b58ec0e2a45f0f869d46889d02405` → [Updates: `v6.3.0`, `v7`, `v6`]\n - `astral-sh/setup-uv v7` → [Updates: `v7.6.0`, `v10.4.2`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n - `python 3.15.1` → [Updates: `3.15.3`]\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>gomod (1)</summary>\n<blockquote>\n\n<details><summary>bindings/go/go.mod (1)</summary>\n\n - `go 1.22` → [Updates: `1.27.5`]\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>gradle (1)</summary>\n<blockquote>\n\n<details><summary>bindings/jvm/build.gradle.kts (1)</summary>\n\n - `org.jetbrains.kotlin.jvm 2.2.21` → [Updates: `2.5.0`]\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>npm (3)</summary>\n<blockquote>\n\n<details><summary>docs-site/package.json (4)</summary>\n\n - `@astrojs/starlight 0.42.8` → [Updates: `0.42.11`, `0.43.3`]\n - `astro 7.4.12` → [Updates: `7.4.14`, `7.5.1`]\n - `starlight-links-validator 0.27.0` → [Updates: `0.27.2`]\n - `starlight-versions 0.10.1` → [Updates: `0.10.2`]\n\n</details>\n\n<details><summary>integrations/vscode/package.json (3)</summary>\n\n - `@vscode/vsce ^3.2.2` → [Updates: `3.9.2`, `^4.0.0`]\n - `ovsx ^0.10.4` → [Updates: `0.10.12`, `^1.0.0`]\n - `vscode ^1.92.0` → [Updates: `1.150.0`]\n\n</details>\n\n<details><summary>wasm-binding/package.json (2)</summary>\n\n - `typescript ^7.0.2` → [Updates: `7.0.2`]\n - `vitest ^5.0.5` → [Updates: `5.0.5`, `^5.1.2`]\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>pep621 (2)</summary>\n<blockquote>\n\n<details><summary>pyproject.toml (9)</summary>\n\n - `python >=3.15.1,<3.16` → [Updates: `==3.15.3`]\n - `msgpack >=1.2.1` → [Updates: `==1.2.4`]\n - `narwhals >=2.28.0` → [Updates: `==2.28.0`]\n - `pyyaml >=6.0.3` → [Updates: `==6.0.3`]\n - `maturin >=1.16.0` → [Updates: `==1.16.0`]\n - `idna >=3.15` → [Updates: `==3.20`]\n - `presidio-analyzer ==2.2.366`\n - `openpyxl ==3.1.5`\n - `setuptools >=77` → [Updates: `==84.2.1`]\n\n</details>\n\n<details><summary>rust/crates/nwau-py/pyproject.toml (2)</summary>\n\n - `python >=3.15.1,<3.16` → [Updates: `==3.15.3`]\n - `maturin >=1.7,<2` → [Updates: `==1.16.0`]\n\n</details>\n\n</blockquote>\n</details>\n\n---\n\n- [ ] <!-- manual job -->Check this box to trigger a request for Renovate to run again on this repository\n\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/",
+        "category": "Dependency automation",
+        "owner_role": "Dapane maintenance integrator; supersede donor bot dashboard only after receiver coverage",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 5257570377,
+      "issue_number": 373,
+      "url": "https://github.com/edithatogo/mchs/issues/373",
+      "title": "Testing: adopt bounded test-acceleration profiles",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-08-26T13:27:34Z",
+      "updated_at": "2026-08-26T13:27:34Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "e03bb9a7ff5aa579ebe99069ad90d12f4415f7a4568ea1346055f6faebdaebb6",
+      "body": "A cross-repository testing audit on 2026-08-26 found:\n\n- 146 Python test/conftest files\n- 18 GitHub Actions workflow files\n- detected acceleration tooling: testpaths, Scalene\n- path signals: 5 performance/benchmark, 16 database, 413 HTTP/API/client\n\nRecommended bounded work:\n\n- [ ] Add a registered `slow` marker and a fast local profile that excludes it; keep full CI authoritative.\n- [ ] Trial `pytest-xdist` with a bounded worker count and isolate resource-sensitive/file-mutating tests into a serial phase.\n- [ ] Add an opt-in, serial pytest-testmon profile for changed-code feedback; rebuild its local database after dependency or inventory changes.\n- [ ] Trial pytest-gremlins only on a bounded fail-closed/core-logic target set; retain ordinary tests as the promotion gate.\n- [ ] Evaluate pytest-benchmark for existing performance/benchmark paths, storing comparative evidence without brittle wall-clock assertions.\n- [ ] For public, replay-safe HTTP only, evaluate redacted VCR.py cassettes; keep in-process transports for deterministic unit tests and never record credentials or restricted payloads.\n- [ ] Reuse immutable database fixtures and prefer in-memory databases where file-path/recovery semantics are not under test.\n- [ ] On supported Python/Coverage versions, measure the `sysmon` core; do not force it where branch coverage, plugins, concurrency, or dynamic contexts are incompatible.\n- [ ] Use Freezegun only where an injectable explicit clock is impractical; avoid global time freezing around asyncio or concurrency.\n- [ ] Do not add pytest-picked if testmon provides the needed dependency-aware selection; if retained, use it only to order or select directly changed test files.\n\nAcceptance criteria:\n\n- Record before/after wall time and collected/executed test counts.\n- Keep a full clean-environment suite in CI; selective profiles are local feedback only.\n- Document incompatibilities and exclusions rather than weakening test, coverage, mutation, rights, or publication gates.\n\n_Created from the owner-wide test-acceleration audit; implementation should be repository-specific._",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/tests/",
+        "category": "Bounded testing",
+        "owner_role": "MCHS test owner and Dapane CI integrator",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 5026872898,
+      "issue_number": 368,
+      "url": "https://github.com/edithatogo/mchs/issues/368",
+      "title": "[Quality frontier] Complete evidence-based repository hardening",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-31T05:53:49Z",
+      "updated_at": "2026-07-31T06:26:44Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "41de3a56596ddbccb78195a4f7873a44545eb69fe751b22d7bfda510d68d01cf",
+      "body": "## Refined audit snapshot\n\nDefault branch: **master**; kind: **software**; workflows: **18**.\n\n| Technique | Present | Warranted |\n|---|---:|---:|\n| Property-based | yes | yes |\n| Mutation | yes | yes |\n| DST | no | yes |\n| MT | no | yes |\n| Contract | yes | yes |\n\n## Subissues\n\n- [ ] #366\n- [ ] #367\n\nClose only when every subissue is complete or records an evidence-backed exclusion. Keep the repository operable by one maintainer.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/conductor/",
+        "category": "Repository assurance",
+        "owner_role": "Dapane assurance integrator with MCHS acceptance criteria",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 5026872671,
+      "issue_number": 367,
+      "url": "https://github.com/edithatogo/mchs/issues/367",
+      "title": "[Quality frontier] Maximise security and solo-maintainer context",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-31T05:53:47Z",
+      "updated_at": "2026-11-29T14:09:30Z",
+      "closed_at": null,
+      "comments": 3,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "c19667a7163fadb1b51ebb970e0999168bb05148ca5e61d30b28b7fc416750ab",
+      "body": "## Refined evidence\n\n- Protection/rulesets: **yes / 0**\n- Context gaps: **pull_request_template**\n- Setting follow-up: **none**\n\n## Done when\n\n- [ ] Add a ruleset blocking force-push/deletion and requiring only stable checks after inventorying bots.\n- [ ] Keep solo operation: no approval/CODEOWNERS/team gate; retain owner recovery.\n- [ ] Resolve setting failures; add canonical agent/security/contribution context, one-command validation, and a drift receipt.\n\n<!-- estate-dependency-coverage-plan -->\n## Renovate and Codecov rollout\n\n- [ ] Grant the hosted Renovate app access to this repository and verify its Dependency Dashboard or first pull request.\n- [ ] Inherit github>edithatogo/renovate-config; retain any justified repository-specific overrides.\n- [ ] Remove .github/dependabot.yml only after Renovate is confirmed healthy, avoiding an update-coverage gap or competing bots.\n- [ ] Produce real test coverage, upload with Codecov OIDC (id-token: write), and verify both the Codecov repository and commit status are active.\n- [ ] Keep zero mandatory human approvals; use required automated checks as the merge gate.\n<!-- /estate-dependency-coverage-plan -->\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/conductor/",
+        "category": "Security and maintainer context",
+        "owner_role": "Dapane security integrator with MCHS source evidence",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 5026872512,
+      "issue_number": 366,
+      "url": "https://github.com/edithatogo/mchs/issues/366",
+      "title": "[Quality frontier] Close warranted testing and CI/CD gaps",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-31T05:53:46Z",
+      "updated_at": "2026-11-29T13:30:07Z",
+      "closed_at": null,
+      "comments": 2,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "47f8724ab0b66dd5260eeb96d1a4e17f57ae39183c075d61e5175bb7ece7c831",
+      "body": "## Refined evidence\n\n- Kind/code/tests/workflows: **software / 310 / 585 / 18**\n- Warranted gaps: **DST, MT**\n- CI gaps: **pinned_actions, dependabot, workflow_lint, secret_scan**\n\n## Done when\n\n- [ ] Confirm applicability and document exclusions.\n- [ ] Add warranted deterministic, replayable suites with bounded runtime and thresholds.\n- [ ] Add least-privilege, concurrency, immutable actions, updates, linting, and applicable gates.\n- [ ] Keep PR checks fast; schedule expensive lanes and retain evidence.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/tests/",
+        "category": "Testing and CI",
+        "owner_role": "Dapane CI integrator with MCHS runtime owners",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4939504290,
+      "issue_number": 359,
+      "url": "https://github.com/edithatogo/mchs/issues/359",
+      "title": "Registry: prepare JOSS submission readiness",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-21T13:41:58Z",
+      "updated_at": "2026-07-22T03:51:10Z",
+      "closed_at": null,
+      "comments": 2,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "350750a14d9647b8df4451284aac07c5b98adfd51e8d985dca82e2ee51bf1154",
+      "body": "Parent roadmap: #356\r\n\r\nConductor track: research_software_registry_readiness_20260721 (conductor/tracks/research_software_registry_readiness_20260721/).\r\n\r\nComplete the named registry deliverable with authoritative evidence. Keep the issue open while eligibility, submission, acceptance, publication, or identifier resolution depends on an external party.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/conductor/",
+        "category": "Research software publication",
+        "owner_role": "MCHS scholarly/publication owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4939503756,
+      "issue_number": 358,
+      "url": "https://github.com/edithatogo/mchs/issues/358",
+      "title": "Registry: assess RRID eligibility and evidence",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-21T13:41:54Z",
+      "updated_at": "2026-07-22T03:51:07Z",
+      "closed_at": null,
+      "comments": 2,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "350750a14d9647b8df4451284aac07c5b98adfd51e8d985dca82e2ee51bf1154",
+      "body": "Parent roadmap: #356\r\n\r\nConductor track: research_software_registry_readiness_20260721 (conductor/tracks/research_software_registry_readiness_20260721/).\r\n\r\nComplete the named registry deliverable with authoritative evidence. Keep the issue open while eligibility, submission, acceptance, publication, or identifier resolution depends on an external party.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/conductor/",
+        "category": "Research identifier eligibility",
+        "owner_role": "MCHS scholarly/publication owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4939503255,
+      "issue_number": 357,
+      "url": "https://github.com/edithatogo/mchs/issues/357",
+      "title": "Registry: archive releases with Software Heritage",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-21T13:41:50Z",
+      "updated_at": "2026-07-22T03:51:06Z",
+      "closed_at": null,
+      "comments": 2,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "350750a14d9647b8df4451284aac07c5b98adfd51e8d985dca82e2ee51bf1154",
+      "body": "Parent roadmap: #356\r\n\r\nConductor track: research_software_registry_readiness_20260721 (conductor/tracks/research_software_registry_readiness_20260721/).\r\n\r\nComplete the named registry deliverable with authoritative evidence. Keep the issue open while eligibility, submission, acceptance, publication, or identifier resolution depends on an external party.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/conductor/",
+        "category": "Public source preservation",
+        "owner_role": "Migration integrator and scholarly/publication owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4939502733,
+      "issue_number": 356,
+      "url": "https://github.com/edithatogo/mchs/issues/356",
+      "title": "track: Research software registry readiness",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-21T13:41:47Z",
+      "updated_at": "2026-07-21T13:41:47Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "345ef37cac8112153805dccccadba06c3437a8861ed6fc661e8969dcc743f2bf",
+      "body": "Conductor track: research_software_registry_readiness_20260721 (conductor/tracks/research_software_registry_readiness_20260721/).\r\n\r\nCoordinates the repository's registry and discoverability work. Registry-specific deliverables are tracked as native subissues. Publication and submission remain evidence-gated; this issue does not claim external acceptance.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/conductor/",
+        "category": "Research registry coordination",
+        "owner_role": "MCHS scholarly/publication owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4828536871,
+      "issue_number": 355,
+      "url": "https://github.com/edithatogo/mchs/issues/355",
+      "title": "Track: Adopt shared code-scanning gate",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-07T12:33:56Z",
+      "updated_at": "2026-07-07T12:33:56Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": null,
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "18f2e63a3baec9427ab5aebdc5777f5e7b9209f1b0fa84772217a385bd0bb423",
+      "body": "This repository is part of the org-wide rollout of the shared code-scanning gate action.\n\nChecklist:\n- Verify every CodeQL and Scorecard workflow uses the shared org action.\n- Ensure the shared action stays pinned to a commit SHA.\n- Remove any repo-local `check_code_scanning_alerts.py` enforcement path if it is still present.\n- Confirm high and critical code-scanning alerts fail GitHub Actions.\n- Link the final workflow state back to the Conductor rollout track.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/.github/",
+        "category": "Shared security scan",
+        "owner_role": "Dapane security/CI integrator",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4808723954,
+      "issue_number": 354,
+      "url": "https://github.com/edithatogo/mchs/issues/354",
+      "title": "bug: reconcile branch workflow files with current GitHub Actions hardening",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-04T11:14:08Z",
+      "updated_at": "2026-07-04T11:14:08Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "bug",
+          "color": "d73a4a",
+          "description": "Something isn't working"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "ci",
+          "color": "1D76DB",
+          "description": "Continuous integration and workflow changes"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "32f7b5cf8824c6643d8e023720554b31b71e11fe34196aebb1dd1fac0ff1e7b9",
+      "body": "## Summary\nBranch pushes on `codex/registry-gate-publication-evidence-20260617` currently produce immediate GitHub Actions failures before any jobs are scheduled. The pushed Conductor docs commit `4b93b4f7037e86f594bd66b775e2434a5773d21f` triggered workflow-file failures for Docs Site and Release (Rust).\n\n## Evidence\n- Docs Site run: https://github.com/edithatogo/mchs/actions/runs/28704382109\n- Release (Rust) run: https://github.com/edithatogo/mchs/actions/runs/28704381935\n- Both runs completed with `conclusion=failure` and zero jobs. `gh run view --exit-status` reports that the run likely failed because of a workflow file issue.\n- The branch version of `.github/workflows/docs-site.yml` still has duplicate `tags:` entries and unpinned `actions/checkout@v6` / `actions/setup-node@v6`, while `origin/master` has the hardened pinned-action version.\n- `.github/workflows/release-rust.yml` exists on this branch but not on `origin/master`; it also references `actions/checkout@v6` and `actions/setup-python@v6`.\n\n## Acceptance Criteria\n- Branch workflow files are reconciled with current workflow hardening policy or removed if obsolete.\n- Docs Site no longer fails before scheduling jobs on Conductor/docs changes.\n- Release (Rust) only triggers on intended release refs and no longer fails branch pushes because of a workflow-file issue.\n- The fix records whether the branch should inherit `origin/master` workflow hardening or preserve a branch-specific release workflow with pinned actions.\n\n## Validation\n- Re-run or push a minimal docs/conductor change and confirm workflow jobs schedule normally.\n- `gh run list --branch codex/registry-gate-publication-evidence-20260617 --limit 5` shows no immediate zero-job workflow-file failures for the fixed commit.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/.github/",
+        "category": "Workflow hardening",
+        "owner_role": "Dapane CI integrator; donor workflow history remains inert",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4808706023,
+      "issue_number": 353,
+      "url": "https://github.com/edithatogo/mchs/issues/353",
+      "title": "feat: add worked-example scenario and sensitivity report",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-04T11:08:45Z",
+      "updated_at": "2026-07-04T11:08:45Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        },
+        {
+          "name": "roadmap",
+          "color": "0969da",
+          "description": "Roadmap and project-board tracking"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "8519ed7ee06d32ef3c5fa93d6b8e4f27e27e32283a770baa0c9ab5f4ae6fb12f",
+      "body": "## Summary\nAdd a reusable scenario/sensitivity report pattern for worked examples so tutorials can show how assumptions, classification provenance, LOS, ICU, and overlay choices affect results without implying authoritative real-world conclusions.\n\n## Linked Conductor track\n`conductor/tracks/public_clinical_dataset_worked_example_20260704`\n\n## Why this is separate\nThe MIMIC-IV Demo worked example can include a bounded scenario appendix using synthetic overlays, but reusable scenario generation and reporting should be shared infrastructure for future examples.\n\n## Acceptance criteria\n- Define a scenario manifest shape for baseline, synthetic overlay, local precomputed AR-DRG, and blocked/no-provenance cases.\n- Generate comparison outputs that show changed NWAU values, changed assumptions, and support-state caveats.\n- Include explicit warnings that synthetic-overlay scenarios are educational only.\n- Add tests using tiny committed fixtures and existing acute weights.\n\n## Dependencies\n- Public Clinical Dataset Worked Example.\n- Provenance/data-quality report contract if implemented.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/examples/",
+        "category": "Worked-example sensitivity",
+        "owner_role": "MCHS worked-example owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4808705413,
+      "issue_number": 352,
+      "url": "https://github.com/edithatogo/mchs/issues/352",
+      "title": "feat: add public dataset disclosure-risk and safe-output policy",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-04T11:08:33Z",
+      "updated_at": "2026-07-04T11:08:33Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        },
+        {
+          "name": "security",
+          "color": "D93F0B",
+          "description": "Security fixes and hardening"
+        },
+        {
+          "name": "roadmap",
+          "color": "0969da",
+          "description": "Roadmap and project-board tracking"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "d1cd424473e273f5a5e85fcfa459b1d908c4b6d86a3e623ffa64735b244b972e",
+      "body": "## Summary\nAdd a reusable disclosure-risk and safe-output policy for public clinical dataset examples so local worked-example outputs do not accidentally become publishable patient-level extracts.\n\n## Linked Conductor track\n`conductor/tracks/public_clinical_dataset_worked_example_20260704`\n\n## Why this is separate\nThe MIMIC-IV Demo worked example must avoid committing raw files and should keep local outputs safe, but reusable disclosure-risk rules affect all future public-dataset examples and browser/docs workflows.\n\n## Acceptance criteria\n- Define which raw, staged, calculator-ready, and calculated outputs are local-only versus commit-safe.\n- Add disclosure-risk checklist items for small cell counts, rare combinations, direct identifiers, dates, admission IDs, and joined clinical features.\n- Add docs guidance that public examples use tiny synthetic fixtures for committed artifacts and local-only real-data outputs for user runs.\n- Add guard tests or CI checks for accidental patient-level output files in committed paths.\n\n## Dependencies\n- Public Clinical Dataset Worked Example.\n- Public dataset downloader/cache guard and provenance/data-quality report contracts if implemented.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/contracts/",
+        "category": "Dataset disclosure and outputs",
+        "owner_role": "MCHS dataset governance owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4808667594,
+      "issue_number": 351,
+      "url": "https://github.com/edithatogo/mchs/issues/351",
+      "title": "feat: add worked-example surface conformance harness",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-04T10:55:59Z",
+      "updated_at": "2026-07-04T10:55:59Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "ci",
+          "color": "1D76DB",
+          "description": "Continuous integration and workflow changes"
+        },
+        {
+          "name": "roadmap",
+          "color": "0969da",
+          "description": "Roadmap and project-board tracking"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "935f9c53c05dab1fc9baf462013759edaf26d2410d8917d51c5a28e4335b72b1",
+      "body": "## Summary\nAdd a reusable conformance harness that proves worked examples exercise the supported public surfaces consistently: Python API, CLI/file contract, docs tutorial artifacts, MCP boundary validation, HTTP API contract examples, and OpenAI tool adapter documentation where safe.\n\n## Linked Conductor track\n`conductor/tracks/public_clinical_dataset_worked_example_20260704`\n\n## Why this is separate\nThe MIMIC-IV Demo worked example should demonstrate available surfaces, but a reusable harness across examples is shared validation infrastructure and should have its own tests, fixtures, and CI integration.\n\n## Acceptance criteria\n- Define a fixture contract for worked-example inputs and expected surface outputs.\n- Validate Python API and CLI/file outputs against shared fixtures.\n- Validate MCP boundary behavior without claiming unsupported formula execution in the MCP adapter.\n- Validate HTTP API and OpenAI adapter examples as contract/documentation surfaces where runtime execution is not available.\n- Emit a report suitable for docs and GitHub Actions evidence.\n\n## Dependencies\n- Public Clinical Dataset Worked Example.\n- Existing MCP, CLI/file, HTTP API, and OpenAI adapter contracts.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/tests/",
+        "category": "Worked-example conformance",
+        "owner_role": "MCHS worked-example and test owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4808657211,
+      "issue_number": 350,
+      "url": "https://github.com/edithatogo/mchs/issues/350",
+      "title": "feat: add reusable public dataset provenance and data-quality report contract",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-04T10:52:46Z",
+      "updated_at": "2026-07-04T10:52:46Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        },
+        {
+          "name": "roadmap",
+          "color": "0969da",
+          "description": "Roadmap and project-board tracking"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "97d7680828cd673f2fbec5d39929851368a6ac7aa221b922958102305d7af2b7",
+      "body": "## Summary\nAdd a reusable contract for public-dataset provenance and data-quality reports so worked examples can produce consistent audit evidence across MIMIC, FHIR, MEDS, ED, and future public or synthetic datasets.\n\n## Linked Conductor track\n`conductor/tracks/public_clinical_dataset_worked_example_20260704`\n\n## Why this is separate\nThe MIMIC-IV Demo worked example should emit provenance and data-quality outputs, but a reusable report contract is shared infrastructure that should have its own schema, validation fixtures, and documentation.\n\n## Acceptance criteria\n- Define required report sections for source manifest, local file inventory, derivation lineage, privacy/data class, classification provenance, overlay status, support-state claims, and data-quality checks.\n- Add machine-readable schema and safe fixtures.\n- Validate row counts, required-field completeness, duplicate identifiers, LOS/date sanity, ICU aggregation coverage, and classification provenance state.\n- Make the report usable by docs, CLI/file examples, and future dataset suitability registry records.\n\n## Dependencies\n- Public Clinical Dataset Worked Example.\n- Dataset suitability registry and downloader/cache guard follow-up tracks if those are implemented.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/contracts/",
+        "category": "Dataset provenance/quality",
+        "owner_role": "MCHS source/provenance owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4808648494,
+      "issue_number": 349,
+      "url": "https://github.com/edithatogo/mchs/issues/349",
+      "title": "feat: add public dataset downloader and cache guard",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-04T10:50:18Z",
+      "updated_at": "2026-07-04T10:50:18Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "security",
+          "color": "D93F0B",
+          "description": "Security fixes and hardening"
+        },
+        {
+          "name": "roadmap",
+          "color": "0969da",
+          "description": "Roadmap and project-board tracking"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "b7ec7524c1fd90ac50d246df141e8f8455b2d96a7fbdbbe0a6137442cadd1bb5",
+      "body": "## Summary\nAdd reusable local-only downloader/cache tooling for public datasets used by worked examples, with guardrails that prevent raw patient-level files from being committed.\n\n## Linked Conductor track\n`conductor/tracks/public_clinical_dataset_worked_example_20260704`\n\n## Why this is separate\nThe initial worked example can provide local-path instructions and fixtures. A reusable downloader/cache guard affects multiple datasets and should have its own security and data-governance validation.\n\n## Acceptance criteria\n- Support manifest-driven local download/cache verification where the dataset license permits local use.\n- Never commit raw public clinical dataset files.\n- Add commit/CI guard fixtures for accidental raw dataset paths and known MIMIC table names.\n- Emit clear diagnostics for missing files, license acknowledgement, and cache integrity.\n\n## Dependencies\n- Public Clinical Dataset Worked Example manifest and local-cache policy.\n- Existing licensed asset guard and source/license audit patterns.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/scripts/",
+        "category": "Dataset download/cache",
+        "owner_role": "MCHS acquisition owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4808647836,
+      "issue_number": 348,
+      "url": "https://github.com/edithatogo/mchs/issues/348",
+      "title": "feat: add public dataset suitability registry",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-04T10:50:09Z",
+      "updated_at": "2026-07-04T10:50:09Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        },
+        {
+          "name": "roadmap",
+          "color": "0969da",
+          "description": "Roadmap and project-board tracking"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "9b6cde907493dcf376a981eca05a4e65b0d2eb9a247e6598694d4bde8acffd94",
+      "body": "## Summary\nAdd a reusable registry for public clinical dataset suitability so future examples can be assessed consistently before implementation.\n\n## Linked Conductor track\n`conductor/tracks/public_clinical_dataset_worked_example_20260704`\n\n## Why this is separate\nThe MIMIC-IV Demo worked example needs a bounded dataset assessment. A reusable registry is shared infrastructure for multiple future examples and should have its own contract, schema, tests, and documentation.\n\n## Acceptance criteria\n- Define dataset suitability fields: access, license, credentialing, citation, file size, fields, update cadence, redistribution status, privacy classification, and calculator fit.\n- Add validation for candidate records and support-state vocabulary.\n- Generate a human-readable matrix for docs.\n- Ensure registry records cannot be mistaken for permission to commit raw patient-level data.\n\n## Dependencies\n- Public Clinical Dataset Worked Example phase 1 dataset assessment.\n- Existing source/license audit and support-status vocabulary.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/contracts/",
+        "category": "Dataset suitability",
+        "owner_role": "MCHS source/provenance owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4808647465,
+      "issue_number": 347,
+      "url": "https://github.com/edithatogo/mchs/issues/347",
+      "title": "feat: add FHIR and MEDS public dataset interop worked examples",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-04T10:50:00Z",
+      "updated_at": "2026-07-04T10:50:00Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        },
+        {
+          "name": "roadmap",
+          "color": "0969da",
+          "description": "Roadmap and project-board tracking"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "81a6a7de47bae749f119392ed662167b666ff87d2da5bb994126d4578911506d",
+      "body": "## Summary\nAdd follow-on public dataset worked examples for MIMIC-IV Demo on FHIR and MIMIC-IV Demo in MEDS once the initial MIMIC-IV Demo acute example establishes the local-data and provenance pattern.\n\n## Linked Conductor track\n`conductor/tracks/public_clinical_dataset_worked_example_20260704`\n\n## Why this is separate\nFHIR and MEDS use different data models and are better suited to interoperability demonstrations than the first admitted-acute CSV workflow. They may identify reusable schema adapters, but should not expand the initial MIMIC acute track.\n\n## Acceptance criteria\n- Assess FHIR and MEDS access, license, citations, file shapes, and field coverage.\n- Define local-only data handling and fixture policy.\n- Demonstrate conversion into the existing calculator/file contract or document the blockers.\n- Preserve classification provenance and fail closed around Australian grouping claims.\n\n## Dependencies\n- Public Clinical Dataset Worked Example discovery findings.\n- Existing CLI/file and public calculator contracts.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/examples/",
+        "category": "FHIR/MEDS examples",
+        "owner_role": "MCHS worked-example and interoperability owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4808646746,
+      "issue_number": 346,
+      "url": "https://github.com/edithatogo/mchs/issues/346",
+      "title": "feat: add MIMIC-IV-ED public dataset worked example",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-04T10:49:50Z",
+      "updated_at": "2026-07-04T10:49:50Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        },
+        {
+          "name": "roadmap",
+          "color": "0969da",
+          "description": "Roadmap and project-board tracking"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "5a29d4c4e77947a3a81209ef2833aa635bb67a60a3f8039320548a877827ea1c",
+      "body": "## Summary\nAdd a follow-on worked example for MIMIC-IV-ED Demo after the Public Clinical Dataset Worked Example track proves the dataset-access and provenance pattern.\n\n## Linked Conductor track\n`conductor/tracks/public_clinical_dataset_worked_example_20260704`\n\n## Why this is separate\nED examples need different classification and support-state handling from the admitted-acute MIMIC-IV Demo example. MIMIC-IV-ED can support ED staging and access/licensing education, but it must not imply AECC/UDG or Australian ED NWAU support without explicit classification provenance.\n\n## Acceptance criteria\n- Evaluate MIMIC-IV-ED Demo access, license, files, fields, and citation.\n- Build ED staging fixtures without committing raw patient-level data.\n- Fail closed unless Australian ED classification provenance or an explicitly synthetic overlay is supplied.\n- Publish a docs tutorial or record a clear no-go decision.\n\n## Dependencies\n- Public Clinical Dataset Worked Example phase 1 dataset assessment.\n- Existing support-status and classification provenance contracts.",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/examples/",
+        "category": "MIMIC-IV-ED example",
+        "owner_role": "MCHS worked-example owner; retain dataset-access restrictions",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800525488,
+      "issue_number": 333,
+      "url": "https://github.com/edithatogo/mchs/issues/333",
+      "title": "track: Repo Health 9 9 Power Platform Completion 20260521",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T05:05:29Z",
+      "updated_at": "2026-07-03T05:05:29Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "conductor-track",
+          "color": "5319e7",
+          "description": "Conductor track mirror item"
+        },
+        {
+          "name": "track-blocked",
+          "color": "d73a4a",
+          "description": "Blocked Conductor track"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "35e52fab1edfebcc0a4e44d6fff2e9df7319a8d6393e875584dfcc7c1f6c79d4",
+      "body": "This issue mirrors one local MCHS Conductor track into GitHub Projects.\n\nTrack ID: `repo_health_9_9_power_platform_completion_20260521`\nLocal path: `conductor/tracks/repo_health_9_9_power_platform_completion_20260521`\nCurrent local status marker: `blocked`\n\nLocal Conductor files remain the source of truth for detailed plan/spec/evidence. This issue exists so the GitHub Projects layer can reflect the complete track inventory and synchronize with umbrella project boards.\n\n<!-- mchs-conductor-track-id: repo_health_9_9_power_platform_completion_20260521 -->\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/power-platform/",
+        "category": "Power Platform programme",
+        "owner_role": "MCHS optional Power Platform owner; no inherited tenant deployment",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800508446,
+      "issue_number": 304,
+      "url": "https://github.com/edithatogo/mchs/issues/304",
+      "title": "track: conda-forge Feedstock Submission",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T05:01:39Z",
+      "updated_at": "2026-07-03T05:01:39Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "conductor-track",
+          "color": "5319e7",
+          "description": "Conductor track mirror item"
+        },
+        {
+          "name": "track-active",
+          "color": "fbca04",
+          "description": "Active or partial Conductor track"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "e2be71f868ffeca929d554a12840206dc12bd96cb725d4282bd8933f49b7dd55",
+      "body": "This issue mirrors one local MCHS Conductor track into GitHub Projects.\n\nTrack ID: `conda_forge_feedstock_submission_20260524`\nLocal path: `conductor/tracks/conda_forge_feedstock_submission_20260524`\nCurrent local status marker: `~`\n\nLocal Conductor files remain the source of truth for detailed plan/spec/evidence. This issue exists so the GitHub Projects layer can reflect the complete track inventory and synchronize with umbrella project boards.\n\n<!-- mchs-conductor-track-id: conda_forge_feedstock_submission_20260524 -->\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/conda/",
+        "category": "Conda publication",
+        "owner_role": "MCHS package/publication owner; external maintainer review remains external",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800505229,
+      "issue_number": 299,
+      "url": "https://github.com/edithatogo/mchs/issues/299",
+      "title": "track: R CRAN Registry Submission",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T05:01:03Z",
+      "updated_at": "2026-07-03T05:01:03Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "conductor-track",
+          "color": "5319e7",
+          "description": "Conductor track mirror item"
+        },
+        {
+          "name": "track-active",
+          "color": "fbca04",
+          "description": "Active or partial Conductor track"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "27b5e04d971779c911ede2447e2c0e837fb2647133dcfd7c569a22138d0b6b2c",
+      "body": "This issue mirrors one local MCHS Conductor track into GitHub Projects.\n\nTrack ID: `r_cran_registry_submission_20260524`\nLocal path: `conductor/tracks/r_cran_registry_submission_20260524`\nCurrent local status marker: `~`\n\nLocal Conductor files remain the source of truth for detailed plan/spec/evidence. This issue exists so the GitHub Projects layer can reflect the complete track inventory and synchronize with umbrella project boards.\n\n<!-- mchs-conductor-track-id: r_cran_registry_submission_20260524 -->\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/r-binding/",
+        "category": "R publication",
+        "owner_role": "MCHS R/package owner; external CRAN acceptance remains external",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800487075,
+      "issue_number": 267,
+      "url": "https://github.com/edithatogo/mchs/issues/267",
+      "title": "track: Power Platform Operational Evidence",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:56:45Z",
+      "updated_at": "2026-07-03T04:56:45Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "conductor-track",
+          "color": "5319e7",
+          "description": "Conductor track mirror item"
+        },
+        {
+          "name": "track-active",
+          "color": "fbca04",
+          "description": "Active or partial Conductor track"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "70b0611ff1b203876c16a6c0e49aad0d28f8516f01de67a842e64d0cc62cdf9c",
+      "body": "This issue mirrors one local MCHS Conductor track into GitHub Projects.\n\nTrack ID: `power_platform_operational_evidence_20260518`\nLocal path: `conductor/tracks/power_platform_operational_evidence_20260518`\nCurrent local status marker: `~`\n\nLocal Conductor files remain the source of truth for detailed plan/spec/evidence. This issue exists so the GitHub Projects layer can reflect the complete track inventory and synchronize with umbrella project boards.\n\n<!-- mchs-conductor-track-id: power_platform_operational_evidence_20260518 -->\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/power-platform/",
+        "category": "Power Platform operational evidence",
+        "owner_role": "MCHS optional Power Platform owner; preserve redacted historical records",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800281751,
+      "issue_number": 209,
+      "url": "https://github.com/edithatogo/mchs/issues/209",
+      "title": "chore: automate IHACPA source and license audit with track and issue drafting",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:09:02Z",
+      "updated_at": "2026-07-03T04:09:02Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        },
+        {
+          "name": "ci",
+          "color": "1D76DB",
+          "description": "Continuous integration and workflow changes"
+        }
+      ],
+      "milestone": 1,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "8d5a45027973e53847d1b25d6c45119756b62fac7e910af0e9a70112da8e7013",
+      "body": "## Summary\nAutomate IHACPA source/license audits that draft manifest, Conductor track, and GitHub issue updates without committing restricted assets.\n\n## Conductor track\n`conductor/tracks/ihacpa_source_license_audit_automation_20260703/`\n\nBranch link: https://github.com/edithatogo/mchs/tree/codex/ihacpa-coverage-tracks-20260703/conductor/tracks/ihacpa_source_license_audit_automation_20260703\n\n## Acceptance criteria\nAudit fixtures cover public source, restricted source, removed source, changed metadata, and validation drift; dry-run drafts are deterministic; automation never uploads restricted content.\n\n## Licensing and support boundary\nNo automatic merging or automatic licensing decisions.\n\n## Validation expectations\nRun the focused tests for this track plus the applicable repository gates: `python conductor/scripts/stub_detector.py --root . --json`, `uv run ruff check .`, `uv run ty check`, and focused `uv run pytest`.\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/scripts/",
+        "category": "Source/licence discovery",
+        "owner_role": "MCHS source-acquisition owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800281625,
+      "issue_number": 208,
+      "url": "https://github.com/edithatogo/mchs/issues/208",
+      "title": "feat: add optional ONNX export and parity validation for formula IR",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:09:00Z",
+      "updated_at": "2026-07-03T04:09:00Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "ci",
+          "color": "1D76DB",
+          "description": "Continuous integration and workflow changes"
+        }
+      ],
+      "milestone": 1,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "0c7506cf70a0815cd0adcd6e043b224acc0c2984659fe2d0cd7d85a4a98e2729",
+      "body": "## Summary\nAdd optional ONNX export and runtime parity validation for pure numeric JSON AST formula subgraphs.\n\n## Conductor track\n`conductor/tracks/formula_onnx_export_validation_20260703/`\n\nBranch link: https://github.com/edithatogo/mchs/tree/codex/ihacpa-coverage-tracks-20260703/conductor/tracks/formula_onnx_export_validation_20260703\n\n## Acceptance criteria\nPure numeric AST fixtures export and pass parity checks; unsupported nodes fail explicitly; default install does not require ONNX; optional CI can validate ONNX when dependencies are installed.\n\n## Licensing and support boundary\nONNX is not canonical and does not replace Rust or Polars paths.\n\n## Validation expectations\nRun the focused tests for this track plus the applicable repository gates: `python conductor/scripts/stub_detector.py --root . --json`, `uv run ruff check .`, `uv run ty check`, and focused `uv run pytest`.\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/rust/",
+        "category": "Formula IR export/parity",
+        "owner_role": "MCHS formula/IR owner; no duplicate Dapane valuation kernel",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800281499,
+      "issue_number": 207,
+      "url": "https://github.com/edithatogo/mchs/issues/207",
+      "title": "feat: add JSON AST formula IR for calculator formulas",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:08:58Z",
+      "updated_at": "2026-07-03T04:08:58Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        }
+      ],
+      "milestone": 1,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "c5af55045bbcb7e68c85d1e71cf3c284a6e28b28ef40698b4c3955f70cb9ed54",
+      "body": "## Summary\nAdd JSON AST as the canonical structured representation for calculator formulas, with evaluator parity and explicit unsupported-operation errors.\n\n## Conductor track\n`conductor/tracks/formula_json_ast_ir_20260703/`\n\nBranch link: https://github.com/edithatogo/mchs/tree/codex/ihacpa-coverage-tracks-20260703/conductor/tracks/formula_json_ast_ir_20260703\n\n## Acceptance criteria\nCanary formula bundles can be represented as AST fixtures; evaluator parity tests match existing outputs; invalid nodes fail schema validation; docs explain the IR and Mojo non-adoption.\n\n## Licensing and support boundary\nONNX export is handled by the dependent ONNX track; Mojo remains out of scope.\n\n## Validation expectations\nRun the focused tests for this track plus the applicable repository gates: `python conductor/scripts/stub_detector.py --root . --json`, `uv run ruff check .`, `uv run ty check`, and focused `uv run pytest`.\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/rust/",
+        "category": "Formula IR",
+        "owner_role": "MCHS formula/IR owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800281404,
+      "issue_number": 206,
+      "url": "https://github.com/edithatogo/mchs/issues/206",
+      "title": "feat: support pluggable AR-DRG grouper providers without redistributing proprietary logic",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:08:56Z",
+      "updated_at": "2026-07-03T04:08:56Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        }
+      ],
+      "milestone": 1,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "48fdc0ad66e0923c8893c62e6630d0c15278196357fe25c51d6e08b3d3929fa5",
+      "body": "## Summary\nSupport precomputed, local command, local service, file-exchange, and optional container AR-DRG provider workflows with provenance-bearing outputs.\n\n## Conductor track\n`conductor/tracks/ar_drg_grouper_provider_runtime_20260703/`\n\nBranch link: https://github.com/edithatogo/mchs/tree/codex/ihacpa-coverage-tracks-20260703/conductor/tracks/ar_drg_grouper_provider_runtime_20260703\n\n## Acceptance criteria\nPrecomputed and local-command fixtures pass; missing/incompatible providers produce actionable blocked_licensed or unsupported status; provider output is validated before calculator consumption.\n\n## Licensing and support boundary\nThis does not write or redistribute an AR-DRG grouper.\n\n## Validation expectations\nRun the focused tests for this track plus the applicable repository gates: `python conductor/scripts/stub_detector.py --root . --json`, `uv run ruff check .`, `uv run ty check`, and focused `uv run pytest`.\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/nwau_py/",
+        "category": "Licensed grouper providers",
+        "owner_role": "MCHS classification/provider owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800281309,
+      "issue_number": 205,
+      "url": "https://github.com/edithatogo/mchs/issues/205",
+      "title": "feat: enrich public classification mapping metadata and local mapping hooks",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:08:55Z",
+      "updated_at": "2026-07-03T04:08:55Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        }
+      ],
+      "milestone": 1,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "0c688cd03f2497775e10b4ebe9d8e4b9e8a96b03db85e65e9bb20204954a7b0f",
+      "body": "## Summary\nEnrich public classification metadata and add local-only mapping hooks for licensed tables without bundling restricted mappings.\n\n## Conductor track\n`conductor/tracks/classification_mapping_registry_enrichment_20260703/`\n\nBranch link: https://github.com/edithatogo/mchs/tree/codex/ihacpa-coverage-tracks-20260703/conductor/tracks/classification_mapping_registry_enrichment_20260703\n\n## Acceptance criteria\nRegistry validation rejects incompatible stream/year/classification combinations; public fixtures load without licensed assets; local-only hooks validate placeholders; docs state DRG derivation requirements.\n\n## Licensing and support boundary\nNo proprietary mapping tables or AR-DRG rules are bundled.\n\n## Validation expectations\nRun the focused tests for this track plus the applicable repository gates: `python conductor/scripts/stub_detector.py --root . --json`, `uv run ruff check .`, `uv run ty check`, and focused `uv run pytest`.\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/nwau_py/",
+        "category": "Classification mappings",
+        "owner_role": "MCHS classification/source owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800281182,
+      "issue_number": 204,
+      "url": "https://github.com/edithatogo/mchs/issues/204",
+      "title": "feat: add local-only licensed asset registry and restricted-asset guards",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:08:53Z",
+      "updated_at": "2026-07-03T04:08:53Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        },
+        {
+          "name": "security",
+          "color": "D93F0B",
+          "description": "Security fixes and hardening"
+        }
+      ],
+      "milestone": 1,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "4c6203aa64bf001c9abee9428b5f4368c86eaa64ec8c69d72419feadafa9761e",
+      "body": "## Summary\nAdd local-only licensed asset registration, validation, diagnostics, audit tooling, and restricted-asset guards.\n\n## Conductor track\n`conductor/tracks/licensed_asset_loader_framework_20260703/`\n\nBranch link: https://github.com/edithatogo/mchs/tree/codex/ihacpa-coverage-tracks-20260703/conductor/tracks/licensed_asset_loader_framework_20260703\n\n## Acceptance criteria\nSafe fixture manifests validate; missing or invalid local assets fail closed; restricted dummy files are rejected; docs explain commit vs local-only boundaries; runtime reports blocked_licensed when needed.\n\n## Licensing and support boundary\nThis does not supply licensed assets or bypass licensing obligations.\n\n## Validation expectations\nRun the focused tests for this track plus the applicable repository gates: `python conductor/scripts/stub_detector.py --root . --json`, `uv run ruff check .`, `uv run ty check`, and focused `uv run pytest`.\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/nwau_py/",
+        "category": "Restricted-asset guards",
+        "owner_role": "MCHS licensed-source governance owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800281059,
+      "issue_number": 203,
+      "url": "https://github.com/edithatogo/mchs/issues/203",
+      "title": "feat: publish generated calculator capability matrix and runtime support status",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:08:51Z",
+      "updated_at": "2026-07-03T04:08:51Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        }
+      ],
+      "milestone": 1,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "4f1447c64c2464f1d53ee6d024662d4e2c6b5cbe9b32fdef989eeee8564bcffc",
+      "body": "## Summary\nGenerate support and capability status from canonical metadata for CLI, MCP/API, docs, and deployed tools.\n\n## Conductor track\n`conductor/tracks/ihacpa_capability_matrix_runtime_truth_20260703/`\n\nBranch link: https://github.com/edithatogo/mchs/tree/codex/ihacpa-coverage-tracks-20260703/conductor/tracks/ihacpa_capability_matrix_runtime_truth_20260703\n\n## Acceptance criteria\nRuntime status APIs and docs match generated fixtures; unsupported/source-only requests fail closed; MCP/API responses distinguish validation, source availability, and missing implementation; CI catches drift.\n\n## Licensing and support boundary\nThis does not implement all calculator formulas.\n\n## Validation expectations\nRun the focused tests for this track plus the applicable repository gates: `python conductor/scripts/stub_detector.py --root . --json`, `uv run ruff check .`, `uv run ty check`, and focused `uv run pytest`.\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/contracts/",
+        "category": "Capability/support matrix",
+        "owner_role": "MCHS validation/publication owner",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800280950,
+      "issue_number": 202,
+      "url": "https://github.com/edithatogo/mchs/issues/202",
+      "title": "feat: incorporate redistributable IHACPA calculator surfaces by year and stream",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:08:49Z",
+      "updated_at": "2026-07-03T04:08:49Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef",
+          "description": "New feature or request"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        }
+      ],
+      "milestone": 1,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "b4512829babf3d0a6ca4eeb99bcb86fdd4e909e9a69afb92d83e1c229cb3a539",
+      "body": "## Summary\nInventory and incorporate all redistributable IHACPA calculator/source surfaces by pricing year and stream, with explicit restricted/unavailable gap records.\n\n## Conductor track\n`conductor/tracks/ihacpa_calculator_surface_incorporation_20260703/`\n\nBranch link: https://github.com/edithatogo/mchs/tree/codex/ihacpa-coverage-tracks-20260703/conductor/tracks/ihacpa_calculator_surface_incorporation_20260703\n\n## Acceptance criteria\nEach year/stream has manifest-backed status; redistributable assets include provenance and license decisions; restricted assets use local-only guidance; support docs match the inventory.\n\n## Licensing and support boundary\nDo not commit licensed classification tables, proprietary grouping logic, or restricted manuals by disclaimer alone.\n\n## Validation expectations\nRun the focused tests for this track plus the applicable repository gates: `python conductor/scripts/stub_detector.py --root . --json`, `uv run ruff check .`, `uv run ty check`, and focused `uv run pytest`.\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/nwau_py/",
+        "category": "Calculator source parity",
+        "owner_role": "MCHS calculator/source owner; preserve stream/year-scoped qualification",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4800280827,
+      "issue_number": 201,
+      "url": "https://github.com/edithatogo/mchs/issues/201",
+      "title": "bug: single-source IHACPA pricing constants and correct NEP25",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-07-03T04:08:47Z",
+      "updated_at": "2026-10-30T15:38:19Z",
+      "closed_at": null,
+      "comments": 1,
+      "labels": [
+        {
+          "name": "bug",
+          "color": "d73a4a",
+          "description": "Something isn't working"
+        },
+        {
+          "name": "codex",
+          "color": "ededed",
+          "description": null
+        }
+      ],
+      "milestone": 1,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "5af03507f80817cf9df2dc382c933f9953499906ce8f187039a2cbd8f1059698",
+      "body": "## Summary\nCorrect NEP25 to 7258, keep NEP26 at 7418, and make reference-data manifests the single source of truth for pricing constants and validation status.\n\n## Conductor track\n`conductor/tracks/pricing_metadata_single_source_20260703/`\n\nBranch link: https://github.com/edithatogo/mchs/tree/codex/ihacpa-coverage-tracks-20260703/conductor/tracks/pricing_metadata_single_source_20260703\n\n## Acceptance criteria\nNEP25 and NEP26 are loaded from manifests; duplicate hardcoded pricing facts are removed or generated; validate-year and diff-year use canonical metadata; docs and capability outputs do not overclaim validation.\n\n## Licensing and support boundary\nNo new calculator stream implementation or Mojo work.\n\n## Validation expectations\nRun the focused tests for this track plus the applicable repository gates: `python conductor/scripts/stub_detector.py --root . --json`, `uv run ruff check .`, `uv run ty check`, and focused `uv run pytest`.\n",
+      "body_redaction_count": 0,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/nwau_py/",
+        "category": "Pricing constants/source consolidation",
+        "owner_role": "MCHS calculator/source owner; completed subchanges do not close remaining scope",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    },
+    {
+      "id": 4517612631,
+      "issue_number": 150,
+      "url": "https://github.com/edithatogo/mchs/issues/150",
+      "title": "[Power Platform blocker] service URL and API key required for connector connection",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-05-25T14:29:22Z",
+      "updated_at": "2026-05-26T06:33:59Z",
+      "closed_at": null,
+      "comments": 7,
+      "labels": [
+        {
+          "name": "help wanted",
+          "color": "008672",
+          "description": "Extra attention is needed"
+        },
+        {
+          "name": "docs",
+          "color": "0E8A16",
+          "description": "Documentation updates"
+        }
+      ],
+      "milestone": null,
+      "author_login": "edithatogo",
+      "assignees": null,
+      "source_body_sha256": "a2a72d9f2a67caec3016b7a868945ef28fbb98865ccbab37ac9ca804d0f9199e",
+      "body": "## Current gap\n\nThe deployed MCHS Power Platform connector and runtime path are not yet executable because the service-boundary endpoint and connection reference values are missing or still placeholders.\n\nObserved evidence as of 2026-05-26:\n- PAC is authenticated against environment `226c0c27-1370-5659-820f-d5f7b54ca1ce`.\n- Managed solution `mchs_alm_orchestration` version `0.2.2.0` is present.\n- Custom connector `MCHS Service Boundary` exists as connector ID `90afe69e-aa62-5e82-b73c-410ea2acb5ce`.\n- Downloaded connector definition still points to `https://example.invalid/`.\n- `pac connection list` does not show a live custom connector connection for `MCHS Service Boundary` / `new_mchs-20service-20boundary`.\n- Browser/app-player runtime smoke is not proven.\n\n## Closure evidence required\n\nClose this only after recording:\n- real `mchs_api_base_url` / connector host for the target environment,\n- live custom connector connection ID,\n- populated connection reference value for the app/flow,\n- app-player smoke result showing runtime execution reaches the app,\n- flow run or connector call evidence for a synthetic request,\n- DLP policy placement for the custom connector.\n\n## Source evidence\n\n- `power-platform/solution/runtime-evidence-20260525.md`\n- `power-platform/evidence/tenant-cli-observation-20260525.json`\n- `power-platform/evidence/powerapp-runtime-launch-20260525.json`\n- `power-platform/evidence/runtime-smoke-evidence-template.json`\n- `power-platform/evidence/connection-reference-evidence-template.json`\n\n## Confirmations\n\n- [x] I have not claimed production readiness or blocker resolution.\n- [x] I am using repository evidence as the source of truth; this issue tracks the external closure work.\n",
+      "body_redaction_count": 2,
+      "destination_tracking": {
+        "repository": "edithatogo/dapane",
+        "track": "mchs_repository_migration_20261212",
+        "component_path": "providers/mchs/power-platform/",
+        "category": "Power Platform connection blocker",
+        "owner_role": "MCHS optional Power Platform operator/owner; requires real future configuration",
+        "destination_issue_url": null,
+        "state": "open_scope_preserved_in_inventory",
+        "remote_transfer_or_closure_performed": false
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": 323822084,
+      "tag_name": "v0.2.3",
+      "name": "nwau_py v0.2.3",
+      "draft": true,
+      "prerelease": false,
+      "target_commitish": "master",
+      "created_at": "2026-05-17T04:46:23Z",
+      "published_at": null,
+      "url": "https://github.com/edithatogo/mchs/releases/tag/untagged-21d3dab5644a3ca330b0",
+      "body": "## Release summary\n\n- ci: enforce existing Rust dependency policy through shared gate (#423) @edithatogo\n- Plan Dapane shared Rust microcosting and valuation framework (#411) @edithatogo\n- test(julia): native ED batch metamorphic assurance (#435) @edithatogo\n- feat(julia): expose existing Rust bootstrap and diagnostics (#431) @edithatogo\n- test: add bounded numerical and cohort accounting properties (#418) @edithatogo\n- test(julia): qualify Windows consumers and staged native binary delivery (#428) @edithatogo\n- fix(deps): qualify serde_json 1.0.157 security update (#436) @edithatogo\n- test(julia): rehearse registered history and native registry relocation (#429) @edithatogo\n- fix(julia): version consolidation candidate and resolve runtime defaults (#427) @edithatogo\n- test(julia): qualify installed consumers against the shared Rust core (#426) @edithatogo\n- docs(conductor): reconcile Rust-led Julia consolidation and registry migration (#425) @edithatogo\n- ci: add FAIR research software assessment (#420) @edithatogo\n- ci: add resolved SBOM and Grype publication gates (#419) @edithatogo\n- Conductor: retain MCHS Serde/decimal/tabular separation (#417) @edithatogo\n- Add Presidio and Gitleaks repository privacy checks (#412) @edithatogo\n- Calculate multi-year stay benchmarks and screen changes for sensitive data (#410) @edithatogo\n- feat(accel): Bleeding-Edge Cross-Platform & Hardware Acceleration Matrix (#409) @edithatogo\n- feat(polyglot): Zero-Copy Polyglot Wrappers (Python, R, Julia) (#408) @edithatogo\n- feat(polars): Pure Polars Migration & Pandas Decommissioning (#407) @edithatogo\n- feat(rust-core): Multi-Stream Rust Core Engine (ED, Mental Health, Outpatients, Subacute) (#406) @edithatogo\n- Qualify Python 3.15, modernise packaging and add NEP26 readiness (#400) @edithatogo\n- Refresh conda-forge feedstock submission evidence (#345) @edithatogo\n- Refresh CRAN registry submission evidence (#344) @edithatogo\n- Refresh Power Platform operational evidence blocker (#343) @edithatogo\n- Harden R binding package wrapper (#196) @edithatogo\n- Complete JVM and Kotlin binding evidence (#199) @edithatogo\n- Complete Scala Spark binding surface (#200) @edithatogo\n- Complete .NET binding adapter (#198) @edithatogo\n- Complete TypeScript WASM binding adapter (#197) @edithatogo\n- Rename Julia wrapper package (#195) @edithatogo\n- Complete Go binding adapters (#194) @edithatogo\n- Add Power Platform capability contracts (#193) @edithatogo\n- Add registry submission follow-up checklists (#192) @edithatogo\n- Restore strict quality gates contract (#191) @edithatogo\n- Add completed price registry lookups (#190) @edithatogo\n- Continue Rust core promotion gates (#189) @edithatogo\n- Ignore generated cleanup artifacts (#188) @edithatogo\n- Update registry gate publication evidence (#187) @edithatogo\n- Record Marketplace upload verification state (#186) @edithatogo\n- Refresh registry publication evidence (#184) @edithatogo\n- Track Open VSX Marketplace version drift (#185) @edithatogo\n- Update micromamba setup action to Node 24 (#183) @edithatogo\n- Refresh first-party GitHub Actions pins (#182) @edithatogo\n- Update Codecov action to v7 (#181) @edithatogo\n- Update CodeQL action to v4 (#180) @edithatogo\n- Refresh remaining registry blocker probes (#179) @edithatogo\n- Record Open VSX 0.1.1 propagation (#178) @edithatogo\n- Mark VS Code extension publication complete (#177) @edithatogo\n- Record CRAN submission pending maintainer confirmation (#176) @edithatogo\n- Refresh Maven Central blocker evidence (#175) @edithatogo\n- Replace CRAN placeholder maintainer metadata (#174) @edithatogo\n- Mark Open VSX extension publication verified (#173) @edithatogo\n- Mark VS Marketplace extension publication verified (#172) @edithatogo\n- Refresh registry blocker evidence (#170) @edithatogo\n- Add VS Code extension publish workflow (#171) @edithatogo\n- Tighten dependency automation policy (#169) @edithatogo\n- Tighten Codecov coverage policy (#168) @edithatogo\n- Harden registry gates and strict coverage (#167) @edithatogo\n- docs(power-platform): record service boundary recheck (#166) @edithatogo\n- docs(conductor): add missing registry track contexts (#165) @edithatogo\n- fix(registry): add language gate report script (#164) @edithatogo\n- docs(mcp): refresh Smithery CLI smoke evidence (#163) @edithatogo\n- docs(registry): record conda-forge rerun success (#162) @edithatogo\n- docs(registry): record conda-forge branch refresh (#161) @edithatogo\n- docs(registry): record ConanCenter CLA blocker (#160) @edithatogo\n- docs(registry): record ConanCenter job scheduler request (#159) @edithatogo\n- docs(registry): record Julia wrapper replacement registration (#158) @edithatogo\n- docs(smithery): close public discovery evidence (#157) @edithatogo\n- docs(smithery): record connection smoke evidence (#156) @edithatogo\n- docs(smithery): record cache-bypassed registry release (#155) @edithatogo\n- chore(registry): address language registry review blockers (#154) @edithatogo\n- Record Smithery republish blocker evidence (#153) @edithatogo\n- Set crates publish check user agent (#149) @edithatogo\n- Skip duplicate crates publish (#148) @edithatogo\n- Record Power Platform runtime blockers (#146) @edithatogo\n- Fix Docker registry PR reference (#145) @edithatogo\n- Record refreshed Smithery MCPB release (#144) @edithatogo\n- Record Power Platform tenant CLI observations (#143) @edithatogo\n- Record Power App runtime launch auth blocker (#142) @edithatogo\n- Record live Power Platform tenant blocker sweep (#141) @edithatogo\n- fix(ci): pin MCP publisher download (#136) @edithatogo\n- Fix publish workflow tag boundary validation (#135) @edithatogo\n- Close local Power Platform evidence checkpoints (#140) @edithatogo\n- Advance Rust Core GA phase 1 (#139) @edithatogo\n- Record MCP registry publication evidence (#138) @edithatogo\n\n## Maintenance\n\n- chore(deps): update dependency filelock to v4.3.0 [security] (#433) @[renovate[bot]](https://github.com/apps/renovate)\n- Bump astro from 7.4.4 to 7.4.12 in /docs-site (#414) @[dependabot[bot]](https://github.com/apps/dependabot)\n\n## Validation expectations\n\n- CI must be green.\n- `ty`, `ruff`, `pytest`, and Rust checks must pass.\n- The published docs site and release notes must match the tagged source.\n",
+      "assets": [],
+      "source_body_sha256": "5dff3747a6f74b6e695bad5209b242166528b368c5a069a7eae104360b40b416",
+      "body_redaction_count": 0,
+      "recovery": {
+        "public_successor_url": null,
+        "assets_downloaded_and_digest_verified": false,
+        "fresh_consumer_restore_verified": false,
+        "status": "inventory_only"
+      }
+    },
+    {
+      "id": 328931433,
+      "tag_name": "nwau-c-abi-v0.1.0",
+      "name": "nwau-c-abi v0.1.0 source archive",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "master",
+      "created_at": "2026-05-25T15:04:57Z",
+      "published_at": "2026-05-25T15:04:58Z",
+      "url": "https://github.com/edithatogo/mchs/releases/tag/nwau-c-abi-v0.1.0",
+      "body": "Minimal immutable source archive for C ABI vcpkg and ConanCenter packaging validation. Contains LICENSE, rust workspace manifests, nwau-core, and nwau-c-abi sources only.",
+      "assets": [
+        {
+          "name": "nwau-c-abi-0.1.0-source-r2.checksums.txt",
+          "size": 253,
+          "digest": "sha256:743c11ed8bf8b2a0eb0ef9cd65094007b921d47e8626f6c1254c856538ed66a4",
+          "download_count": 6,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.checksums.txt"
+        },
+        {
+          "name": "nwau-c-abi-0.1.0-source-r2.tar.gz",
+          "size": 9328,
+          "digest": "sha256:e42c7948828a7ea8b581782817a342db577588d9398ba683b34c45ca49ef2bf1",
+          "download_count": 9,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source-r2.tar.gz"
+        },
+        {
+          "name": "nwau-c-abi-0.1.0-source.checksums.txt",
+          "size": 250,
+          "digest": "sha256:2ede12e60c0741354c10d69e33a40b929ffa3227114c056462eedb17f0871dd0",
+          "download_count": 6,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.checksums.txt"
+        },
+        {
+          "name": "nwau-c-abi-0.1.0-source.tar.gz",
+          "size": 9328,
+          "digest": "sha256:e42c7948828a7ea8b581782817a342db577588d9398ba683b34c45ca49ef2bf1",
+          "download_count": 0,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/nwau-c-abi-v0.1.0/nwau-c-abi-0.1.0-source.tar.gz"
+        }
+      ],
+      "source_body_sha256": "13179081cc67a232595c411da6c744502df8b643883c3ddfe247c7a60ee78b4c",
+      "body_redaction_count": 0,
+      "recovery": {
+        "public_successor_url": null,
+        "assets_downloaded_and_digest_verified": false,
+        "fresh_consumer_restore_verified": false,
+        "status": "inventory_only"
+      }
+    },
+    {
+      "id": 328952264,
+      "tag_name": "language-interop-v0.1.0",
+      "name": "Language interop bundles v0.1.0",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "c500b8ab860917b125bbf07f030b0dd36e46fd61",
+      "created_at": "2026-05-25T15:31:42Z",
+      "published_at": "2026-05-25T15:32:45Z",
+      "url": "https://github.com/edithatogo/mchs/releases/tag/language-interop-v0.1.0",
+      "body": "Stable release assets for external language interop submissions.\\n\\nAssets:\\n- mchs-matlab-interop-0.1.0.zip: MATLAB File Exchange submission bundle. SHA256: 7e4b0e628fa72b7f21f133e89d321d64291a8e4c087e34c207c7040610765f3c\\n- mchs-stata-interop-0.1.0.zip: Stata SSC submission bundle. SHA256: ba2bb2b43b92c8eda0b20ee7f7de888e69be8e2a0abd3480100db6a216ec6bb2\\n\\nThese bundles expose the MCHS command/service boundary for host language workflows; they do not reimplement calculator formulas.",
+      "assets": [
+        {
+          "name": "mchs-matlab-interop-0.1.0.zip",
+          "size": 8114,
+          "digest": "sha256:7e4b0e628fa72b7f21f133e89d321d64291a8e4c087e34c207c7040610765f3c",
+          "download_count": 0,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/language-interop-v0.1.0/mchs-matlab-interop-0.1.0.zip"
+        },
+        {
+          "name": "mchs-stata-interop-0.1.0.zip",
+          "size": 2371,
+          "digest": "sha256:ba2bb2b43b92c8eda0b20ee7f7de888e69be8e2a0abd3480100db6a216ec6bb2",
+          "download_count": 0,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/language-interop-v0.1.0/mchs-stata-interop-0.1.0.zip"
+        }
+      ],
+      "source_body_sha256": "dd5078b3e41905b0dbb4c5980a88114c701342e2b0bfff6e19f387506bdb5e25",
+      "body_redaction_count": 0,
+      "recovery": {
+        "public_successor_url": null,
+        "assets_downloaded_and_digest_verified": false,
+        "fresh_consumer_restore_verified": false,
+        "status": "inventory_only"
+      }
+    },
+    {
+      "id": 321063745,
+      "tag_name": "v0.2.2",
+      "name": "nwau_py v0.2.2",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "refs/heads/master",
+      "created_at": "2026-05-17T04:51:52Z",
+      "published_at": "2026-05-17T04:44:25Z",
+      "url": "https://github.com/edithatogo/mchs/releases/tag/v0.2.2",
+      "body": "## Release summary\n\n`v0.2.2` publishes the stdio-first MCHS MCP server and registry metadata.\n\n## Highlights\n\n- Adds the `mchs-mcp` console entry point in the `nwau-py` Python package.\n- Packages canonical MCP schema assets with the wheel and source distribution.\n- Publishes `nwau-py 0.2.2` to PyPI.\n- Publishes `io.github.edithatogo/mchs` version `0.2.2` to the official MCP Registry.\n- Adds release gates for MCP package artifacts, registry metadata, PyPI README verification, and clean upload artifacts.\n\n## Published artifacts\n\n- PyPI: https://pypi.org/project/nwau-py/0.2.2/\n- Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=io.github.edithatogo%2Fmchs\n- Release assets: wheel, source distribution, checksums, and SBOM.\n\n## Deferred surfaces\n\n- Smithery is deferred until a Streamable HTTP endpoint or MCPB bundle exists.\n- Docker MCP Registry is deferred until a container artifact exists.\n- Conda-forge, crates.io, npm, CRAN, NuGet, and related registries are not claimed unless separate registry evidence exists.\n\n**Full Changelog**: https://github.com/edithatogo/mchs/compare/v0.2.1...v0.2.2\n",
+      "assets": [
+        {
+          "name": "checksums.txt",
+          "size": 279,
+          "digest": "sha256:3cdc3e140442eb552cf738017fbeee415a52347182123c85317b57aa83cf09ca",
+          "download_count": 9,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/checksums.txt"
+        },
+        {
+          "name": "nwau_py-0.2.2-py3-none-any.whl",
+          "size": 178346,
+          "digest": "sha256:3b2567e25550d84104530247d89cf65247afc7bf6138f8321d5bcd2ed48c0228",
+          "download_count": 4,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/nwau_py-0.2.2-py3-none-any.whl"
+        },
+        {
+          "name": "nwau_py-0.2.2.tar.gz",
+          "size": 150282,
+          "digest": "sha256:8fda1fbf6f889ff64f180542ed4a203208b452838052ab92645c4146bc2c9ae1",
+          "download_count": 3,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/nwau_py-0.2.2.tar.gz"
+        },
+        {
+          "name": "sbom.cdx.json",
+          "size": 192,
+          "digest": "sha256:41fedca94c0e7cdb0865c7806ebddf4cf7f2b682c874e23d1f5a24fbc575eb7f",
+          "download_count": 3,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.2/sbom.cdx.json"
+        }
+      ],
+      "source_body_sha256": "7b10902585ea058faad49a4bba4215f11991752bd824270c5c77c2ee15d5e0d1",
+      "body_redaction_count": 0,
+      "recovery": {
+        "public_successor_url": null,
+        "assets_downloaded_and_digest_verified": false,
+        "fresh_consumer_restore_verified": false,
+        "status": "inventory_only"
+      }
+    },
+    {
+      "id": 321042580,
+      "tag_name": "v0.2.1",
+      "name": "nwau_py v0.2.1",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "refs/heads/master",
+      "created_at": "2026-05-12T09:12:03Z",
+      "published_at": "2026-05-12T09:12:29Z",
+      "url": "https://github.com/edithatogo/mchs/releases/tag/v0.2.1",
+      "body": "## Release summary\n\n* No changes\n\n## Validation expectations\n\n- CI must be green.\n- `ty`, `ruff`, `pytest`, and Rust checks must pass.\n- The published docs site and release notes must match the tagged source.\n",
+      "assets": [
+        {
+          "name": "default.gitignore",
+          "size": 1,
+          "digest": "sha256:684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+          "download_count": 0,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.1/default.gitignore"
+        },
+        {
+          "name": "nwau_py-0.2.1-py3-none-any.whl",
+          "size": 149832,
+          "digest": "sha256:9f1eaf45ef77452f25c133fe681b55d651b0558983b3270e7d6ab7db78099e7a",
+          "download_count": 0,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.1/nwau_py-0.2.1-py3-none-any.whl"
+        },
+        {
+          "name": "nwau_py-0.2.1.tar.gz",
+          "size": 110869,
+          "digest": "sha256:6ae056d188a59d668481e225649ffb954f7180cbff5ce1255d02bc6dcbd63790",
+          "download_count": 0,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.1/nwau_py-0.2.1.tar.gz"
+        }
+      ],
+      "source_body_sha256": "83fec2bda790e4b3de95f5cc8806d6a0c12076605db578f0c5867bd2175077b1",
+      "body_redaction_count": 0,
+      "recovery": {
+        "public_successor_url": null,
+        "assets_downloaded_and_digest_verified": false,
+        "fresh_consumer_restore_verified": false,
+        "status": "inventory_only"
+      }
+    },
+    {
+      "id": 321016804,
+      "tag_name": "v0.2.0",
+      "name": "v0.2.0",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "master",
+      "created_at": "2026-05-12T08:14:21Z",
+      "published_at": "2026-05-12T08:15:01Z",
+      "url": "https://github.com/edithatogo/mchs/releases/tag/v0.2.0",
+      "body": "## What's Changed\n* Add weight extraction script by @edithatogo in https://github.com/edithatogo/mchs/pull/1\n* Add JSON model for NWAU formula by @edithatogo in https://github.com/edithatogo/mchs/pull/2\n* Added sas 25 by @edithatogo in https://github.com/edithatogo/mchs/pull/3\n* Update README with funding script instructions by @edithatogo in https://github.com/edithatogo/mchs/pull/4\n* Add funding calculator module with tests by @edithatogo in https://github.com/edithatogo/mchs/pull/5\n* Add nwau_py skeleton package by @edithatogo in https://github.com/edithatogo/mchs/pull/6\n* Add SAS table loader with caching by @edithatogo in https://github.com/edithatogo/mchs/pull/7\n* Add Python translations for NWAU calculators by @edithatogo in https://github.com/edithatogo/mchs/pull/8\n* Add HAC grouper by @edithatogo in https://github.com/edithatogo/mchs/pull/9\n* Add Python AHR grouper and LightGBM scoring by @edithatogo in https://github.com/edithatogo/mchs/pull/10\n* Add readmission scoring by @edithatogo in https://github.com/edithatogo/mchs/pull/11\n* Add adjusted NWAU calculator by @edithatogo in https://github.com/edithatogo/mchs/pull/12\n* Add SAS CSV examples and acute calculator demo by @edithatogo in https://github.com/edithatogo/mchs/pull/14\n* Add click-based NWAU CLI by @edithatogo in https://github.com/edithatogo/mchs/pull/13\n* Package nwau_py and add documentation by @edithatogo in https://github.com/edithatogo/mchs/pull/15\n* Reorganise Excel calculator by @edithatogo in https://github.com/edithatogo/mchs/pull/16\n* Organize Excel calculator package by @edithatogo in https://github.com/edithatogo/mchs/pull/17\n* Update README tests section by @edithatogo in https://github.com/edithatogo/mchs/pull/18\n* Add CLI test by @edithatogo in https://github.com/edithatogo/mchs/pull/19\n* Add calculator documentation by @edithatogo in https://github.com/edithatogo/mchs/pull/20\n* Update README instructions for running tests by @edithatogo in https://github.com/edithatogo/mchs/pull/21\n* Add CLI integration test by @edithatogo in https://github.com/edithatogo/mchs/pull/22\n* Include pyreadstat and lightgbm dependencies by @edithatogo in https://github.com/edithatogo/mchs/pull/23\n* Add acute calculator unit test by @edithatogo in https://github.com/edithatogo/mchs/pull/24\n* Add pyreadstat to dependencies by @edithatogo in https://github.com/edithatogo/mchs/pull/25\n* Add formula json docs by @edithatogo in https://github.com/edithatogo/mchs/pull/26\n* Add CLI test by @edithatogo in https://github.com/edithatogo/mchs/pull/27\n* Update README with pytest instructions by @edithatogo in https://github.com/edithatogo/mchs/pull/28\n* Add roadmap for historical NEP/NWAU support by @edithatogo in https://github.com/edithatogo/mchs/pull/29\n* Add Ruff linting config and dev setup by @edithatogo in https://github.com/edithatogo/mchs/pull/30\n* Update README for NWAU calculators by @edithatogo in https://github.com/edithatogo/mchs/pull/31\n* Fix scoring module import by @edithatogo in https://github.com/edithatogo/mchs/pull/33\n* Document roadmap for historical NEP formulas by @edithatogo in https://github.com/edithatogo/mchs/pull/35\n* Fix CLI tests by @edithatogo in https://github.com/edithatogo/mchs/pull/32\n* Fix funding calculator entry point by @edithatogo in https://github.com/edithatogo/mchs/pull/38\n* Update README instructions by @edithatogo in https://github.com/edithatogo/mchs/pull/37\n* Remove leftover website files by @edithatogo in https://github.com/edithatogo/mchs/pull/36\n* Implement calculators and enable linting by @edithatogo in https://github.com/edithatogo/mchs/pull/34\n* Fix scoring import path by @edithatogo in https://github.com/edithatogo/mchs/pull/39\n* Implement base class modules by @edithatogo in https://github.com/edithatogo/mchs/pull/40\n* Fix ruff config and confirm CLI tests by @edithatogo in https://github.com/edithatogo/mchs/pull/41\n* Update roadmap with SAS archive instructions by @edithatogo in https://github.com/edithatogo/mchs/pull/43\n* Add year selection and document SAS archive by @edithatogo in https://github.com/edithatogo/mchs/pull/44\n* Implement scoring function and remove stubs by @edithatogo in https://github.com/edithatogo/mchs/pull/42\n* Enhance SAS reference directory detection by @edithatogo in https://github.com/edithatogo/mchs/pull/45\n* Add year option for weight extraction by @edithatogo in https://github.com/edithatogo/mchs/pull/46\n* Add year-aware data directory by @edithatogo in https://github.com/edithatogo/mchs/pull/47\n* Parametrize tests by year by @edithatogo in https://github.com/edithatogo/mchs/pull/48\n* Update README with historical data instructions by @edithatogo in https://github.com/edithatogo/mchs/pull/49\n* Expand acute calculator by @edithatogo in https://github.com/edithatogo/mchs/pull/51\n* Extend ED calculator by @edithatogo in https://github.com/edithatogo/mchs/pull/52\n* Expand mental health calculator by @edithatogo in https://github.com/edithatogo/mchs/pull/53\n* Replicate SAS subacute/outpatient logic in Python by @edithatogo in https://github.com/edithatogo/mchs/pull/54\n* Sync calculate_adjusted_nwau with SAS logic by @edithatogo in https://github.com/edithatogo/mchs/pull/55\n* Add calculator comparison tests by @edithatogo in https://github.com/edithatogo/mchs/pull/56\n* Add calculator usage examples by @edithatogo in https://github.com/edithatogo/mchs/pull/57\n* Add todo docs and coding standards by @edithatogo in https://github.com/edithatogo/mchs/pull/58\n* Add procedure flags and PPSA option by @edithatogo in https://github.com/edithatogo/mchs/pull/59\n* Add option path tests by @edithatogo in https://github.com/edithatogo/mchs/pull/62\n* Support paediatric APCID lookup and aggregate outpatient flows by @edithatogo in https://github.com/edithatogo/mchs/pull/60\n* Add debug and cleanup options by @edithatogo in https://github.com/edithatogo/mchs/pull/61\n* Add COVID flag logic for acute calculator by @edithatogo in https://github.com/edithatogo/mchs/pull/63\n* Implement remoteness logic for subacute by @edithatogo in https://github.com/edithatogo/mchs/pull/64\n* Implement AHR grouping with risk scoring by @edithatogo in https://github.com/edithatogo/mchs/pull/66\n* Finalize documentation and add SAS regression tests by @edithatogo in https://github.com/edithatogo/mchs/pull/67\n* Ensure newline at EOF in requirements by @edithatogo in https://github.com/edithatogo/mchs/pull/68\n* Update docstrings for SAS parity by @edithatogo in https://github.com/edithatogo/mchs/pull/69\n* Add acute adjustment table lookups by @edithatogo in https://github.com/edithatogo/mchs/pull/70\n* Add acute coverage tests by @edithatogo in https://github.com/edithatogo/mchs/pull/71\n* Add mental health calculator tests by @edithatogo in https://github.com/edithatogo/mchs/pull/74\n* Fix regression tests and scoring outputs by @edithatogo in https://github.com/edithatogo/mchs/pull/73\n* Enable mypy type checking by @edithatogo in https://github.com/edithatogo/mchs/pull/72\n* Add testing requirements by @edithatogo in https://github.com/edithatogo/mchs/pull/75\n* Add type annotations by @edithatogo in https://github.com/edithatogo/mchs/pull/76\n* Fix Ruff errors and format code by @edithatogo in https://github.com/edithatogo/mchs/pull/77\n* Add RA suffix helper by @edithatogo in https://github.com/edithatogo/mchs/pull/79\n* Update docs on SAS archives and year selection by @edithatogo in https://github.com/edithatogo/mchs/pull/78\n* Add formula extraction script by @edithatogo in https://github.com/edithatogo/mchs/pull/80\n* Use dynamic RA suffix for remoteness lookups by @edithatogo in https://github.com/edithatogo/mchs/pull/81\n* Parametrize tests over pricing years by @edithatogo in https://github.com/edithatogo/mchs/pull/82\n* Document historical calculator usage and add license by @edithatogo in https://github.com/edithatogo/mchs/pull/83\n* Add RA version documentation by @edithatogo in https://github.com/edithatogo/mchs/pull/85\n* Expand calculator tests across all years by @edithatogo in https://github.com/edithatogo/mchs/pull/86\n* Use dynamic RA tables by @edithatogo in https://github.com/edithatogo/mchs/pull/84\n* Use dynamic RA tables by @edithatogo in https://github.com/edithatogo/mchs/pull/87\n* Implement outpatient adjustment helpers by @edithatogo in https://github.com/edithatogo/mchs/pull/90\n* Fix lint and update tests by @edithatogo in https://github.com/edithatogo/mchs/pull/88\n* Resolve lint errors and update tests by @edithatogo in https://github.com/edithatogo/mchs/pull/89\n* Add outpatient adjustment loaders by @edithatogo in https://github.com/edithatogo/mchs/pull/91\n* Add outpatients unit tests with mocked loaders by @edithatogo in https://github.com/edithatogo/mchs/pull/92\n* Add outpatient calculator tests by @edithatogo in https://github.com/edithatogo/mchs/pull/93\n* Update outpatient calculator adjustments by @edithatogo in https://github.com/edithatogo/mchs/pull/95\n* Implement outpatient adjustment loader helpers by @edithatogo in https://github.com/edithatogo/mchs/pull/94\n* Implement outpatient adjustment loaders by @edithatogo in https://github.com/edithatogo/mchs/pull/96\n* Restore outpatient test coverage by @edithatogo in https://github.com/edithatogo/mchs/pull/97\n* Refactor outpatient adjustments by @edithatogo in https://github.com/edithatogo/mchs/pull/99\n* Integrate SAS outpatient updates by @edithatogo in https://github.com/edithatogo/mchs/pull/100\n* Fix lint and update outpatient tests by @edithatogo in https://github.com/edithatogo/mchs/pull/98\n* Implement outpatient adjustment logic by @edithatogo in https://github.com/edithatogo/mchs/pull/65\n* Implement SAS adjustment loaders by @edithatogo in https://github.com/edithatogo/mchs/pull/101\n* Refactor outpatient calculation loader usage by @edithatogo in https://github.com/edithatogo/mchs/pull/102\n* Restore outpatient tests with mocks by @edithatogo in https://github.com/edithatogo/mchs/pull/103\n* Resolve lint issues by @edithatogo in https://github.com/edithatogo/mchs/pull/104\n* Fix outpatient calculator merge issues by @edithatogo in https://github.com/edithatogo/mchs/pull/105\n* Add script for historical data extraction by @edithatogo in https://github.com/edithatogo/mchs/pull/106\n* Document plan for imputing missing data by @edithatogo in https://github.com/edithatogo/mchs/pull/107\n* Add demographic imputation support by @edithatogo in https://github.com/edithatogo/mchs/pull/109\n* Add demographic imputation support by @edithatogo in https://github.com/edithatogo/mchs/pull/108\n* Fix __init__ path logic and bump version by @edithatogo in https://github.com/edithatogo/mchs/pull/110\n* Add SAS mapping section by @edithatogo in https://github.com/edithatogo/mchs/pull/111\n* Remove standalone funding calculator by @edithatogo in https://github.com/edithatogo/mchs/pull/112\n* Refactor acute example by @edithatogo in https://github.com/edithatogo/mchs/pull/113\n* Generalise calculator year constants by @edithatogo in https://github.com/edithatogo/mchs/pull/114\n* Audit SAS archives and sample earlier years by @edithatogo in https://github.com/edithatogo/mchs/pull/115\n* Add calculator overview table by @edithatogo in https://github.com/edithatogo/mchs/pull/116\n* Update README docs for SAS workflow by @edithatogo in https://github.com/edithatogo/mchs/pull/117\n* Update README with calculator table by @edithatogo in https://github.com/edithatogo/mchs/pull/119\n* Remove funding_calculator and update CLI by @edithatogo in https://github.com/edithatogo/mchs/pull/118\n* Remove funding_calculator module by @edithatogo in https://github.com/edithatogo/mchs/pull/120\n* Limit supported years to 2024–2025 by @edithatogo in https://github.com/edithatogo/mchs/pull/121\n* Implement CSV caching fallback by @edithatogo in https://github.com/edithatogo/mchs/pull/123\n* Update remoteness mapping and limit test years by @edithatogo in https://github.com/edithatogo/mchs/pull/124\n* Update CLI option decorator by @edithatogo in https://github.com/edithatogo/mchs/pull/125\n* Fix CLI options decorator by @edithatogo in https://github.com/edithatogo/mchs/pull/128\n* Fallback to CSV caching when pyarrow unavailable by @edithatogo in https://github.com/edithatogo/mchs/pull/127\n* Fallback to CSV cache when pyarrow missing by @edithatogo in https://github.com/edithatogo/mchs/pull/126\n* Fix RA mapping and update tests by @edithatogo in https://github.com/edithatogo/mchs/pull/129\n* Document dependencies by @edithatogo in https://github.com/edithatogo/mchs/pull/130\n* Fix cli group duplication by @edithatogo in https://github.com/edithatogo/mchs/pull/131\n* Fix parquet fallback flag and add test by @edithatogo in https://github.com/edithatogo/mchs/pull/132\n* Document dependency list by @edithatogo in https://github.com/edithatogo/mchs/pull/133\n* Add CSV fallback roundtrip test by @edithatogo in https://github.com/edithatogo/mchs/pull/134\n* Centralize data path handling by @edithatogo in https://github.com/edithatogo/mchs/pull/122\n\n## New Contributors\n* @edithatogo made their first contribution in https://github.com/edithatogo/mchs/pull/1\n\n**Full Changelog**: https://github.com/edithatogo/mchs/commits/v0.2.0",
+      "assets": [
+        {
+          "name": "default.gitignore",
+          "size": 1,
+          "digest": "sha256:684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+          "download_count": 0,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.0/default.gitignore"
+        },
+        {
+          "name": "nwau_py-0.2.0-py3-none-any.whl",
+          "size": 149751,
+          "digest": "sha256:fb163753eac86aee9e41a94d473e2d6c1b2073da74489fa07ccd60b49b8775ab",
+          "download_count": 0,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.0/nwau_py-0.2.0-py3-none-any.whl"
+        },
+        {
+          "name": "nwau_py-0.2.0.tar.gz",
+          "size": 110737,
+          "digest": "sha256:1c14e1c4109176b93d20d5f1d386a9a287a5fdc99d7a1bfc6691c08a330cf597",
+          "download_count": 0,
+          "browser_download_url": "https://github.com/edithatogo/mchs/releases/download/v0.2.0/nwau_py-0.2.0.tar.gz"
+        }
+      ],
+      "source_body_sha256": "d11ce7b7834d8b99f76aa8cae82855348af0f9a535c675c9e74de63b2ecf3cde",
+      "body_redaction_count": 0,
+      "recovery": {
+        "public_successor_url": null,
+        "assets_downloaded_and_digest_verified": false,
+        "fresh_consumer_restore_verified": false,
+        "status": "inventory_only"
+      }
+    }
+  ],
+  "snapshot_scope": "Current open issues and GitHub release metadata only; no issue transfer, closure, asset download, historical API export or registry publication is claimed.",
+  "redaction_policy": "Concrete live tenant/account/app identifiers are replaced by synthetic UUIDs or explicit non-deployable placeholders. Original body SHA-256 hashes preserve identity; original public GitHub issue/comment URLs are retained. The private replacement map is not included.",
+  "ready_to_archive": false,
+  "ready_to_make_private": false
+}
