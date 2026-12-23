@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
 
@@ -40,7 +40,7 @@ jobs:
           sha256sum rust/Cargo.lock rust/target/package/nwau-core-*.crate > .grype-rust-binding/subjects.sha256
 
       - name: Generate resolved Rust SPDX inventory
-        uses: anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c # v0.24.3
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           path: .grype-rust-inputs
           syft-version: v1.57.2
@@ -87,7 +87,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
 
@@ -106,7 +106,7 @@ jobs:
           sha256sum bindings/dotnet/artifacts/*.nupkg > .grype-nuget-inputs/subjects.sha256
 
       - name: Inventory built .NET assemblies and resolved runtime metadata
-        uses: anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c # v0.24.3
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         env:
           SYFT_DOTNET_EXCLUDE_PROJECT_REFERENCES: 'false'
         with:
