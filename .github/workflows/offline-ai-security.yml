@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   offline-ai-security:
-    uses: edithatogo/repository-standards/.github/workflows/reusable-ai-sec-dapane.yml@dd5573873243149c3b97721d693ee4098a13e304
+    uses: edithatogo/repository-standards/.github/workflows/reusable-ai-sec-dapane.yml@09f13b291c4d63d99d85e16ce08af853c4491ab9
     permissions:
       contents: read
     with:
