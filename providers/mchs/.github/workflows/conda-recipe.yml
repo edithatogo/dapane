@@ -31,14 +31,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
 
       - name: Select Python for metadata validation
         uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
         with:
-          python-version: "3.15.1"
+          python-version: "3.15.3"
       - name: Validate release tag and package version metadata
         shell: bash
         run: |
@@ -82,7 +82,7 @@ jobs:
       - name: Install Rust-based packaging tools
         uses: prefix-dev/setup-pixi@ad1da6449d9e506fd127fd67ab2d054a769f6a94
         with:
-          pixi-version: v0.83.0
+          pixi-version: v0.87.0
           run-install: false
       - name: Render recipe
         run: pixi exec --spec rattler-build=0.77.0 -- rattler-build build --recipe conda/recipe/recipe.yaml --render-only
