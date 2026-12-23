@@ -153,3 +153,55 @@ pub fn prepare_usage(
     }
     Ok(use_rows)
 }
+
+/// Prepare one valuation batch from a single committed execution.
+///
+/// Inputs must share the exact run, scenario, branch, model, engine, RNG and
+/// clock identity. Distinct resources may occupy the same time. Windows for
+/// one resource must be disjoint (adjacent half-open windows are allowed)
+/// and agree on its physical unit. Ordering is canonical by resource and
+/// window bounds, independent of input order. Each window still passes the
+/// existing single-window checks; any error returns no partial batch.
+///
+/// This is a batch-accounting guard, not an event-log parser or valuation
+/// method. The application retains the original windows and the domain recipes,
+/// binds external scenario/draw identities, and applies prices separately.
+pub fn prepare_usage_batch(
+    windows: &[(&CommittedUsageWindow, &OccupancyRecipe<'_>)],
+) -> Result<Vec<Usage>, ProjectionError> {
+    let Some((first, _)) = windows.first() else {
+        return Err(ProjectionError::InconsistentWindow);
+    };
+    let mut ordered: Vec<_> = windows.iter().collect();
+    ordered.sort_by_key(|(window, _)| {
+        (
+            window.resource.index,
+            window.resource.generation,
+            window.start,
+            window.end,
+        )
+    });
+
+    let mut previous: Option<&CommittedUsageWindow> = None;
+    let mut rows = Vec::new();
+    let mut seen_ids = BTreeSet::new();
+    for &(window, recipe) in ordered {
+        if window.source != first.source {
+            return Err(ProjectionError::InconsistentWindow);
+        }
+        if let Some(prior) = previous
+            && prior.resource == window.resource
+            && (window.start < prior.end || window.quantity_unit != prior.quantity_unit)
+        {
+            return Err(ProjectionError::InconsistentWindow);
+        }
+        for row in prepare_usage(window, recipe)? {
+            if !seen_ids.insert(row.use_id.clone()) {
+                return Err(ProjectionError::InconsistentWindow);
+            }
+            rows.push(row);
+        }
+        previous = Some(window);
+    }
+    Ok(rows)
+}
