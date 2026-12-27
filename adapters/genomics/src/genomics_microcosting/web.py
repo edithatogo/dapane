@@ -463,7 +463,8 @@ def _api_generate_viz(
             },
         )
     except VisualizationUnavailableError as error:
-        return jsonify({"error": str(error)}), 503
+        app.logger.warning("Visualization unavailable: %s", error)
+        return jsonify({"error": "Visualization requires genomics-microcosting[visualization]"}), 503
     except Exception:
         app.logger.exception("Invalid visualization request")
         # Log this error
@@ -672,7 +673,8 @@ def _api_dashboard_cost_distribution(
 
         return jsonify({"success": True, "image": img_base64})
     except VisualizationUnavailableError as error:
-        return jsonify({"error": str(error)}), 503
+        app.logger.warning("Visualization unavailable: %s", error)
+        return jsonify({"error": "Visualization requires genomics-microcosting[visualization]"}), 503
     except Exception:
         app.logger.exception("Could not render the cost distribution")
         return jsonify({"error": "Could not render the cost distribution"}), 500
@@ -715,7 +717,8 @@ def _api_dashboard_top_categories(
 
         return jsonify({"success": True, "image": img_base64})
     except VisualizationUnavailableError as error:
-        return jsonify({"error": str(error)}), 503
+        app.logger.warning("Visualization unavailable: %s", error)
+        return jsonify({"error": "Visualization requires genomics-microcosting[visualization]"}), 503
     except Exception:
         app.logger.exception("Could not render the category chart")
         return jsonify({"error": "Could not render the category chart"}), 500
