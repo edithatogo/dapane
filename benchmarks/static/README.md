@@ -3,7 +3,14 @@
 This is the bounded F1/F2.1–2 implementation for
 [the existing benchmark track](../../conductor/tracks/frontier_benchmarks_20261108/index.md).
 
-**Current registration:** [protocol v1.4](PROTOCOL.md) receives the MCHS migration
+**Current registration** [Protocol v1.5](PROTOCOL.md) pins the integrated runtime
+at `a5cd70b4c04df1a07b285a89db9cfa77f32d77b7`. It retains all 24 cases and
+the independent correctness checks. New execution is required because the CLI,
+kernel and Python bindings changed. These fixtures cover static requests only.
+They do not evaluate the new discount API. The [v1.4 registration](evidence/protocol-v1.4-before-discount-runtime.json)
+and its results remain available for comparison.
+
+**Previous v1.4 execution** [Protocol v1.4](PROTOCOL.md) receives the MCHS migration
 attribution notices at merged runtime
 `64088dcbfaf91a16a48becf811181be9010bdfbc`. Only the three crate `NOTICE` files
 differ from the v1.3 runtime pin. The lockfile, manifests, toolchain, Rust source,

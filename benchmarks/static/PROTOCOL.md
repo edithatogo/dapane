@@ -1,4 +1,20 @@
-# Static synthetic protocol v1.4
+# Static synthetic protocol v1.5
+
+Registered 2026-12-27 against merged runtime
+`a5cd70b4c04df1a07b285a89db9cfa77f32d77b7`. Since the [v1.4 registration](evidence/protocol-v1.4-before-discount-runtime.json),
+the kernel added annual cash-flow discounting, the CLI added `evaluate-discount`
+and the Python module exposed interval and discount evaluators. The root
+lockfile and three crate notices now identify sha2 0.11.3. The Rust toolchain
+and crate manifests match the v1.4 runtime.
+
+The same 24 literal cases, two portfolio sizes, twelve scenarios, warm-up and
+measured pairs apply. The independent oracle and complete report byte comparison
+remain mandatory. The new discount API needs separate evidence. Record fresh
+build, execution and independent verification results against their exact source.
+The [previous receipt](evidence/protocol-v1.4-1eb36b7-qualification.json) covers
+only the earlier runtime.
+
+## MCHS attribution registration — v1.4
 
 Dated 2026-12-12. This revision receives the MCHS migration attribution notices
 at merged runtime `64088dcbfaf91a16a48becf811181be9010bdfbc`. Relative to v1.3's
@@ -50,7 +66,7 @@ separates that observation from this reconstructed, unexecuted publication.
 Earlier runtime receptions included registry and file-inclusion metadata changes.
 The preserved v1.2 JSON identifies its final active runtime; older documentation
 pins remain historical. The frozen mutation inventory, workloads and acceptance
-conditions continue to apply to v1.4.
+conditions continue to apply to v1.5.
 
 ## Questions and comparators
 
@@ -151,7 +167,7 @@ and standard-library identities, OS/CPU information, raw inputs, native reports
 and errors, all timing pairs and explicit null fields. Companion files have
 checksums. The build receipt is locally executed evidence, not an attestation.
 
-At this v1.4 registration the new full bundle and paired timings are **unexecuted**.
+At this v1.5 registration the new full bundle and paired timings are **unexecuted**.
 Earlier source-specific observations are preserved separately and are not relabelled.
 Future protocol/input changes require a new version, retaining adverse results.
 
