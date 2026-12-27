@@ -143,3 +143,17 @@ Extract its four unchanged JSON files into an unused directory and run
 The frozen registration and all prior receipts remain unchanged. This local
 qualification does not substitute for the receiving head's hosted security,
 privacy, provider or release checks.
+
+## Integrated discount runtime — v1.5
+
+Registered 2026-12-27 with runtime `a5cd70b4c04df1a07b285a89db9cfa77f32d77b7`
+before collecting new timings. The [frozen v1.4 file](evidence/protocol-v1.4-before-discount-runtime.json)
+has SHA-256 `b608728db5e1612e84fe29cef0e9fc521ca8b0cfac2b35039463824567caf856`.
+The prior run and raw results retain their original source identities.
+
+The new runtime adds the discount module, its public export and CLI route,
+and Python interval and discount bindings. It updates the sha2 lock and
+origin notices in the three crates. The case index changes only its protocol
+identifier. All request fixtures and expected results are unchanged.
+The protocol records a pending execution until the new source has its own
+checks. It makes no speed, publication or empirical claim.
