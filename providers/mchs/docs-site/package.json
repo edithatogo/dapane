@@ -13,5 +13,12 @@
     "astro": "7.5.2",
     "starlight-links-validator": "0.27.2",
     "starlight-versions": "0.10.2"
+  },
+  "overrides": {
+    "css-what": ">=8.1.0",
+    "domutils": ">=4.1.0",
+    "parse5": ">=8.1.1",
+    "postcss-selector-parser": ">=7.1.8",
+    "semver": ">=7.8.6"
   }
 }
