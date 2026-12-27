@@ -1230,7 +1230,8 @@
     "source_sha256": "61909554e1ed8a1cccac84421c5751d79f17ce494740b3ebb0388562f56e88dc",
     "disposition": "imported",
     "destination": "providers/mchs/docs-site/package-lock.json",
-    "destination_sha256": "61909554e1ed8a1cccac84421c5751d79f17ce494740b3ebb0388562f56e88dc"
+    "destination_sha256": "961e0efa5df7d478df5e477042c8eccf22f97b123e9a154fbc21ff00e0db6795",
+    "change_reason": "Refresh Astro and Starlight and resolve the documentation site's dependency overrides in PR #204."
   },
   {
     "source_path": "docs-site/package.json",
@@ -1241,7 +1242,8 @@
     "source_sha256": "6c617d3e5dafdf6c11701533d93d610b8ed011c631fa243b5476280776f57e64",
     "disposition": "imported",
     "destination": "providers/mchs/docs-site/package.json",
-    "destination_sha256": "6c617d3e5dafdf6c11701533d93d610b8ed011c631fa243b5476280776f57e64"
+    "destination_sha256": "b481012aba058a0bb97ecc33794aea2acf0bc5e4b4957927ffa825921953af3f",
+    "change_reason": "Refresh Astro and Starlight and resolve the documentation site's dependency overrides in PR #204."
   },
   {
     "source_path": "docs-site/public/contracts/public-calculator-contract.v1.schema.json",
