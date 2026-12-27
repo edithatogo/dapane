@@ -829,7 +829,8 @@
     "source_sha256": "629a80b731da8dca2245ef230bd6d593ab1acc1e8a6aa8c4061d7784c59058de",
     "disposition": "imported",
     "destination": "providers/mchs/wasm-binding/package-lock.json",
-    "destination_sha256": "629a80b731da8dca2245ef230bd6d593ab1acc1e8a6aa8c4061d7784c59058de"
+    "destination_sha256": "1a764d76cda8a644e9922f1017e9014d8a356687dd04170daab9e7ecc5c9828a",
+    "change_reason": "Use the patched Vite dependency range for the receiving WebAssembly binding in PR #204."
   },
   {
     "source_path": "wasm-binding/package.json",
@@ -840,8 +841,8 @@
     "source_sha256": "a0c23052e56256abd529ce8a61a5be170b21d69c17649f052fd2d259d71b9d87",
     "disposition": "imported",
     "destination": "providers/mchs/wasm-binding/package.json",
-    "destination_sha256": "52ff4abcf74a1225c33ef4786f877b816646af615d3e28a4df032e548e8295d4",
-    "change_reason": "Update maintained source repository metadata to Dapane; preserve package identities, versions and component licences."
+    "destination_sha256": "e8ecbfb5603fc6c634f119ebd103d8f0177512b161aaf1e11fbdd002ff7c2930",
+    "change_reason": "Update maintained source repository metadata to Dapane; preserve package identities, versions and component licences. Use the patched Vite dependency range for the receiving WebAssembly binding in PR #204."
   },
   {
     "source_path": "wasm-binding/src/adapter.ts",

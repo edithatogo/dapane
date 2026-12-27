@@ -168,7 +168,8 @@
     "source_sha256": "7b70fbcadd08ddf9a9076e413544c4054506ff7bacd9523756da49cea99ed0f9",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/calculation-properties.yml",
-    "destination_sha256": "7b70fbcadd08ddf9a9076e413544c4054506ff7bacd9523756da49cea99ed0f9"
+    "destination_sha256": "97047fbc329132bcbab5c300c87688fce92f721c68065d9a4047c044f83a752d",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/codeql.yml",
@@ -179,7 +180,8 @@
     "source_sha256": "9f8e8403cb07cdf3f2782f86885a0fa956c53a44a72cebf029f351035e723314",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/codeql.yml",
-    "destination_sha256": "9f8e8403cb07cdf3f2782f86885a0fa956c53a44a72cebf029f351035e723314"
+    "destination_sha256": "0c26fd76a485c92e8d4002a2be995dc73e1c1411364b62b69a482acc79b0f24d",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/conda-recipe.yml",
@@ -190,7 +192,8 @@
     "source_sha256": "c6d0da0c8e82475eb18d0ed12388e91eb84c18ca2fbfd67eb9f9492fa8923207",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/conda-recipe.yml",
-    "destination_sha256": "c6d0da0c8e82475eb18d0ed12388e91eb84c18ca2fbfd67eb9f9492fa8923207"
+    "destination_sha256": "9fa9cf26202fc832238e5c205eb24dbdc16edf3131eda71b4b93105cdfea37d2",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/docs-site.yml",
@@ -201,7 +204,8 @@
     "source_sha256": "54330af19afc79dc4ac3b60bc4e49316b17e12bd72aacf4e3028a97daf5ee1b9",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/docs-site.yml",
-    "destination_sha256": "54330af19afc79dc4ac3b60bc4e49316b17e12bd72aacf4e3028a97daf5ee1b9"
+    "destination_sha256": "56e5d09125a131e241c45bf543c7308e9658b34dd63048e148e64afe71f484fd",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/fair-software.yml",
@@ -223,7 +227,8 @@
     "source_sha256": "0f19ddbfbbcaec8a0fc27e9b7589d2ef82e98fa20f48912e3c9ca1801681cadb",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/grype.yml",
-    "destination_sha256": "0f19ddbfbbcaec8a0fc27e9b7589d2ef82e98fa20f48912e3c9ca1801681cadb"
+    "destination_sha256": "9e9e8ace6601157e172f6fd72c21357d52bd5dcfff2bb44a7f9b4ea457dea314",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/hardware-matrix.yml",
@@ -245,7 +250,8 @@
     "source_sha256": "ef1dcc67972a553c745ea864ef3522e3dcf9961aa4da7448c4a821bf3b24b9d8",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/julia-consumer-qualification.yml",
-    "destination_sha256": "ef1dcc67972a553c745ea864ef3522e3dcf9961aa4da7448c4a821bf3b24b9d8"
+    "destination_sha256": "0a38bb7e67f19da65fbd21c89972ebe448d1acff71d6e8b30df9d3c88a1870c4",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/julia-registry-history-rehearsal.yml",
@@ -256,7 +262,8 @@
     "source_sha256": "411302306bb98cbcedd7e9cb1faa1e324d0b8e94923973011cb8188977e40c76",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/julia-registry-history-rehearsal.yml",
-    "destination_sha256": "411302306bb98cbcedd7e9cb1faa1e324d0b8e94923973011cb8188977e40c76"
+    "destination_sha256": "96709039f6f40e90d85c9f31d659c4892aec7473510f3ece3408cb88517e67c3",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/julia-synthetic-transfer.yml",
@@ -267,7 +274,8 @@
     "source_sha256": "e81fb6f01860ed70121791eabd9707a0e506da51d681e60b1735d03c7023eefd",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/julia-synthetic-transfer.yml",
-    "destination_sha256": "e81fb6f01860ed70121791eabd9707a0e506da51d681e60b1735d03c7023eefd"
+    "destination_sha256": "4c0103afded2d1e6d41500e8a861190b50b4b8af3659e565c0dfaa26aaff7fa9",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/language-registry-live.yml",
@@ -278,7 +286,8 @@
     "source_sha256": "69d5f79ec88616e98e37a1765fbec33c8d855e861d92484de628f6be3c437407",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/language-registry-live.yml",
-    "destination_sha256": "69d5f79ec88616e98e37a1765fbec33c8d855e861d92484de628f6be3c437407"
+    "destination_sha256": "39bed148373663b6cceb6388d8253cd8c58cab4a2e2738eaf06b6fc0e5d3a597",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/power-bi-devops.yml",
@@ -289,7 +298,8 @@
     "source_sha256": "65d407352fe5bcc235ad385122168bb54352d2705acd1875f65c56cd67acff09",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/power-bi-devops.yml",
-    "destination_sha256": "65d407352fe5bcc235ad385122168bb54352d2705acd1875f65c56cd67acff09"
+    "destination_sha256": "0bc478b715851492d96f103f66f7d5a4518b9b31f764e481f3fd412d17fcefd6",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/power-platform-alm.yml",
@@ -300,7 +310,8 @@
     "source_sha256": "c16bca7e45fa958db03b3034370cb376af533374100f5b44f5e6891d30bca486",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/power-platform-alm.yml",
-    "destination_sha256": "c16bca7e45fa958db03b3034370cb376af533374100f5b44f5e6891d30bca486"
+    "destination_sha256": "277d749e0a570ac7fcddd606717a9144537ae7bde62cbc65a3ba587af9d2ddde",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/power-platform-official-actions.yml",
@@ -311,7 +322,8 @@
     "source_sha256": "27d77b0d4099efc76c3780df186fe480ee0f06a57fae7e946f9c606ebe9bf66b",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/power-platform-official-actions.yml",
-    "destination_sha256": "27d77b0d4099efc76c3780df186fe480ee0f06a57fae7e946f9c606ebe9bf66b"
+    "destination_sha256": "a051635b31bd0b15470cb030d4166a4ff930c3b0cfb75951d167b4d348eb5aaa",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/pr-ci.yml",
@@ -322,7 +334,8 @@
     "source_sha256": "2ff96b9f3ed7cf2de7c6d71a14078247164ee8c488c690e882f03006b2eba7bc",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/pr-ci.yml",
-    "destination_sha256": "2ff96b9f3ed7cf2de7c6d71a14078247164ee8c488c690e882f03006b2eba7bc"
+    "destination_sha256": "51ebb2a108c6a1d0c78f03493854132f576d4c8b77315e3a724ca174648f807a",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/privacy-secrets.yml",
@@ -344,7 +357,8 @@
     "source_sha256": "09c8e53a52c25dad538697377d49373d15bba1a86d5b3be40d624be2848ba911",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/privacy.yml",
-    "destination_sha256": "09c8e53a52c25dad538697377d49373d15bba1a86d5b3be40d624be2848ba911"
+    "destination_sha256": "a11f8e1533ff3d2f9b1bb5c5b416ae5f15c903fb17dfcd24a019f3c231288b50",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/publish-maven-central.yml",
@@ -355,7 +369,8 @@
     "source_sha256": "e7a5fd664105de905c227fabfb5d16728adc6f6a0f9af036187d2206b5d96a86",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/publish-maven-central.yml",
-    "destination_sha256": "e7a5fd664105de905c227fabfb5d16728adc6f6a0f9af036187d2206b5d96a86"
+    "destination_sha256": "512bfd282dc6a0397ec7e00a4018c8c695991bacfc00dbf1f4bf3d17b357442e",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/publish-mcp-registry.yml",
@@ -366,7 +381,8 @@
     "source_sha256": "0efb5fd427ea703e1f6305299a707f239e85dad459cabe40fed04f0531508219",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/publish-mcp-registry.yml",
-    "destination_sha256": "0efb5fd427ea703e1f6305299a707f239e85dad459cabe40fed04f0531508219"
+    "destination_sha256": "6dad127e04ddeccda992502875b54ac437ebf597eb3773b6deb7e5ec728877a9",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/publish-registry-packages.yml",
@@ -377,7 +393,8 @@
     "source_sha256": "d31de81749e67d4f9400a10fc44aee18e325a57c5ddb2e75cd021ea05e939f52",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/publish-registry-packages.yml",
-    "destination_sha256": "d31de81749e67d4f9400a10fc44aee18e325a57c5ddb2e75cd021ea05e939f52"
+    "destination_sha256": "5bb9379f589caf4f99e63ec7ab29307a4a54b8d20224e5b891709c7a510a8feb",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/publish-vscode-extension.yml",
@@ -388,7 +405,8 @@
     "source_sha256": "c18fb67afd73aa28e291b475851089722ff5871e2d66c8797028c894ebf6bc69",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/publish-vscode-extension.yml",
-    "destination_sha256": "c18fb67afd73aa28e291b475851089722ff5871e2d66c8797028c894ebf6bc69"
+    "destination_sha256": "b596dfeb9624ee81adec99069a1e68295a93c538f0de55c2cc1f96b2b3bfb694",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/publish.yml",
@@ -399,7 +417,8 @@
     "source_sha256": "77d748cc7b6158f454bbce3ec7f9594c1574ef8ace6ac3e7197f5bc33b1eabc1",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/publish.yml",
-    "destination_sha256": "77d748cc7b6158f454bbce3ec7f9594c1574ef8ace6ac3e7197f5bc33b1eabc1"
+    "destination_sha256": "6708f332157ec1065f8be8a80b4ca4f00c9ede6e8ffa1ac0d56e3f6f5e294832",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/release-drafter.yml",
@@ -410,7 +429,8 @@
     "source_sha256": "1c2c403d5bf9c1fa373e546c6882af231e6a87184b00ab41d172a1c7125897b6",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/release-drafter.yml",
-    "destination_sha256": "1c2c403d5bf9c1fa373e546c6882af231e6a87184b00ab41d172a1c7125897b6"
+    "destination_sha256": "981024369d5d2e198b7895e7648160c46c4a0209e35bdc028503aa906db363ef",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/release.yml",
@@ -421,7 +441,8 @@
     "source_sha256": "adbe904faccaf1f77c740392df727a39c4150c3be8c08cfd7e186d5718f42865",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/release.yml",
-    "destination_sha256": "adbe904faccaf1f77c740392df727a39c4150c3be8c08cfd7e186d5718f42865"
+    "destination_sha256": "e45bd8cf6d6b5c4550c4fbffd02c1eddf1317015c53ff090aeef0511777ee0c6",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/rust-cli-mcp-promotion.yml",
@@ -454,7 +475,8 @@
     "source_sha256": "3f9af50fa033a93f55e7446cd2edc0f21684c9cfd51794ba73ef35e7e2111012",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/slow-validation-reusable.yml",
-    "destination_sha256": "3f9af50fa033a93f55e7446cd2edc0f21684c9cfd51794ba73ef35e7e2111012"
+    "destination_sha256": "8eff7c7062670fc7a95f95b73b81c6d3a8efa9f91455f6f82e3e312a29963580",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".github/workflows/slow-validation.yml",
@@ -465,7 +487,8 @@
     "source_sha256": "5a21eafcc4a0182f338002bf3164a7cb13250736d9ae41480e4cab4d8f102411",
     "disposition": "imported",
     "destination": "providers/mchs/.github/workflows/slow-validation.yml",
-    "destination_sha256": "5a21eafcc4a0182f338002bf3164a7cb13250736d9ae41480e4cab4d8f102411"
+    "destination_sha256": "2b5935495cf2343cf2bb8cfb6590b8dc4e60231ce72c678cac412ad86ed65543",
+    "change_reason": "Refresh pinned actions and tools in the retained provider workflow for the receiving checkout."
   },
   {
     "source_path": ".gitignore",

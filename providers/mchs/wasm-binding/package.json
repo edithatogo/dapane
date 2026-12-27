@@ -31,5 +31,8 @@
     "README.md",
     "package.json",
     "tsconfig.json"
-  ]
+  ],
+  "overrides": {
+    "vite": ">=8.3.7"
+  }
 }
