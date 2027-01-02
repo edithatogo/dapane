@@ -1,5 +1,8 @@
 # Dapane
 
+[![PyPI](https://img.shields.io/pypi/v/dapane.svg)](https://pypi.org/project/dapane/)
+[![fair-software.eu](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B-yellow)](https://fair-software.eu)
+
 **Microcosting and valuation with an independent Rust core.**
 
 Dapane turns explicit resource use and classified activity into reproducible
